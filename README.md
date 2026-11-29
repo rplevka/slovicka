@@ -2,7 +2,7 @@
 
 Initial version of the Czech vocabulary game for a 5–6-year-old native speaker. The first topic is **Zemědělské stroje**: 16 words on a 4×4 board.
 
-The app is a static React PWA. It ships generated Czech speech (MP3, Azure `cs-CZ-VlastaNeural`) and a complete set of hand-inked, cross-hatched watercolor illustrations on aged paper for all 16 words.
+The app is a static React PWA. It ships generated Czech speech (MP3, Azure `cs-CZ-VlastaNeural`) and a complete set of hand-inked, cross-hatched watercolor illustrations on aged paper for all 16 words. The drawing technique is old-school; the machines are modern 2020s designs.
 
 ## Run
 
@@ -108,7 +108,7 @@ The Azure F0 tier rate-limits around 20 requests per minute and the client honor
 
 ## Docker and Portainer
 
-The card art is a Recraft v4.1 raster set in a hand-inked, cross-hatched, soft-watercolor encyclopedia style on aged paper. The images are square, contain no text, logos, or brand names, and use a simple field or farmyard setting. The style prompt and review checklist live in `tools/assetgen/style/`.
+The card art is a Recraft v4.1 raster set in a hand-inked, cross-hatched, soft-watercolor encyclopedia style on aged paper. The machines are modern 2020s designs; the vintage treatment applies only to the drawing technique. The images are square and use a simple field or farmyard setting. A subtle modern manufacturer badge is allowed where appropriate. The style prompt and review checklist live in `tools/assetgen/style/`.
 
 The app is a static PWA. The production container is nginx serving the Vite `dist`; there is no database and no volume.
 

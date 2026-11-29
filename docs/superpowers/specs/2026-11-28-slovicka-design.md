@@ -339,16 +339,18 @@ The stretch list is intentionally ambitious: the child loves machinery, and the 
 ### 10.3 Art notes for this topic
 
 - Accuracy matters: a child who loves machinery will notice a wrong silhouette. Use reference photos.
-- One machine per image, centered, on a plain soft background.
+- One machine per image, centered, on a simple field or farmyard background.
 - No other machines or target words in the image.
-- Distinct silhouettes and colors: traktor (red), kombajn (green/yellow), pluh (blue), secí stroj (red), postřikovač (yellow), přívěs (green), nakladač (yellow), sekačka (red).
+- Machines are modern 2020s designs; the drawing technique is old-school, not the machinery.
+- Distinct silhouettes and colors: traktor (green/yellow, John Deere-style), kombajn (green/yellow), pluh (blue), secí stroj (red), postřikovač (yellow), přívěs (green), nakladač (yellow), sekačka (red).
 - A small function cue is allowed (plow with soil, combine with grain), but it must not introduce another target word.
-- No text, logos, or brand names.
+- A subtle modern manufacturer badge is allowed where approved; no captions or random text.
 
 ## 11. Visual direction
 
 - Hand-inked, cross-hatched illustration with soft watercolor tint on aged paper; realistic old encyclopedia plate.
-- One isolated target per machine image; a simple field or farmyard setting with a low horizon is allowed; no text, logos, borders, or other machines.
+- Modern 2020s machinery drawn in that old-school technique; the treatment is vintage, not the machines.
+- One isolated target per machine image; a simple field or farmyard setting with a low horizon is allowed; no borders or other machines.
 - Consistent fine ink hatching, muted natural palette, and three-quarter front-left camera.
 - Cards: large, rounded, high contrast; target readable at 1 second.
 - Mascot: a friendly tractor "Traktorík" with 4 poses (wave, cheer, think, point). Reused for welcome, praise, and celebration.

@@ -124,11 +124,12 @@ Animations are optional and only for words that need motion. Use the same style 
 
 ### Agriculture machinery (`Zemědělské stroje`)
 
-- Accuracy matters. Use reference photos of real machines.
-- Distinct silhouettes and colors: tractor red, combine green/yellow, plow blue, seeder red, sprayer yellow, trailer green, loader yellow, mower red.
+- Accuracy matters. Use reference photos of current 2020s machines.
+- The drawing technique is vintage; the machines are modern. Do not make a modern machine look antique.
+- Distinct silhouettes and colors: tractor green/yellow (modern John Deere-style), combine green/yellow, plow blue, seeder red, sprayer yellow, trailer green, loader yellow, mower red.
 - Show the whole machine. A child who loves machinery will notice a missing wheel, a wrong header, or a tractor that is not a tractor.
 - Do not attach a tractor to an implement unless the word is the tractor. The implement cards must stand alone.
-- Avoid brand names and badges. Generic shapes are fine, but the silhouette should read as the real machine type.
+- Modern manufacturer badges are allowed where approved (for example John Deere). Avoid invented lettering, captions, and random text.
 
 ### Body parts (`Tělo`)
 

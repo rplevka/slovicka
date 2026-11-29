@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-11-29T20:42:16.487394Z",
+  "generatedAt": "2026-11-29T21:49:28.585362Z",
   "category": "zemedelske-stroje",
   "provider": "recraft",
   "model": "recraftv4_1_raster",
   "size": "1024x1024",
   "seed": 0,
-  "styleHash": "71dcb6d5e7b1c9faaf66cfed101131578f71815aa67386da3bc574208a13a74f",
-  "reference": "hand-inked watercolor encyclopedia style",
-  "referenceHash": "71dcb6d5e7b1c9faaf66cfed101131578f71815aa67386da3bc574208a13a74f",
+  "styleHash": "93bba18d3533dac17538cb2a3ac37c4dcf10cda70c5b35d1336cb704bef0a152",
+  "reference": "hand-inked watercolor encyclopedia style, modern machinery subjects",
+  "referenceHash": "93bba18d3533dac17538cb2a3ac37c4dcf10cda70c5b35d1336cb704bef0a152",
   "items": [
     {
       "id": "brany",
@@ -19,7 +19,7 @@
       "model": "recraftv4_1_raster",
       "status": "generated",
       "file": "images/zemedelske-stroje/brany.webp",
-      "bytes": 432628,
+      "bytes": 237722,
       "width": 1024,
       "height": 1024
     },
@@ -33,7 +33,7 @@
       "model": "recraftv4_1_raster",
       "status": "generated",
       "file": "images/zemedelske-stroje/cisterna.webp",
-      "bytes": 266110,
+      "bytes": 226666,
       "width": 1024,
       "height": 1024
     },
@@ -47,7 +47,7 @@
       "model": "recraftv4_1_raster",
       "status": "generated",
       "file": "images/zemedelske-stroje/dojici-stroj.webp",
-      "bytes": 168346,
+      "bytes": 284300,
       "width": 1024,
       "height": 1024
     },
@@ -61,7 +61,7 @@
       "model": "recraftv4_1_raster",
       "status": "generated",
       "file": "images/zemedelske-stroje/kombajn.webp",
-      "bytes": 340030,
+      "bytes": 272916,
       "width": 1024,
       "height": 1024
     },
@@ -75,7 +75,7 @@
       "model": "recraftv4_1_raster",
       "status": "generated",
       "file": "images/zemedelske-stroje/mlaticka.webp",
-      "bytes": 277454,
+      "bytes": 179460,
       "width": 1024,
       "height": 1024
     },
@@ -89,7 +89,7 @@
       "model": "recraftv4_1_raster",
       "status": "generated",
       "file": "images/zemedelske-stroje/mulcovac.webp",
-      "bytes": 284394,
+      "bytes": 256942,
       "width": 1024,
       "height": 1024
     },
@@ -103,7 +103,7 @@
       "model": "recraftv4_1_raster",
       "status": "generated",
       "file": "images/zemedelske-stroje/nakladac.webp",
-      "bytes": 259784,
+      "bytes": 222964,
       "width": 1024,
       "height": 1024
     },
@@ -117,7 +117,7 @@
       "model": "recraftv4_1_raster",
       "status": "generated",
       "file": "images/zemedelske-stroje/pluh.webp",
-      "bytes": 273590,
+      "bytes": 321572,
       "width": 1024,
       "height": 1024
     },
@@ -131,7 +131,7 @@
       "model": "recraftv4_1_raster",
       "status": "generated",
       "file": "images/zemedelske-stroje/postrikovac.webp",
-      "bytes": 259100,
+      "bytes": 215654,
       "width": 1024,
       "height": 1024
     },
@@ -145,7 +145,7 @@
       "model": "recraftv4_1_raster",
       "status": "generated",
       "file": "images/zemedelske-stroje/prives.webp",
-      "bytes": 380982,
+      "bytes": 266504,
       "width": 1024,
       "height": 1024
     },
@@ -159,7 +159,7 @@
       "model": "recraftv4_1_raster",
       "status": "generated",
       "file": "images/zemedelske-stroje/rozmetadlo.webp",
-      "bytes": 249648,
+      "bytes": 309774,
       "width": 1024,
       "height": 1024
     },
@@ -173,7 +173,7 @@
       "model": "recraftv4_1_raster",
       "status": "generated",
       "file": "images/zemedelske-stroje/sberaci-vuz.webp",
-      "bytes": 312614,
+      "bytes": 216576,
       "width": 1024,
       "height": 1024
     },
@@ -187,7 +187,7 @@
       "model": "recraftv4_1_raster",
       "status": "generated",
       "file": "images/zemedelske-stroje/seci-stroj.webp",
-      "bytes": 225624,
+      "bytes": 353254,
       "width": 1024,
       "height": 1024
     },
@@ -201,7 +201,7 @@
       "model": "recraftv4_1_raster",
       "status": "generated",
       "file": "images/zemedelske-stroje/sekacka.webp",
-      "bytes": 255828,
+      "bytes": 270312,
       "width": 1024,
       "height": 1024
     },
@@ -215,7 +215,7 @@
       "model": "recraftv4_1_raster",
       "status": "generated",
       "file": "images/zemedelske-stroje/traktor.webp",
-      "bytes": 246826,
+      "bytes": 292286,
       "width": 1024,
       "height": 1024
     },
@@ -229,7 +229,7 @@
       "model": "recraftv4_1_raster",
       "status": "generated",
       "file": "images/zemedelske-stroje/valec.webp",
-      "bytes": 285630,
+      "bytes": 327064,
       "width": 1024,
       "height": 1024
     }

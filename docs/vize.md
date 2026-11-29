@@ -110,7 +110,7 @@ Hru lze kdykoliv ukončit. Po ukončení se aplikace vrátí do menu.
 Dosavadní preference pro budoucí grafický návrh:
 
 -   přehlednější a čistší vizuální styl,
--   ručně kreslené ilustrace s křížovým šrafováním a jemnou akvarelovou barvou na papíře ve stylu staré encyklopedie.
+-   ručně kreslené ilustrace s křížovým šrafováním a jemnou akvarelovou barvou na papíře ve stylu staré encyklopedie; kresba je stará, ale zobrazované stroje jsou moderní.
 
 Jde o preferovaný směr, nikoliv o dokončený nebo definitivně schválený
 grafický návrh. Konkrétní podoba obrazovek a ilustrací bude řešena v

@@ -12,7 +12,7 @@
       "id": "traktor",
       "label": "traktor",
       "fact": "Traktor tahá pluh.",
-      "subject": "a red Czech farm tractor, complete machine, three-quarter front-left view, no trailer, no plow attached, no other machines",
+      "subject": "a modern green John Deere farm tractor, current production model, complete machine, three-quarter front-left view, no trailer, no plow attached, no other machines",
       "composition": "single object, centered, whole machine visible, fills about 70% of the frame",
       "visualConflicts": [
         "pluh",
@@ -25,7 +25,7 @@
       "descriptions": [
         "Je to velký stroj na velkých kolech. Jezdí po poli a pomáhá farmářům.",
         "Má kabinu, motor a vzadu závěs. Tahá za sebou různé nářadí.",
-        "Bývá červený a na poli ho uvidíš nejčastěji. Táhne ostatní nářadí."
+        "Na poli ho uvidíš nejčastěji. Je to stroj, který táhne ostatní nářadí."
       ],
       "correct": "To je traktor."
     },
@@ -307,7 +307,7 @@
       "id": "mlaticka",
       "label": "mlátička",
       "fact": "Mlátička mlátí obilí.",
-      "subject": "a vintage threshing machine with a belt and a grain chute, complete machine, three-quarter front-left view, no tractor attached, no other machines, a small pile of grain",
+      "subject": "a modern stationary grain threshing machine with an electric motor, safety guards and a grain chute, complete machine, three-quarter front-left view, no tractor attached, no other machines, a small pile of grain",
       "composition": "single object, centered, whole machine visible, fills about 70% of the frame",
       "visualConflicts": [
         "kombajn",

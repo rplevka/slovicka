@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T19:54:34.704Z",
+  "generatedAt": "2026-11-29T21:50:00.361Z",
   "category": "zemedelske-stroje",
   "provider": "azure",
   "voice": "cs-CZ-VlastaNeural",
@@ -1140,15 +1140,15 @@
     {
       "id": "traktor-desc-3",
       "kind": "word",
-      "text": "Bývá červený a na poli ho uvidíš nejčastěji. Táhne ostatní nářadí.",
+      "text": "Na poli ho uvidíš nejčastěji. Je to stroj, který táhne ostatní nářadí.",
       "file": "audio/zemedelske-stroje/traktor-desc-3.mp3",
-      "duration": 4.595,
-      "hash": "5358bf03fd034dd39c8c30fc437dfe29db023b83d4531d9f1a8902b6a0784062",
+      "duration": 4.633,
+      "hash": "d51e5a18bbcbd225178e22c14489023da415c3bef7b9a67d6d04a5d57a559b8f",
       "provider": "azure",
       "model": "",
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
-      "bytes": 43389
+      "bytes": 42093
     },
     {
       "id": "traktor-fact",
