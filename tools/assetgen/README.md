@@ -43,8 +43,9 @@ uv sync
 Then:
 
 ```bash
-# Placeholder assets + all prompts, no network:
-.venv/bin/python -m assetgen all --provider mock
+# Placeholder assets + all prompts, no network.
+# Use a temp output so you do not overwrite committed production assets:
+.venv/bin/python -m assetgen all --provider mock --out ../../.tmp/mock-assets
 
 # Or write prompts only, for manual image generation:
 .venv/bin/python -m assetgen images --provider manual
@@ -104,7 +105,7 @@ Each tool has a provider selected by CLI flag or `.env`.
 
 | Provider | TTS | Images | Animations |
 |---|---|---|---|
-| `mock` | Silent WAV with a short beep | SVG placeholder card | Animated SVG placeholder |
+| `mock` | Short-beep WAV | SVG placeholder card | Animated SVG placeholder |
 | `manual` | — | Writes prompts only | Writes prompts only |
 | `http` | Calls `TTS_URL` | Calls `IMAGE_URL` | Calls `ANIMATION_URL` |
 

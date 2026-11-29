@@ -60,14 +60,16 @@ public/assets/audio/categories/*.mp3
 public/assets/audio/ui/*.mp3
 ```
 
-Generate the mock development assets with the Python toolkit:
+For a throwaway mock set, point the toolkit at a temp directory:
 
 ```bash
 cd tools/assetgen
 .venv/bin/assetgen all --provider mock \
   --manifest ../../public/content/zemedelske-stroje.json \
-  --out ../../public/assets
+  --out ../../.tmp/mock-assets
 ```
+
+Do not run the mock provider against `public/assets`: it replaces the committed Azure audio and Recraft artwork with placeholder WAV/SVG files.
 
 Mock TTS writes short beep WAV placeholders. Production speech uses Azure Speech with the dedicated provider:
 
