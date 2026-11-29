@@ -1,12 +1,11 @@
 const CACHE = 'slovicka-v2';
-const BASE = new URL(self.registration.scope).pathname;
 const CORE = [
-  BASE,
-  `${BASE}index.html`,
-  `${BASE}manifest.webmanifest`,
-  `${BASE}icons/icon.svg`,
-  `${BASE}icons/icon-192.png`,
-  `${BASE}icons/icon-512.png`,
+  '/',
+  '/index.html',
+  '/manifest.webmanifest',
+  '/icons/icon.svg',
+  '/icons/icon-192.png',
+  '/icons/icon-512.png',
 ];
 
 self.addEventListener('install', (event) => {
@@ -31,49 +30,63 @@ self.addEventListener('activate', (event) => {
 
 self.addEventListener('fetch', (event) => {
   if (event.request.method !== 'GET') return;
+
   const url = new URL(event.request.url);
   if (url.origin !== self.location.origin) return;
 
   if (event.request.mode === 'navigate') {
-    event.respondWith(
-      fetch(event.request).catch(() =>
-        caches.match(`${BASE}index.html`).then((cached) => cached),
-      ),
-    );
+    event.respondWith(networkFirst(event.request, true));
     return;
   }
 
-  const isDynamic =
-    url.pathname.includes(`${BASE}assets/`) ||
-    url.pathname.includes(`${BASE}content/`) ||
-    url.pathname.endsWith('/manifest.webmanifest');
-
-  if (isDynamic) {
-    event.respondWith(
-      fetch(event.request)
-        .then((response) => {
-          if (response.ok) {
-            const copy = response.clone();
-            caches.open(CACHE).then((cache) => cache.put(event.request, copy));
-          }
-          return response;
-        })
-        .catch(() => caches.match(event.request).then((cached) => cached)),
-    );
+  if (url.pathname.startsWith('/content/') || url.pathname.endsWith('-manifest.json')) {
+    event.respondWith(networkFirst(event.request, false));
     return;
   }
 
-  event.respondWith(
-    caches.match(event.request).then(
-      (cached) =>
-        cached ||
-        fetch(event.request).then((response) => {
-          if (response.ok) {
-            const copy = response.clone();
-            caches.open(CACHE).then((cache) => cache.put(event.request, copy));
-          }
-          return response;
-        }),
-    ),
-  );
+  event.respondWith(staleWhileRevalidate(event));
 });
+
+async function networkFirst(request, fallbackToIndex) {
+  const cache = await caches.open(CACHE);
+  try {
+    const response = await fetch(request, { cache: 'no-cache' });
+    if (response.ok) await cache.put(request, response.clone());
+    return response;
+  } catch {
+    const cached = await cache.match(request);
+    if (cached) return cached;
+    if (fallbackToIndex) {
+      const index = await caches.match('/index.html');
+      if (index) return index;
+    }
+    return new Response('Offline', {
+      status: 503,
+      headers: { 'Content-Type': 'text/plain' },
+    });
+  }
+}
+
+async function staleWhileRevalidate(event) {
+  const cache = await caches.open(CACHE);
+  const cached = await cache.match(event.request);
+  const network = fetch(event.request, { cache: 'no-cache' })
+    .then(async (response) => {
+      if (response.ok) await cache.put(event.request, response.clone());
+      return response;
+    })
+    .catch(
+      () =>
+        cached ||
+        new Response('Offline', {
+          status: 503,
+          headers: { 'Content-Type': 'text/plain' },
+        }),
+    );
+
+  if (cached) {
+    event.waitUntil(network);
+    return cached;
+  }
+  return network;
+}

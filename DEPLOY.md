@@ -1,40 +1,9 @@
 # Deploy Slovíčka
 
-The app is a static PWA. There is no backend, database, or secret in the runtime. That makes three deployment paths easy:
+The app is a static PWA. There is no backend, database, or secret in the runtime. That makes two deployment paths easy:
 
 1. **GitHub → GHCR → Portainer/Traefik** — recommended for the NAS.
-2. **GitHub Pages** — a public demo URL.
-3. **Local Docker Compose** — a quick check.
-
-## Current state
-
-The private repo **`rplevka/slovicka` exists**. The app, the Python toolkit, and the docs are pushed:
-
-```
-remote main = b3639dd33b22d7680f0b5b259266707784b1ce66
-```
-
-The write deploy key `opencode nas` is added, and non-workflow pushes work. The deployment commit is still local because GitHub refuses **any** ref update that adds `.github/workflows/*` without the `workflow` scope. The deploy key does **not** bypass that restriction, contrary to the first assumption.
-
-Local `main` is ahead by the deployment commit and the doc updates. The remote `main` is `b3639dd`.
-
-### To finish the push
-
-Use a classic PAT with **`repo` + `workflow`** scopes (or a fine-grained PAT with **Contents: read and write** and **Workflows: read and write**):
-
-```bash
-cd /workspace/slovicka
-git remote set-url origin https://github.com/rplevka/slovicka.git
-git push -u origin main
-# username: rplevka
-# password: the PAT
-```
-
-This is a fast-forward from the current remote `main`; no force-push is needed.
-
-Alternatively, if the OpenCode GitHub OAuth app can be re-authorized with the `workflow` scope, the push works without a PAT.
-
-Do not commit the token. The repo has no credentials.
+2. **Local Docker Compose** — a quick check.
 
 ## Path 1: GHCR + Portainer/Traefik (recommended)
 
@@ -46,7 +15,6 @@ Do not commit the token. The repo has no credentials.
   ghcr.io/rplevka/slovicka:latest
   ghcr.io/rplevka/slovicka:sha-<commit>
   ```
-- `.github/workflows/pages.yml` — deploys the static build to GitHub Pages.
 
 ### GHCR package visibility
 
@@ -91,24 +59,20 @@ git push
 
 The `publish image` workflow pushes a new `latest`; in Portainer, **Redeploy** the stack (or use a webhook) to pull it.
 
-## Path 2: GitHub Pages
+## Path 2: local Docker
 
-The app is base-path aware. The Pages workflow sets `VITE_BASE` from `actions/configure-pages`, so it works at:
-
-```
-https://rplevka.github.io/slovicka/
-```
-
-Enable it in **Settings → Pages → Build and deployment → Source: GitHub Actions**, then run the `deploy pages` workflow.
-
-The PWA manifest uses relative URLs, and the service worker computes its scope from `self.registration.scope`, so the same build works at `/` and `/slovicka/`.
-
-## Path 3: local Docker
+Published image:
 
 ```bash
 cd /workspace/slovicka
-docker compose up --build
+docker compose up
 # http://localhost:8080
+```
+
+Build from source:
+
+```bash
+docker compose -f compose.build.yaml up --build
 ```
 
 The image is a multi-stage build: Node 24 builds the Vite app, nginx serves `dist`.
@@ -135,7 +99,6 @@ The service worker uses **network-first** for `/assets/` and `/content/`, so ref
 | Symptom | Fix |
 |---|---|
 | Portainer: `denied` pulling GHCR | Make the package public, or add a `ghcr.io` registry with a `read:packages` PAT |
-| Pages 404 on JS/CSS | Ensure Pages source is **GitHub Actions** and the workflow set `VITE_BASE` |
 | `slovicka.lan` does not resolve | Add the DNS record on the router/NAS; check Traefik labels and network |
 | Audio does not start | First tap is required by browser autoplay rules; the `Začít`/`Hrát` buttons provide it |
 | Old image/audio after redeploy | Redeploy the stack; the service worker is network-first for assets. If needed, bump `CACHE` |
