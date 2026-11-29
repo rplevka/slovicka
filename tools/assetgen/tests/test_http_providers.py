@@ -1,0 +1,104 @@
+import base64
+
+import httpx
+import respx
+
+from assetgen.mock import mock_wav
+from assetgen.providers.animations import generate_animation
+from assetgen.providers.images import generate_image
+from assetgen.providers.tts import synthesize
+
+PNG = base64.b64decode(
+    "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAusB9Wl2S8sAAAAASUVORK5CYII=",
+)
+MP4 = b"\x00\x00\x00\x18ftypmp42\x00\x00\x00\x00mp42isom"
+
+
+def test_tts_http_binary(monkeypatch):
+    monkeypatch.setenv("TTS_PROVIDER", "http")
+    monkeypatch.setenv("TTS_URL", "https://tts.test/speech")
+    monkeypatch.setenv("TTS_API_KEY", "secret")
+    monkeypatch.setenv("TTS_RESPONSE_TYPE", "binary")
+    audio = mock_wav("ahoj")
+
+    with respx.mock(assert_all_called=False) as mock:
+        route = mock.post("https://tts.test/speech").mock(
+            return_value=httpx.Response(
+                200,
+                content=audio,
+                headers={"content-type": "audio/wav"},
+            ),
+        )
+        result = synthesize(text="ahoj", voice="v", model="m", fmt="wav")
+
+    assert route.called
+    assert result.provider == "http"
+    assert result.ext == "wav"
+    assert result.data == audio
+
+
+def test_image_http_base64(monkeypatch):
+    monkeypatch.setenv("IMAGE_PROVIDER", "http")
+    monkeypatch.setenv("IMAGE_URL", "https://image.test/generate")
+    monkeypatch.setenv("IMAGE_RESPONSE_TYPE", "json")
+    monkeypatch.setenv("IMAGE_RESPONSE_PATH", "data[0].b64_json")
+    monkeypatch.setenv("IMAGE_RESPONSE_ENCODING", "base64")
+
+    with respx.mock(assert_all_called=False) as mock:
+        route = mock.post("https://image.test/generate").mock(
+            return_value=httpx.Response(
+                200,
+                json={"data": [{"b64_json": base64.b64encode(PNG).decode("ascii")}]},
+            ),
+        )
+        result = generate_image(
+            prompt="a red tractor",
+            model="m",
+            size="1024x1024",
+            seed=0,
+            reference_data_url=None,
+            word=None,
+            category=None,
+        )
+
+    assert route.called
+    assert result.provider == "http"
+    assert result.ext == "png"
+    assert result.data == PNG
+
+
+def test_animation_http_url(monkeypatch):
+    monkeypatch.setenv("ANIMATION_PROVIDER", "http")
+    monkeypatch.setenv("ANIMATION_URL", "https://anim.test/generate")
+    monkeypatch.setenv("ANIMATION_RESPONSE_TYPE", "json")
+    monkeypatch.setenv("ANIMATION_RESPONSE_PATH", "data[0].url")
+    monkeypatch.setenv("ANIMATION_RESPONSE_ENCODING", "url")
+
+    with respx.mock(assert_all_called=False) as mock:
+        post_route = mock.post("https://anim.test/generate").mock(
+            return_value=httpx.Response(
+                200,
+                json={"data": [{"url": "https://cdn.test/traktor.mp4"}]},
+            ),
+        )
+        get_route = mock.get("https://cdn.test/traktor.mp4").mock(
+            return_value=httpx.Response(
+                200,
+                content=MP4,
+                headers={"content-type": "video/mp4"},
+            ),
+        )
+        result = generate_animation(
+            prompt="a red tractor idles",
+            image_data_url="data:image/png;base64,abc",
+            model="m",
+            fmt="mp4",
+            word=None,
+            category=None,
+        )
+
+    assert post_route.called
+    assert get_route.called
+    assert result.provider == "http"
+    assert result.ext == "mp4"
+    assert result.data == MP4

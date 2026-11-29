@@ -1,0 +1,42 @@
+import json
+
+import pytest
+import yaml
+from pydantic import ValidationError
+
+from assetgen.manifest import load_manifest
+
+
+def test_example_manifest(manifest_path):
+    manifest = load_manifest(manifest_path)
+    assert manifest.category.id == "zemedelske-stroje"
+    assert len(manifest.words) == 8
+    assert manifest.words[0].visual_conflicts
+    assert manifest.words[0].placeholder_icon
+
+
+def test_duplicate_word_id(manifest_path, tmp_path):
+    data = json.loads(manifest_path.read_text(encoding="utf-8"))
+    data["words"].append(dict(data["words"][0]))
+    file = tmp_path / "duplicate.json"
+    file.write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
+    with pytest.raises(ValidationError):
+        load_manifest(file)
+
+
+def test_invalid_id(manifest_path, tmp_path):
+    data = json.loads(manifest_path.read_text(encoding="utf-8"))
+    data["words"][0]["id"] = "Traktor!"
+    file = tmp_path / "invalid.json"
+    file.write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
+    with pytest.raises(ValidationError):
+        load_manifest(file)
+
+
+def test_yaml_manifest(manifest_path, tmp_path):
+    data = json.loads(manifest_path.read_text(encoding="utf-8"))
+    file = tmp_path / "manifest.yaml"
+    file.write_text(yaml.safe_dump(data, allow_unicode=True, sort_keys=False), encoding="utf-8")
+    manifest = load_manifest(file)
+    assert len(manifest.words) == 8
+    assert manifest.category.name == "Zemědělské stroje"

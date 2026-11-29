@@ -1,0 +1,14 @@
+# Local credentials and draft generation output.
+# Copy an approved style reference to style/style-reference.png and commit it.
+.env
+output/
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/

@@ -1,0 +1,113 @@
+from __future__ import annotations
+
+import json
+import re
+from pathlib import Path
+from typing import Any
+
+import yaml
+from pydantic import BaseModel, ConfigDict, Field, field_validator, model_validator
+
+ID_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
+
+
+def _validate_id(value: str) -> str:
+    if not ID_RE.fullmatch(value):
+        raise ValueError(
+            f"must be an ASCII slug (lowercase letters, digits, and single hyphens), got {value!r}",
+        )
+    return value
+
+
+class Category(BaseModel):
+    model_config = ConfigDict(populate_by_name=True, extra="allow")
+
+    id: str
+    name: str
+    intro: str
+    icon: str | None = None
+
+    @field_validator("id")
+    @classmethod
+    def check_id(cls, value: str) -> str:
+        return _validate_id(value)
+
+
+class Word(BaseModel):
+    model_config = ConfigDict(populate_by_name=True, extra="allow")
+
+    id: str
+    label: str
+    prompt: str
+    fact: str
+    subject: str
+    composition: str | None = None
+    visual_conflicts: list[str] = Field(default_factory=list, alias="visualConflicts")
+    animation: str | None = None
+    placeholder_icon: str | None = Field(default=None, alias="placeholderIcon")
+    placeholder_color: str | None = Field(default=None, alias="placeholderColor")
+    word_type: str | None = Field(default=None, alias="type")
+    lemma: str | None = None
+    grammar: dict[str, Any] | None = None
+    difficulty: str | None = None
+    depictability: int | None = None
+    ambiguity: str | None = None
+    review: str | None = None
+
+    @field_validator("id")
+    @classmethod
+    def check_id(cls, value: str) -> str:
+        return _validate_id(value)
+
+    @field_validator("depictability")
+    @classmethod
+    def check_depictability(cls, value: int | None) -> int | None:
+        if value is not None and not 1 <= value <= 5:
+            raise ValueError("depictability must be between 1 and 5")
+        return value
+
+    @field_validator("review")
+    @classmethod
+    def check_review(cls, value: str | None) -> str | None:
+        allowed = {"draft", "reviewed", "approved"}
+        if value is not None and value not in allowed:
+            raise ValueError(f"review must be one of {sorted(allowed)}")
+        return value
+
+
+class UiLine(BaseModel):
+    model_config = ConfigDict(populate_by_name=True, extra="allow")
+
+    id: str
+    text: str
+
+
+class AssetManifest(BaseModel):
+    model_config = ConfigDict(populate_by_name=True, extra="allow")
+
+    version: int = 1
+    category: Category
+    reveal_template: str = Field(
+        default="To je ono. Tady je {{label}}.",
+        alias="revealTemplate",
+    )
+    words: list[Word]
+    ui: list[UiLine] = Field(default_factory=list)
+
+    @model_validator(mode="after")
+    def check_unique_word_ids(self) -> AssetManifest:
+        seen: set[str] = set()
+        for word in self.words:
+            if word.id in seen:
+                raise ValueError(f"duplicate word id: {word.id}")
+            seen.add(word.id)
+        return self
+
+
+def load_manifest(path: Path) -> AssetManifest:
+    text = path.read_text(encoding="utf-8")
+    if path.suffix.lower() in {".yaml", ".yml"}:
+        data = yaml.safe_load(text)
+    else:
+        data = json.loads(text)
+    return AssetManifest.model_validate(data)

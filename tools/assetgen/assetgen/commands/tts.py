@@ -1,0 +1,171 @@
+from __future__ import annotations
+
+from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
+from typing import Any
+
+import click
+
+from assetgen.commands.common import (
+    AssetItem,
+    build_tts_items,
+    check_entries,
+    load_previous_manifest,
+    merge_entries,
+)
+from assetgen.config import env
+from assetgen.files import (
+    audio_duration,
+    exists,
+    format_bytes,
+    relative_path,
+    sha256_text,
+    utc_now,
+    write_bytes,
+    write_json,
+    write_text,
+)
+from assetgen.manifest import load_manifest
+from assetgen.providers.tts import synthesize
+
+
+def run_tts(
+    *,
+    manifest_path: Path,
+    out_root: Path,
+    provider: str | None,
+    voice: str | None,
+    model: str | None,
+    fmt: str | None,
+    only: list[str],
+    ids: list[str] | None,
+    force: bool,
+    dry_run: bool,
+    check: bool,
+    transcripts: bool,
+    concurrency: int,
+    prune: bool,
+) -> int:
+    provider = provider or env("TTS_PROVIDER", "mock") or "mock"
+    voice = voice if voice is not None else (env("TTS_VOICE", "") or "")
+    model = model if model is not None else (env("TTS_MODEL", "") or "")
+    if provider == "mock":
+        voice = voice or "mock"
+        model = model or "mock"
+        fmt = fmt or "wav"
+    else:
+        fmt = fmt or env("TTS_FORMAT", "mp3") or "mp3"
+
+    manifest = load_manifest(manifest_path)
+    items = build_tts_items(manifest, only, ids)
+    if not items:
+        click.echo("[tts] No items matched.")
+        return 0
+
+    manifest_file = out_root / "audio" / "tts-manifest.json"
+    _previous_data, previous = load_previous_manifest(manifest_file)
+
+    if check:
+        return check_entries(
+            out_root=out_root,
+            items=items,
+            previous=previous,
+            label="tts",
+        )
+
+    if dry_run:
+        for item in items:
+            click.echo(
+                f"[tts] {item.id} -> audio/{item.rel_dir}/{item.file_name}.{fmt} :: {item.text}",
+            )
+        return 0
+
+    def process(item: AssetItem) -> tuple[str, str, dict[str, Any] | str]:
+        item_hash = sha256_text("|".join([item.text, voice, model, fmt, provider]))
+        previous_entry = previous.get(item.id)
+        if (
+            not force
+            and previous_entry
+            and previous_entry.get("hash") == item_hash
+            and previous_entry.get("file")
+            and exists(out_root / previous_entry["file"])
+        ):
+            return ("skipped", item.id, previous_entry)
+
+        try:
+            result = synthesize(
+                text=item.text,
+                voice=voice,
+                model=model,
+                fmt=fmt,
+                provider=provider,
+            )
+            if result.data is None or result.ext is None:
+                raise ValueError("TTS provider returned no audio data.")
+            file = out_root / "audio" / item.rel_dir / f"{item.file_name}.{result.ext}"
+            write_bytes(file, result.data)
+            if transcripts:
+                write_text(file.with_suffix(".txt"), f"{item.text}\n")
+            entry = {
+                "id": item.id,
+                "kind": item.kind,
+                "text": item.text,
+                "file": relative_path(out_root, file),
+                "duration": audio_duration(file),
+                "hash": item_hash,
+                "provider": result.provider,
+                "model": result.model,
+                "voice": result.voice,
+                "format": result.ext,
+                "bytes": len(result.data),
+            }
+            return ("generated", item.id, entry)
+        except Exception as exc:
+            return ("failed", item.id, str(exc))
+
+    with ThreadPoolExecutor(max_workers=max(1, concurrency)) as executor:
+        results = list(executor.map(process, items))
+
+    current: dict[str, dict[str, Any]] = {}
+    generated = 0
+    skipped = 0
+    failed = 0
+    for status, item_id, payload in results:
+        if status == "generated" and isinstance(payload, dict):
+            current[item_id] = payload
+            generated += 1
+            click.echo(
+                f"[tts] {item_id} -> {payload['file']} "
+                f"({format_bytes(payload['bytes'])}, {payload['duration'] or '?'}s)",
+            )
+        elif status == "skipped" and isinstance(payload, dict):
+            current[item_id] = payload
+            skipped += 1
+        else:
+            failed += 1
+            click.echo(f"[tts] FAILED {item_id}: {payload}", err=True)
+
+    merged = merge_entries(
+        previous,
+        current,
+        prune=prune,
+        current_ids={item.id for item in items},
+    )
+    write_json(
+        manifest_file,
+        {
+            "generatedAt": utc_now(),
+            "category": manifest.category.id,
+            "provider": provider,
+            "voice": voice,
+            "model": model,
+            "format": fmt,
+            "items": merged,
+        },
+    )
+
+    click.echo(
+        f"[tts] Done: {generated} generated, {skipped} skipped, {failed} failed. "
+        f"Manifest: {manifest_file}",
+    )
+    return 1 if failed else 0
