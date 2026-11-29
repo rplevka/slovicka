@@ -1,0 +1,9 @@
+services:
+  art-preview:
+    image: nginx:alpine
+    container_name: slovicka-art-preview
+    restart: unless-stopped
+    ports:
+      - "8090:80"
+    volumes:
+      - /mnt/nas/appdata/opencode/workspace/slovicka/.art-preview:/usr/share/nginx/html:ro
