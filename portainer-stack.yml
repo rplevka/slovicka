@@ -13,9 +13,9 @@ services:
     restart: unless-stopped
     security_opt:
       - no-new-privileges:true
-    # Uncomment for direct LAN testing without Traefik:
-    # ports:
-    #   - "127.0.0.1:8082:80"
+    # Direct LAN URL: http://nas.lan:8082 (PWA install/offline needs HTTPS)
+    ports:
+      - "8082:80"
     networks:
       - traefik
     labels:

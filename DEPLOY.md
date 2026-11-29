@@ -46,12 +46,13 @@ The stack expects:
 
 It exposes the app on `https://slovicka.lan`. Change the hostname in `portainer-stack.yml` if you prefer another name.
 
-If you do **not** use Traefik, remove the labels and `traefik` network, then uncomment:
+The stack also publishes port `8082` for a direct LAN URL:
 
-```yaml
-ports:
-  - "8080:80"
+```text
+http://nas.lan:8082
 ```
+
+PWA install and offline mode need the HTTPS URL. If you do **not** use Traefik, remove the labels and `traefik` network; the port mapping remains.
 
 ### Updating
 

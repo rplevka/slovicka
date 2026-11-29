@@ -124,7 +124,7 @@ Prerequisites, matching the existing `kidstracker` stack:
 - The external `traefik` network exists.
 - Traefik’s default `*.lan` certificate exists.
 
-The stack serves `https://slovicka.lan`; HTTP redirects to HTTPS. It does not create the network or certificate. The container has no published ports by default; uncomment the loopback port in `portainer-stack.yml` if you want to test it directly on the host.
+The stack serves `https://slovicka.lan`; HTTP redirects to HTTPS. It does not create the network or certificate. It also publishes port `8082` for a direct LAN URL at `http://nas.lan:8082`; PWA install and offline mode need the HTTPS URL.
 
 Health endpoint: `/healthz`. The image has a Docker healthcheck.
 
