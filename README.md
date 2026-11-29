@@ -2,7 +2,7 @@
 
 Initial version of the Czech vocabulary game for a 5–6-year-old native speaker. The first topic is **Zemědělské stroje**: 16 words on a 4×4 board.
 
-The app is a static React PWA. It ships generated Czech speech (MP3, Azure `cs-CZ-VlastaNeural`) and placeholder SVG art so the full loop can be tested before final illustrations exist.
+The app is a static React PWA. It ships generated Czech speech (MP3, Azure `cs-CZ-VlastaNeural`) and a complete set of hand-inked, cross-hatched watercolor illustrations on aged paper for all 16 words.
 
 ## Run
 
@@ -54,7 +54,7 @@ The app expects:
 public/content/zemedelske-stroje.json
 public/assets/images/images-manifest.json
 public/assets/audio/tts-manifest.json
-public/assets/images/zemedelske-stroje/*.svg
+public/assets/images/zemedelske-stroje/*.webp
 public/assets/audio/zemedelske-stroje/*.mp3
 public/assets/audio/categories/*.mp3
 public/assets/audio/ui/*.mp3
@@ -105,6 +105,8 @@ cd tools/assetgen
 The Azure F0 tier rate-limits around 20 requests per minute and the client honors `Retry-After`. The app reads the manifests, so file formats can change from WAV/SVG to MP3/WebP without app changes.
 
 ## Docker and Portainer
+
+The card art is a Recraft v4.1 raster set in a hand-inked, cross-hatched, soft-watercolor encyclopedia style on aged paper. The images are square, contain no text, logos, or brand names, and use a simple field or farmyard setting. The style prompt and review checklist live in `tools/assetgen/style/`.
 
 The app is a static PWA. The production container is nginx serving the Vite `dist`; there is no database and no volume.
 
@@ -182,7 +184,7 @@ src/
   components/             welcome, menu, intro, board, completion, quit dialog
 public/
   content/                game content
-  assets/                 generated speech and placeholder art
+  assets/                 generated speech and encyclopedia-style artwork
   icons/                  app icon
   manifest.webmanifest    PWA manifest
   sw.js                   offline cache
@@ -207,7 +209,7 @@ A parent-enabled online "AI coach" can be a later experiment, not the default ex
 ## Next steps
 
 1. Child-test the build; watch the loop, the 4×4 board, and how the three descriptions land.
-2. Replace the SVG placeholders with reviewed illustrations; the Czech speech is already generated.
+2. Review the generated illustrations with the child; replace any machine that is unclear at card size.
 3. Decide whether 16 words on 4×4 is comfortable for the child; the 8-word 4×2 slice remains a test mode.
 4. Add the remaining topics.
 5. Test the PWA install and offline mode on the target tablet.

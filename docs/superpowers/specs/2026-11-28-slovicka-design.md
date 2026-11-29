@@ -1,7 +1,7 @@
 # Slovíčka — design
 
 **Date:** 2026-11-28
-**Status:** initial app implemented with generated Czech speech and placeholder art
+**Status:** initial app implemented with generated Czech speech and encyclopedia-style artwork
 **Working title:** Slovíčka (vocabulary game)
 **Product language:** Czech
 **Target:** native Czech children, 5–6 years old (preschool), with basic vocabulary
@@ -21,8 +21,8 @@ Why now: the child is 5–6 and motivated by agriculture machinery. That interes
 
 This is a content-heavy product, so the work is split into milestones. The first approval covers **Milestone 1** only.
 
-- **Milestone 1 — initial app (implemented):** the playable engine plus the full 16-word "Zemědělské stroje" topic on the final 4×4 board, with generated Czech speech and placeholder art. The 8-word 4×2 slice remains a development/test mode, not the default.
-- **Milestone 2 — first topic with real assets:** keep the generated Czech speech and replace the placeholder art with reviewed illustrations.
+- **Milestone 1 — initial app (implemented):** the playable engine plus the full 16-word "Zemědělské stroje" topic on the final 4×4 board, with generated Czech speech and hand-inked encyclopedia-style artwork. The 8-word 4×2 slice remains a development/test mode, not the default.
+- **Milestone 2 — first topic with reviewed assets:** keep the generated Czech speech and review the 16 illustrations with the child.
 - **Milestone 3 — the existing 10 topics:** review the 160 draft words, produce assets, and add them to the app.
 - **Full product (176 words):** Milestones 1–3 together.
 
@@ -81,7 +81,7 @@ The child tests are a gate, not a nice-to-have. If a child test cannot happen, t
 - Spoken description + written description; the target word stays hidden until feedback.
 - Three descriptions per word: the first is the assignment, each miss advances to the next.
 - Three attempts per word, then reveal; no score.
-- Soft 3D visual style.
+- Hand-inked, cross-hatched watercolor encyclopedia style on aged paper.
 - MCP/image generation is used **offline** for asset production, not at runtime.
 - Approach A: static PWA with pre-generated assets.
 
@@ -178,7 +178,7 @@ Capacitor/Flutter. Gives an app icon, device APIs, and a kiosk feel, but adds bu
 
 ### 8.9 Round assembly
 
-The final product follows the vision: **one 4×4 board with 16 words per category, one round.** The current app already uses that, with placeholder art and generated Czech audio.
+The final product follows the vision: **one 4×4 board with 16 words per category, one round.** The current app already uses that, with hand-inked artwork and generated Czech audio.
 
 The 8-word 4×2 slice remains a development/test mode (`?words=8`) for a quick loop check. It is not a separate product stage.
 
@@ -347,8 +347,9 @@ The stretch list is intentionally ambitious: the child loves machinery, and the 
 
 ## 11. Visual direction
 
-- Soft 3D, clean, rounded, gentle shadows, pastel palette.
-- One isolated target per image; no text; consistent lighting and camera.
+- Hand-inked, cross-hatched illustration with soft watercolor tint on aged paper; realistic old encyclopedia plate.
+- One isolated target per machine image; a simple field or farmyard setting with a low horizon is allowed; no text, logos, borders, or other machines.
+- Consistent fine ink hatching, muted natural palette, and three-quarter front-left camera.
 - Cards: large, rounded, high contrast; target readable at 1 second.
 - Mascot: a friendly tractor "Traktorík" with 4 poses (wave, cheer, think, point). Reused for welcome, praise, and celebration.
 - 11 category icons: tractor, house, apple, T-shirt, tree, watering can, bus, hand, hammer, chef hat, building.
@@ -385,7 +386,7 @@ The stretch list is intentionally ambitious: the child loves machinery, and the 
 - Game state in `src/game/reducer.ts`; pure and unit-tested with Vitest.
 - `src/game/audio.ts` uses Howler with a single audio channel.
 - Content at `public/content/zemedelske-stroje.json`; assets at `public/assets/`.
-- 16 words on a 4×4 board; generated Czech speech and placeholder SVG art.
+- 16 words on a 4×4 board; generated Czech speech and hand-inked WebP artwork.
 - Service worker caches assets on first use; installable via the web app manifest.
 - Commands: `npm install`, `npm run dev`, `npm test`, `npm run build`, `npm run preview`.
 - Asset generation:

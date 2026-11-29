@@ -1,22 +1,20 @@
-Soft 3D children's book illustration for a Czech vocabulary game for children aged 5–6.
+Hand-inked, cross-hatched illustration with soft watercolor tint on aged paper.
 
 Look and feel:
-Friendly, clean, rounded, toy-like forms with a gentle hand-crafted feel.
-Matte clay and soft plastic materials, subtle soft specular highlights, no photorealistic textures.
-Warm pastel palette: cream #F7F1E7, soft red #D95C4A, muted green #7FAE7A, mustard yellow #E6B85C, dusty blue #6E9CC4, warm brown #B08968.
-Soft studio lighting from the upper left, gentle ambient occlusion, one soft contact shadow.
-Consistent three-quarter view from the front-left, slightly above the subject, 50 mm lens feel, no wide-angle distortion, unless the subject reads better from the front.
+Old encyclopedia hand-illustration style, realistic but clearly drawn by hand.
+Fine ink linework, visible crosshatching, subtle watercolor washes, warm aged-paper ground.
+Muted natural palette: cream paper, soft red, muted green, mustard yellow, dusty blue, warm brown.
+Soft diffuse daylight, gentle ink shadows, no glossy plastic and no photorealistic camera texture.
+Consistent three-quarter view from the front-left, slightly above the subject, unless the subject reads better from the front.
 
 Composition:
-One single subject, centered, filling about 70% of the frame, complete and uncropped, with generous empty margin.
-Plain warm cream background with a subtle vignette; no environment, no scenery, no background objects.
-A small, simple function cue directly attached to the subject is allowed (for example, soil under a plow or grain in a combine), but no separate scenery.
+One single subject, centered, complete and uncropped, filling about 70% of the frame.
+A simple field or farmyard setting with a low horizon and a soft crosshatched sky is allowed.
+A small function cue attached to the subject is allowed (soil under a plow, grass behind a mower, grain in a trailer), but no separate scenery and no other machines.
 No other objects that could be named as separate vocabulary words.
-
-Characters:
-When a character is present, use a friendly, stylized child or adult with soft rounded features and diverse skin tones; no photorealistic faces.
 
 Rules:
 No text, no letters, no numbers, no logos, no brand names, no watermarks.
+No borders, no frames, no decorative panels.
 Child-safe, friendly, inclusive; no scary elements, no realistic weapons, no gore.
-Clean edges, high quality, 1:1 composition, 1024×1024.
+Clean edges, high quality, square 1:1 composition, 1024x1024.

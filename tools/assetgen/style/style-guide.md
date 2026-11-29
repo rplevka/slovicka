@@ -39,12 +39,13 @@ Keep the palette warm and low-saturation. No neon, no pure black, no pure white.
 
 - One target per image. The target fills about 70% of the frame.
 - Centered, complete, uncropped. Generous empty margin.
-- Plain warm cream background with a subtle vignette.
-- Soft studio light from the upper left; one soft contact shadow.
+- Aged-paper cream ground with fine crosshatching and a subtle watercolor wash.
+- A simple field or farmyard setting with a low horizon and a soft crosshatched sky is allowed.
+- Soft diffuse daylight; gentle ink shadows, no glossy plastic.
 - Consistent three-quarter view from the front-left, slightly above the subject. For flat objects, clothing, and body-part close-ups, a straight front view is allowed.
-- No background scenery, no extra props, no other target words.
+- No busy scenery, no extra props, no other target words.
 - A small function cue attached to the subject is allowed: soil under a plow, grain in a combine, water in a watering can. It must not introduce another vocabulary word.
-- No text, letters, numbers, logos, brand names, or watermarks.
+- No text, letters, numbers, logos, brand names, watermarks, borders, or frames.
 - 1:1 composition, 1024×1024. The app can crop to 4:3 or square.
 
 ## Characters
@@ -99,12 +100,12 @@ For every generated image:
 - [ ] The target is the only obvious object.
 - [ ] No other target words from the same category are recognizable.
 - [ ] No text, letters, numbers, logos, or watermarks.
-- [ ] Matches the palette, lighting, camera, and material of the style reference.
+- [ ] Matches the ink hatching, watercolor tint, aged paper, palette, and camera of the style reference.
 - [ ] The whole object is visible; nothing important is cropped.
 - [ ] The object is accurate: a child who loves the topic will notice wrong parts.
 - [ ] Safe, friendly, inclusive; no scary details, no stereotypes.
 - [ ] No AI artifacts: extra wheels, extra limbs, melted parts, floating objects.
-- [ ] The background is clean enough to place on a card without masking problems.
+- [ ] The field or farmyard background supports the machine without clutter or masking problems.
 
 If an image fails, fix the subject prompt first, then the reference, then the style prompt. Do not fix individual images by hand unless you also update the prompt, or the style will drift.
 
@@ -168,4 +169,4 @@ Animations are optional and only for words that need motion. Use the same style 
 
 ## Placeholder assets
 
-The `mock` provider writes deliberately simple SVG placeholders: a colored card, an emoji icon, the Czech label, and a `PLACEHOLDER` badge. They are for testing the game loop and the asset pipeline, not for the child's final experience. Replace them with real images before treating a content test as a visual test.
+The `mock` provider writes deliberately simple SVG placeholders: a colored card, an emoji icon, and a `PLACEHOLDER` badge. They do not show the target word. They are for testing the game loop and the asset pipeline, not for the child's final experience. The agriculture topic now uses the Recraft WebP set; replace mock placeholders with real images before treating another topic as a visual test.
