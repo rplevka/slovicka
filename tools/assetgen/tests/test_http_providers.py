@@ -37,6 +37,43 @@ def test_tts_http_binary(monkeypatch):
     assert result.data == audio
 
 
+def test_azure_tts_ssml(monkeypatch):
+    monkeypatch.setenv("TTS_PROVIDER", "azure")
+    monkeypatch.setenv("TTS_URL", "https://speech.test/tts/cognitiveservices/v1")
+    monkeypatch.setenv("TTS_API_KEY", "secret")
+    monkeypatch.setenv("TTS_VOICE", "cs-CZ-VlastaNeural")
+    monkeypatch.setenv("TTS_FORMAT", "mp3")
+    monkeypatch.delenv("AZURE_OUTPUT_FORMAT", raising=False)
+    audio = b"ID3\x04\x00\x00\x00\x00\x00\x00"
+
+    with respx.mock(assert_all_called=False) as mock:
+        route = mock.post("https://speech.test/tts/cognitiveservices/v1").mock(
+            return_value=httpx.Response(
+                200,
+                content=audio,
+                headers={"content-type": "audio/mpeg"},
+            ),
+        )
+        result = synthesize(
+            text="Ahoj & <světe>",
+            voice="cs-CZ-VlastaNeural",
+            model=None,
+            fmt="mp3",
+        )
+
+    assert route.called
+    request = route.calls[0].request
+    assert request.headers["Ocp-Apim-Subscription-Key"] == "secret"
+    assert request.headers["X-Microsoft-OutputFormat"] == "audio-24khz-48kbitrate-mono-mp3"
+    assert request.headers["Content-Type"] == "application/ssml+xml"
+    body = request.content.decode("utf-8")
+    assert '<voice name="cs-CZ-VlastaNeural" xml:lang="cs-CZ">' in body
+    assert "Ahoj &amp; &lt;světe&gt;" in body
+    assert result.provider == "azure"
+    assert result.ext == "mp3"
+    assert result.data == audio
+
+
 def test_image_http_base64(monkeypatch):
     monkeypatch.setenv("IMAGE_PROVIDER", "http")
     monkeypatch.setenv("IMAGE_URL", "https://image.test/generate")

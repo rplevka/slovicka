@@ -12,6 +12,18 @@ from tenacity import retry, retry_if_exception_type, stop_after_attempt, wait_ex
 class RetryableHTTPError(Exception):
     """HTTP 429 or 5xx: safe to retry."""
 
+    def __init__(self, message: str, retry_after: float | None = None) -> None:
+        super().__init__(message)
+        self.retry_after = retry_after
+
+
+def _retry_wait(retry_state) -> float:
+    outcome = retry_state.outcome
+    error = outcome.exception() if outcome is not None else None
+    if isinstance(error, RetryableHTTPError) and error.retry_after is not None:
+        return min(max(error.retry_after + 1, 1.0), 60.0)
+    return wait_exponential(multiplier=1, min=1, max=8)(retry_state)
+
 
 def request_with_retry(
     method: str,
@@ -19,13 +31,18 @@ def request_with_retry(
     *,
     headers: dict[str, str] | None = None,
     json_body: dict[str, Any] | None = None,
+    body: bytes | str | None = None,
     timeout_ms: int = 60000,
     retries: int = 3,
 ) -> httpx.Response:
+    if json_body is not None and body is not None:
+        raise ValueError("Pass either json_body or body, not both.")
+    content = body.encode("utf-8") if isinstance(body, str) else body
+
     @retry(
         retry=retry_if_exception_type((httpx.RequestError, RetryableHTTPError)),
         stop=stop_after_attempt(retries + 1),
-        wait=wait_exponential(multiplier=1, min=1, max=8),
+        wait=_retry_wait,
         reraise=True,
     )
     def _do() -> httpx.Response:
@@ -33,10 +50,29 @@ def request_with_retry(
             timeout=httpx.Timeout(timeout_ms / 1000),
             follow_redirects=True,
         ) as client:
-            response = client.request(method, url, headers=headers, json=json_body)
+            response = client.request(
+                method,
+                url,
+                headers=headers,
+                json=json_body,
+                content=content,
+            )
         if response.status_code == 429 or response.status_code >= 500:
+            text = response.text[:500]
+            retry_after = None
+            header = response.headers.get("retry-after")
+            if header:
+                try:
+                    retry_after = float(header)
+                except ValueError:
+                    retry_after = None
+            if retry_after is None:
+                match = re.search(r"retry after (\d+(?:\.\d+)?) seconds", text, re.IGNORECASE)
+                if match:
+                    retry_after = float(match.group(1))
             raise RetryableHTTPError(
-                f"HTTP {response.status_code} {response.reason_phrase}: {response.text[:300]}",
+                f"HTTP {response.status_code} {response.reason_phrase}: {text}",
+                retry_after=retry_after,
             )
         response.raise_for_status()
         return response

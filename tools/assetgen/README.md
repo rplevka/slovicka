@@ -212,6 +212,21 @@ If your API expects a different body, set `TTS_BODY`. If the response is JSON ra
 
 Auth defaults to `Authorization: Bearer`. Set `TTS_AUTH_HEADER` and `TTS_AUTH_SCHEME` for other schemes; `TTS_AUTH_SCHEME=none` sends the key without a scheme.
 
+### Azure Speech
+
+Azure Speech uses SSML and an `Ocp-Apim-Subscription-Key` header, so use the dedicated provider:
+
+```dotenv
+TTS_PROVIDER=azure
+TTS_URL=https://<resource>.cognitiveservices.azure.com/tts/cognitiveservices/v1
+TTS_API_KEY=...
+TTS_VOICE=cs-CZ-VlastaNeural
+TTS_FORMAT=mp3
+AZURE_OUTPUT_FORMAT=audio-24khz-48kbitrate-mono-mp3
+```
+
+The Czech Azure voices are `cs-CZ-VlastaNeural` (female) and `cs-CZ-AntoninNeural` (male). `Luna` is English (`en-US-LunaNeural`), not Czech. If the custom endpoint is unavailable, use `https://<region>.tts.speech.microsoft.com/cognitiveservices/v1`. `TTS_BODY` and `TTS_RESPONSE_*` are not used for Azure; the provider builds the SSML and reads the audio bytes.
+
 The tool skips files whose text, voice, model, provider, and format hash match the existing manifest. Use `--force` to regenerate.
 
 Generated files:

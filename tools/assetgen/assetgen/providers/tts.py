@@ -11,6 +11,7 @@ from assetgen.http import (
 )
 from assetgen.mock import mock_wav
 from assetgen.prompts import render_json_template
+from assetgen.providers.azure_tts import synthesize_azure
 from assetgen.providers.base import GeneratedAsset
 
 
@@ -33,6 +34,9 @@ def synthesize(
             model="mock",
             voice=voice or "mock",
         )
+
+    if provider == "azure":
+        return synthesize_azure(text=text, voice=voice, model=model, fmt=fmt)
 
     if provider == "http":
         url = require_env("TTS_URL")
