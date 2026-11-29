@@ -1,0 +1,197 @@
+# Kategorie a slovní zásoba
+
+**Stav:** pracovní návrh  
+**Rozsah:** 10 kategorií, každá obsahuje 16 slov  
+**Cílová skupina:** děti ve věku 5–8 let
+
+Tento dokument zachycuje aktuální návrh kategorií a slov. Slova zatím nejsou jednotlivě finálně potvrzena.
+
+## 1. Doma
+
+1. pohovka
+2. koberec
+3. polštář
+4. přikrývka
+5. skříň
+6. zásuvka
+7. klika
+8. záclona
+9. vysavač
+10. pračka
+11. zametat
+12. uklízet
+13. odpočívat
+14. pohodlný
+15. uklizený
+16. rozbitý
+
+## 2. Jídlo a vaření
+
+1. mrkev
+2. paprika
+3. jahoda
+4. borůvka
+5. rohlík
+6. sýr
+7. jogurt
+8. polévka
+9. pánev
+10. vařečka
+11. krájet
+12. míchat
+13. loupat
+14. péct
+15. sladký
+16. kyselý
+
+## 3. Oblečení a oblékání
+
+1. mikina
+2. košile
+3. kalhoty
+4. sukně
+5. ponožka
+6. rukavice
+7. čepice
+8. šála
+9. pásek
+10. tkanička
+11. oblékat
+12. zapínat
+13. zavazovat
+14. svlékat
+15. pruhovaný
+16. mokrý
+
+## 4. Příroda a počasí
+
+1. louka
+2. les
+3. kopec
+4. řeka
+5. rybník
+6. kámen
+7. větev
+8. kořen
+9. oblak
+10. duha
+11. foukat
+12. pršet
+13. růst
+14. padat
+15. vlhký
+16. bouřlivý
+
+## 5. Na zahradě
+
+1. lopata
+2. hrábě
+3. konev
+4. kolečko
+5. hadice
+6. záhon
+7. skleník
+8. kompost
+9. semínko
+10. květináč
+11. zalévat
+12. sázet
+13. hrabat
+14. sekat
+15. pichlavý
+16. voňavý
+
+## 6. Doprava a cestování
+
+1. autobus
+2. tramvaj
+3. vlak
+4. letadlo
+5. vrtulník
+6. loď
+7. koloběžka
+8. jízdní kolo
+9. semafor
+10. přechod
+11. brzdit
+12. zatáčet
+13. cestovat
+14. nastupovat
+15. rychlý
+16. hlučný
+
+## 7. Lidské tělo a smysly
+
+1. loket
+2. koleno
+3. kotník
+4. zápěstí
+5. dlaň
+6. palec
+7. brada
+8. čelo
+9. obočí
+10. řasy
+11. mrkat
+12. čichat
+13. ochutnávat
+14. šeptat
+15. hladký
+16. drsný
+
+## 8. Stavba a nářadí
+
+1. kladivo
+2. šroubovák
+3. kleště
+4. pilka
+5. metr
+6. hřebík
+7. šroub
+8. matice
+9. prkno
+10. cihla
+11. vrtat
+12. zatloukat
+13. řezat
+14. měřit
+15. pevný
+16. ostrý
+
+## 9. Práce a povolání
+
+1. lékař
+2. hasič
+3. pekař
+4. kuchař
+5. učitel
+6. policista
+7. pošťák
+8. zahradník
+9. stavbař
+10. prodavač
+11. léčit
+12. zachraňovat
+13. péct
+14. opravovat
+15. odvážný
+16. pečlivý
+
+## 10. Město a okolí
+
+1. náměstí
+2. chodník
+3. silnice
+4. most
+5. kostel
+6. radnice
+7. knihovna
+8. pošta
+9. lékárna
+10. pekárna
+11. přecházet
+12. nakupovat
+13. půjčovat
+14. čekat
+15. rušný
+16. vzdálený
