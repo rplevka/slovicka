@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "category": {
     "id": "zemedelske-stroje",
     "name": "Zemědělské stroje",
@@ -45,7 +45,7 @@
       "descriptions": [
         "Je to obrovský stroj, který jezdí po obilném poli.",
         "Vpředu má široký žací stroj a uvnitř skladuje zrní.",
-        "Sklízí obilí a odděluje zrno od slámy. Je to král sklizně."
+        "Sklízí obilí a nechává za sebou slámu. Je to král sklizně."
       ]
     },
     {

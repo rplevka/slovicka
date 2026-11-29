@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T19:19:48.270Z",
+  "generatedAt": "2026-11-29T19:40:05.719Z",
   "category": "zemedelske-stroje",
   "provider": "azure",
   "voice": "cs-CZ-VlastaNeural",
@@ -269,15 +269,15 @@
     {
       "id": "kombajn-desc-3",
       "kind": "word",
-      "text": "Sklízí obilí a odděluje zrno od slámy. Je to král sklizně.",
+      "text": "Sklízí obilí a nechává za sebou slámu. Je to král sklizně.",
       "file": "audio/zemedelske-stroje/kombajn-desc-3.mp3",
-      "duration": 6.12,
-      "hash": "9bc25a3ab44e86bfd61d182d1df43dda15dfcf546e8d7c56cd61b13e5b59db54",
+      "duration": 6.144,
+      "hash": "aabc64a1cac003c60ce25e44bba6d8baa3257ce07a5dcc7541bb1d14eff6c74b",
       "provider": "azure",
       "model": "",
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
-      "bytes": 36720
+      "bytes": 36864
     },
     {
       "id": "kombajn-fact",

@@ -25,6 +25,7 @@ def test_mock_image_does_not_show_target_label():
         element.text or "" for element in root.iter() if element.tag.endswith("text")
     ).lower()
     assert "traktor" not in visible_text
+    assert "traktor" not in svg.lower()
     assert "zemědělské stroje" in visible_text
 
 

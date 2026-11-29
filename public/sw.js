@@ -1,4 +1,4 @@
-const CACHE = 'slovicka-v2';
+const CACHE = 'slovicka-v3';
 const CORE = [
   '/',
   '/index.html',

@@ -9,6 +9,9 @@ const contentFile = process.env.CONTENT_FILE
 const assetsRoot = path.join(root, 'public/assets');
 const imageManifestFile = path.join(assetsRoot, 'images/images-manifest.json');
 const audioManifestFile = path.join(assetsRoot, 'audio/tts-manifest.json');
+const SUPPORTED_CONTENT_VERSION = 2;
+const MIN_DESCRIPTIONS = 2;
+const MAX_DESCRIPTIONS = 3;
 
 function readJson(file) {
   return JSON.parse(fs.readFileSync(file, 'utf8'));
@@ -25,45 +28,98 @@ const audioManifest = readJson(audioManifestFile);
 const images = new Map(
   imageManifest.items.filter((item) => item.file).map((item) => [item.id, item.file]),
 );
-const audio = new Map(
-  audioManifest.items.filter((item) => item.file).map((item) => [item.id, item.file]),
-);
+const audio = new Map(audioManifest.items.map((item) => [item.id, item]));
 
-const missing = [];
+const problems = [];
+const expectedAudioText = new Map();
+
+if (content.version !== SUPPORTED_CONTENT_VERSION) {
+  problems.push(`content:version:${content.version}`);
+}
+if (
+  typeof content.revealTemplate !== 'string' ||
+  !content.revealTemplate.includes('{{label}}')
+) {
+  problems.push('content:revealTemplate');
+}
+
 for (const word of content.words) {
+  const label = typeof word.label === 'string' ? word.label.trim() : '';
+  if (!label) {
+    problems.push(`content:${word.id}:label`);
+  }
   if (!images.has(word.id) || !fileExists(images.get(word.id))) {
-    missing.push(`image:${word.id}`);
+    problems.push(`image:${word.id}`);
   }
-  for (let index = 1; index <= word.descriptions.length; index += 1) {
-    const id = `${word.id}-desc-${index}`;
-    if (!audio.has(id) || !fileExists(audio.get(id))) {
-      missing.push(`audio:${id}`);
-    }
+
+  if (
+    !Array.isArray(word.descriptions) ||
+    word.descriptions.length < MIN_DESCRIPTIONS ||
+    word.descriptions.length > MAX_DESCRIPTIONS
+  ) {
+    problems.push(`content:${word.id}:descriptions`);
+  } else {
+    word.descriptions.forEach((text, index) => {
+      const id = `${word.id}-desc-${index + 1}`;
+      if (typeof text !== 'string' || !text.trim()) {
+        problems.push(`content:${id}:empty`);
+      } else if (
+        label &&
+        text.toLocaleLowerCase('cs').includes(label.toLocaleLowerCase('cs'))
+      ) {
+        problems.push(`content:${id}:spoiler`);
+      }
+      expectedAudioText.set(id, text);
+    });
   }
-  for (const suffix of ['fact', 'word', 'reveal']) {
-    const id = `${word.id}-${suffix}`;
-    if (!audio.has(id) || !fileExists(audio.get(id))) {
-      missing.push(`audio:${id}`);
-    }
+
+  if (typeof word.fact !== 'string' || !word.fact.trim()) {
+    problems.push(`content:${word.id}:fact`);
+  }
+  expectedAudioText.set(`${word.id}-fact`, word.fact);
+  expectedAudioText.set(`${word.id}-word`, label);
+  if (typeof content.revealTemplate === 'string') {
+    expectedAudioText.set(
+      `${word.id}-reveal`,
+      content.revealTemplate.replaceAll('{{label}}', label),
+    );
   }
 }
 
 const introId = `${content.category.id}-intro`;
-if (!audio.has(introId) || !fileExists(audio.get(introId))) {
-  missing.push(`audio:${introId}`);
-}
+expectedAudioText.set(introId, content.category.intro);
 for (const line of content.ui) {
   const id = `ui-${line.id}`;
-  if (!audio.has(id) || !fileExists(audio.get(id))) {
-    missing.push(`audio:${id}`);
+  if (typeof line.text !== 'string' || !line.text.trim()) {
+    problems.push(`content:${id}:empty`);
+  }
+  expectedAudioText.set(id, line.text);
+}
+
+for (const [id, text] of expectedAudioText) {
+  const item = audio.get(id);
+  if (!item || !item.file) {
+    problems.push(`audio:${id}`);
+    continue;
+  }
+  if (!fileExists(item.file)) {
+    problems.push(`audio-file:${id}`);
+  }
+  if (item.text !== text) {
+    problems.push(`audio-text:${id}`);
+  }
+}
+for (const id of audio.keys()) {
+  if (!expectedAudioText.has(id)) {
+    problems.push(`audio-extra:${id}`);
   }
 }
 
 console.log(
-  `content check: ${content.words.length} words, ${images.size} images, ${audio.size} audio, ${missing.length} missing`,
+  `content check: ${content.words.length} words, ${images.size} images, ${audio.size} audio, ${problems.length} problem(s)`,
 );
 
-if (missing.length > 0) {
-  console.error(missing.join('\n'));
+if (problems.length > 0) {
+  console.error(problems.join('\n'));
   process.exit(1);
 }

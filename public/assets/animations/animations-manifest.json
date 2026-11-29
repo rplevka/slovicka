@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T22:28:47.246Z",
+  "generatedAt": "2026-11-29T19:38:30.509Z",
   "category": "zemedelske-stroje",
   "provider": "mock",
   "model": "mock",
@@ -11,12 +11,12 @@
       "promptFile": "output/prompts/zemedelske-stroje/brany-animation.txt",
       "expectedFile": "animations/zemedelske-stroje/brany.svg",
       "sourceImage": "images/zemedelske-stroje/brany.svg",
-      "hash": "4024193e6e6940a42833d4639ca7fdec3a2ed859d165f6ca329d5b530f15aa65",
+      "hash": "5d8395bafb4c5a14efbfa222acb4fe36e36c09dc6718e6e5e508f9a632bb9976",
       "provider": "mock",
       "model": "mock",
       "status": "generated",
       "file": "animations/zemedelske-stroje/brany.svg",
-      "bytes": 1681
+      "bytes": 1526
     },
     {
       "id": "cisterna",
@@ -24,12 +24,12 @@
       "promptFile": "output/prompts/zemedelske-stroje/cisterna-animation.txt",
       "expectedFile": "animations/zemedelske-stroje/cisterna.svg",
       "sourceImage": "images/zemedelske-stroje/cisterna.svg",
-      "hash": "cacf687d720f2833be0e60ff44ee0e45e724897f9379af190beb5b5fc3be03d9",
+      "hash": "72487fd28a97c6292f5bd067bfa9dde53e0b4e5b241d8ab9ada77f262c46b785",
       "provider": "mock",
       "model": "mock",
       "status": "generated",
       "file": "animations/zemedelske-stroje/cisterna.svg",
-      "bytes": 1683
+      "bytes": 1524
     },
     {
       "id": "dojici-stroj",
@@ -37,12 +37,12 @@
       "promptFile": "output/prompts/zemedelske-stroje/dojici-stroj-animation.txt",
       "expectedFile": "animations/zemedelske-stroje/dojici-stroj.svg",
       "sourceImage": "images/zemedelske-stroje/dojici-stroj.svg",
-      "hash": "805380239f7db74e714789cb3049e933aed6c9378eccc4b38436f40d50fc7beb",
+      "hash": "a21014267967220c57d1669ece7844779c8f55c7cd9dba1ec2f76e05477d728c",
       "provider": "mock",
       "model": "mock",
       "status": "generated",
       "file": "animations/zemedelske-stroje/dojici-stroj.svg",
-      "bytes": 1693
+      "bytes": 1524
     },
     {
       "id": "kombajn",
@@ -50,12 +50,12 @@
       "promptFile": "output/prompts/zemedelske-stroje/kombajn-animation.txt",
       "expectedFile": "animations/zemedelske-stroje/kombajn.svg",
       "sourceImage": "images/zemedelske-stroje/kombajn.svg",
-      "hash": "c03d738de417ec9ddd0e40c1af39a3df2a40e0a3b6268efe06d7491205af50ac",
+      "hash": "782a9f19f3944cf290eaff9a7ad528aba2742a0e51a0dd6b819338400c62f3e0",
       "provider": "mock",
       "model": "mock",
       "status": "generated",
       "file": "animations/zemedelske-stroje/kombajn.svg",
-      "bytes": 1681
+      "bytes": 1524
     },
     {
       "id": "mlaticka",
@@ -63,12 +63,12 @@
       "promptFile": "output/prompts/zemedelske-stroje/mlaticka-animation.txt",
       "expectedFile": "animations/zemedelske-stroje/mlaticka.svg",
       "sourceImage": "images/zemedelske-stroje/mlaticka.svg",
-      "hash": "be760c0bf5c3050a164bd312b1340c51e70e3c50258985ffee0bb0ace3221c2e",
+      "hash": "6588600349856f61c25e1f57a7f929960cc7bbfbfbeecd4385ac79ce385a6e0e",
       "provider": "mock",
       "model": "mock",
       "status": "generated",
       "file": "animations/zemedelske-stroje/mlaticka.svg",
-      "bytes": 1687
+      "bytes": 1524
     },
     {
       "id": "mulcovac",
@@ -76,12 +76,12 @@
       "promptFile": "output/prompts/zemedelske-stroje/mulcovac-animation.txt",
       "expectedFile": "animations/zemedelske-stroje/mulcovac.svg",
       "sourceImage": "images/zemedelske-stroje/mulcovac.svg",
-      "hash": "11a61e9866e51e4d8c177bed8b6538ac5ca992363fb4aef1e406822cfd04bc5d",
+      "hash": "5fee5b50ae519706ff04dad4d5e3c74ef43c1ae9a309b5f0222c39049cb98e7d",
       "provider": "mock",
       "model": "mock",
       "status": "generated",
       "file": "animations/zemedelske-stroje/mulcovac.svg",
-      "bytes": 1687
+      "bytes": 1524
     },
     {
       "id": "nakladac",
@@ -89,12 +89,12 @@
       "promptFile": "output/prompts/zemedelske-stroje/nakladac-animation.txt",
       "expectedFile": "animations/zemedelske-stroje/nakladac.svg",
       "sourceImage": "images/zemedelske-stroje/nakladac.svg",
-      "hash": "f79d2325af9425208f6b179666a06ea31847069af7fcc15196d2e56a3f2d8cbd",
+      "hash": "bf3bb89b451e1d303f361dffd6b6cb5936f6148be42910c1db1a378b94623c86",
       "provider": "mock",
       "model": "mock",
       "status": "generated",
       "file": "animations/zemedelske-stroje/nakladac.svg",
-      "bytes": 1688
+      "bytes": 1527
     },
     {
       "id": "pluh",
@@ -102,12 +102,12 @@
       "promptFile": "output/prompts/zemedelske-stroje/pluh-animation.txt",
       "expectedFile": "animations/zemedelske-stroje/pluh.svg",
       "sourceImage": "images/zemedelske-stroje/pluh.svg",
-      "hash": "0a1dbb62d679111531b8f60adfab5a3ba29f020e8ad43d40e2f51ec8a15f1b9c",
+      "hash": "37bac9260e227a05fe569917c44661d53d0bf6923d42107177088706ad00cd4a",
       "provider": "mock",
       "model": "mock",
       "status": "generated",
       "file": "animations/zemedelske-stroje/pluh.svg",
-      "bytes": 1677
+      "bytes": 1526
     },
     {
       "id": "postrikovac",
@@ -115,12 +115,12 @@
       "promptFile": "output/prompts/zemedelske-stroje/postrikovac-animation.txt",
       "expectedFile": "animations/zemedelske-stroje/postrikovac.svg",
       "sourceImage": "images/zemedelske-stroje/postrikovac.svg",
-      "hash": "519198b432fe05d3e4e470d5975694e2cfd06966c0243469e3cadd3212d23029",
+      "hash": "587fdf028b85ffcb313305fa5972441b6f4f87fbeb21366d978788e86f339194",
       "provider": "mock",
       "model": "mock",
       "status": "generated",
       "file": "animations/zemedelske-stroje/postrikovac.svg",
-      "bytes": 1693
+      "bytes": 1524
     },
     {
       "id": "prives",
@@ -128,12 +128,12 @@
       "promptFile": "output/prompts/zemedelske-stroje/prives-animation.txt",
       "expectedFile": "animations/zemedelske-stroje/prives.svg",
       "sourceImage": "images/zemedelske-stroje/prives.svg",
-      "hash": "3ebe5dfb7df5a2ab276bc58b739ad5e70255ad6cfd88d7560afad3db61a7e5f7",
+      "hash": "774c255ef45d048465aebbb308c38f4ac4959f89f9f766939611fa9a918d8151",
       "provider": "mock",
       "model": "mock",
       "status": "generated",
       "file": "animations/zemedelske-stroje/prives.svg",
-      "bytes": 1685
+      "bytes": 1524
     },
     {
       "id": "rozmetadlo",
@@ -141,12 +141,12 @@
       "promptFile": "output/prompts/zemedelske-stroje/rozmetadlo-animation.txt",
       "expectedFile": "animations/zemedelske-stroje/rozmetadlo.svg",
       "sourceImage": "images/zemedelske-stroje/rozmetadlo.svg",
-      "hash": "aa26d3081c92bf853d812ffd2429cd2907677dce89dbf87870bc51c4603a2b26",
+      "hash": "b0bf91fed415792d4a0543e7a1aa6ee68200ba3ff5fbc63ae66f810a4d9d9a2a",
       "provider": "mock",
       "model": "mock",
       "status": "generated",
       "file": "animations/zemedelske-stroje/rozmetadlo.svg",
-      "bytes": 1687
+      "bytes": 1524
     },
     {
       "id": "sberaci-vuz",
@@ -154,12 +154,12 @@
       "promptFile": "output/prompts/zemedelske-stroje/sberaci-vuz-animation.txt",
       "expectedFile": "animations/zemedelske-stroje/sberaci-vuz.svg",
       "sourceImage": "images/zemedelske-stroje/sberaci-vuz.svg",
-      "hash": "790283e2af37107ab318c6ac7ec7cae5864365531cc978683353419d0890d3e0",
+      "hash": "822201efabfe48e6959f9de4bd72b93d46cbcb1c2556a600d1cd153826027600",
       "provider": "mock",
       "model": "mock",
       "status": "generated",
       "file": "animations/zemedelske-stroje/sberaci-vuz.svg",
-      "bytes": 1695
+      "bytes": 1524
     },
     {
       "id": "seci-stroj",
@@ -167,12 +167,12 @@
       "promptFile": "output/prompts/zemedelske-stroje/seci-stroj-animation.txt",
       "expectedFile": "animations/zemedelske-stroje/seci-stroj.svg",
       "sourceImage": "images/zemedelske-stroje/seci-stroj.svg",
-      "hash": "397ed3a73c9cc897146865e8b6745b6aa119e41a17a87f4d4e426417b3186b67",
+      "hash": "4aecdce1a45f410e656d909f0b705000541bab37d9f8c468a7af3eb23b77cb7c",
       "provider": "mock",
       "model": "mock",
       "status": "generated",
       "file": "animations/zemedelske-stroje/seci-stroj.svg",
-      "bytes": 1689
+      "bytes": 1524
     },
     {
       "id": "sekacka",
@@ -180,12 +180,12 @@
       "promptFile": "output/prompts/zemedelske-stroje/sekacka-animation.txt",
       "expectedFile": "animations/zemedelske-stroje/sekacka.svg",
       "sourceImage": "images/zemedelske-stroje/sekacka.svg",
-      "hash": "6add2e6eba9378aac37ea19969faf0a05288c1544f19aa0fdc7ed00aec79457d",
+      "hash": "70a3f1594457e93040d3fc763c9152b90becb49f2c1ba615b3443f99088f1f3f",
       "provider": "mock",
       "model": "mock",
       "status": "generated",
       "file": "animations/zemedelske-stroje/sekacka.svg",
-      "bytes": 1685
+      "bytes": 1526
     },
     {
       "id": "traktor",
@@ -193,12 +193,12 @@
       "promptFile": "output/prompts/zemedelske-stroje/traktor-animation.txt",
       "expectedFile": "animations/zemedelske-stroje/traktor.svg",
       "sourceImage": "images/zemedelske-stroje/traktor.svg",
-      "hash": "705194406b8439dfc07befb59477239b23dd5323337c718c106ec9889d178779",
+      "hash": "f40cdc2cc72476874052d67215c926afc771e52a86b573afcb97f8f004cab84c",
       "provider": "mock",
       "model": "mock",
       "status": "generated",
       "file": "animations/zemedelske-stroje/traktor.svg",
-      "bytes": 1681
+      "bytes": 1524
     },
     {
       "id": "valec",
@@ -206,12 +206,12 @@
       "promptFile": "output/prompts/zemedelske-stroje/valec-animation.txt",
       "expectedFile": "animations/zemedelske-stroje/valec.svg",
       "sourceImage": "images/zemedelske-stroje/valec.svg",
-      "hash": "5ad7e3b942fc7346acfec5e92a3d0c2ac5e938a10c835b7881c43e135e8470d1",
+      "hash": "0b78c7747043db6eadc0dd08c6a562777f5b46c74946ed41068e93b4e1b688fe",
       "provider": "mock",
       "model": "mock",
       "status": "generated",
       "file": "animations/zemedelske-stroje/valec.svg",
-      "bytes": 1679
+      "bytes": 1524
     }
   ]
 }

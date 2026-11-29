@@ -93,6 +93,28 @@ describe('gameReducer', () => {
     expect(next.descriptionIndex).toBe(0);
   });
 
+  it('clamps at the last clue for a two-description word', () => {
+    const twoClueWords = words.map((word) => ({
+      ...word,
+      descriptions: word.descriptions.slice(0, 2),
+    }));
+    let state = gameReducer(createInitialState(), { type: 'LOAD_WORDS', words: twoClueWords });
+    state = gameReducer(state, { type: 'START' });
+    state = gameReducer(state, { type: 'OPEN_CATEGORY' });
+    state = gameReducer(state, { type: 'BEGIN_ROUND' });
+    const active = state.activeId!;
+    const wrongId = state.board.find((id) => id !== active)!;
+
+    let current = gameReducer(state, { type: 'SELECT_WORD', id: wrongId });
+    expect(current.descriptionIndex).toBe(1);
+
+    current = gameReducer(current, { type: 'RETRY' });
+    current = gameReducer(current, { type: 'SELECT_WORD', id: wrongId });
+    expect(current.phase).toBe('wrong');
+    expect(current.attempts).toBe(2);
+    expect(current.descriptionIndex).toBe(1);
+  });
+
   it('completes after every word is solved', () => {
     let state = beginRound();
     let guard = 0;

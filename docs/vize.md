@@ -37,13 +37,14 @@ omezen pouze na něj.
 
 ## 4. Základní herní princip
 
-Dítě dostává postupně slovní zadání a na herní desce vybírá obrázek,
-který zadanému slovu odpovídá.
+Dítě dostává postupně popis hledaného slova a na herní desce vybírá
+obrázek, který popisu odpovídá. Hledané slovo se před odpovědí neřekne
+ani neukáže.
 
-Protože dítě ještě nemusí umět číst, hra každé zadání vysloví česky.
-Současně zobrazí také psanou podobu slova.
+Protože dítě ještě nemusí umět číst, hra každý popis vysloví česky.
+Současně zobrazí také psanou podobu popisu.
 
-Dítě může výslovnost zadání opakovaně přehrát.
+Dítě může popis opakovaně přehrát.
 
 ## 5. Herní deska
 
@@ -73,7 +74,8 @@ Po správném výběru hra:
 
 ### 6.2 Nesprávná odpověď
 
-Po nesprávném výběru hra vyzve dítě, aby to zkusilo znovu.
+Po nesprávném výběru hra vyzve dítě, aby to zkusilo znovu, a přehraje
+další popis. Špatně vybranou kartičku nikdy nepojmenuje.
 
 -   Dítě má maximálně 3 pokusy na dané slovo.
 -   Pokud dítě neuhodne slovo ani na třetí pokus, hra mu oznámí, že

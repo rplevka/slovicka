@@ -38,7 +38,7 @@ class Word(BaseModel):
 
     id: str
     label: str
-    descriptions: list[str] = Field(min_length=1, max_length=5)
+    descriptions: list[str] = Field(min_length=2, max_length=3)
     fact: str
     subject: str
     composition: str | None = None

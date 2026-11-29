@@ -69,7 +69,7 @@ cd tools/assetgen
   --out ../../public/assets
 ```
 
-Mock TTS writes silent WAV placeholders. Production speech uses Azure Speech with the dedicated provider:
+Mock TTS writes short beep WAV placeholders. Production speech uses Azure Speech with the dedicated provider:
 
 ```dotenv
 TTS_PROVIDER=azure

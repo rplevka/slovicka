@@ -1,28 +1,69 @@
 // @vitest-environment jsdom
 
-import { cleanup, fireEvent, render, screen } from '@testing-library/react';
+import { cleanup, fireEvent, render, screen, waitFor } from '@testing-library/react';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 
 import { App } from './App';
+import { audio } from './game/audio';
 
-vi.mock('./game/content', () => ({
-  loadGameContent: vi.fn().mockResolvedValue({
-    category: {
-      id: 'zemedelske-stroje',
-      name: 'Zemědělské stroje',
-      intro: 'Najdeme stroje, které pomáhají na poli.',
+vi.mock('./game/content', () => {
+  const words = [
+    {
+      id: 'word-0',
+      label: 'word 0',
+      descriptions: ['Popis 0.', 'Popis 0b.'],
+      fact: 'Fact 0.',
     },
-    words: [
-      { id: 'word-0', label: 'word 0', descriptions: ['Popis 0.', 'Popis 0b.'], fact: 'Fact 0.' },
-      { id: 'word-1', label: 'word 1', descriptions: ['Popis 1.', 'Popis 1b.'], fact: 'Fact 1.' },
-      { id: 'word-2', label: 'word 2', descriptions: ['Popis 2.', 'Popis 2b.'], fact: 'Fact 2.' },
-      { id: 'word-3', label: 'word 3', descriptions: ['Popis 3.', 'Popis 3b.'], fact: 'Fact 3.' },
-    ],
-    ui: {},
-    images: {},
-    audio: {},
-  }),
-}));
+    {
+      id: 'word-1',
+      label: 'word 1',
+      descriptions: ['Popis 1.', 'Popis 1b.'],
+      fact: 'Fact 1.',
+    },
+    {
+      id: 'word-2',
+      label: 'word 2',
+      descriptions: ['Popis 2.', 'Popis 2b.'],
+      fact: 'Fact 2.',
+    },
+    {
+      id: 'word-3',
+      label: 'word 3',
+      descriptions: ['Popis 3.', 'Popis 3b.'],
+      fact: 'Fact 3.',
+    },
+  ];
+
+  const audioUrls: Record<string, string> = {};
+  for (const word of words) {
+    word.descriptions.forEach((_, index) => {
+      audioUrls[`${word.id}-desc-${index + 1}`] = `${word.id}-desc-${index + 1}.mp3`;
+    });
+    audioUrls[`${word.id}-fact`] = `${word.id}-fact.mp3`;
+    audioUrls[`${word.id}-word`] = `${word.id}-word.mp3`;
+    audioUrls[`${word.id}-reveal`] = `${word.id}-reveal.mp3`;
+  }
+  for (let index = 1; index <= 5; index += 1) {
+    audioUrls[`ui-praise-${index}`] = `ui-praise-${index}.mp3`;
+  }
+  for (let index = 1; index <= 4; index += 1) {
+    audioUrls[`ui-retry-${index}`] = `ui-retry-${index}.mp3`;
+  }
+
+  return {
+    loadGameContent: vi.fn().mockResolvedValue({
+      category: {
+        id: 'zemedelske-stroje',
+        name: 'Zemědělské stroje',
+        intro: 'Najdeme stroje, které pomáhají na poli.',
+      },
+      words,
+      ui: {},
+      images: {},
+      audio: audioUrls,
+    }),
+  };
+});
 
 vi.mock('./game/audio', () => ({
   audio: {
@@ -33,23 +74,78 @@ vi.mock('./game/audio', () => ({
   },
 }));
 
-afterEach(cleanup);
+afterEach(() => {
+  cleanup();
+  vi.clearAllMocks();
+});
+
+async function startGame() {
+  render(<App />);
+
+  expect(await screen.findByText('Slovíčka')).toBeTruthy();
+  fireEvent.click(screen.getByRole('button', { name: 'Začít' }));
+
+  expect(screen.getByText('Vyber si téma')).toBeTruthy();
+  fireEvent.click(screen.getByRole('button', { name: /Zemědělské stroje/ }));
+
+  expect(screen.getByText('Hrát')).toBeTruthy();
+  fireEvent.click(screen.getByRole('button', { name: 'Hrát' }));
+
+  await screen.findByText(/^Popis \d/);
+}
+
+function targetIndex(): number {
+  const text = screen.getByText(/^Popis \d/).textContent ?? '';
+  return Number(text.match(/^Popis (\d)/)?.[1]);
+}
+
+function cardFor(id: string): HTMLElement {
+  const card = document.querySelector<HTMLElement>(`[data-word-id="${id}"]`);
+  if (!card) throw new Error(`Card ${id} not found`);
+  return card;
+}
+
+function playedUrls(): string[] {
+  return vi
+    .mocked(audio.sequence)
+    .mock.calls.flatMap(([urls]) => urls)
+    .map((url) => String(url));
+}
 
 describe('App', () => {
-  it('walks from welcome to the board', async () => {
-    render(<App />);
+  it('walks from welcome to the board with neutral card labels', async () => {
+    await startGame();
 
-    expect(await screen.findByText('Slovíčka')).toBeTruthy();
-    fireEvent.click(screen.getByRole('button', { name: 'Začít' }));
-
-    expect(screen.getByText('Vyber si téma')).toBeTruthy();
-    fireEvent.click(screen.getByRole('button', { name: /Zemědělské stroje/ }));
-
-    expect(screen.getByText('Hrát')).toBeTruthy();
-    fireEvent.click(screen.getByRole('button', { name: 'Hrát' }));
-
-    const cards = screen.getAllByRole('button', { name: /word/ });
+    const cards = screen.getAllByRole('button', { name: /Obrázek/ });
     expect(cards).toHaveLength(4);
+    expect(screen.queryByRole('button', { name: 'word 0' })).toBeNull();
     expect(screen.getByLabelText('0 z 4 slov')).toBeTruthy();
+  });
+
+  it('plays praise, the target word, and its fact after a correct answer', async () => {
+    await startGame();
+    const index = targetIndex();
+
+    fireEvent.click(cardFor(`word-${index}`));
+
+    expect(await screen.findByText(`Výborně! To je word ${index}.`)).toBeTruthy();
+    await waitFor(() => expect(playedUrls()).toContain(`word-${index}-word.mp3`));
+    const urls = playedUrls();
+    expect(urls.some((url) => url.startsWith('ui-praise-'))).toBe(true);
+    expect(urls).toContain(`word-${index}-fact.mp3`);
+  });
+
+  it('advances the clue on a miss and never plays the wrong card name', async () => {
+    await startGame();
+    const index = targetIndex();
+    const wrongIndex = (index + 1) % 4;
+
+    fireEvent.click(cardFor(`word-${wrongIndex}`));
+
+    expect(await screen.findByText(`Popis ${index}b.`)).toBeTruthy();
+    await waitFor(() => expect(playedUrls().some((url) => url.startsWith('ui-retry-'))).toBe(true));
+    const urls = playedUrls();
+    expect(urls).not.toContain(`word-${wrongIndex}-word.mp3`);
+    expect(urls.some((url) => url.endsWith('-desc-1.mp3'))).toBe(false);
   });
 });

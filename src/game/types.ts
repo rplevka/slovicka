@@ -34,6 +34,7 @@ export interface ContentFile {
 export interface AssetEntry {
   id: string;
   file?: string | null;
+  hash?: string | null;
   duration?: number | null;
   status?: string;
   expectedFile?: string | null;
@@ -41,6 +42,7 @@ export interface AssetEntry {
 }
 
 export interface AssetManifest {
+  generatedAt?: string;
   items: AssetEntry[];
 }
 

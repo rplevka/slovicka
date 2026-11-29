@@ -187,7 +187,7 @@ Each word:
 - `id` must be an ASCII slug; it becomes the file name.
 - `descriptions` are 2–3 Czech clues. The first is the assignment; each miss advances to the next. They must not contain the target word.
 - `label` is the word revealed after a correct answer or reveal.
-- `prompt` and `fact` are Czech; they are spoken and written.
+- `fact` is Czech; it is spoken and written after the answer. The descriptions are spoken and written instead of the target word.
 - `subject` and `composition` are English art direction.
 - `visualConflicts` are other target words that must not appear in the image.
 - `animation` is optional; omit it if the word does not need motion.

@@ -43,6 +43,15 @@ def test_description_must_not_name_target(manifest_path, tmp_path):
         load_manifest(file)
 
 
+def test_description_count_is_two_or_three(manifest_path, tmp_path):
+    data = json.loads(manifest_path.read_text(encoding="utf-8"))
+    data["words"][0]["descriptions"] = data["words"][0]["descriptions"][:1]
+    file = tmp_path / "too-few-descriptions.json"
+    file.write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
+    with pytest.raises(ValidationError):
+        load_manifest(file)
+
+
 def test_yaml_manifest(manifest_path, tmp_path):
     data = json.loads(manifest_path.read_text(encoding="utf-8"))
     file = tmp_path / "manifest.yaml"

@@ -1,0 +1,99 @@
+// @vitest-environment jsdom
+
+import { afterEach, describe, expect, it, vi } from 'vitest';
+
+import { assertSupportedContent, loadGameContent } from './content';
+import type { AssetManifest, ContentFile } from './types';
+
+function makeContent(overrides: Partial<ContentFile> = {}): ContentFile {
+  return {
+    version: 2,
+    category: {
+      id: 'zemedelske-stroje',
+      name: 'Zemědělské stroje',
+      intro: 'Najdeme stroje, které pomáhají na poli.',
+    },
+    revealTemplate: 'To je ono. Tady je {{label}}.',
+    words: [
+      {
+        id: 'traktor',
+        label: 'traktor',
+        descriptions: ['Je to velký stroj.', 'Má velká kola.'],
+        fact: 'Traktor tahá pluh.',
+      },
+    ],
+    ui: [],
+    ...overrides,
+  };
+}
+
+function jsonResponse(data: unknown) {
+  return {
+    ok: true,
+    json: async () => data,
+  } as Response;
+}
+
+afterEach(() => {
+  vi.unstubAllGlobals();
+  window.history.replaceState(null, '', '/');
+});
+
+describe('assertSupportedContent', () => {
+  it('accepts the current content version and two or three descriptions', () => {
+    expect(() => assertSupportedContent(makeContent())).not.toThrow();
+  });
+
+  it('rejects an old content version', () => {
+    expect(() => assertSupportedContent(makeContent({ version: 1 }))).toThrow(
+      /Nepodporovaná verze obsahu/,
+    );
+  });
+
+  it('rejects a word without enough descriptions', () => {
+    const content = makeContent();
+    content.words[0].descriptions = ['Jen jeden popis.'];
+    expect(() => assertSupportedContent(content)).toThrow(/2 až 3 popisy/);
+  });
+});
+
+describe('loadGameContent', () => {
+  it('cache-busts image and audio URLs from the manifest generation time', async () => {
+    const content = makeContent();
+    const images: AssetManifest = {
+      generatedAt: '2026-11-29T20:00:00.000Z',
+      items: [
+        {
+          id: 'traktor',
+          file: 'images/zemedelske-stroje/traktor.svg',
+          hash: 'image-hash',
+        },
+      ],
+    };
+    const audio: AssetManifest = {
+      generatedAt: '2026-11-29T20:05:00.000Z',
+      items: [
+        {
+          id: 'traktor-desc-1',
+          file: 'audio/zemedelske-stroje/traktor-desc-1.mp3',
+          hash: 'audio-hash',
+        },
+      ],
+    };
+    const fetchMock = vi
+      .fn()
+      .mockResolvedValueOnce(jsonResponse(content))
+      .mockResolvedValueOnce(jsonResponse(images))
+      .mockResolvedValueOnce(jsonResponse(audio));
+    vi.stubGlobal('fetch', fetchMock);
+
+    const loaded = await loadGameContent();
+
+    expect(loaded.images.traktor).toBe(
+      '/assets/images/zemedelske-stroje/traktor.svg?v=2026-11-29T20%3A00%3A00.000Z',
+    );
+    expect(loaded.audio['traktor-desc-1']).toBe(
+      '/assets/audio/zemedelske-stroje/traktor-desc-1.mp3?v=2026-11-29T20%3A05%3A00.000Z',
+    );
+  });
+});

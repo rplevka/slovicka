@@ -76,11 +76,12 @@ export function GameScreen({
       </div>
 
       <div className={`board ${state.phase !== 'playing' ? 'is-locked' : ''}`}>
-        {boardWords.map((word) => {
+        {boardWords.map((word, index) => {
           const isSolved = state.solved.includes(word.id);
           const isCorrect = state.phase === 'correct' && state.feedbackWordId === word.id;
           const isWrong = state.phase === 'wrong' && state.feedbackWordId === word.id;
           const isReveal = state.phase === 'revealing' && state.feedbackWordId === word.id;
+          const isRevealed = isSolved || isCorrect || isReveal;
           const classes = [
             'card',
             isSolved ? 'is-solved' : '',
@@ -98,7 +99,8 @@ export function GameScreen({
               className={classes}
               onClick={() => onSelect(word.id)}
               disabled={state.phase !== 'playing' || isSolved}
-              aria-label={word.label}
+              aria-label={isRevealed ? word.label : `Obrázek ${index + 1}`}
+              data-word-id={word.id}
             >
               {content.images[word.id] ? (
                 <img src={content.images[word.id]} alt="" draggable={false} />

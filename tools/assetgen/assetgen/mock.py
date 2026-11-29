@@ -51,7 +51,6 @@ def mock_image_svg(
     category_name: str | None,
     style_reference: bool = False,
 ) -> str:
-    safe_label = _xml(label or "?")
     safe_icon = _xml(icon or (label[:1].upper() if label else "?"))
     safe_category = _xml(category_name or "")
     accent = color or PALETTE["red"]
@@ -69,7 +68,7 @@ def mock_image_svg(
         else ""
     )
 
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-label="{safe_label}">
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-label="Placeholder illustration">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#FFFDF8"/>
@@ -97,7 +96,6 @@ def mock_animated_svg(
     color: str | None,
     category_name: str | None,
 ) -> str:
-    safe_label = _xml(label or "?")
     safe_icon = _xml(icon or (label[:1].upper() if label else "?"))
     safe_category = _xml(category_name or "")
     accent = color or PALETTE["red"]
@@ -109,7 +107,7 @@ def mock_animated_svg(
         else ""
     )
 
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-label="{safe_label}">
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-label="Placeholder animation">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#FFFDF8"/>
