@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T21:50:00.361Z",
+  "generatedAt": "2026-11-29T22:30:16.459Z",
   "category": "zemedelske-stroje",
   "provider": "azure",
   "voice": "cs-CZ-VlastaNeural",
@@ -1361,15 +1361,15 @@
     {
       "id": "ui-retry-2",
       "kind": "ui",
-      "text": "Hmm, to není ono. Zkus to znovu.",
+      "text": "To není ono. Zkus to znovu.",
       "file": "audio/ui/retry-2.mp3",
-      "duration": 3.027,
-      "hash": "83c0118a86f819807fbeb6204f6548d51f99586d83996c7e8b6be3b342e05b81",
+      "duration": 2.064,
+      "hash": "4688afb8d0e2b6b81d1a70a2af7577457d06388b8a2e65ec9939fe4f47731b19",
       "provider": "azure",
       "model": "",
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
-      "bytes": 26133
+      "bytes": 18165
     },
     {
       "id": "ui-retry-3",

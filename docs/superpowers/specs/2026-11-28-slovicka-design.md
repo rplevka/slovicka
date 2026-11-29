@@ -148,7 +148,7 @@ Capacitor/Flutter. Gives an app icon, device APIs, and a kiosk feel, but adds bu
 ### 8.6 Wrong answer
 
 - Stop the description audio.
-- Gentle shake; play one of four retry phrases: "Zkus to znovu." / "Hmm, to není ono. Zkus to znovu." / "Ještě jednou. Poslouchej." / "Zkus jiný obrázek."
+- Gentle shake; play one of four retry phrases: "Zkus to znovu." / "To není ono. Zkus to znovu." / "Ještě jednou. Poslouchej." / "Zkus jiný obrázek."
 - Do not name the card the child tapped; that sounded like the answer.
 - Advance to the next description for the same target. Keep the card active; the child can try again.
 - Every miss counts, including tapping the same wrong card twice.
