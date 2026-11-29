@@ -1,0 +1,7 @@
+services:
+  slovicka:
+    build: .
+    image: slovicka:local
+    restart: unless-stopped
+    ports:
+      - "8080:80"
