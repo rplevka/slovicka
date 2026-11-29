@@ -87,6 +87,9 @@ class GalleryHandler(SimpleHTTPRequestHandler):
         if path == "/api/custom":
             self.handle_custom()
             return
+        if path == "/api/custom-file":
+            self.handle_custom_file()
+            return
         self.send_json(HTTPStatus.NOT_FOUND, {"ok": False, "error": "not found"})
 
     def read_json_body(self) -> dict[str, Any] | None:
@@ -136,6 +139,62 @@ class GalleryHandler(SimpleHTTPRequestHandler):
         with (self.root / "votes-history.jsonl").open("a", encoding="utf-8") as history:
             history.write(json.dumps(stored, ensure_ascii=False) + "\n")
         self.send_json(HTTPStatus.OK, {"ok": True, "savedAt": stored["updatedAt"], "count": len(votes)})
+
+    def handle_custom_file(self) -> None:
+        parsed = urllib.parse.urlparse(self.path)
+        query = urllib.parse.parse_qs(parsed.query)
+        machine = (query.get("machine") or [""])[0]
+        label = (query.get("label") or ["custom reference"])[0][:160]
+        if not MACHINE_RE.fullmatch(machine):
+            self.send_json(HTTPStatus.BAD_REQUEST, {"ok": False, "error": "invalid machine"})
+            return
+        try:
+            length = int(self.headers.get("Content-Length", "0"))
+        except ValueError:
+            length = 0
+        if length <= 0 or length > MAX_IMAGE_BYTES:
+            self.send_json(HTTPStatus.BAD_REQUEST, {"ok": False, "error": "invalid body size"})
+            return
+        content_type = self.headers.get("Content-Type", "").split(";")[0].strip().lower()
+        ext = IMAGE_TYPES.get(content_type)
+        if ext is None:
+            self.send_json(
+                HTTPStatus.UNSUPPORTED_MEDIA_TYPE,
+                {"ok": False, "error": f"unsupported content type: {content_type}"},
+            )
+            return
+        data = self.rfile.read(length)
+        if len(data) > MAX_IMAGE_BYTES:
+            self.send_json(HTTPStatus.REQUEST_ENTITY_TOO_LARGE, {"ok": False, "error": "image too large"})
+            return
+        if content_type == "image/jpeg" and not data.startswith(b"\xff\xd8\xff"):
+            self.send_json(HTTPStatus.BAD_REQUEST, {"ok": False, "error": "not a JPEG"})
+            return
+        if content_type == "image/png" and not data.startswith(b"\x89PNG\r\n\x1a\n"):
+            self.send_json(HTTPStatus.BAD_REQUEST, {"ok": False, "error": "not a PNG"})
+            return
+        if content_type == "image/webp" and not (data[:4] == b"RIFF" and data[8:12] == b"WEBP"):
+            self.send_json(HTTPStatus.BAD_REQUEST, {"ok": False, "error": "not a WebP"})
+            return
+        if content_type == "image/gif" and not data.startswith((b"GIF87a", b"GIF89a")):
+            self.send_json(HTTPStatus.BAD_REQUEST, {"ok": False, "error": "not a GIF"})
+            return
+
+        folder = self.root / "references" / "custom"
+        folder.mkdir(parents=True, exist_ok=True)
+        filename = f"{machine}-{int(time.time())}-{secrets.token_hex(4)}{ext}"
+        target = folder / filename
+        atomic_write(target, data)
+        self.send_json(
+            HTTPStatus.OK,
+            {
+                "ok": True,
+                "machine": machine,
+                "file": f"references/custom/{filename}",
+                "source": "uploaded file",
+                "label": label,
+            },
+        )
 
     def handle_custom(self) -> None:
         payload = self.read_json_body()
