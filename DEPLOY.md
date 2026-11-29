@@ -25,7 +25,9 @@ The package is private by default. Choose one:
 
 ### Portainer stack
 
-Use `portainer-stack.yml` from this repo. In Portainer:
+Use `portainer-stack.yml` from this repo. If the GHCR package is private and you do not want to add a registry credential, deploy `portainer-stack.build.yml` instead; Portainer builds the image on the host from this repository.
+
+In Portainer:
 
 1. **Stacks → Add stack**.
 2. Name: `slovicka`.

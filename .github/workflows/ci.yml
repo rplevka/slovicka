@@ -32,7 +32,9 @@ jobs:
         run: docker compose config -q
       - name: Validate local build compose
         run: docker compose -f compose.build.yaml config -q
-      - name: Validate Portainer stack
+      - name: Validate Portainer GHCR stack
         run: docker compose -f portainer-stack.yml config -q
+      - name: Validate Portainer build stack
+        run: docker compose -f portainer-stack.build.yml config -q
       - name: Build image
         run: docker build -t slovicka:ci .
