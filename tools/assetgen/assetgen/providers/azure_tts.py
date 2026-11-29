@@ -11,6 +11,7 @@ AZURE_FORMATS = {
     "wav": "riff-24khz-16bit-mono-pcm",
     "ogg": "ogg-24khz-16bit-mono-opus",
 }
+ATTRIBUTE_ESCAPES = {'"': "&quot;"}
 
 
 def synthesize_azure(
@@ -31,12 +32,37 @@ def synthesize_azure(
 
     # cs-CZ-VlastaNeural -> cs-CZ; en-US-LunaNeural -> en-US
     locale = "-".join(resolved_voice.split("-")[:2]) if resolved_voice.count("-") >= 2 else "cs-CZ"
-    safe_locale = escape(locale, {'"': "&quot;"})
-    safe_voice = escape(resolved_voice, {'"': "&quot;"})
+    safe_locale = escape(locale, ATTRIBUTE_ESCAPES)
+    safe_voice = escape(resolved_voice, ATTRIBUTE_ESCAPES)
+
+    silences = []
+    for silence_type, env_name, default_ms in (
+        ("Leading", "TTS_LEADING_SILENCE_MS", 0),
+        ("Tailing", "TTS_TRAILING_SILENCE_MS", 0),
+        ("Sentenceboundary", "TTS_SENTENCE_SILENCE_MS", 120),
+    ):
+        value = env_int(env_name, default_ms)
+        if value >= 0:
+            silences.append(f'<mstts:silence type="{silence_type}" value="{value}ms"/>')
+
+    rate = env("TTS_RATE", "+12%")
+    pitch = env("TTS_PITCH", "+2%")
+    prosody_attrs = ""
+    if rate:
+        prosody_attrs += f' rate="{escape(rate, ATTRIBUTE_ESCAPES)}"'
+    if pitch:
+        prosody_attrs += f' pitch="{escape(pitch, ATTRIBUTE_ESCAPES)}"'
+    spoken = escape(text)
+    if prosody_attrs:
+        spoken = f"<prosody{prosody_attrs}>{spoken}</prosody>"
+
     ssml = (
         '<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" '
+        'xmlns:mstts="https://www.w3.org/2001/mstts" '
         f'xml:lang="{safe_locale}">'
-        f'<voice name="{safe_voice}" xml:lang="{safe_locale}">{escape(text)}</voice>'
+        f'<voice name="{safe_voice}" xml:lang="{safe_locale}">'
+        f"{''.join(silences)}{spoken}"
+        "</voice>"
         "</speak>"
     )
 

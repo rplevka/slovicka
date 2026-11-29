@@ -40,6 +40,8 @@ class Word(BaseModel):
     label: str
     descriptions: list[str] = Field(min_length=2, max_length=3)
     fact: str
+    correct: str | None = None
+    reveal: str | None = None
     subject: str
     composition: str | None = None
     visual_conflicts: list[str] = Field(default_factory=list, alias="visualConflicts")
@@ -102,6 +104,10 @@ class AssetManifest(BaseModel):
     reveal_template: str = Field(
         default="To je ono. Tady je {{label}}.",
         alias="revealTemplate",
+    )
+    correct_template: str = Field(
+        default="To je {{label}}.",
+        alias="correctTemplate",
     )
     words: list[Word]
     ui: list[UiLine] = Field(default_factory=list)

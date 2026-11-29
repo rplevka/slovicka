@@ -68,7 +68,7 @@ export function App() {
     void Promise.all([
       audio.sequence([
         content.audio[praiseId] ?? content.audio['ui-praise-1'],
-        content.audio[`${state.feedbackWordId}-word`],
+        content.audio[`${state.feedbackWordId}-correct`],
         content.audio[`${state.feedbackWordId}-fact`],
       ]),
       delay(900),

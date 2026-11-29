@@ -40,7 +40,7 @@ vi.mock('./game/content', () => {
       audioUrls[`${word.id}-desc-${index + 1}`] = `${word.id}-desc-${index + 1}.mp3`;
     });
     audioUrls[`${word.id}-fact`] = `${word.id}-fact.mp3`;
-    audioUrls[`${word.id}-word`] = `${word.id}-word.mp3`;
+    audioUrls[`${word.id}-correct`] = `${word.id}-correct.mp3`;
     audioUrls[`${word.id}-reveal`] = `${word.id}-reveal.mp3`;
   }
   for (let index = 1; index <= 5; index += 1) {
@@ -129,7 +129,7 @@ describe('App', () => {
     fireEvent.click(cardFor(`word-${index}`));
 
     expect(await screen.findByText(`Výborně! To je word ${index}.`)).toBeTruthy();
-    await waitFor(() => expect(playedUrls()).toContain(`word-${index}-word.mp3`));
+    await waitFor(() => expect(playedUrls()).toContain(`word-${index}-correct.mp3`));
     const urls = playedUrls();
     expect(urls.some((url) => url.startsWith('ui-praise-'))).toBe(true);
     expect(urls).toContain(`word-${index}-fact.mp3`);
@@ -145,7 +145,7 @@ describe('App', () => {
     expect(await screen.findByText(`Popis ${index}b.`)).toBeTruthy();
     await waitFor(() => expect(playedUrls().some((url) => url.startsWith('ui-retry-'))).toBe(true));
     const urls = playedUrls();
-    expect(urls).not.toContain(`word-${wrongIndex}-word.mp3`);
+    expect(urls).not.toContain(`word-${wrongIndex}-correct.mp3`);
     expect(urls.some((url) => url.endsWith('-desc-1.mp3'))).toBe(false);
   });
 });

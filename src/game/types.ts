@@ -3,6 +3,8 @@ export interface Word {
   label: string;
   descriptions: string[];
   fact: string;
+  correct?: string;
+  reveal?: string;
   subject?: string;
   composition?: string;
   visualConflicts?: string[];

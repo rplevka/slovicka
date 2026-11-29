@@ -76,12 +76,35 @@ for (const word of content.words) {
   if (typeof word.fact !== 'string' || !word.fact.trim()) {
     problems.push(`content:${word.id}:fact`);
   }
+  if (
+    word.correct !== undefined &&
+    (typeof word.correct !== 'string' || !word.correct.trim())
+  ) {
+    problems.push(`content:${word.id}:correct`);
+  }
+  if (
+    word.reveal !== undefined &&
+    (typeof word.reveal !== 'string' || !word.reveal.trim())
+  ) {
+    problems.push(`content:${word.id}:reveal`);
+  }
+  const correctTemplate =
+    typeof content.correctTemplate === 'string'
+      ? content.correctTemplate
+      : 'To je {{label}}.';
   expectedAudioText.set(`${word.id}-fact`, word.fact);
-  expectedAudioText.set(`${word.id}-word`, label);
+  expectedAudioText.set(
+    `${word.id}-correct`,
+    typeof word.correct === 'string'
+      ? word.correct
+      : correctTemplate.replaceAll('{{label}}', label),
+  );
   if (typeof content.revealTemplate === 'string') {
     expectedAudioText.set(
       `${word.id}-reveal`,
-      content.revealTemplate.replaceAll('{{label}}', label),
+      typeof word.reveal === 'string'
+        ? word.reveal
+        : content.revealTemplate.replaceAll('{{label}}', label),
     );
   }
 }

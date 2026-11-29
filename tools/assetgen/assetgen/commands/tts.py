@@ -13,13 +13,14 @@ from assetgen.commands.common import (
     load_previous_manifest,
     merge_entries,
 )
-from assetgen.config import env
+from assetgen.config import env, env_bool, env_int
 from assetgen.files import (
     audio_duration,
     exists,
     format_bytes,
     relative_path,
     sha256_text,
+    trim_audio_silence,
     utc_now,
     write_bytes,
     write_json,
@@ -80,8 +81,26 @@ def run_tts(
             )
         return 0
 
+    azure_signature = "|".join(
+        [
+            env("AZURE_OUTPUT_FORMAT", "") or "",
+            env("TTS_RATE", "") or "",
+            env("TTS_PITCH", "") or "",
+            env("TTS_SENTENCE_SILENCE_MS", "") or "",
+            env("TTS_LEADING_SILENCE_MS", "") or "",
+            env("TTS_TRAILING_SILENCE_MS", "") or "",
+            env("TTS_TRIM_SILENCE", "") or "",
+            env("TTS_TRIM_LEADING_MS", "") or "",
+            env("TTS_TRIM_TRAILING_MS", "") or "",
+            env("TTS_TRIM_THRESHOLD_DB", "") or "",
+        ],
+    )
+
     def process(item: AssetItem) -> tuple[str, str, dict[str, Any] | str]:
-        item_hash = sha256_text("|".join([item.text, voice, model, fmt, provider]))
+        hash_parts = [item.text, voice, model, fmt, provider]
+        if provider == "azure":
+            hash_parts.append(azure_signature)
+        item_hash = sha256_text("|".join(hash_parts))
         previous_entry = previous.get(item.id)
         if (
             not force
@@ -102,8 +121,16 @@ def run_tts(
             )
             if result.data is None or result.ext is None:
                 raise ValueError("TTS provider returned no audio data.")
+            audio_data = result.data
+            if provider == "azure" and result.ext == "mp3" and env_bool("TTS_TRIM_SILENCE", True):
+                audio_data = trim_audio_silence(
+                    audio_data,
+                    leading_ms=env_int("TTS_TRIM_LEADING_MS", 50),
+                    trailing_ms=env_int("TTS_TRIM_TRAILING_MS", 60),
+                    threshold_db=env_int("TTS_TRIM_THRESHOLD_DB", -45),
+                )
             file = out_root / "audio" / item.rel_dir / f"{item.file_name}.{result.ext}"
-            write_bytes(file, result.data)
+            write_bytes(file, audio_data)
             if transcripts:
                 write_text(file.with_suffix(".txt"), f"{item.text}\n")
             entry = {
@@ -117,7 +144,7 @@ def run_tts(
                 "model": result.model,
                 "voice": result.voice,
                 "format": result.ext,
-                "bytes": len(result.data),
+                "bytes": len(audio_data),
             }
             return ("generated", item.id, entry)
         except Exception as exc:

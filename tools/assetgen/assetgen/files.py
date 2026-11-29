@@ -105,6 +105,54 @@ def image_dimensions(path: Path) -> tuple[int, int] | None:
         return None
 
 
+def trim_audio_silence(
+    data: bytes,
+    *,
+    leading_ms: int = 50,
+    trailing_ms: int = 60,
+    threshold_db: int = -45,
+) -> bytes:
+    """Trim only the leading and trailing silence, keeping internal pauses."""
+    if not data:
+        return data
+
+    leading = max(0, leading_ms) / 1000
+    trailing = max(0, trailing_ms) / 1000
+    threshold = max(-80, min(0, threshold_db))
+    filters = (
+        "silenceremove=start_periods=1:start_duration=0:"
+        f"start_threshold={threshold}dB:start_silence={leading:.3f},"
+        "areverse,"
+        "silenceremove=start_periods=1:start_duration=0:"
+        f"start_threshold={threshold}dB:start_silence={trailing:.3f},"
+        "areverse"
+    )
+    command = [
+        "ffmpeg",
+        "-hide_banner",
+        "-loglevel",
+        "error",
+        "-i",
+        "pipe:0",
+        "-af",
+        filters,
+        "-c:a",
+        "libmp3lame",
+        "-q:a",
+        "2",
+        "-f",
+        "mp3",
+        "pipe:1",
+    ]
+    try:
+        result = subprocess.run(command, input=data, capture_output=True, check=False)
+    except OSError:
+        return data
+    if result.returncode != 0 or not result.stdout:
+        return data
+    return result.stdout
+
+
 def audio_duration(path: Path) -> float | None:
     try:
         result = subprocess.run(

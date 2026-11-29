@@ -140,8 +140,8 @@ Capacitor/Flutter. Gives an app icon, device APIs, and a kiosk feel, but adds bu
 1. Stop the description audio.
 2. Lock and gently dim the chosen card; a short bounce/glow.
 3. Reveal the target word in the feedback line: "Výborně! To je traktor."
-4. Play one of five short praises: "Výborně!" / "To je ono!" / "Správně!" / "Skvělé!" / "Povedlo se!"
-5. Play the target word, then one short fact: "Traktor. Traktor tahá pluh."
+4. Play one of five short praises: "Výborně!" / "Přesně tak!" / "Správně!" / "Skvělé!" / "Povedlo se!"
+5. Play the natural correction, then one short fact: "To je traktor. Traktor tahá pluh."
 6. Auto-advance after the fact audio + ~1 s; tapping anywhere skips the wait.
 7. No fixed 3-second wait. No per-word GIF; the card animation and the mascot are enough.
 
@@ -243,6 +243,8 @@ words: [...]
     - audio/words/traktor-desc-3.mp3
   fact: "Traktor tahá pluh."
   fact_audio: audio/words/traktor-fact.mp3
+  correct: "To je traktor."
+  reveal: "To je ono. Tady je traktor."
   image: images/traktor.webp
   alt: ""                # the image must not spoil the answer
   grammar:
@@ -261,10 +263,11 @@ words: [...]
 - 11 categories; 16 words each.
 - Unique category IDs and word IDs.
 - No duplicate lemma within a category.
-- Every word has a non-empty `label`, 2–3 `descriptions`, `fact`, `image`, one audio file per description, and `fact_audio`.
+- Every word has a non-empty `label`, 2–3 `descriptions`, `fact`, `correct`, `image`, one audio file per description, a correct audio file, and `fact_audio`.
+- `reveal` is optional; when omitted, the reveal template supplies it. Use it when the label needs different grammar, for example `To jsou brány.`
 - Every referenced asset exists.
 - No description contains the target word or a clear inflection of it.
-- Description/fact audio duration < 8 s.
+- Description/fact/correct audio duration < 8 s.
 - Image is WebP, square or 4:3, min 512 px, max 1200 px.
 - `depictability >= 4` for approved words.
 - `review: approved` for shipped words.
@@ -287,6 +290,7 @@ For every word:
 - Does the image contain another target word or visible text?
 - Is each description grammatical, natural, and free of the target word?
 - Does each description add a concrete clue instead of repeating the previous one?
+- Is the correction grammatical after every praise variant, including plural labels?
 - Is the fact short, true, and child-friendly?
 - Is the audio pronunciation correct (especially *ř, ě, ch*)?
 - Is the image safe, inclusive, and free of text/artifacts?

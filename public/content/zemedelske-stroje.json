@@ -26,7 +26,8 @@
         "Je to velký stroj na velkých kolech. Jezdí po poli a pomáhá farmářům.",
         "Má kabinu, motor a vzadu závěs. Tahá za sebou různé nářadí.",
         "Bývá červený a na poli ho uvidíš nejčastěji. Táhne ostatní nářadí."
-      ]
+      ],
+      "correct": "To je traktor."
     },
     {
       "id": "kombajn",
@@ -46,7 +47,8 @@
         "Je to obrovský stroj, který jezdí po obilném poli.",
         "Vpředu má široký žací stroj a uvnitř skladuje zrní.",
         "Sklízí obilí a nechává za sebou slámu. Je to král sklizně."
-      ]
+      ],
+      "correct": "To je kombajn."
     },
     {
       "id": "pluh",
@@ -66,7 +68,8 @@
         "Je to nářadí, které se tahá po poli a obrací půdu.",
         "Má velké radlice, které se noří do země.",
         "Dělá v půdě dlouhé brázdy. Používá se, když se připravuje pole."
-      ]
+      ],
+      "correct": "To je pluh."
     },
     {
       "id": "seci-stroj",
@@ -86,7 +89,8 @@
         "Je to stroj, který jezdí po poli a dává semínka do půdy.",
         "Má zásobník na semínka a hadičky, kterými padají dolů.",
         "Dává semínka do řádků, aby z nich vyrostla úroda."
-      ]
+      ],
+      "correct": "To je secí stroj."
     },
     {
       "id": "postrikovac",
@@ -106,7 +110,8 @@
         "Je to stroj s velkou nádrží a dlouhým ramenem.",
         "Stříká jemnou mlhu na rostliny na poli.",
         "Pomáhá rostlinám růst a chránit je před škůdci. Má dlouhá ramena do stran."
-      ]
+      ],
+      "correct": "To je postřikovač."
     },
     {
       "id": "prives",
@@ -126,7 +131,8 @@
         "Je to vozík, který se připojuje za velký stroj.",
         "Má korbu a kola. Veze úrodu z pole.",
         "Odváží obilí, trávu nebo dřevo z pole. Jezdí po silnici i po poli."
-      ]
+      ],
+      "correct": "To je přívěs."
     },
     {
       "id": "nakladac",
@@ -146,7 +152,8 @@
         "Je to stroj s velkou lžící vpředu.",
         "Zvedá těžké balíky a nakládá je na vozík.",
         "Má dlouhé rameno a vidlice. Pomáhá na farmě s těžkou prací."
-      ]
+      ],
+      "correct": "To je nakladač."
     },
     {
       "id": "sekacka",
@@ -166,7 +173,8 @@
         "Je to stroj, který zkracuje trávu.",
         "Má široký nůž a jezdí po zahradě.",
         "Nechává za sebou krátký, rovný trávník. Používá se na zahradě."
-      ]
+      ],
+      "correct": "To je sekačka."
     },
     {
       "id": "valec",
@@ -186,7 +194,8 @@
         "Je to těžký stroj, který má velký kulatý buben.",
         "Jezdí po poli a rovná půdu.",
         "Uhlazuje půdu po orbě. Jezdí pomalu a všechno srovná."
-      ]
+      ],
+      "correct": "To je válec."
     },
     {
       "id": "brany",
@@ -206,7 +215,9 @@
         "Je to nářadí s mnoha hroty, které se tahá po poli.",
         "Rozbíjí hroudy a kypří půdu.",
         "Připravuje půdu, aby byla jemná a rovná. Používá se před setím."
-      ]
+      ],
+      "correct": "To jsou brány.",
+      "reveal": "To je ono. Tady jsou brány."
     },
     {
       "id": "rozmetadlo",
@@ -226,7 +237,8 @@
         "Je to stroj, který rozhazuje hnůj po poli.",
         "Má velký buben, který se točí.",
         "Hnojí půdu, aby rostliny dobře rostly. Rozhazuje materiál do stran."
-      ]
+      ],
+      "correct": "To je rozmetadlo."
     },
     {
       "id": "cisterna",
@@ -246,7 +258,8 @@
         "Je to velká nádrž na kolech.",
         "Veze vodu na pole nebo do města.",
         "Má kulatý sud a hadici. Používá se, když je sucho."
-      ]
+      ],
+      "correct": "To je cisterna."
     },
     {
       "id": "sberaci-vuz",
@@ -266,7 +279,8 @@
         "Je to vůz, který sbírá trávu z pole.",
         "Má vpředu sběrač a vzadu velkou bednu.",
         "Odváží seno nebo siláž. Na poli ho plní dalším strojem."
-      ]
+      ],
+      "correct": "To je sběrací vůz."
     },
     {
       "id": "mulcovac",
@@ -286,7 +300,8 @@
         "Je to stroj, který drtí trávu na malé kousky.",
         "Má široký kryt a rychle se otáčející nože.",
         "Nechává na zemi jemnou vrstvu posekané trávy."
-      ]
+      ],
+      "correct": "To je mulčovač."
     },
     {
       "id": "mlaticka",
@@ -306,7 +321,8 @@
         "Je to starý stroj, který zpracovává obilí.",
         "Má velký řemen a nasypává zrno do pytlů.",
         "Odděluje zrno od slámy. Dřív jezdil po vesnicích."
-      ]
+      ],
+      "correct": "To je mlátička."
     },
     {
       "id": "dojici-stroj",
@@ -326,7 +342,8 @@
         "Je to stroj, který pomáhá na farmě s mlékem.",
         "Má hadičky a malou nádrž.",
         "Pomáhá získat mléko od krav. Dělá to místo rukou."
-      ]
+      ],
+      "correct": "To je dojicí stroj."
     }
   ],
   "ui": [
@@ -340,7 +357,7 @@
     },
     {
       "id": "praise-2",
-      "text": "To je ono!"
+      "text": "Přesně tak!"
     },
     {
       "id": "praise-3",
@@ -406,5 +423,6 @@
       "id": "tap-for-sound",
       "text": "Ťukni pro zvuk."
     }
-  ]
+  ],
+  "correctTemplate": "To je {{label}}."
 }

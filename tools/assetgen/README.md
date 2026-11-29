@@ -175,6 +175,8 @@ Each word:
     "Bývá červený a na poli ho uvidíš nejčastěji. Je to stroj, který táhne ostatní nářadí."
   ],
   "fact": "Traktor tahá pluh.",
+  "correct": "To je traktor.",
+  "reveal": "To je ono. Tady je traktor.",
   "subject": "a red Czech farm tractor, complete machine, three-quarter front-left view, no trailer, no plow attached, no other machines",
   "composition": "single object, centered, whole machine visible, fills about 70% of the frame",
   "visualConflicts": ["pluh", "přívěs", "kombajn"],
@@ -188,6 +190,7 @@ Each word:
 - `descriptions` are 2–3 Czech clues. The first is the assignment; each miss advances to the next. They must not contain the target word.
 - `label` is the word revealed after a correct answer or reveal.
 - `fact` is Czech; it is spoken and written after the answer. The descriptions are spoken and written instead of the target word.
+- `correct` and `reveal` are optional natural phrases; the templates supply defaults. Use them for irregular grammar, for example `To jsou brány.`
 - `subject` and `composition` are English art direction.
 - `visualConflicts` are other target words that must not appear in the image.
 - `animation` is optional; omit it if the word does not need motion.
@@ -228,9 +231,20 @@ TTS_API_KEY=...
 TTS_VOICE=cs-CZ-VlastaNeural
 TTS_FORMAT=mp3
 AZURE_OUTPUT_FORMAT=audio-24khz-48kbitrate-mono-mp3
+TTS_RATE=+12%
+TTS_PITCH=+2%
+TTS_SENTENCE_SILENCE_MS=120
+TTS_LEADING_SILENCE_MS=0
+TTS_TRAILING_SILENCE_MS=0
+TTS_TRIM_SILENCE=true
+TTS_TRIM_LEADING_MS=50
+TTS_TRIM_TRAILING_MS=60
+TTS_TRIM_THRESHOLD_DB=-45
 ```
 
-The Czech Azure voices are `cs-CZ-VlastaNeural` (female) and `cs-CZ-AntoninNeural` (male). `Luna` is English (`en-US-LunaNeural`), not Czech. If the custom endpoint is unavailable, use `https://<region>.tts.speech.microsoft.com/cognitiveservices/v1`. `TTS_BODY` and `TTS_RESPONSE_*` are not used for Azure; the provider builds the SSML and reads the audio bytes.
+The native Czech Azure voices are only `cs-CZ-VlastaNeural` (female) and `cs-CZ-AntoninNeural` (male). `Luna` is English (`en-US-LunaNeural`), not Czech. Some multilingual voices list `cs-CZ` as a secondary locale (for example `en-US-AvaMultilingualNeural` and `en-US-EmmaMultilingualNeural`), but they read Czech with a foreign accent and are not a good default for a native child. Neither native Czech voice exposes styles or roles, so the provider tunes SSML `prosody` rate/pitch and `mstts:silence` instead. The defaults shorten sentence-boundary pauses; set a silence value to `-1` to omit that element. Azure still pads short utterances to a minimum length, so `TTS_TRIM_SILENCE=true` trims leading/trailing silence with ffmpeg after synthesis (`TTS_TRIM_LEADING_MS`, `TTS_TRIM_TRAILING_MS`, `TTS_TRIM_THRESHOLD_DB`). For higher fidelity than the default 24 kHz/48 kbps MP3, set `AZURE_OUTPUT_FORMAT` to `audio-48khz-192kbitrate-mono-mp3` and regenerate the clips.
+
+If the custom endpoint is unavailable, use `https://<region>.tts.speech.microsoft.com/cognitiveservices/v1`. `TTS_BODY` and `TTS_RESPONSE_*` are not used for Azure; the provider builds the SSML and reads the audio bytes.
 
 The tool skips files whose text, voice, model, provider, and format hash match the existing manifest. Use `--force` to regenerate.
 
@@ -241,7 +255,7 @@ audio/<category>/<word>-desc-1.mp3
 audio/<category>/<word>-desc-2.mp3
 audio/<category>/<word>-desc-3.mp3
 audio/<category>/<word>-fact.mp3
-audio/<category>/<word>-word.mp3
+audio/<category>/<word>-correct.mp3
 audio/<category>/<word>-reveal.mp3
 audio/categories/<category>-intro.mp3
 audio/ui/<id>.mp3

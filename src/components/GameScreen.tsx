@@ -124,11 +124,15 @@ export function GameScreen({
 function feedbackText(state: GameState, activeWord?: Word): string {
   switch (state.phase) {
     case 'correct':
-      return activeWord ? `Výborně! To je ${activeWord.label}.` : 'Výborně!';
+      return activeWord
+        ? `Výborně! ${activeWord.correct ?? `To je ${activeWord.label}.`}`
+        : 'Výborně!';
     case 'wrong':
       return 'Zkus to znovu.';
     case 'revealing':
-      return activeWord ? `To je ono. Tady je ${activeWord.label}.` : 'To je ono.';
+      return activeWord
+        ? (activeWord.reveal ?? `To je ono. Tady je ${activeWord.label}.`)
+        : 'To je ono.';
     default:
       return '';
   }

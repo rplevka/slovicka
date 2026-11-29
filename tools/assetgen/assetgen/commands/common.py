@@ -76,17 +76,22 @@ def build_tts_items(
                         word_id=word.id,
                     ),
                     AssetItem(
-                        id=f"{word.id}-word",
+                        id=f"{word.id}-correct",
                         kind="word",
-                        text=word.label,
+                        text=word.correct
+                        or render_template(
+                            manifest.correct_template,
+                            {"label": word.label},
+                        ),
                         rel_dir=manifest.category.id,
-                        file_name=f"{word.id}-word",
+                        file_name=f"{word.id}-correct",
                         word_id=word.id,
                     ),
                     AssetItem(
                         id=f"{word.id}-reveal",
                         kind="word",
-                        text=render_template(
+                        text=word.reveal
+                        or render_template(
                             manifest.reveal_template,
                             {"label": word.label},
                         ),

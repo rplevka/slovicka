@@ -78,7 +78,20 @@ TTS_API_KEY=...
 TTS_VOICE=cs-CZ-VlastaNeural
 TTS_FORMAT=mp3
 AZURE_OUTPUT_FORMAT=audio-24khz-48kbitrate-mono-mp3
+TTS_RATE=+12%
+TTS_PITCH=+2%
+TTS_SENTENCE_SILENCE_MS=120
+TTS_LEADING_SILENCE_MS=0
+TTS_TRAILING_SILENCE_MS=0
+TTS_TRIM_SILENCE=true
+TTS_TRIM_LEADING_MS=50
+TTS_TRIM_TRAILING_MS=60
+TTS_TRIM_THRESHOLD_DB=-45
 ```
+
+Vlasta has no Azure style/role presets. The provider uses `prosody` for rate and pitch and `mstts:silence` to shorten sentence pauses. Azure pads short clips to a minimum length, so the toolkit also trims leading/trailing silence with ffmpeg after synthesis.
+
+The only native Czech Azure voices are Vlasta (female) and Antonín (male). Some multilingual voices list Czech as a secondary locale, but they speak it with a foreign accent; Antonín is the alternative if Vlasta does not fit. For higher fidelity, set `AZURE_OUTPUT_FORMAT=audio-48khz-192kbitrate-mono-mp3` before regenerating.
 
 Keep the key in `tools/assetgen/.env` only; it is git-ignored. Generate the production speech with:
 

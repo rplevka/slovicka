@@ -43,6 +43,11 @@ def test_azure_tts_ssml(monkeypatch):
     monkeypatch.setenv("TTS_API_KEY", "secret")
     monkeypatch.setenv("TTS_VOICE", "cs-CZ-VlastaNeural")
     monkeypatch.setenv("TTS_FORMAT", "mp3")
+    monkeypatch.setenv("TTS_RATE", "+12%")
+    monkeypatch.setenv("TTS_PITCH", "+2%")
+    monkeypatch.setenv("TTS_SENTENCE_SILENCE_MS", "120")
+    monkeypatch.setenv("TTS_LEADING_SILENCE_MS", "0")
+    monkeypatch.setenv("TTS_TRAILING_SILENCE_MS", "0")
     monkeypatch.delenv("AZURE_OUTPUT_FORMAT", raising=False)
     audio = b"ID3\x04\x00\x00\x00\x00\x00\x00"
 
@@ -67,8 +72,12 @@ def test_azure_tts_ssml(monkeypatch):
     assert request.headers["X-Microsoft-OutputFormat"] == "audio-24khz-48kbitrate-mono-mp3"
     assert request.headers["Content-Type"] == "application/ssml+xml"
     body = request.content.decode("utf-8")
+    assert 'xmlns:mstts="https://www.w3.org/2001/mstts"' in body
     assert '<voice name="cs-CZ-VlastaNeural" xml:lang="cs-CZ">' in body
-    assert "Ahoj &amp; &lt;světe&gt;" in body
+    assert '<mstts:silence type="Leading" value="0ms"/>' in body
+    assert '<mstts:silence type="Tailing" value="0ms"/>' in body
+    assert '<mstts:silence type="Sentenceboundary" value="120ms"/>' in body
+    assert '<prosody rate="+12%" pitch="+2%">Ahoj &amp; &lt;světe&gt;</prosody>' in body
     assert result.provider == "azure"
     assert result.ext == "mp3"
     assert result.data == audio
