@@ -1,12 +1,28 @@
 # Artwork preview
 
-A tiny nginx container serves the generated artwork directly from the workspace, without rebuilding the game image.
+A small Python container serves the generated artwork and the interactive reference approval page directly from the workspace, without rebuilding the game image.
 
 - URL: <http://nas.lan:8090/> (or <http://192.168.1.211:8090/>)
+- Approval page: <http://nas.lan:8090/references.html>
 - Host directory: `/mnt/nas/appdata/opencode/workspace/slovicka/.art-preview`
+- Server: `scripts/art-preview-server.py` (Python 3.13, no extra packages)
 - Container: `slovicka-art-preview`
 - Compose file: `compose.art-preview.yaml`
 
-The page shows the current modern set next to the previous vintage set, with download links for both. Only `.art-preview/` is mounted into the container; the rest of the workspace, including `.env` files, is not exposed.
+## Static gallery
+
+The landing page shows the current modern set next to the previous vintage set, with download links for both. Only `.art-preview/` is mounted into the container at `/data`; the rest of the workspace, including `.env` files, is not exposed. The server script is mounted read-only at `/app/scripts`.
 
 To refresh the page after generating new images, rebuild the modern/vintage WebP copies in `.art-preview/` and reload the browser. The game itself is separate at <http://nas.lan:8082/>.
+
+## Interactive approval page
+
+`references.html` lists the candidate references for each machine. It is a LAN-only tool with no account system: anyone who can reach the port sees the same gallery and can vote.
+
+- **Draft votes** are kept in the browser's `localStorage` as you click. A reload keeps the draft.
+- **Select** one candidate per machine; clicking a different candidate on the same machine replaces that machine's vote. A vote can also be cleared per machine, or all votes cleared at once.
+- **Save choices** sends the current draft to the server, which writes `.art-preview/votes.json`. Saving again overwrites the file with the latest choices, and each save appends a line to `.art-preview/votes-history.jsonl`.
+- **Custom URL**: each machine has a form that downloads an http(s) image through the server into `.art-preview/references/custom/` and selects it. Only JPEG, PNG, WebP and GIF up to 15 MB are accepted.
+- **Copy summary** copies a plain-text list of the current choices for pasting into chat.
+
+The server exposes `GET /api/votes`, `POST /api/votes`, `POST /api/custom` and `GET /api/health` in addition to the static files. Votes and custom images are ordinary files under `.art-preview/`; back them up or edit them there if needed.

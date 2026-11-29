@@ -74,7 +74,7 @@ Removed: `mlátička`, `válec`, `brány`, `rozmetadlo`, `sběrací vůz`, `mul�
   1. Je to velká budova na farmě. Bydlí v ní krávy.
   2. Uvnitř jsou stání a velká vrata. Krávy tam dostávají jídlo.
   3. Poznáš ji podle dlouhé střechy. Je to domov pro krávy.
-- `fact`: V kravíně se dojí krávy a uklízí stání.
+- `fact`: none. The correct/reveal feedback uses only the target phrase; the app must skip the fact audio when this field is empty.
 - `correct`: To je kravín.
 
 ### obilí
@@ -103,6 +103,8 @@ Removed: `mlátička`, `válec`, `brány`, `rozmetadlo`, `sběrací vůz`, `mul�
   3. Poznáš ho podle malých dvířek a slepic kolem. Je to domov pro slepice.
 - `fact`: V kurníku slepice snášejí vejce.
 - `correct`: To je kurník.
+
+`kravín` is the only word without a fact. The audio pipeline should skip `-fact` when `fact` is empty; the correct and reveal sequences already tolerate a missing audio URL, but `check-assets` and the content model must allow an empty fact.
 
 ## 5. Art direction
 

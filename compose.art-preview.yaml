@@ -1,9 +1,12 @@
 services:
   art-preview:
-    image: nginx:alpine
+    image: python:3.13-alpine
     container_name: slovicka-art-preview
+    user: "1000:1001"
+    command: python /app/scripts/art-preview-server.py --root /data --port 8090
     restart: unless-stopped
     ports:
-      - "8090:80"
+      - "8090:8090"
     volumes:
-      - /mnt/nas/appdata/opencode/workspace/slovicka/.art-preview:/usr/share/nginx/html:ro
+      - /mnt/nas/appdata/opencode/workspace/slovicka/.art-preview:/data
+      - /mnt/nas/appdata/opencode/workspace/slovicka/scripts:/app/scripts:ro
