@@ -1,0 +1,40 @@
+import type { Category } from '../game/types';
+import { Mascot } from './Mascot';
+import { MuteButton } from './MuteButton';
+
+interface CategoryIntroProps {
+  category: Category;
+  imageUrl?: string;
+  onPlay: () => void;
+  onBack: () => void;
+  muted: boolean;
+  onToggleMute: () => void;
+}
+
+export function CategoryIntro({
+  category,
+  imageUrl,
+  onPlay,
+  onBack,
+  muted,
+  onToggleMute,
+}: CategoryIntroProps) {
+  return (
+    <div className="screen screen--intro">
+      <div className="topbar">
+        <button type="button" className="icon-button" onClick={onBack} aria-label="Zpět">
+          ←
+        </button>
+        <MuteButton muted={muted} onToggle={onToggleMute} />
+      </div>
+      <div className="intro-art">
+        {imageUrl ? <img src={imageUrl} alt="" draggable={false} /> : <Mascot />}
+      </div>
+      <h2 className="section-title">{category.name}</h2>
+      <p className="intro-text">{category.intro}</p>
+      <button type="button" className="primary-button" onClick={onPlay}>
+        Hrát
+      </button>
+    </div>
+  );
+}
