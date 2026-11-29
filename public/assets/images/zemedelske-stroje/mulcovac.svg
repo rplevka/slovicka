@@ -13,7 +13,6 @@
   <rect x="64" y="64" width="896" height="896" rx="72" fill="none" stroke="#D95C4A" stroke-opacity="0.35" stroke-width="3" stroke-dasharray="14 12"/>
   <circle cx="512" cy="448" r="230" fill="#D95C4A" opacity="0.18"/>
   <text x="512" y="548" text-anchor="middle" font-size="280" font-family="system-ui, 'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif">🍃</text>
-  <text x="512" y="772" text-anchor="middle" font-size="74" font-weight="700" fill="#3B342C" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">mulčovač</text>
   <text x="512" y="842" text-anchor="middle" font-size="26" letter-spacing="5" fill="#8A7F70" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">PLACEHOLDER</text>
   <text x="512" y="892" text-anchor="middle" font-size="22" fill="#8A7F70" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">Replace with generated art</text>
   <text x="512" y="132" text-anchor="middle" font-size="22" letter-spacing="3" fill="#8A7F70" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">Zemědělské stroje</text>

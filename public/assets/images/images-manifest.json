@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T22:28:47.230Z",
+  "generatedAt": "2026-11-29T19:12:58.027Z",
   "category": "zemedelske-stroje",
   "provider": "mock",
   "model": "",
@@ -19,7 +19,7 @@
       "model": "mock",
       "status": "generated",
       "file": "images/zemedelske-stroje/brany.svg",
-      "bytes": 1732,
+      "bytes": 1562,
       "width": 1024,
       "height": 1024
     },
@@ -33,7 +33,7 @@
       "model": "mock",
       "status": "generated",
       "file": "images/zemedelske-stroje/cisterna.svg",
-      "bytes": 1734,
+      "bytes": 1562,
       "width": 1024,
       "height": 1024
     },
@@ -47,7 +47,7 @@
       "model": "mock",
       "status": "generated",
       "file": "images/zemedelske-stroje/dojici-stroj.svg",
-      "bytes": 1744,
+      "bytes": 1567,
       "width": 1024,
       "height": 1024
     },
@@ -61,7 +61,7 @@
       "model": "mock",
       "status": "generated",
       "file": "images/zemedelske-stroje/kombajn.svg",
-      "bytes": 1732,
+      "bytes": 1561,
       "width": 1024,
       "height": 1024
     },
@@ -75,7 +75,7 @@
       "model": "mock",
       "status": "generated",
       "file": "images/zemedelske-stroje/mlaticka.svg",
-      "bytes": 1738,
+      "bytes": 1564,
       "width": 1024,
       "height": 1024
     },
@@ -89,7 +89,7 @@
       "model": "mock",
       "status": "generated",
       "file": "images/zemedelske-stroje/mulcovac.svg",
-      "bytes": 1738,
+      "bytes": 1564,
       "width": 1024,
       "height": 1024
     },
@@ -103,7 +103,7 @@
       "model": "mock",
       "status": "generated",
       "file": "images/zemedelske-stroje/nakladac.svg",
-      "bytes": 1739,
+      "bytes": 1566,
       "width": 1024,
       "height": 1024
     },
@@ -117,7 +117,7 @@
       "model": "mock",
       "status": "generated",
       "file": "images/zemedelske-stroje/pluh.svg",
-      "bytes": 1728,
+      "bytes": 1560,
       "width": 1024,
       "height": 1024
     },
@@ -131,7 +131,7 @@
       "model": "mock",
       "status": "generated",
       "file": "images/zemedelske-stroje/postrikovac.svg",
-      "bytes": 1744,
+      "bytes": 1567,
       "width": 1024,
       "height": 1024
     },
@@ -145,7 +145,7 @@
       "model": "mock",
       "status": "generated",
       "file": "images/zemedelske-stroje/prives.svg",
-      "bytes": 1736,
+      "bytes": 1563,
       "width": 1024,
       "height": 1024
     },
@@ -159,7 +159,7 @@
       "model": "mock",
       "status": "generated",
       "file": "images/zemedelske-stroje/rozmetadlo.svg",
-      "bytes": 1738,
+      "bytes": 1564,
       "width": 1024,
       "height": 1024
     },
@@ -173,7 +173,7 @@
       "model": "mock",
       "status": "generated",
       "file": "images/zemedelske-stroje/sberaci-vuz.svg",
-      "bytes": 1746,
+      "bytes": 1568,
       "width": 1024,
       "height": 1024
     },
@@ -187,7 +187,7 @@
       "model": "mock",
       "status": "generated",
       "file": "images/zemedelske-stroje/seci-stroj.svg",
-      "bytes": 1740,
+      "bytes": 1565,
       "width": 1024,
       "height": 1024
     },
@@ -201,7 +201,7 @@
       "model": "mock",
       "status": "generated",
       "file": "images/zemedelske-stroje/sekacka.svg",
-      "bytes": 1736,
+      "bytes": 1564,
       "width": 1024,
       "height": 1024
     },
@@ -215,7 +215,7 @@
       "model": "mock",
       "status": "generated",
       "file": "images/zemedelske-stroje/traktor.svg",
-      "bytes": 1732,
+      "bytes": 1561,
       "width": 1024,
       "height": 1024
     },
@@ -229,7 +229,7 @@
       "model": "mock",
       "status": "generated",
       "file": "images/zemedelske-stroje/valec.svg",
-      "bytes": 1730,
+      "bytes": 1560,
       "width": 1024,
       "height": 1024
     }

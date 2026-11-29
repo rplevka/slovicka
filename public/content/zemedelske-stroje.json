@@ -11,211 +11,400 @@
     {
       "id": "traktor",
       "label": "traktor",
-      "prompt": "Kde je traktor?",
       "fact": "Traktor tahá pluh.",
       "subject": "a red Czech farm tractor, complete machine, three-quarter front-left view, no trailer, no plow attached, no other machines",
       "composition": "single object, centered, whole machine visible, fills about 70% of the frame",
-      "visualConflicts": ["pluh", "přívěs", "kombajn"],
+      "visualConflicts": [
+        "pluh",
+        "přívěs",
+        "kombajn"
+      ],
       "animation": "gentle idle: the tractor vibrates slightly, wheels still, no camera movement; seamless loop; no new objects",
       "placeholderIcon": "🚜",
-      "placeholderColor": "#D95C4A"
+      "placeholderColor": "#D95C4A",
+      "descriptions": [
+        "Je to velký stroj na velkých kolech. Jezdí po poli a pomáhá farmářům.",
+        "Má kabinu, motor a vzadu závěs. Tahá za sebou různé nářadí.",
+        "Bývá červený a na poli ho uvidíš nejčastěji. Táhne ostatní nářadí."
+      ]
     },
     {
       "id": "kombajn",
       "label": "kombajn",
-      "prompt": "Kde je kombajn?",
       "fact": "Kombajn sklízí obilí.",
       "subject": "a green and yellow combine harvester with a wide header, complete machine, three-quarter front-left view, no tractor, no trailer, no other machines",
       "composition": "single object, centered, whole machine visible, fills about 70% of the frame",
-      "visualConflicts": ["traktor", "přívěs", "pluh"],
+      "visualConflicts": [
+        "traktor",
+        "přívěs",
+        "pluh"
+      ],
       "animation": "the combine header turns slowly and a small stream of grain falls into the tank; seamless loop; no camera movement",
       "placeholderIcon": "🌾",
-      "placeholderColor": "#E6B85C"
+      "placeholderColor": "#E6B85C",
+      "descriptions": [
+        "Je to obrovský stroj, který jezdí po obilném poli.",
+        "Vpředu má široký žací stroj a uvnitř skladuje zrní.",
+        "Sklízí obilí a odděluje zrno od slámy. Je to král sklizně."
+      ]
     },
     {
       "id": "pluh",
       "label": "pluh",
-      "prompt": "Kde je pluh?",
       "fact": "Pluh obrací půdu.",
       "subject": "a blue reversible plow, complete implement, three-quarter front-left view, no tractor attached, no other machines, a small strip of turned soil under the blades",
       "composition": "single object, centered, whole implement visible, fills about 70% of the frame",
-      "visualConflicts": ["traktor", "brány", "válec"],
+      "visualConflicts": [
+        "traktor",
+        "brány",
+        "válec"
+      ],
       "animation": "the plow blades turn a small strip of soil; seamless loop; no camera movement",
       "placeholderIcon": "⛏️",
-      "placeholderColor": "#6E9CC4"
+      "placeholderColor": "#6E9CC4",
+      "descriptions": [
+        "Je to nářadí, které se tahá po poli a obrací půdu.",
+        "Má velké radlice, které se noří do země.",
+        "Dělá v půdě dlouhé brázdy. Používá se, když se připravuje pole."
+      ]
     },
     {
       "id": "seci-stroj",
       "label": "secí stroj",
-      "prompt": "Kde je secí stroj?",
       "fact": "Secí stroj seje semínka.",
       "subject": "a red seed drill with a seed hopper and seed tubes, complete implement, three-quarter front-left view, no tractor attached, no other machines, a few seeds falling into the soil",
       "composition": "single object, centered, whole implement visible, fills about 70% of the frame",
-      "visualConflicts": ["traktor", "pluh", "postřikovač"],
+      "visualConflicts": [
+        "traktor",
+        "pluh",
+        "postřikovač"
+      ],
       "animation": "the seed drill rolls forward and small seeds fall into the soil; seamless loop; no camera movement",
       "placeholderIcon": "🌱",
-      "placeholderColor": "#7FAE7A"
+      "placeholderColor": "#7FAE7A",
+      "descriptions": [
+        "Je to stroj, který jezdí po poli a dává semínka do půdy.",
+        "Má zásobník na semínka a hadičky, kterými padají dolů.",
+        "Dává semínka do řádků, aby z nich vyrostla úroda."
+      ]
     },
     {
       "id": "postrikovac",
       "label": "postřikovač",
-      "prompt": "Kde je postřikovač?",
       "fact": "Postřikovač stříká vodu.",
       "subject": "a yellow trailed sprayer with a wide boom and a round tank, complete implement, three-quarter front-left view, no tractor attached, no other machines, a soft mist under the boom",
       "composition": "single object, centered, whole implement visible, fills about 70% of the frame",
-      "visualConflicts": ["traktor", "cisterna", "seci-stroj"],
+      "visualConflicts": [
+        "traktor",
+        "cisterna",
+        "seci-stroj"
+      ],
       "animation": "a soft mist sprays from the boom; seamless loop; no camera movement",
       "placeholderIcon": "💧",
-      "placeholderColor": "#6E9CC4"
+      "placeholderColor": "#6E9CC4",
+      "descriptions": [
+        "Je to stroj s velkou nádrží a dlouhým ramenem.",
+        "Stříká jemnou mlhu na rostliny na poli.",
+        "Pomáhá rostlinám růst a chránit je před škůdci. Má dlouhá ramena do stran."
+      ]
     },
     {
       "id": "prives",
       "label": "přívěs",
-      "prompt": "Kde je přívěs?",
       "fact": "Přívěs veze úrodu.",
       "subject": "a green farm trailer with a tipping box and two wheels, complete machine, three-quarter front-left view, no tractor attached, no other machines, a small pile of grain in the box",
       "composition": "single object, centered, whole machine visible, fills about 70% of the frame",
-      "visualConflicts": ["traktor", "cisterna", "sběrací vůz"],
+      "visualConflicts": [
+        "traktor",
+        "cisterna",
+        "sběrací vůz"
+      ],
       "animation": "the trailer tips slightly and a small pile of grain slides out; seamless loop; no camera movement",
       "placeholderIcon": "🚛",
-      "placeholderColor": "#7FAE7A"
+      "placeholderColor": "#7FAE7A",
+      "descriptions": [
+        "Je to vozík, který se připojuje za velký stroj.",
+        "Má korbu a kola. Veze úrodu z pole.",
+        "Odváží obilí, trávu nebo dřevo z pole. Jezdí po silnici i po poli."
+      ]
     },
     {
       "id": "nakladac",
       "label": "nakladač",
-      "prompt": "Kde je nakladač?",
       "fact": "Nakladač zvedá balíky.",
       "subject": "a yellow farm loader with a front bucket, complete machine, three-quarter front-left view, no other machines, a single hay bale in the bucket",
       "composition": "single object, centered, whole machine visible, fills about 70% of the frame",
-      "visualConflicts": ["traktor", "přívěs", "kombajn"],
+      "visualConflicts": [
+        "traktor",
+        "přívěs",
+        "kombajn"
+      ],
       "animation": "the loader arm lifts the bucket slightly; seamless loop; no camera movement",
       "placeholderIcon": "🏗️",
-      "placeholderColor": "#E6B85C"
+      "placeholderColor": "#E6B85C",
+      "descriptions": [
+        "Je to stroj s velkou lžící vpředu.",
+        "Zvedá těžké balíky a nakládá je na vozík.",
+        "Má dlouhé rameno a vidlice. Pomáhá na farmě s těžkou prací."
+      ]
     },
     {
       "id": "sekacka",
       "label": "sekačka",
-      "prompt": "Kde je sekačka?",
       "fact": "Sekačka seče trávu.",
       "subject": "a red rotary mower with a wide cutting deck, complete machine, three-quarter front-left view, no tractor attached, no other machines, a small strip of cut grass behind it",
       "composition": "single object, centered, whole machine visible, fills about 70% of the frame",
-      "visualConflicts": ["traktor", "mulčovač", "žací stroj"],
+      "visualConflicts": [
+        "traktor",
+        "mulčovač",
+        "žací stroj"
+      ],
       "animation": "the mower deck vibrates gently and a small strip of cut grass appears; seamless loop; no camera movement",
       "placeholderIcon": "✂️",
-      "placeholderColor": "#D95C4A"
+      "placeholderColor": "#D95C4A",
+      "descriptions": [
+        "Je to stroj, který zkracuje trávu.",
+        "Má široký nůž a jezdí po zahradě.",
+        "Nechává za sebou krátký, rovný trávník. Používá se na zahradě."
+      ]
     },
     {
       "id": "valec",
       "label": "válec",
-      "prompt": "Kde je válec?",
       "fact": "Válec rovná půdu.",
       "subject": "a heavy agricultural roller, complete implement, three-quarter front-left view, no tractor attached, no other machines, a small strip of smoothed soil under the roller",
       "composition": "single object, centered, whole implement visible, fills about 70% of the frame",
-      "visualConflicts": ["pluh", "brány", "traktor"],
+      "visualConflicts": [
+        "pluh",
+        "brány",
+        "traktor"
+      ],
       "animation": "the roller turns slowly and smooths a small strip of soil; seamless loop; no camera movement",
       "placeholderIcon": "🛞",
-      "placeholderColor": "#B08968"
+      "placeholderColor": "#B08968",
+      "descriptions": [
+        "Je to těžký stroj, který má velký kulatý buben.",
+        "Jezdí po poli a rovná půdu.",
+        "Uhlazuje půdu po orbě. Jezdí pomalu a všechno srovná."
+      ]
     },
     {
       "id": "brany",
       "label": "brány",
-      "prompt": "Kde jsou brány?",
       "fact": "Brány kypří půdu.",
       "subject": "a set of agricultural harrows, complete implement, three-quarter front-left view, no tractor attached, no other machines, a small strip of loosened soil under the tines",
       "composition": "single object, centered, whole implement visible, fills about 70% of the frame",
-      "visualConflicts": ["pluh", "válec", "traktor"],
+      "visualConflicts": [
+        "pluh",
+        "válec",
+        "traktor"
+      ],
       "animation": "the harrow tines vibrate gently and loosen a small strip of soil; seamless loop; no camera movement",
       "placeholderIcon": "⚙️",
-      "placeholderColor": "#7FAE7A"
+      "placeholderColor": "#7FAE7A",
+      "descriptions": [
+        "Je to nářadí s mnoha hroty, které se tahá po poli.",
+        "Rozbíjí hroudy a kypří půdu.",
+        "Připravuje půdu, aby byla jemná a rovná. Používá se před setím."
+      ]
     },
     {
       "id": "rozmetadlo",
       "label": "rozmetadlo",
-      "prompt": "Kde je rozmetadlo?",
       "fact": "Rozmetadlo rozhazuje hnůj.",
       "subject": "a manure spreader with a rotating drum and a wide spread, complete machine, three-quarter front-left view, no tractor attached, no other machines",
       "composition": "single object, centered, whole machine visible, fills about 70% of the frame",
-      "visualConflicts": ["přívěs", "cisterna", "traktor"],
+      "visualConflicts": [
+        "přívěs",
+        "cisterna",
+        "traktor"
+      ],
       "animation": "the spreader drum turns and a small arc of material flies out; seamless loop; no camera movement",
       "placeholderIcon": "🌀",
-      "placeholderColor": "#7FAE7A"
+      "placeholderColor": "#7FAE7A",
+      "descriptions": [
+        "Je to stroj, který rozhazuje hnůj po poli.",
+        "Má velký buben, který se točí.",
+        "Hnojí půdu, aby rostliny dobře rostly. Rozhazuje materiál do stran."
+      ]
     },
     {
       "id": "cisterna",
       "label": "cisterna",
-      "prompt": "Kde je cisterna?",
       "fact": "Cisterna veze vodu.",
       "subject": "a yellow agricultural water tanker trailer with a round tank, complete machine, three-quarter front-left view, no tractor attached, no other machines",
       "composition": "single object, centered, whole machine visible, fills about 70% of the frame",
-      "visualConflicts": ["přívěs", "postřikovač", "traktor"],
+      "visualConflicts": [
+        "přívěs",
+        "postřikovač",
+        "traktor"
+      ],
       "animation": "the tanker rolls forward and water sloshes gently inside the tank; seamless loop; no camera movement",
       "placeholderIcon": "🚰",
-      "placeholderColor": "#6E9CC4"
+      "placeholderColor": "#6E9CC4",
+      "descriptions": [
+        "Je to velká nádrž na kolech.",
+        "Veze vodu na pole nebo do města.",
+        "Má kulatý sud a hadici. Používá se, když je sucho."
+      ]
     },
     {
       "id": "sberaci-vuz",
       "label": "sběrací vůz",
-      "prompt": "Kde je sběrací vůz?",
       "fact": "Sběrací vůz sbírá trávu.",
       "subject": "a green forage wagon with a pick-up and a high box, complete machine, three-quarter front-left view, no tractor attached, no other machines, a small pile of grass in the box",
       "composition": "single object, centered, whole machine visible, fills about 70% of the frame",
-      "visualConflicts": ["přívěs", "cisterna", "traktor"],
+      "visualConflicts": [
+        "přívěs",
+        "cisterna",
+        "traktor"
+      ],
       "animation": "the pick-up turns and a small stream of grass rises into the wagon; seamless loop; no camera movement",
       "placeholderIcon": "🌿",
-      "placeholderColor": "#7FAE7A"
+      "placeholderColor": "#7FAE7A",
+      "descriptions": [
+        "Je to vůz, který sbírá trávu z pole.",
+        "Má vpředu sběrač a vzadu velkou bednu.",
+        "Odváží seno nebo siláž. Na poli ho plní dalším strojem."
+      ]
     },
     {
       "id": "mulcovac",
       "label": "mulčovač",
-      "prompt": "Kde je mulčovač?",
       "fact": "Mulčovač drtí trávu.",
       "subject": "a red mulcher with a wide cutting deck, complete machine, three-quarter front-left view, no tractor attached, no other machines, a small strip of shredded grass behind it",
       "composition": "single object, centered, whole machine visible, fills about 70% of the frame",
-      "visualConflicts": ["sekačka", "traktor", "žací stroj"],
+      "visualConflicts": [
+        "sekačka",
+        "traktor",
+        "žací stroj"
+      ],
       "animation": "the mulcher deck vibrates and a small spray of shredded grass appears; seamless loop; no camera movement",
       "placeholderIcon": "🍃",
-      "placeholderColor": "#D95C4A"
+      "placeholderColor": "#D95C4A",
+      "descriptions": [
+        "Je to stroj, který drtí trávu na malé kousky.",
+        "Má široký kryt a rychle se otáčející nože.",
+        "Nechává na zemi jemnou vrstvu posekané trávy."
+      ]
     },
     {
       "id": "mlaticka",
       "label": "mlátička",
-      "prompt": "Kde je mlátička?",
       "fact": "Mlátička mlátí obilí.",
       "subject": "a vintage threshing machine with a belt and a grain chute, complete machine, three-quarter front-left view, no tractor attached, no other machines, a small pile of grain",
       "composition": "single object, centered, whole machine visible, fills about 70% of the frame",
-      "visualConflicts": ["kombajn", "traktor", "sběrací vůz"],
+      "visualConflicts": [
+        "kombajn",
+        "traktor",
+        "sběrací vůz"
+      ],
       "animation": "the belt turns and a small stream of grain falls from the chute; seamless loop; no camera movement",
       "placeholderIcon": "🌾",
-      "placeholderColor": "#B08968"
+      "placeholderColor": "#B08968",
+      "descriptions": [
+        "Je to starý stroj, který zpracovává obilí.",
+        "Má velký řemen a nasypává zrno do pytlů.",
+        "Odděluje zrno od slámy. Dřív jezdil po vesnicích."
+      ]
     },
     {
       "id": "dojici-stroj",
       "label": "dojicí stroj",
-      "prompt": "Kde je dojicí stroj?",
       "fact": "Dojicí stroj dojí krávy.",
       "subject": "a small milking machine with hoses and a stainless tank, complete machine, three-quarter view, no cows, no other machines",
       "composition": "single object, centered, whole machine visible, fills about 70% of the frame",
-      "visualConflicts": ["cisterna", "traktor", "přívěs"],
+      "visualConflicts": [
+        "cisterna",
+        "traktor",
+        "přívěs"
+      ],
       "animation": "the milking hoses pulse gently and a small drop of milk falls into the tank; seamless loop; no camera movement",
       "placeholderIcon": "🥛",
-      "placeholderColor": "#B08968"
+      "placeholderColor": "#B08968",
+      "descriptions": [
+        "Je to stroj, který pomáhá na farmě s mlékem.",
+        "Má hadičky a malou nádrž.",
+        "Pomáhá získat mléko od krav. Dělá to místo rukou."
+      ]
     }
   ],
   "ui": [
-    { "id": "welcome", "text": "Ahoj! Budeme hledat obrázky. Poslechni slovo a ťukni na obrázek." },
-    { "id": "praise-1", "text": "Výborně!" },
-    { "id": "praise-2", "text": "To je ono!" },
-    { "id": "praise-3", "text": "Správně!" },
-    { "id": "retry", "text": "Zkus to znovu." },
-    { "id": "try-another", "text": "Zkus jiný obrázek." },
-    { "id": "complete", "text": "Hotovo! Našli jsme 16 slov." },
-    { "id": "quit", "text": "Chceš skončit?" },
-    { "id": "quit-yes", "text": "Ano" },
-    { "id": "quit-no", "text": "Ne, hrát dál." },
-    { "id": "play", "text": "Hrát" },
-    { "id": "again", "text": "Znovu" },
-    { "id": "home", "text": "Domů" },
-    { "id": "continue", "text": "Pokračovat" },
-    { "id": "tap-for-sound", "text": "Ťukni pro zvuk." }
+    {
+      "id": "welcome",
+      "text": "Ahoj! Budeme hledat obrázky. Poslechni popis a ťukni na obrázek."
+    },
+    {
+      "id": "praise-1",
+      "text": "Výborně!"
+    },
+    {
+      "id": "praise-2",
+      "text": "To je ono!"
+    },
+    {
+      "id": "praise-3",
+      "text": "Správně!"
+    },
+    {
+      "id": "praise-4",
+      "text": "Skvělé!"
+    },
+    {
+      "id": "praise-5",
+      "text": "Povedlo se!"
+    },
+    {
+      "id": "retry-1",
+      "text": "Zkus to znovu."
+    },
+    {
+      "id": "retry-2",
+      "text": "Hmm, to není ono. Zkus to znovu."
+    },
+    {
+      "id": "retry-3",
+      "text": "Ještě jednou. Poslouchej."
+    },
+    {
+      "id": "retry-4",
+      "text": "Zkus jiný obrázek."
+    },
+    {
+      "id": "complete",
+      "text": "Hotovo! Našli jsme 16 slov."
+    },
+    {
+      "id": "quit",
+      "text": "Chceš skončit?"
+    },
+    {
+      "id": "quit-yes",
+      "text": "Ano"
+    },
+    {
+      "id": "quit-no",
+      "text": "Ne, hrát dál."
+    },
+    {
+      "id": "play",
+      "text": "Hrát"
+    },
+    {
+      "id": "again",
+      "text": "Znovu"
+    },
+    {
+      "id": "home",
+      "text": "Domů"
+    },
+    {
+      "id": "continue",
+      "text": "Pokračovat"
+    },
+    {
+      "id": "tap-for-sound",
+      "text": "Ťukni pro zvuk."
+    }
   ]
 }

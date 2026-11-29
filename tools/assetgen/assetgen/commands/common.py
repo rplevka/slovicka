@@ -54,16 +54,19 @@ def build_tts_items(
         for word in manifest.words:
             if not _word_selected(word, id_set):
                 continue
-            items.extend(
-                [
+            for description_index, description in enumerate(word.descriptions, start=1):
+                items.append(
                     AssetItem(
-                        id=f"{word.id}-prompt",
+                        id=f"{word.id}-desc-{description_index}",
                         kind="word",
-                        text=word.prompt,
+                        text=description,
                         rel_dir=manifest.category.id,
-                        file_name=f"{word.id}-prompt",
+                        file_name=f"{word.id}-desc-{description_index}",
                         word_id=word.id,
                     ),
+                )
+            items.extend(
+                [
                     AssetItem(
                         id=f"{word.id}-fact",
                         kind="word",

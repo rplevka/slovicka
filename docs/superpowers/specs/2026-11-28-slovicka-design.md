@@ -1,7 +1,7 @@
 # Slovíčka — design
 
 **Date:** 2026-11-28
-**Status:** approved for initial build; initial app implemented with mock assets
+**Status:** initial app implemented with generated Czech speech and placeholder art
 **Working title:** Slovíčka (vocabulary game)
 **Product language:** Czech
 **Target:** native Czech children, 5–6 years old (preschool), with basic vocabulary
@@ -9,7 +9,7 @@
 
 ## 1. Intent and why
 
-Slovíčka is a web game that helps a native Czech child enrich their vocabulary with additional words from a range of topics. The child hears a Czech word, sees its written form, and picks the matching picture on a board.
+Slovíčka is a web game that helps a native Czech child enrich their vocabulary with additional words from a range of topics. The child hears and reads a Czech description, then picks the matching picture on a board. The target word is revealed only after the answer.
 
 The first topic is agriculture machinery, because that is the child's passion. The remaining ten topics keep the product broad and reusable for other children.
 
@@ -21,8 +21,8 @@ Why now: the child is 5–6 and motivated by agriculture machinery. That interes
 
 This is a content-heavy product, so the work is split into milestones. The first approval covers **Milestone 1** only.
 
-- **Milestone 1 — initial app (implemented):** the playable engine plus the full 16-word "Zemědělské stroje" topic on the final 4×4 board, with mock speech and placeholder art. The 8-word 4×2 slice remains a development/test mode, not the default.
-- **Milestone 2 — first topic with real assets:** replace the mock speech and placeholder art with reviewed audio and illustrations.
+- **Milestone 1 — initial app (implemented):** the playable engine plus the full 16-word "Zemědělské stroje" topic on the final 4×4 board, with generated Czech speech and placeholder art. The 8-word 4×2 slice remains a development/test mode, not the default.
+- **Milestone 2 — first topic with real assets:** keep the generated Czech speech and replace the placeholder art with reviewed illustrations.
 - **Milestone 3 — the existing 10 topics:** review the 160 draft words, produce assets, and add them to the app.
 - **Full product (176 words):** Milestones 1–3 together.
 
@@ -31,7 +31,7 @@ The full 176-word product is a content program, not the first build. The engine 
 ### 1.2 Who does what
 
 - **Builder:** code, content schema, validation pipeline, placeholder assets, technical tests, asset briefs.
-- **Parent (product owner):** native-speaker review of prompts, facts, and audio; child test sessions; final approval.
+- **Parent (product owner):** native-speaker review of descriptions, facts, and audio; child test sessions; final approval.
 - **Child:** playtests; observations drive UX and word-difficulty changes.
 
 The child tests are a gate, not a nice-to-have. If a child test cannot happen, the phase pauses rather than marking content approved on assumption. The parent can delegate the native review, but not the child test.
@@ -78,7 +78,8 @@ The child tests are a gate, not a nice-to-have. If a child test cannot happen, t
 - First vertical slice: "Zemědělské stroje," 8 core words. This is a temporary test build, not the final UX.
 - The final board is 4×4 with 16 cards; the full topic has 16 words (8 core + 8 stretch).
 - Czech only.
-- Spoken prompt + written word.
+- Spoken description + written description; the target word stays hidden until feedback.
+- Three descriptions per word: the first is the assignment, each miss advances to the next.
 - Three attempts per word, then reveal; no score.
 - Soft 3D visual style.
 - MCP/image generation is used **offline** for asset production, not at runtime.
@@ -106,7 +107,7 @@ Capacitor/Flutter. Gives an app icon, device APIs, and a kiosk feel, but adds bu
 
 - A welcome screen with the mascot (a friendly tractor, "Traktorík").
 - One big "Začít" button; the first tap unlocks audio.
-- Spoken welcome: "Ahoj! Budeme hledat obrázky. Poslechni slovo a ťukni na obrázek."
+- Spoken welcome: "Ahoj! Budeme hledat obrázky. Poslechni popis a ťukni na obrázek."
 - A parent can help once; the child should not need help after that.
 
 ### 8.2 Menu
@@ -128,31 +129,33 @@ Capacitor/Flutter. Gives an app icon, device APIs, and a kiosk feel, but adds bu
 - The final board is **4×4 with 16 cards**, per the product vision.
 - The first vertical slice uses the same engine with **8 cards in a 4×2 grid** (2×4 on a phone), using the 8 core words. This is a temporary test build, not the final UX.
 - Board size is a configuration value; the 16-card board is the target.
-- The prompt audio plays automatically: "Kde je traktor?"
-- The written word is shown large below or above the board.
+- The first description plays automatically: "Je to velký stroj na velkých kolech. Jezdí po poli a pomáhá farmářům."
+- The written description is shown below or above the board. The target word is not shown or spoken yet.
 - A large replay button (speaker icon) is always visible.
 - A progress row with one dot per word (8 in the slice, 16 in the full category); solved dots fill in.
 - A home button in the corner; tap asks "Chceš skončit?" with "Ano" / "Ne, hrát dál."
 
 ### 8.5 Correct answer
 
-1. Stop the prompt audio.
+1. Stop the description audio.
 2. Lock and gently dim the chosen card; a short bounce/glow.
-3. Play a short praise: "Výborně!" / "To je ono!" / "Správně!"
-4. Play one short fact: "Traktor tahá pluh."
-5. Auto-advance after the fact audio + ~1 s; tapping anywhere skips the wait.
-6. No fixed 3-second wait. No per-word GIF; the card animation and the mascot are enough.
+3. Reveal the target word in the feedback line: "Výborně! To je traktor."
+4. Play one of five short praises: "Výborně!" / "To je ono!" / "Správně!" / "Skvělé!" / "Povedlo se!"
+5. Play the target word, then one short fact: "Traktor. Traktor tahá pluh."
+6. Auto-advance after the fact audio + ~1 s; tapping anywhere skips the wait.
+7. No fixed 3-second wait. No per-word GIF; the card animation and the mascot are enough.
 
 ### 8.6 Wrong answer
 
-- Stop the prompt audio.
-- Gentle shake; play "Zkus to znovu."
-- Keep the card active; the child can try again.
-- If the child taps the same wrong card twice, say "Zkus jiný obrázek" instead of counting a fresh attempt.
+- Stop the description audio.
+- Gentle shake; play one of four retry phrases: "Zkus to znovu." / "Hmm, to není ono. Zkus to znovu." / "Ještě jednou. Poslouchej." / "Zkus jiný obrázek."
+- Do not name the card the child tapped; that sounded like the answer.
+- Advance to the next description for the same target. Keep the card active; the child can try again.
+- Every miss counts, including tapping the same wrong card twice.
 - After the third wrong attempt:
   - Say "To je ono. Tady je traktor."
   - Highlight the correct card with a soft glow.
-  - Play the word and the fact.
+  - Play the fact.
   - Advance after the audio + ~1 s.
 - Never use a harsh buzzer or a red X.
 
@@ -169,13 +172,13 @@ Capacitor/Flutter. Gives an app icon, device APIs, and a kiosk feel, but adds bu
 - Pause audio when the tab is hidden; resume on return.
 - Ignore double taps and taps during feedback.
 - Single audio channel; stop the previous clip before playing a new one.
-- Preload the next prompt while feedback plays.
+- Preload the next description while feedback plays.
 - If an asset is missing, show a neutral placeholder and log it in the build validation, not at runtime.
 - If the browser blocks audio, show a "Ťukni pro zvuk" button.
 
 ### 8.9 Round assembly
 
-The final product follows the vision: **one 4×4 board with 16 words per category, one round.** The initial app already uses that, with mock assets.
+The final product follows the vision: **one 4×4 board with 16 words per category, one round.** The current app already uses that, with placeholder art and generated Czech audio.
 
 The 8-word 4×2 slice remains a development/test mode (`?words=8`) for a quick loop check. It is not a separate product stage.
 
@@ -189,16 +192,17 @@ The 8-word 4×2 slice remains a development/test mode (`?words=8`) for a quick l
 - Persist only mute/settings. Optionally add completed-topic stars later, after the child test, if they help.
 - "Znovu" starts a fresh round with a new shuffle. It does not clear any completed-topic state.
 
-### 8.11 Adaptive questions and hints
+### 8.11 Descriptions and feedback
 
-The initial app uses one static prompt per word plus the written word. It adapts the feedback to what the child did:
+Every word has three author-written descriptions. The first is the assignment; each miss advances to the next, so the clues get more concrete without ever naming the target:
 
-- **First wrong:** name the chosen card and re-ask the target: "To je kombajn. Kde je traktor?" The app plays the wrong card's word audio and the target prompt audio.
-- **Second wrong:** play one short fact as a semantic hint: "Traktor tahá pluh."
-- **Third wrong:** reveal the correct card, say the word and the fact, then advance.
-- **Same wrong card twice:** do not burn a fresh attempt; say "Zkus jiný obrázek."
+- **First wrong:** play a retry phrase and the second description. Do not name the chosen card.
+- **Second wrong:** play a retry phrase and the third description.
+- **Third wrong:** reveal the correct card, say "To je ono. Tady je traktor.", play the fact, then advance.
+- **Every miss counts**, including tapping the same wrong card twice.
+- **Feedback variety:** five praise phrases and four retry phrases, chosen at random. The audio files are generated at build time.
 
-Runtime LLM generation is deliberately not in the initial app. It would add latency, cost, failure modes, moderation, privacy, and loss of offline play for a 5–6-year-old. The reliable path is to pre-generate a small pool of prompt variants and hints at build time, with human review and TTS, then pick a variant per session. The content model has optional `promptVariants` and `hint` fields; a future `variants` command in the asset toolkit can call an LLM in `mock`/`manual`/`http` mode and produce reviewed audio. A parent-enabled online "AI coach" can be a later experiment, not the main loop.
+Runtime LLM generation is deliberately not in the app. It would add latency, cost, failure modes, moderation, privacy, and loss of offline play for a 5–6-year-old. The descriptions and feedback are static, reviewed, and generated by TTS. A future optional `variants` command could draft more clues with an LLM for human review, but the shipped game would still use pre-generated audio. A parent-enabled online "AI coach" can be a later experiment, not the main loop.
 
 ## 9. Content model
 
@@ -228,13 +232,19 @@ words: [...]
 - id: traktor
   type: noun            # noun | verb | adjective | phrase
   lemma: traktor
-  label: traktor        # what the child sees
-  prompt: "Kde je traktor?"
-  prompt_audio: audio/words/traktor-prompt.mp3
+  label: traktor        # revealed only after a correct answer or reveal
+  descriptions:
+    - "Je to velký stroj na velkých kolech. Jezdí po poli a pomáhá farmářům."
+    - "Má kabinu, motor a vzadu závěs. Tahá za sebou různé nářadí."
+    - "Bývá červený a na poli ho uvidíš nejčastěji. Je to stroj, který táhne ostatní nářadí."
+  description_audio:
+    - audio/words/traktor-desc-1.mp3
+    - audio/words/traktor-desc-2.mp3
+    - audio/words/traktor-desc-3.mp3
   fact: "Traktor tahá pluh."
   fact_audio: audio/words/traktor-fact.mp3
   image: images/traktor.webp
-  alt: "Traktor"
+  alt: ""                # the image must not spoil the answer
   grammar:
     gender: masculine
     number: singular
@@ -251,9 +261,10 @@ words: [...]
 - 11 categories; 16 words each.
 - Unique category IDs and word IDs.
 - No duplicate lemma within a category.
-- Every word has a non-empty `label`, `prompt`, `fact`, `image`, `prompt_audio`, `fact_audio`.
+- Every word has a non-empty `label`, 2–3 `descriptions`, `fact`, `image`, one audio file per description, and `fact_audio`.
 - Every referenced asset exists.
-- Prompt/fact audio duration < 8 s.
+- No description contains the target word or a clear inflection of it.
+- Description/fact audio duration < 8 s.
 - Image is WebP, square or 4:3, min 512 px, max 1200 px.
 - `depictability >= 4` for approved words.
 - `review: approved` for shipped words.
@@ -262,10 +273,10 @@ words: [...]
 
 ### 9.5 Grammar rules
 
-- Nouns: store gender and number. Plural-only words (*hrábě, kleště, kalhoty, řasy*) use plural prompts: "Kde jsou hrábě?"
-- Adjectives: present a noun phrase, not a bare masculine adjective: *pohodlné křeslo*, *mokrá bunda*, *pruhované tričko*, *rozbitý hrnek*. The label is the phrase; the lemma is the adjective.
-- Verbs: prompt in a natural sentence ("Kde se zametá?"); label the lemma ("zametat"); the fact uses a natural form ("Zametáme koštětem.").
-- The written label must match what the child hears or be a clear headword; no silent mismatch.
+- Nouns: store gender and number. Plural-only words (*hrábě, kleště, kalhoty, řasy*) use plural agreement in the descriptions.
+- Adjectives: describe a noun phrase, not a bare masculine adjective: *pohodlné křeslo*, *mokrá bunda*, *pruhované tričko*, *rozbitý hrnek*. The label is the phrase; the lemma is the adjective.
+- Verbs: describe the action in a natural sentence; label the lemma, and use a natural form in the fact.
+- The written description must match what the child hears. The label is the headword shown only in feedback, so the audio must not depend on the child reading it.
 
 ### 9.6 Content review checklist
 
@@ -273,8 +284,9 @@ For every word:
 
 - Is it a useful next word for a native 5–6-year-old with basic vocabulary?
 - Can it be shown in one clear image a child recognizes in ~1 second?
-- Does the image contain another target word?
-- Is the prompt grammatical and natural?
+- Does the image contain another target word or visible text?
+- Is each description grammatical, natural, and free of the target word?
+- Does each description add a concrete clue instead of repeating the previous one?
 - Is the fact short, true, and child-friendly?
 - Is the audio pronunciation correct (especially *ř, ě, ch*)?
 - Is the image safe, inclusive, and free of text/artifacts?
@@ -294,29 +306,29 @@ Keep all 10 topics. Review the words against the checklist; replace individual w
 
 ### 10.1 Core 8 (first vertical slice)
 
-| # | Word | Prompt | Fact | Notes |
-|---|------|--------|------|-------|
-| 1 | traktor | Kde je traktor? | Traktor tahá pluh. | Known word; confidence builder |
-| 2 | kombajn | Kde je kombajn? | Kombajn sklízí obilí. | High-interest |
-| 3 | pluh | Kde je pluh? | Pluh obrací půdu. | Distinct shape |
-| 4 | secí stroj | Kde je secí stroj? | Secí stroj seje semínka. | Stretch word |
-| 5 | postřikovač | Kde je postřikovač? | Postřikovač stříká vodu. | Stretch word |
-| 6 | přívěs | Kde je přívěs? | Přívěs veze úrodu. | Distinct from cisterna |
-| 7 | nakladač | Kde je nakladač? | Nakladač zvedá balíky. | High-interest |
-| 8 | sekačka | Kde je sekačka? | Sekačka seče trávu. | Known word |
+| # | Word | First description | Fact | Notes |
+|---|------|-------------------|------|-------|
+| 1 | traktor | Je to velký stroj na velkých kolech. Jezdí po poli a pomáhá farmářům. | Traktor tahá pluh. | Known word; confidence builder |
+| 2 | kombajn | Je to obrovský stroj, který jezdí po obilném poli. | Kombajn sklízí obilí. | High-interest |
+| 3 | pluh | Je to nářadí, které se tahá po poli a obrací půdu. | Pluh obrací půdu. | Distinct shape |
+| 4 | secí stroj | Je to stroj, který jezdí po poli a dává semínka do půdy. | Secí stroj seje semínka. | Stretch word |
+| 5 | postřikovač | Je to stroj s velkou nádrží a dlouhým ramenem. | Postřikovač stříká vodu. | Stretch word |
+| 6 | přívěs | Je to vozík, který se připojuje za velký stroj. | Přívěs veze úrodu. | Distinct from cisterna |
+| 7 | nakladač | Je to stroj s velkou lžící vpředu. | Nakladač zvedá balíky. | High-interest |
+| 8 | sekačka | Je to stroj, který zkracuje trávu. | Sekačka seče trávu. | Known word |
 
 ### 10.2 Stretch 8 (completes the full 4×4 category; validate with the child)
 
-| # | Word | Prompt | Fact | Notes |
-|---|------|--------|------|-------|
-| 9 | válec | Kde je válec? | Válec rovná půdu. | Distinct roller |
-| 10 | brány | Kde jsou brány? | Brány kypří půdu. | Plural-only; distinct from pluh |
-| 11 | rozmetadlo | Kde je rozmetadlo? | Rozmetadlo rozhazuje hnůj. | Advanced; validate |
-| 12 | cisterna | Kde je cisterna? | Cisterna veze vodu. | Distinct tanker |
-| 13 | sběrací vůz | Kde je sběrací vůz? | Sběrací vůz sbírá trávu. | Advanced; validate |
-| 14 | mulčovač | Kde je mulčovač? | Mulčovač drtí trávu. | Distinct from sekačka |
-| 15 | mlátička | Kde je mlátička? | Mlátička mlátí obilí. | Historical; validate |
-| 16 | dojicí stroj | Kde je dojicí stroj? | Dojicí stroj dojí krávy. | Barn machine; validate |
+| # | Word | First description | Fact | Notes |
+|---|------|-------------------|------|-------|
+| 9 | válec | Je to těžký stroj, který má velký kulatý buben. | Válec rovná půdu. | Distinct roller |
+| 10 | brány | Je to nářadí s mnoha hroty, které se tahá po poli. | Brány kypří půdu. | Plural-only; distinct from pluh |
+| 11 | rozmetadlo | Je to stroj, který rozhazuje hnůj po poli. | Rozmetadlo rozhazuje hnůj. | Advanced; validate |
+| 12 | cisterna | Je to velká nádrž na kolech. | Cisterna veze vodu. | Distinct tanker |
+| 13 | sběrací vůz | Je to vůz, který sbírá trávu z pole. | Sběrací vůz sbírá trávu. | Advanced; validate |
+| 14 | mulčovač | Je to stroj, který drtí trávu na malé kousky. | Mulčovač drtí trávu. | Distinct from sekačka |
+| 15 | mlátička | Je to starý stroj, který zpracovává obilí. | Mlátička mlátí obilí. | Historical; validate |
+| 16 | dojicí stroj | Je to stroj, který pomáhá na farmě s mlékem. | Dojicí stroj dojí krávy. | Barn machine; validate |
 
 The stretch list is intentionally ambitious: the child loves machinery, and the goal is enrichment. Replace any word that the child does not find interesting or that cannot be shown distinctly.
 
@@ -345,16 +357,16 @@ The stretch list is intentionally ambitious: the child loves machinery, and the 
 - One warm Czech voice; moderate pace; child-friendly, not robotic.
 - Pre-generated files; no browser TTS at runtime.
 - MVP: high-quality TTS with native-speaker review; record the first topic if the voice feels robotic.
-- Assets: prompts, facts, praise, retry, reveal, welcome, category intros, UI instructions.
+- Assets: descriptions, facts, praise, retry, reveal, welcome, category intros, UI instructions.
 - No background music; gentle SFX; mute button.
-- Normalize loudness; avoid clipping; keep prompts/facts short.
+- Normalize loudness; avoid clipping; keep descriptions/facts short.
 - Provide transcripts in the parent page (optional) and `alt`/text for accessibility.
 
 ## 13. Architecture
 
 - **Stack:** Vite + React + TypeScript.
 - **State:** a small state machine (`useReducer` + context) for menu → intro → playing → feedback → complete. No heavy state library.
-- **Audio:** Howler.js (or a small HTMLAudio manager) with a single channel, unlock on first tap, preload next prompt.
+- **Audio:** Howler.js (or a small HTMLAudio manager) with a single channel, unlock on first tap, preload the next description.
 - **Content:** YAML + Zod schema; `scripts/validate-content.ts`; `scripts/build-manifest.ts`.
 - **Assets:** `public/assets/images`, `public/assets/audio`; WebP + MP3/OGG.
 - **PWA:** `vite-plugin-pwa`, cache-first for assets, offline fallback; installable.
@@ -369,7 +381,7 @@ The stretch list is intentionally ambitious: the child loves machinery, and the 
 - Game state in `src/game/reducer.ts`; pure and unit-tested with Vitest.
 - `src/game/audio.ts` uses Howler with a single audio channel.
 - Content at `public/content/zemedelske-stroje.json`; assets at `public/assets/`.
-- 16 words on a 4×4 board; mock speech and placeholder SVG art.
+- 16 words on a 4×4 board; generated Czech speech and placeholder SVG art.
 - Service worker caches assets on first use; installable via the web app manifest.
 - Commands: `npm install`, `npm run dev`, `npm test`, `npm run build`, `npm run preview`.
 - Asset generation:
@@ -394,7 +406,7 @@ The stretch list is intentionally ambitious: the child loves machinery, and the 
 
 The MCP is a build-time tool, not a runtime dependency.
 
-The starter toolkit for this pipeline lives in `tools/assetgen/`. It is a Python 3.14+ CLI (Click, Pydantic, httpx). It loads one shared style prompt, builds final prompts with per-word visual conflicts, and generates TTS, images, and animations in `mock`, `manual`, or `http` mode. It also writes manifests and prompt sheets. See `tools/assetgen/README.md`.
+The starter toolkit for this pipeline lives in `tools/assetgen/`. It is a Python 3.14+ CLI (Click, Pydantic, httpx). It loads one shared style prompt, builds final prompts with per-word visual conflicts, and generates TTS, images, and animations in `mock`, `manual`, `http`, or `azure` mode. It also writes manifests and prompt sheets. See `tools/assetgen/README.md`.
 
 ## 15. Accessibility, safety, and privacy
 
@@ -413,7 +425,7 @@ The starter toolkit for this pipeline lives in `tools/assetgen/`. It is a Python
 - The child can replay the word and finds the button.
 - Wrong answers are gentle; the reveal works; no harsh sounds.
 - No audio overlap, stuck states, or double-tap bugs.
-- All 8 core words have an image, prompt audio, fact audio, and approved content.
+- All 8 core words have an image, description audio, fact audio, and approved content.
 - The app works offline after the first load.
 - Cached load time < 3 s on the target tablet.
 - The child asks to play again (observed).
@@ -450,9 +462,9 @@ The starter toolkit for this pipeline lives in `tools/assetgen/`. It is a Python
 ## 19. Implementation phases
 
 1. **Phase 0 — decisions and content QA (0.5 day):** confirm tablet/hosting/voice; finalize the content checklist; review the first 16 words.
-2. **Phase 1 — initial app (implemented):** Vite + React + TS; 16 words on 4×4; full loop; audio manager; replay; quit; progress; adaptive hints; tests. The `?words=8` mode covers the quick 4×2 loop check.
+2. **Phase 1 — initial app (implemented):** Vite + React + TS; 16 words on 4×4; full loop; audio manager; replay; quit; progress; three-description ladder; varied feedback; tests. The `?words=8` mode covers the quick 4×2 loop check.
 3. **Phase 2 — child test (0.5 day):** watch, note confusion, fix the top 3 issues.
-4. **Phase 3 — first topic real assets (2–4 days):** art direction; 16 images; 16 prompts + facts; audio; validator; preload.
+4. **Phase 3 — first topic real assets (2–4 days):** art direction; 16 images; 48 descriptions + 16 facts; audio; validator; preload.
 5. **Phase 4 — second child test (0.5 day):** real assets; fix.
 6. **Phase 5 — scale content (1–2 weeks, parallel):** the 10 existing topics; same pipeline; native review.
 7. **Phase 6 — polish and ship (2–3 days):** PWA/offline; celebration; parent page (optional); accessibility; deploy; final test.

@@ -120,7 +120,7 @@ def tts(
     only: tuple[str, ...],
     no_transcripts: bool,
 ) -> None:
-    """Generate Czech speech for prompts, facts, words, reveals, and UI."""
+    """Generate Czech speech for descriptions, facts, words, reveals, and UI."""
     settings = get_settings()
     _run(
         run_tts,

@@ -1,1 +1,1 @@
-Ahoj! Budeme hledat obrázky. Poslechni slovo a ťukni na obrázek.
+Ahoj! Budeme hledat obrázky. Poslechni popis a ťukni na obrázek.

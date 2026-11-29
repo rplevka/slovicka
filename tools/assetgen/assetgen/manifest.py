@@ -38,7 +38,7 @@ class Word(BaseModel):
 
     id: str
     label: str
-    prompt: str
+    descriptions: list[str] = Field(min_length=1, max_length=5)
     fact: str
     subject: str
     composition: str | None = None
@@ -73,6 +73,18 @@ class Word(BaseModel):
         if value is not None and value not in allowed:
             raise ValueError(f"review must be one of {sorted(allowed)}")
         return value
+
+    @model_validator(mode="after")
+    def check_descriptions_do_not_name_target(self) -> Word:
+        label = self.label.casefold()
+        if not label:
+            return self
+        for description in self.descriptions:
+            if label in description.casefold():
+                raise ValueError(
+                    f"description must not contain the target label {self.label!r}",
+                )
+        return self
 
 
 class UiLine(BaseModel):

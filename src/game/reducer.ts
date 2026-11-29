@@ -11,7 +11,7 @@ export type Phase =
   | 'revealing'
   | 'complete';
 
-export type FeedbackReason = 'praise' | 'retry' | 'try-another' | 'reveal';
+export type FeedbackReason = 'praise' | 'retry' | 'reveal';
 
 export interface GameState {
   phase: Phase;
@@ -22,10 +22,9 @@ export interface GameState {
   activeId: string | null;
   solved: string[];
   attempts: number;
-  lastWrongId: string | null;
+  descriptionIndex: number;
   feedbackWordId: string | null;
   feedbackReason: FeedbackReason | null;
-  hint: 'none' | 'fact';
 }
 
 export type GameAction =
@@ -51,10 +50,9 @@ export function createInitialState(words: Word[] = []): GameState {
     activeId: null,
     solved: [],
     attempts: 0,
-    lastWrongId: null,
+    descriptionIndex: 0,
     feedbackWordId: null,
     feedbackReason: null,
-    hint: 'none',
   };
 }
 
@@ -78,7 +76,6 @@ export function gameReducer(state: GameState, action: GameAction): GameState {
         phase: 'playing',
         feedbackWordId: null,
         feedbackReason: null,
-        hint: 'none',
       };
     case 'RESTART':
       return beginRound(state);
@@ -92,10 +89,9 @@ export function gameReducer(state: GameState, action: GameAction): GameState {
         activeId: null,
         solved: [],
         attempts: 0,
-        lastWrongId: null,
+        descriptionIndex: 0,
         feedbackWordId: null,
         feedbackReason: null,
-        hint: 'none',
       };
     default:
       return state;
@@ -116,10 +112,9 @@ function beginRound(state: GameState): GameState {
     activeId: order[0],
     solved: [],
     attempts: 0,
-    lastWrongId: null,
+    descriptionIndex: 0,
     feedbackWordId: null,
     feedbackReason: null,
-    hint: 'none',
   };
 }
 
@@ -134,12 +129,13 @@ function selectWord(state: GameState, id: string): GameState {
       solved: [...state.solved, state.activeId],
       feedbackWordId: state.activeId,
       feedbackReason: 'praise',
-      hint: 'none',
     };
   }
 
-  const repeated = state.lastWrongId === id;
-  const attempts = repeated ? state.attempts : state.attempts + 1;
+  const activeWord = state.words.find((word) => word.id === state.activeId);
+  const maxDescriptionIndex = Math.max(0, (activeWord?.descriptions.length ?? 1) - 1);
+  const attempts = state.attempts + 1;
+  const descriptionIndex = Math.min(state.descriptionIndex + 1, maxDescriptionIndex);
 
   if (attempts >= MAX_ATTEMPTS) {
     return {
@@ -147,10 +143,9 @@ function selectWord(state: GameState, id: string): GameState {
       phase: 'revealing',
       solved: [...state.solved, state.activeId],
       attempts,
-      lastWrongId: id,
+      descriptionIndex,
       feedbackWordId: state.activeId,
       feedbackReason: 'reveal',
-      hint: 'fact',
     };
   }
 
@@ -158,10 +153,9 @@ function selectWord(state: GameState, id: string): GameState {
     ...state,
     phase: 'wrong',
     attempts,
-    lastWrongId: id,
+    descriptionIndex,
     feedbackWordId: id,
-    feedbackReason: repeated ? 'try-another' : 'retry',
-    hint: attempts === 2 ? 'fact' : 'none',
+    feedbackReason: 'retry',
   };
 }
 
@@ -174,9 +168,9 @@ function advance(state: GameState): GameState {
       ...state,
       phase: 'complete',
       activeId: null,
+      descriptionIndex: 0,
       feedbackWordId: null,
       feedbackReason: null,
-      hint: 'none',
     };
   }
 
@@ -186,9 +180,8 @@ function advance(state: GameState): GameState {
     orderIndex: nextIndex,
     activeId: state.order[nextIndex],
     attempts: 0,
-    lastWrongId: null,
+    descriptionIndex: 0,
     feedbackWordId: null,
     feedbackReason: null,
-    hint: 'none',
   };
 }

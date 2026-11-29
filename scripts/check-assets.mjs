@@ -34,7 +34,13 @@ for (const word of content.words) {
   if (!images.has(word.id) || !fileExists(images.get(word.id))) {
     missing.push(`image:${word.id}`);
   }
-  for (const suffix of ['prompt', 'fact', 'word', 'reveal']) {
+  for (let index = 1; index <= word.descriptions.length; index += 1) {
+    const id = `${word.id}-desc-${index}`;
+    if (!audio.has(id) || !fileExists(audio.get(id))) {
+      missing.push(`audio:${id}`);
+    }
+  }
+  for (const suffix of ['fact', 'word', 'reveal']) {
     const id = `${word.id}-${suffix}`;
     if (!audio.has(id) || !fileExists(audio.get(id))) {
       missing.push(`audio:${id}`);

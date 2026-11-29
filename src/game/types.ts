@@ -1,7 +1,7 @@
 export interface Word {
   id: string;
   label: string;
-  prompt: string;
+  descriptions: string[];
   fact: string;
   subject?: string;
   composition?: string;
@@ -9,8 +9,6 @@ export interface Word {
   animation?: string;
   placeholderIcon?: string;
   placeholderColor?: string;
-  hint?: string;
-  promptVariants?: string[];
 }
 
 export interface UiLine {

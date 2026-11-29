@@ -334,12 +334,17 @@ button:focus-visible {
   align-items: center;
   justify-content: center;
   gap: 12px;
+  width: 100%;
 }
 
-.prompt-word {
-  font-size: clamp(2rem, 6vw, 3.2rem);
-  font-weight: 850;
-  letter-spacing: -0.03em;
+.prompt-description {
+  max-width: 46ch;
+  margin: 0;
+  font-size: clamp(1.1rem, 3.4vw, 1.55rem);
+  font-weight: 650;
+  letter-spacing: -0.01em;
+  line-height: 1.35;
+  text-align: center;
 }
 
 .replay-button {
@@ -355,19 +360,6 @@ button:focus-visible {
 
 .replay-button:active {
   transform: scale(0.94);
-}
-
-.hint {
-  min-height: 1.4em;
-  margin: 0;
-  color: var(--muted);
-  font-size: 1rem;
-  opacity: 0;
-  transition: opacity 0.2s;
-}
-
-.hint.is-visible {
-  opacity: 1;
 }
 
 .board {

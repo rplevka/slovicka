@@ -1,11 +1,50 @@
 {
-  "generatedAt": "2026-11-29T18:44:50.408Z",
+  "generatedAt": "2026-11-29T19:19:48.270Z",
   "category": "zemedelske-stroje",
   "provider": "azure",
   "voice": "cs-CZ-VlastaNeural",
   "model": "",
   "format": "mp3",
   "items": [
+    {
+      "id": "brany-desc-1",
+      "kind": "word",
+      "text": "Je to nářadí s mnoha hroty, které se tahá po poli.",
+      "file": "audio/zemedelske-stroje/brany-desc-1.mp3",
+      "duration": 4.224,
+      "hash": "be676bc4b408bb6455cb5cc573e7ebfd41d7a3090aea8fa50310be0eca6a2ce5",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 25344
+    },
+    {
+      "id": "brany-desc-2",
+      "kind": "word",
+      "text": "Rozbíjí hroudy a kypří půdu.",
+      "file": "audio/zemedelske-stroje/brany-desc-2.mp3",
+      "duration": 3.048,
+      "hash": "83b0439f1828706b485b82a2218ceeea4d7bb9650b7e4731b0ca710daabbd1ed",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 18288
+    },
+    {
+      "id": "brany-desc-3",
+      "kind": "word",
+      "text": "Připravuje půdu, aby byla jemná a rovná. Používá se před setím.",
+      "file": "audio/zemedelske-stroje/brany-desc-3.mp3",
+      "duration": 6.768,
+      "hash": "feb9a84ab84878befd750c94f899bbeb3cbecd23723664a4c3a322ba567e1a55",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 40608
+    },
     {
       "id": "brany-fact",
       "kind": "word",
@@ -18,19 +57,6 @@
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
       "bytes": 14688
-    },
-    {
-      "id": "brany-prompt",
-      "kind": "word",
-      "text": "Kde jsou brány?",
-      "file": "audio/zemedelske-stroje/brany-prompt.mp3",
-      "duration": 1.944,
-      "hash": "cf3f0733e6d24ba527d3b21ed6f9f21dfcc203e3d9f11d4cb27f2a1eb72739ee",
-      "provider": "azure",
-      "model": "",
-      "voice": "cs-CZ-VlastaNeural",
-      "format": "mp3",
-      "bytes": 11664
     },
     {
       "id": "brany-reveal",
@@ -59,6 +85,45 @@
       "bytes": 11232
     },
     {
+      "id": "cisterna-desc-1",
+      "kind": "word",
+      "text": "Je to velká nádrž na kolech.",
+      "file": "audio/zemedelske-stroje/cisterna-desc-1.mp3",
+      "duration": 3.024,
+      "hash": "d76750f040c7d930179a88dca71e82519d2fdae15f241078e70ee9ad3fee0166",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 18144
+    },
+    {
+      "id": "cisterna-desc-2",
+      "kind": "word",
+      "text": "Veze vodu na pole nebo do města.",
+      "file": "audio/zemedelske-stroje/cisterna-desc-2.mp3",
+      "duration": 2.928,
+      "hash": "6022968f4b994c119ac77ee4e73ef937ff8fdba143470c43824dd3b4a121f032",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 17568
+    },
+    {
+      "id": "cisterna-desc-3",
+      "kind": "word",
+      "text": "Má kulatý sud a hadici. Používá se, když je sucho.",
+      "file": "audio/zemedelske-stroje/cisterna-desc-3.mp3",
+      "duration": 5.616,
+      "hash": "ceac6906e15afc8ba576d4723a9d1b786ef36e4c3b86d281ece4f78ee0396434",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 33696
+    },
+    {
       "id": "cisterna-fact",
       "kind": "word",
       "text": "Cisterna veze vodu.",
@@ -70,19 +135,6 @@
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
       "bytes": 14112
-    },
-    {
-      "id": "cisterna-prompt",
-      "kind": "word",
-      "text": "Kde je cisterna?",
-      "file": "audio/zemedelske-stroje/cisterna-prompt.mp3",
-      "duration": 2.04,
-      "hash": "414cce57e0645bf4976520a585f38c0ad523d68f2d6ac9ef83536640f5dc9a66",
-      "provider": "azure",
-      "model": "",
-      "voice": "cs-CZ-VlastaNeural",
-      "format": "mp3",
-      "bytes": 12240
     },
     {
       "id": "cisterna-reveal",
@@ -111,6 +163,45 @@
       "bytes": 11232
     },
     {
+      "id": "dojici-stroj-desc-1",
+      "kind": "word",
+      "text": "Je to stroj, který pomáhá na farmě s mlékem.",
+      "file": "audio/zemedelske-stroje/dojici-stroj-desc-1.mp3",
+      "duration": 4.128,
+      "hash": "552bd5a64104f535117584099720b222623b011bfa5a529285301204dc238099",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 24768
+    },
+    {
+      "id": "dojici-stroj-desc-2",
+      "kind": "word",
+      "text": "Má hadičky a malou nádrž.",
+      "file": "audio/zemedelske-stroje/dojici-stroj-desc-2.mp3",
+      "duration": 2.928,
+      "hash": "4c7f97d400ef08ed7a085d6fa57f785e50877474ce77a53c86000c520757f2e3",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 17568
+    },
+    {
+      "id": "dojici-stroj-desc-3",
+      "kind": "word",
+      "text": "Pomáhá získat mléko od krav. Dělá to místo rukou.",
+      "file": "audio/zemedelske-stroje/dojici-stroj-desc-3.mp3",
+      "duration": 5.664,
+      "hash": "4dad1604f492da0d2a06f260b7b92af17cc44a92fed275e3f9f81008b61193f8",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 33984
+    },
+    {
       "id": "dojici-stroj-fact",
       "kind": "word",
       "text": "Dojicí stroj dojí krávy.",
@@ -122,19 +213,6 @@
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
       "bytes": 16848
-    },
-    {
-      "id": "dojici-stroj-prompt",
-      "kind": "word",
-      "text": "Kde je dojicí stroj?",
-      "file": "audio/zemedelske-stroje/dojici-stroj-prompt.mp3",
-      "duration": 2.328,
-      "hash": "767a749e717864425e1327e06b788e073466f1fcba9a2ef8ac57e9611f1e4ad4",
-      "provider": "azure",
-      "model": "",
-      "voice": "cs-CZ-VlastaNeural",
-      "format": "mp3",
-      "bytes": 13968
     },
     {
       "id": "dojici-stroj-reveal",
@@ -163,6 +241,45 @@
       "bytes": 11952
     },
     {
+      "id": "kombajn-desc-1",
+      "kind": "word",
+      "text": "Je to obrovský stroj, který jezdí po obilném poli.",
+      "file": "audio/zemedelske-stroje/kombajn-desc-1.mp3",
+      "duration": 4.248,
+      "hash": "e39dbcac60e706e9ed3704ad9ba0f202a13df02853ce9a54078631e371c17e0c",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 25488
+    },
+    {
+      "id": "kombajn-desc-2",
+      "kind": "word",
+      "text": "Vpředu má široký žací stroj a uvnitř skladuje zrní.",
+      "file": "audio/zemedelske-stroje/kombajn-desc-2.mp3",
+      "duration": 4.584,
+      "hash": "ec2257cb80d2a8bb005611f9e810af3fbf3604ab3ea582e50e87fe1bb2a37d5c",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 27504
+    },
+    {
+      "id": "kombajn-desc-3",
+      "kind": "word",
+      "text": "Sklízí obilí a odděluje zrno od slámy. Je to král sklizně.",
+      "file": "audio/zemedelske-stroje/kombajn-desc-3.mp3",
+      "duration": 6.12,
+      "hash": "9bc25a3ab44e86bfd61d182d1df43dda15dfcf546e8d7c56cd61b13e5b59db54",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 36720
+    },
+    {
       "id": "kombajn-fact",
       "kind": "word",
       "text": "Kombajn sklízí obilí.",
@@ -174,19 +291,6 @@
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
       "bytes": 16704
-    },
-    {
-      "id": "kombajn-prompt",
-      "kind": "word",
-      "text": "Kde je kombajn?",
-      "file": "audio/zemedelske-stroje/kombajn-prompt.mp3",
-      "duration": 2.04,
-      "hash": "bf0f343a09bb6a44530745c268b1b94218a94543de70e474c1ec190add982baa",
-      "provider": "azure",
-      "model": "",
-      "voice": "cs-CZ-VlastaNeural",
-      "format": "mp3",
-      "bytes": 12240
     },
     {
       "id": "kombajn-reveal",
@@ -215,6 +319,45 @@
       "bytes": 11232
     },
     {
+      "id": "mlaticka-desc-1",
+      "kind": "word",
+      "text": "Je to starý stroj, který zpracovává obilí.",
+      "file": "audio/zemedelske-stroje/mlaticka-desc-1.mp3",
+      "duration": 4.008,
+      "hash": "9385a86bcc457326272323289024dd1dfb83ae51d85c05e6d62df839b6f8bbed",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 24048
+    },
+    {
+      "id": "mlaticka-desc-2",
+      "kind": "word",
+      "text": "Má velký řemen a nasypává zrno do pytlů.",
+      "file": "audio/zemedelske-stroje/mlaticka-desc-2.mp3",
+      "duration": 4.2,
+      "hash": "b2bde87b8e8e836af5cf176e661d8fcff934997e4cb9b0321c32d4c05e7f43c9",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 25200
+    },
+    {
+      "id": "mlaticka-desc-3",
+      "kind": "word",
+      "text": "Odděluje zrno od slámy. Dřív jezdil po vesnicích.",
+      "file": "audio/zemedelske-stroje/mlaticka-desc-3.mp3",
+      "duration": 5.448,
+      "hash": "ac800e7c91b9adbdb85f6a3f0b77baf43abded870605bf3a0bb15c3c5c9ad51d",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 32688
+    },
+    {
       "id": "mlaticka-fact",
       "kind": "word",
       "text": "Mlátička mlátí obilí.",
@@ -226,19 +369,6 @@
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
       "bytes": 16848
-    },
-    {
-      "id": "mlaticka-prompt",
-      "kind": "word",
-      "text": "Kde je mlátička?",
-      "file": "audio/zemedelske-stroje/mlaticka-prompt.mp3",
-      "duration": 2.112,
-      "hash": "95a317eeb6e9ee795ff629b3b019d1506104401e091861a0ba658aa381429ac0",
-      "provider": "azure",
-      "model": "",
-      "voice": "cs-CZ-VlastaNeural",
-      "format": "mp3",
-      "bytes": 12672
     },
     {
       "id": "mlaticka-reveal",
@@ -267,6 +397,45 @@
       "bytes": 11232
     },
     {
+      "id": "mulcovac-desc-1",
+      "kind": "word",
+      "text": "Je to stroj, který drtí trávu na malé kousky.",
+      "file": "audio/zemedelske-stroje/mulcovac-desc-1.mp3",
+      "duration": 4.104,
+      "hash": "457a99b79c3a103572d7dd2104984402d3efd4ffa6631c252a16e7a26a70edb4",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 24624
+    },
+    {
+      "id": "mulcovac-desc-2",
+      "kind": "word",
+      "text": "Má široký kryt a rychle se otáčející nože.",
+      "file": "audio/zemedelske-stroje/mulcovac-desc-2.mp3",
+      "duration": 4.08,
+      "hash": "14c21ce702154eb45ac129cbf32abcd3d4813f2724bb363bcf219eaed8829af4",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 24480
+    },
+    {
+      "id": "mulcovac-desc-3",
+      "kind": "word",
+      "text": "Nechává na zemi jemnou vrstvu posekané trávy.",
+      "file": "audio/zemedelske-stroje/mulcovac-desc-3.mp3",
+      "duration": 4.08,
+      "hash": "ab937607151bfd792df64f97c5f15869fe157a014b7d75c2eb1fef772d327760",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 24480
+    },
+    {
       "id": "mulcovac-fact",
       "kind": "word",
       "text": "Mulčovač drtí trávu.",
@@ -278,19 +447,6 @@
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
       "bytes": 15552
-    },
-    {
-      "id": "mulcovac-prompt",
-      "kind": "word",
-      "text": "Kde je mulčovač?",
-      "file": "audio/zemedelske-stroje/mulcovac-prompt.mp3",
-      "duration": 2.088,
-      "hash": "b05dd3c722aa63b84c65c45bca10dc026b67cad37d470bca40e32b8d5cafe85c",
-      "provider": "azure",
-      "model": "",
-      "voice": "cs-CZ-VlastaNeural",
-      "format": "mp3",
-      "bytes": 12528
     },
     {
       "id": "mulcovac-reveal",
@@ -319,6 +475,45 @@
       "bytes": 11232
     },
     {
+      "id": "nakladac-desc-1",
+      "kind": "word",
+      "text": "Je to stroj s velkou lžící vpředu.",
+      "file": "audio/zemedelske-stroje/nakladac-desc-1.mp3",
+      "duration": 3.168,
+      "hash": "143912fd122df1cdc1c8b663bd54611bf54bfd056481f053ee64497af5656721",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 19008
+    },
+    {
+      "id": "nakladac-desc-2",
+      "kind": "word",
+      "text": "Zvedá těžké balíky a nakládá je na vozík.",
+      "file": "audio/zemedelske-stroje/nakladac-desc-2.mp3",
+      "duration": 4.296,
+      "hash": "b8ba45c35806286ebdd1dd18cad27eac95d46a530f6f528fd00d729aab8eadc3",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 25776
+    },
+    {
+      "id": "nakladac-desc-3",
+      "kind": "word",
+      "text": "Má dlouhé rameno a vidlice. Pomáhá na farmě s těžkou prací.",
+      "file": "audio/zemedelske-stroje/nakladac-desc-3.mp3",
+      "duration": 6.24,
+      "hash": "f55eaa5a5601151952d7a84b04b1d0e48422fc9ea8966014c18ffc23dd293332",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 37440
+    },
+    {
       "id": "nakladac-fact",
       "kind": "word",
       "text": "Nakladač zvedá balíky.",
@@ -330,19 +525,6 @@
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
       "bytes": 15984
-    },
-    {
-      "id": "nakladac-prompt",
-      "kind": "word",
-      "text": "Kde je nakladač?",
-      "file": "audio/zemedelske-stroje/nakladac-prompt.mp3",
-      "duration": 2.064,
-      "hash": "09480475a117cdb422c488194535bec58e97a45d7fd2ec1a26ebe3c91280d62a",
-      "provider": "azure",
-      "model": "",
-      "voice": "cs-CZ-VlastaNeural",
-      "format": "mp3",
-      "bytes": 12384
     },
     {
       "id": "nakladac-reveal",
@@ -371,6 +553,45 @@
       "bytes": 11232
     },
     {
+      "id": "pluh-desc-1",
+      "kind": "word",
+      "text": "Je to nářadí, které se tahá po poli a obrací půdu.",
+      "file": "audio/zemedelske-stroje/pluh-desc-1.mp3",
+      "duration": 4.608,
+      "hash": "39b1b7793c77c681a3f8affde7b3c97573431f660a0426bd0906762938f677b2",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 27648
+    },
+    {
+      "id": "pluh-desc-2",
+      "kind": "word",
+      "text": "Má velké radlice, které se noří do země.",
+      "file": "audio/zemedelske-stroje/pluh-desc-2.mp3",
+      "duration": 3.888,
+      "hash": "5a889a2c49eb04a1a87db0f3501d0e94b10c816e3042dc87f64ef0b06ed16b1d",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 23328
+    },
+    {
+      "id": "pluh-desc-3",
+      "kind": "word",
+      "text": "Dělá v půdě dlouhé brázdy. Používá se, když se připravuje pole.",
+      "file": "audio/zemedelske-stroje/pluh-desc-3.mp3",
+      "duration": 6.192,
+      "hash": "5b0c4aa16d8973f6c952f35fb910cccfebb205f1f84e3c2538180bbedc938370",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 37152
+    },
+    {
       "id": "pluh-fact",
       "kind": "word",
       "text": "Pluh obrací půdu.",
@@ -382,19 +603,6 @@
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
       "bytes": 14256
-    },
-    {
-      "id": "pluh-prompt",
-      "kind": "word",
-      "text": "Kde je pluh?",
-      "file": "audio/zemedelske-stroje/pluh-prompt.mp3",
-      "duration": 1.872,
-      "hash": "a307edf267082871cfa54ffc7b274c260ff065cbb93ce82458f238a3668511d8",
-      "provider": "azure",
-      "model": "",
-      "voice": "cs-CZ-VlastaNeural",
-      "format": "mp3",
-      "bytes": 11232
     },
     {
       "id": "pluh-reveal",
@@ -423,6 +631,45 @@
       "bytes": 11232
     },
     {
+      "id": "postrikovac-desc-1",
+      "kind": "word",
+      "text": "Je to stroj s velkou nádrží a dlouhým ramenem.",
+      "file": "audio/zemedelske-stroje/postrikovac-desc-1.mp3",
+      "duration": 4.2,
+      "hash": "77ffe94d9b449017f75584171a034a88b0bdc95ffde580c4fbb94428698dc94e",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 25200
+    },
+    {
+      "id": "postrikovac-desc-2",
+      "kind": "word",
+      "text": "Stříká jemnou mlhu na rostliny na poli.",
+      "file": "audio/zemedelske-stroje/postrikovac-desc-2.mp3",
+      "duration": 3.432,
+      "hash": "7d7cf6451f68433166b0760354d9b5d92824336304b2627c2d352a25ddd615cf",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 20592
+    },
+    {
+      "id": "postrikovac-desc-3",
+      "kind": "word",
+      "text": "Pomáhá rostlinám růst a chránit je před škůdci. Má dlouhá ramena do stran.",
+      "file": "audio/zemedelske-stroje/postrikovac-desc-3.mp3",
+      "duration": 7.152,
+      "hash": "e990aebd777b25e143041b3d63167da1df3344c0b2d11c086111c8d1d119efcf",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 42912
+    },
+    {
       "id": "postrikovac-fact",
       "kind": "word",
       "text": "Postřikovač stříká vodu.",
@@ -434,19 +681,6 @@
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
       "bytes": 16704
-    },
-    {
-      "id": "postrikovac-prompt",
-      "kind": "word",
-      "text": "Kde je postřikovač?",
-      "file": "audio/zemedelske-stroje/postrikovac-prompt.mp3",
-      "duration": 2.232,
-      "hash": "8a65bb161bc5495a9e2c0f7e6cf860428578affdaf6a8408c3022556bcd668cb",
-      "provider": "azure",
-      "model": "",
-      "voice": "cs-CZ-VlastaNeural",
-      "format": "mp3",
-      "bytes": 13392
     },
     {
       "id": "postrikovac-reveal",
@@ -475,6 +709,45 @@
       "bytes": 11664
     },
     {
+      "id": "prives-desc-1",
+      "kind": "word",
+      "text": "Je to vozík, který se připojuje za velký stroj.",
+      "file": "audio/zemedelske-stroje/prives-desc-1.mp3",
+      "duration": 4.08,
+      "hash": "a5aeb48903f7b9e66cbdf3ed60cfa27c742a907480a0265447e91af314c61ad5",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 24480
+    },
+    {
+      "id": "prives-desc-2",
+      "kind": "word",
+      "text": "Má korbu a kola. Veze úrodu z pole.",
+      "file": "audio/zemedelske-stroje/prives-desc-2.mp3",
+      "duration": 4.44,
+      "hash": "97ccf71eca2451a784c98860a98a90b9ca760c4be83d5d8b08fc1cb284746b17",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 26640
+    },
+    {
+      "id": "prives-desc-3",
+      "kind": "word",
+      "text": "Odváží obilí, trávu nebo dřevo z pole. Jezdí po silnici i po poli.",
+      "file": "audio/zemedelske-stroje/prives-desc-3.mp3",
+      "duration": 6.816,
+      "hash": "f051e8fcf642c9442751419d98b27e144629bd97beb9512d3353b7448583ef41",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 40896
+    },
+    {
       "id": "prives-fact",
       "kind": "word",
       "text": "Přívěs veze úrodu.",
@@ -486,19 +759,6 @@
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
       "bytes": 15120
-    },
-    {
-      "id": "prives-prompt",
-      "kind": "word",
-      "text": "Kde je přívěs?",
-      "file": "audio/zemedelske-stroje/prives-prompt.mp3",
-      "duration": 2.088,
-      "hash": "11e5ae4c10592b251c1d05e9b005afe77c1f1d1b62d9614c37106e0ffc9873e4",
-      "provider": "azure",
-      "model": "",
-      "voice": "cs-CZ-VlastaNeural",
-      "format": "mp3",
-      "bytes": 12528
     },
     {
       "id": "prives-reveal",
@@ -527,6 +787,45 @@
       "bytes": 11232
     },
     {
+      "id": "rozmetadlo-desc-1",
+      "kind": "word",
+      "text": "Je to stroj, který rozhazuje hnůj po poli.",
+      "file": "audio/zemedelske-stroje/rozmetadlo-desc-1.mp3",
+      "duration": 3.576,
+      "hash": "25165f11c35e329ff1d4aa6938b279db410053972e935bcdaee1c3f89747bbfb",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 21456
+    },
+    {
+      "id": "rozmetadlo-desc-2",
+      "kind": "word",
+      "text": "Má velký buben, který se točí.",
+      "file": "audio/zemedelske-stroje/rozmetadlo-desc-2.mp3",
+      "duration": 3.336,
+      "hash": "e39c7fe2b31b579eb824fcb6116b35a6ee8660e3d2ceb93ccea6d4f2d0a79e7f",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 20016
+    },
+    {
+      "id": "rozmetadlo-desc-3",
+      "kind": "word",
+      "text": "Hnojí půdu, aby rostliny dobře rostly. Rozhazuje materiál do stran.",
+      "file": "audio/zemedelske-stroje/rozmetadlo-desc-3.mp3",
+      "duration": 6.576,
+      "hash": "f66a12e4601bde4443c4873fb64d71e5aebe5d66cd827a52134f469aae7503b9",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 39456
+    },
+    {
       "id": "rozmetadlo-fact",
       "kind": "word",
       "text": "Rozmetadlo rozhazuje hnůj.",
@@ -538,19 +837,6 @@
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
       "bytes": 16704
-    },
-    {
-      "id": "rozmetadlo-prompt",
-      "kind": "word",
-      "text": "Kde je rozmetadlo?",
-      "file": "audio/zemedelske-stroje/rozmetadlo-prompt.mp3",
-      "duration": 2.088,
-      "hash": "5cf29a228bec102a7f65235748dcab230ffaf0c1c3fafe7c855bc0a747e348a9",
-      "provider": "azure",
-      "model": "",
-      "voice": "cs-CZ-VlastaNeural",
-      "format": "mp3",
-      "bytes": 12528
     },
     {
       "id": "rozmetadlo-reveal",
@@ -579,6 +865,45 @@
       "bytes": 11232
     },
     {
+      "id": "sberaci-vuz-desc-1",
+      "kind": "word",
+      "text": "Je to vůz, který sbírá trávu z pole.",
+      "file": "audio/zemedelske-stroje/sberaci-vuz-desc-1.mp3",
+      "duration": 3.648,
+      "hash": "97622ddccdfb5607b6fe15b8dd3809319c90fde1af89eff39652713439c99122",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 21888
+    },
+    {
+      "id": "sberaci-vuz-desc-2",
+      "kind": "word",
+      "text": "Má vpředu sběrač a vzadu velkou bednu.",
+      "file": "audio/zemedelske-stroje/sberaci-vuz-desc-2.mp3",
+      "duration": 3.696,
+      "hash": "aa5ace8f80113987e88bd07ae2741f1ba7e9b46e3e6355f87a65f606f642d86c",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 22176
+    },
+    {
+      "id": "sberaci-vuz-desc-3",
+      "kind": "word",
+      "text": "Odváží seno nebo siláž. Na poli ho plní dalším strojem.",
+      "file": "audio/zemedelske-stroje/sberaci-vuz-desc-3.mp3",
+      "duration": 5.856,
+      "hash": "db436530d8440eef20c138f0077d635e99ab40ae6925394712375f84b155b4c5",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 35136
+    },
+    {
       "id": "sberaci-vuz-fact",
       "kind": "word",
       "text": "Sběrací vůz sbírá trávu.",
@@ -590,19 +915,6 @@
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
       "bytes": 18432
-    },
-    {
-      "id": "sberaci-vuz-prompt",
-      "kind": "word",
-      "text": "Kde je sběrací vůz?",
-      "file": "audio/zemedelske-stroje/sberaci-vuz-prompt.mp3",
-      "duration": 2.4,
-      "hash": "157b923934c1d03dc1d385ded4587597f2d2570193327829e3fd8faafe1e64ba",
-      "provider": "azure",
-      "model": "",
-      "voice": "cs-CZ-VlastaNeural",
-      "format": "mp3",
-      "bytes": 14400
     },
     {
       "id": "sberaci-vuz-reveal",
@@ -631,6 +943,45 @@
       "bytes": 12960
     },
     {
+      "id": "seci-stroj-desc-1",
+      "kind": "word",
+      "text": "Je to stroj, který jezdí po poli a dává semínka do půdy.",
+      "file": "audio/zemedelske-stroje/seci-stroj-desc-1.mp3",
+      "duration": 4.848,
+      "hash": "2a0a2fa274f6899b3c37a93bc93fa51289b563b42ffc6669d6b07db5679d3385",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 29088
+    },
+    {
+      "id": "seci-stroj-desc-2",
+      "kind": "word",
+      "text": "Má zásobník na semínka a hadičky, kterými padají dolů.",
+      "file": "audio/zemedelske-stroje/seci-stroj-desc-2.mp3",
+      "duration": 5.04,
+      "hash": "61f9610a2cf61edef33db550bc61547b37e890ddc6ac27a2dee9d9e4bd6be14d",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 30240
+    },
+    {
+      "id": "seci-stroj-desc-3",
+      "kind": "word",
+      "text": "Dává semínka do řádků, aby z nich vyrostla úroda.",
+      "file": "audio/zemedelske-stroje/seci-stroj-desc-3.mp3",
+      "duration": 4.68,
+      "hash": "1354f5dc061b4a531cc55ca4602b9f31968f907c24b10849509556980ac28e97",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 28080
+    },
+    {
       "id": "seci-stroj-fact",
       "kind": "word",
       "text": "Secí stroj seje semínka.",
@@ -642,19 +993,6 @@
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
       "bytes": 16992
-    },
-    {
-      "id": "seci-stroj-prompt",
-      "kind": "word",
-      "text": "Kde je secí stroj?",
-      "file": "audio/zemedelske-stroje/seci-stroj-prompt.mp3",
-      "duration": 2.136,
-      "hash": "683605c4c99e6a3bfeef9fbcfe4613103cecf132a215773c1637be0e1089e1d3",
-      "provider": "azure",
-      "model": "",
-      "voice": "cs-CZ-VlastaNeural",
-      "format": "mp3",
-      "bytes": 12816
     },
     {
       "id": "seci-stroj-reveal",
@@ -683,6 +1021,45 @@
       "bytes": 11664
     },
     {
+      "id": "sekacka-desc-1",
+      "kind": "word",
+      "text": "Je to stroj, který zkracuje trávu.",
+      "file": "audio/zemedelske-stroje/sekacka-desc-1.mp3",
+      "duration": 3.264,
+      "hash": "809d9789730388d26066531f97c253c0580b04d1c749a32e0654c2e32b986951",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 19584
+    },
+    {
+      "id": "sekacka-desc-2",
+      "kind": "word",
+      "text": "Má široký nůž a jezdí po zahradě.",
+      "file": "audio/zemedelske-stroje/sekacka-desc-2.mp3",
+      "duration": 3.48,
+      "hash": "8c74cafb51ad7c6d6a80ba8d4ef08a1f832a68607f09a009858654d2c090b496",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 20880
+    },
+    {
+      "id": "sekacka-desc-3",
+      "kind": "word",
+      "text": "Nechává za sebou krátký, rovný trávník. Používá se na zahradě.",
+      "file": "audio/zemedelske-stroje/sekacka-desc-3.mp3",
+      "duration": 6.792,
+      "hash": "9e72dc0e15bdef3017e1a09423bc34bfe80a93a319262d55862416346961c471",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 40752
+    },
+    {
       "id": "sekacka-fact",
       "kind": "word",
       "text": "Sekačka seče trávu.",
@@ -694,19 +1071,6 @@
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
       "bytes": 15264
-    },
-    {
-      "id": "sekacka-prompt",
-      "kind": "word",
-      "text": "Kde je sekačka?",
-      "file": "audio/zemedelske-stroje/sekacka-prompt.mp3",
-      "duration": 2.016,
-      "hash": "f44aa9d69f8a0af207ea0e9b115252c1bb367a97c4edf51ba4bbc7ccaa5cf4c0",
-      "provider": "azure",
-      "model": "",
-      "voice": "cs-CZ-VlastaNeural",
-      "format": "mp3",
-      "bytes": 12096
     },
     {
       "id": "sekacka-reveal",
@@ -735,6 +1099,45 @@
       "bytes": 11232
     },
     {
+      "id": "traktor-desc-1",
+      "kind": "word",
+      "text": "Je to velký stroj na velkých kolech. Jezdí po poli a pomáhá farmářům.",
+      "file": "audio/zemedelske-stroje/traktor-desc-1.mp3",
+      "duration": 6.864,
+      "hash": "ab37c3afe9a3f5f7d464973ba5a25dd6d231af539b00b9a3176365af6c1763b6",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 41184
+    },
+    {
+      "id": "traktor-desc-2",
+      "kind": "word",
+      "text": "Má kabinu, motor a vzadu závěs. Tahá za sebou různé nářadí.",
+      "file": "audio/zemedelske-stroje/traktor-desc-2.mp3",
+      "duration": 6.792,
+      "hash": "49c4e8d0d52f5571e1a3d62783548004edbb98b7af2643e66a16e41c1d4cee18",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 40752
+    },
+    {
+      "id": "traktor-desc-3",
+      "kind": "word",
+      "text": "Bývá červený a na poli ho uvidíš nejčastěji. Táhne ostatní nářadí.",
+      "file": "audio/zemedelske-stroje/traktor-desc-3.mp3",
+      "duration": 6.864,
+      "hash": "5b19a3dd1a8292420b9adb0c67b2a5ef58c7af400212942b455003e57d311a9e",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 41184
+    },
+    {
       "id": "traktor-fact",
       "kind": "word",
       "text": "Traktor tahá pluh.",
@@ -746,19 +1149,6 @@
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
       "bytes": 13824
-    },
-    {
-      "id": "traktor-prompt",
-      "kind": "word",
-      "text": "Kde je traktor?",
-      "file": "audio/zemedelske-stroje/traktor-prompt.mp3",
-      "duration": 1.896,
-      "hash": "4d61dee21555ca29b13e0cd35ec049cc9375336885d267f0880e485490a81ddb",
-      "provider": "azure",
-      "model": "",
-      "voice": "cs-CZ-VlastaNeural",
-      "format": "mp3",
-      "bytes": 11376
     },
     {
       "id": "traktor-reveal",
@@ -891,6 +1281,32 @@
       "bytes": 11232
     },
     {
+      "id": "ui-praise-4",
+      "kind": "ui",
+      "text": "Skvělé!",
+      "file": "audio/ui/praise-4.mp3",
+      "duration": 1.872,
+      "hash": "3cbb06e8bc843cd4bc5d159d6a8c8cfd27f50ebee9b28f36060320d9c31ade7d",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 11232
+    },
+    {
+      "id": "ui-praise-5",
+      "kind": "ui",
+      "text": "Povedlo se!",
+      "file": "audio/ui/praise-5.mp3",
+      "duration": 1.872,
+      "hash": "b2b7a3af5e47064fc6b411edc75ede8b979311992b3545fb0abfbff98b3e29d2",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 11232
+    },
+    {
       "id": "ui-quit",
       "kind": "ui",
       "text": "Chceš skončit?",
@@ -930,10 +1346,10 @@
       "bytes": 11232
     },
     {
-      "id": "ui-retry",
+      "id": "ui-retry-1",
       "kind": "ui",
       "text": "Zkus to znovu.",
-      "file": "audio/ui/retry.mp3",
+      "file": "audio/ui/retry-1.mp3",
       "duration": 1.992,
       "hash": "b4314a5a09673581d83d6bd2b9151c7e516e1a03b0e467df7d7b8d475d0329e2",
       "provider": "azure",
@@ -941,6 +1357,45 @@
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
       "bytes": 11952
+    },
+    {
+      "id": "ui-retry-2",
+      "kind": "ui",
+      "text": "Hmm, to není ono. Zkus to znovu.",
+      "file": "audio/ui/retry-2.mp3",
+      "duration": 4.824,
+      "hash": "b0d0fe7aa82518965cfafdab61f4f9bd1c80ea41a3d15f1b8063f73c7efdbdb0",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 28944
+    },
+    {
+      "id": "ui-retry-3",
+      "kind": "ui",
+      "text": "Ještě jednou. Poslouchej.",
+      "file": "audio/ui/retry-3.mp3",
+      "duration": 3.72,
+      "hash": "10d5d719840fb51ae45e42860ca6f9da5517e5c47c6c13d3fc99968df5710a6b",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 22320
+    },
+    {
+      "id": "ui-retry-4",
+      "kind": "ui",
+      "text": "Zkus jiný obrázek.",
+      "file": "audio/ui/retry-4.mp3",
+      "duration": 2.52,
+      "hash": "53a9271a7ae95f292379c4c8302fe396c84893b74c0b14eab3cf96259e813e3e",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 15120
     },
     {
       "id": "ui-tap-for-sound",
@@ -956,30 +1411,56 @@
       "bytes": 12384
     },
     {
-      "id": "ui-try-another",
-      "kind": "ui",
-      "text": "Zkus jiný obrázek.",
-      "file": "audio/ui/try-another.mp3",
-      "duration": 2.52,
-      "hash": "53a9271a7ae95f292379c4c8302fe396c84893b74c0b14eab3cf96259e813e3e",
-      "provider": "azure",
-      "model": "",
-      "voice": "cs-CZ-VlastaNeural",
-      "format": "mp3",
-      "bytes": 15120
-    },
-    {
       "id": "ui-welcome",
       "kind": "ui",
-      "text": "Ahoj! Budeme hledat obrázky. Poslechni slovo a ťukni na obrázek.",
+      "text": "Ahoj! Budeme hledat obrázky. Poslechni popis a ťukni na obrázek.",
       "file": "audio/ui/welcome.mp3",
-      "duration": 7.272,
-      "hash": "43960293b99cccecd279b0ab4247cec3b28007d41888e5053ca03ac295fa5917",
+      "duration": 7.368,
+      "hash": "725f85165530fb252550d19b1a69f04889457de4ce4e283361191322c8053e44",
       "provider": "azure",
       "model": "",
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
-      "bytes": 43632
+      "bytes": 44208
+    },
+    {
+      "id": "valec-desc-1",
+      "kind": "word",
+      "text": "Je to těžký stroj, který má velký kulatý buben.",
+      "file": "audio/zemedelske-stroje/valec-desc-1.mp3",
+      "duration": 4.368,
+      "hash": "e5108e5b95a5439e98b20f3aed67279b6d74b205783b4b2a1a7d67a0f3207d2e",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 26208
+    },
+    {
+      "id": "valec-desc-2",
+      "kind": "word",
+      "text": "Jezdí po poli a rovná půdu.",
+      "file": "audio/zemedelske-stroje/valec-desc-2.mp3",
+      "duration": 3.072,
+      "hash": "c693a3eadb63a6a066bb5b334b702db58525d8c0ec4c0a2108086cb7bbcd6ebb",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 18432
+    },
+    {
+      "id": "valec-desc-3",
+      "kind": "word",
+      "text": "Uhlazuje půdu po orbě. Jezdí pomalu a všechno srovná.",
+      "file": "audio/zemedelske-stroje/valec-desc-3.mp3",
+      "duration": 5.664,
+      "hash": "68684c78cc2c14f03a54ad6cb516c48d51d57f0d507ce62f48d89238cc9abdc0",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 33984
     },
     {
       "id": "valec-fact",
@@ -993,19 +1474,6 @@
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
       "bytes": 14832
-    },
-    {
-      "id": "valec-prompt",
-      "kind": "word",
-      "text": "Kde je válec?",
-      "file": "audio/zemedelske-stroje/valec-prompt.mp3",
-      "duration": 1.968,
-      "hash": "69de493eee5820a0d9920bef3ee7623ca95b11d41c2fce6915325da896a2c120",
-      "provider": "azure",
-      "model": "",
-      "voice": "cs-CZ-VlastaNeural",
-      "format": "mp3",
-      "bytes": 11808
     },
     {
       "id": "valec-reveal",

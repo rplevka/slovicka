@@ -23,15 +23,16 @@ export function GameScreen({
 }: GameScreenProps) {
   const wordById = new Map<string, Word>(state.words.map((word) => [word.id, word]));
   const activeWord = state.activeId ? wordById.get(state.activeId) : undefined;
-  const wrongWord = state.feedbackWordId
-    ? wordById.get(state.feedbackWordId)
-    : undefined;
   const boardWords = state.board
     .map((id) => wordById.get(id))
     .filter((word): word is Word => Boolean(word));
 
-  const feedback = feedbackText(state, activeWord, wrongWord);
-  const hint = state.hint === 'fact' && activeWord ? `Nápověda: ${activeWord.fact}` : '';
+  const description = activeWord
+    ? activeWord.descriptions[
+        Math.min(state.descriptionIndex, activeWord.descriptions.length - 1)
+      ]
+    : '';
+  const feedback = feedbackText(state, activeWord);
 
   return (
     <div className="game">
@@ -61,20 +62,17 @@ export function GameScreen({
 
       <div className="prompt-panel">
         <div className="prompt-row">
-          <span className="prompt-word">{activeWord?.label ?? ''}</span>
+          <p className="prompt-description">{description}</p>
           <button
             type="button"
             className="replay-button"
             onClick={onReplay}
-            aria-label="Přehrát slovo"
-            title="Přehrát slovo"
+            aria-label="Přehrát popis"
+            title="Přehrát popis"
           >
             🔊
           </button>
         </div>
-        <p className={`hint ${hint ? 'is-visible' : ''}`} aria-live="polite">
-          {hint || ' '}
-        </p>
       </div>
 
       <div className={`board ${state.phase !== 'playing' ? 'is-locked' : ''}`}>
@@ -121,24 +119,12 @@ export function GameScreen({
   );
 }
 
-function feedbackText(
-  state: GameState,
-  activeWord?: Word,
-  wrongWord?: Word,
-): string {
+function feedbackText(state: GameState, activeWord?: Word): string {
   switch (state.phase) {
     case 'correct':
-      return 'Výborně!';
+      return activeWord ? `Výborně! To je ${activeWord.label}.` : 'Výborně!';
     case 'wrong':
-      if (state.feedbackReason === 'try-another') {
-        return activeWord
-          ? `Zkus jiný obrázek. Kde je ${activeWord.label}?`
-          : 'Zkus jiný obrázek.';
-      }
-      if (state.hint === 'fact') return 'Zkus to znovu.';
-      return wrongWord && activeWord
-        ? `To je ${wrongWord.label}. Kde je ${activeWord.label}?`
-        : 'Zkus to znovu.';
+      return 'Zkus to znovu.';
     case 'revealing':
       return activeWord ? `To je ono. Tady je ${activeWord.label}.` : 'To je ono.';
     default:

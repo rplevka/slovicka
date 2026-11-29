@@ -84,7 +84,6 @@ def mock_image_svg(
   <rect x="64" y="64" width="896" height="896" rx="72" fill="none" stroke="{accent}" stroke-opacity="0.35" stroke-width="3" stroke-dasharray="14 12"/>
   <circle cx="512" cy="448" r="230" fill="{accent}" opacity="0.18"/>
   <text x="512" y="548" text-anchor="middle" font-size="280" font-family="system-ui, 'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif">{safe_icon}</text>
-  <text x="512" y="772" text-anchor="middle" font-size="74" font-weight="700" fill="{PALETTE["ink"]}" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">{safe_label}</text>
   <text x="512" y="842" text-anchor="middle" font-size="26" letter-spacing="5" fill="{PALETTE["muted"]}" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">{badge}</text>
   <text x="512" y="892" text-anchor="middle" font-size="22" fill="{PALETTE["muted"]}" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">{_xml(hint)}</text>
   {category_markup}
@@ -131,7 +130,6 @@ def mock_animated_svg(
   <g class="bob">
     <text x="512" y="548" text-anchor="middle" font-size="280" font-family="system-ui, 'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif">{safe_icon}</text>
   </g>
-  <text x="512" y="772" text-anchor="middle" font-size="74" font-weight="700" fill="{PALETTE["ink"]}" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">{safe_label}</text>
   <text x="512" y="842" text-anchor="middle" font-size="26" letter-spacing="5" fill="{PALETTE["muted"]}" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">PLACEHOLDER ANIMATION</text>
   {category_markup}
 </svg>"""

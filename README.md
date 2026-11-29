@@ -2,7 +2,7 @@
 
 Initial version of the Czech vocabulary game for a 5–6-year-old native speaker. The first topic is **Zemědělské stroje**: 16 words on a 4×4 board.
 
-The app is a static React PWA. It ships mock speech (WAV beeps) and placeholder SVG art so the loop can be tested before real assets exist.
+The app is a static React PWA. It ships generated Czech speech (MP3, Azure `cs-CZ-VlastaNeural`) and placeholder SVG art so the full loop can be tested before final illustrations exist.
 
 ## Run
 
@@ -37,13 +37,11 @@ The Docker image is a multi-stage build: Node 24 builds the Vite app, nginx serv
 
 - One topic: **Zemědělské stroje**, 16 words, 4×4 board.
 - Development/test mode: add `?words=8` to the URL for the 8-word 4×2 slice.
-- Hear the word, see the written word, tap the matching picture.
-- Three attempts per word, then reveal; no score, no timer.
-- Adaptive hints:
-  - first wrong: names the chosen card and re-asks the target — "To je kombajn. Kde je traktor?";
-  - second wrong: plays one short fact as a hint — "Traktor tahá pluh.";
-  - third wrong: reveals the correct card and moves on;
-  - tapping the same wrong card twice does not burn a fresh attempt.
+- Hear and read a **description** of the target, then tap the matching picture. The target word is not spoken or shown before feedback.
+- Every word has three descriptions. The first is the assignment; each miss plays the next one.
+- Three attempts per word, then reveal; no score, no timer. Every miss counts, including tapping the same card twice.
+- Feedback is varied: five praise phrases and four retry phrases, chosen at random. A miss never names the card the child tapped.
+- On a correct answer or reveal, the app shows the target word, speaks it, and plays its fact.
 - Quit confirmation, mute, progress dots, completion celebration.
 - PWA manifest and a service worker; assets are cached on first use.
 - No accounts, ads, tracking, or external links.
@@ -57,12 +55,12 @@ public/content/zemedelske-stroje.json
 public/assets/images/images-manifest.json
 public/assets/audio/tts-manifest.json
 public/assets/images/zemedelske-stroje/*.svg
-public/assets/audio/zemedelske-stroje/*.wav
-public/assets/audio/categories/*.wav
-public/assets/audio/ui/*.wav
+public/assets/audio/zemedelske-stroje/*.mp3
+public/assets/audio/categories/*.mp3
+public/assets/audio/ui/*.mp3
 ```
 
-Generate or regenerate the mock assets with the Python toolkit:
+Generate the mock development assets with the Python toolkit:
 
 ```bash
 cd tools/assetgen
@@ -71,7 +69,27 @@ cd tools/assetgen
   --out ../../public/assets
 ```
 
-When a real TTS endpoint is available, set `TTS_PROVIDER=http` and the `TTS_*` variables in `tools/assetgen/.env`, then run the same command with `--skip-images --skip-animations` (or regenerate everything). The app reads the manifests, so file formats can change from WAV/SVG to MP3/WebP without app changes.
+Mock TTS writes silent WAV placeholders. Production speech uses Azure Speech with the dedicated provider:
+
+```dotenv
+TTS_PROVIDER=azure
+TTS_URL=https://<resource>.cognitiveservices.azure.com/tts/cognitiveservices/v1
+TTS_API_KEY=...
+TTS_VOICE=cs-CZ-VlastaNeural
+TTS_FORMAT=mp3
+AZURE_OUTPUT_FORMAT=audio-24khz-48kbitrate-mono-mp3
+```
+
+Keep the key in `tools/assetgen/.env` only; it is git-ignored. Generate the production speech with:
+
+```bash
+cd tools/assetgen
+.venv/bin/assetgen tts --provider azure \
+  --manifest ../../public/content/zemedelske-stroje.json \
+  --force --concurrency 1
+```
+
+The Azure F0 tier rate-limits around 20 requests per minute and the client honors `Retry-After`. The app reads the manifests, so file formats can change from WAV/SVG to MP3/WebP without app changes.
 
 ## Docker and Portainer
 
@@ -142,7 +160,7 @@ The service worker uses network-first for content and manifests and stale-while-
 
 ```
 src/
-  App.tsx                 screens, audio choreography, adaptive hints
+  App.tsx                 screens, audio choreography, description ladder, feedback variants
   game/reducer.ts         pure game state machine
   game/reducer.test.ts    unit tests
   game/shuffle.ts         Fisher–Yates + seeded RNG for tests
@@ -151,7 +169,7 @@ src/
   components/             welcome, menu, intro, board, completion, quit dialog
 public/
   content/                game content
-  assets/                 mock speech and art
+  assets/                 generated speech and placeholder art
   icons/                  app icon
   manifest.webmanifest    PWA manifest
   sw.js                   offline cache
@@ -167,16 +185,16 @@ docs/                     vision, word list, design doc
 
 ## Questions and LLM
 
-The initial app uses static prompts plus adaptive feedback. Runtime LLM generation is intentionally not in the main loop: for a 5–6-year-old it adds latency, cost, failure modes, moderation, privacy exposure, and loss of offline play.
+The app uses author-written descriptions and feedback, all generated at build time. Each word has three clues; praise and retry phrases also have several variants. Runtime LLM generation is intentionally not in the main loop: for a 5–6-year-old it adds latency, cost, failure modes, moderation, privacy exposure, and loss of offline play.
 
-The reliable next step is **build-time variant generation**: an LLM (or a human) produces a small pool of prompt variants and hints per word, a native speaker reviews them, TTS generates the audio, and the app picks a variant per session. The content model already has optional `promptVariants` and `hint` fields. A future `variants` command in `tools/assetgen` can use the same `mock` / `manual` / `http` pattern.
+To add variety, edit the descriptions or UI lines in `public/content/zemedelske-stroje.json`, regenerate the affected TTS clips, and rebuild. A future optional `variants` command could draft clues with an LLM for human review, but the shipped audio must remain static and reviewed.
 
 A parent-enabled online "AI coach" can be a later experiment, not the default experience.
 
 ## Next steps
 
-1. Child-test the mock build; watch the loop, the 4×4 board, and the hint ladder.
-2. Replace mock speech and SVG placeholders with reviewed audio and illustrations.
+1. Child-test the build; watch the loop, the 4×4 board, and how the three descriptions land.
+2. Replace the SVG placeholders with reviewed illustrations; the Czech speech is already generated.
 3. Decide whether 16 words on 4×4 is comfortable for the child; the 8-word 4×2 slice remains a test mode.
 4. Add the remaining topics.
 5. Test the PWA install and offline mode on the target tablet.

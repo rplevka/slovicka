@@ -55,17 +55,20 @@ export function App() {
 
   useEffect(() => {
     if (state.phase !== 'playing' || !state.activeId || !content) return;
-    void audio.play(content.audio[`${state.activeId}-prompt`]);
+    void audio.play(
+      content.audio[`${state.activeId}-desc-${state.descriptionIndex + 1}`],
+    );
     return () => audio.stop();
-  }, [state.phase, state.activeId, content]);
+  }, [state.phase, state.activeId, state.descriptionIndex, content]);
 
   useEffect(() => {
     if (state.phase !== 'correct' || !content || !state.feedbackWordId) return;
     let cancelled = false;
-    const praiseId = `ui-praise-${1 + Math.floor(Math.random() * 3)}`;
+    const praiseId = `ui-praise-${1 + Math.floor(Math.random() * 5)}`;
     void Promise.all([
       audio.sequence([
-        content.audio[praiseId],
+        content.audio[praiseId] ?? content.audio['ui-praise-1'],
+        content.audio[`${state.feedbackWordId}-word`],
         content.audio[`${state.feedbackWordId}-fact`],
       ]),
       delay(900),
@@ -81,37 +84,17 @@ export function App() {
   useEffect(() => {
     if (state.phase !== 'wrong' || !content) return;
     let cancelled = false;
-    const retryId = state.feedbackReason === 'try-another' ? 'ui-try-another' : 'ui-retry';
-    const wrongWordUrl = state.feedbackWordId
-      ? content.audio[`${state.feedbackWordId}-word`]
-      : null;
-    const targetPromptUrl = state.activeId
-      ? content.audio[`${state.activeId}-prompt`]
-      : null;
-    const hintUrl =
-      state.hint === 'fact' && state.activeId
-        ? content.audio[`${state.activeId}-fact`]
-        : null;
-    const sequence =
-      state.feedbackReason === 'try-another'
-        ? [content.audio[retryId], targetPromptUrl]
-        : [content.audio[retryId], wrongWordUrl, hintUrl ?? targetPromptUrl];
+    const retryId = `ui-retry-${1 + Math.floor(Math.random() * 4)}`;
+    const retryUrl = content.audio[retryId] ?? content.audio['ui-retry-1'];
 
-    void Promise.all([audio.sequence(sequence), delay(MIN_FEEDBACK_MS)]).then(() => {
+    void Promise.all([audio.sequence([retryUrl]), delay(MIN_FEEDBACK_MS)]).then(() => {
       if (!cancelled) dispatch({ type: 'RETRY' });
     });
     return () => {
       cancelled = true;
       audio.stop();
     };
-  }, [
-    state.phase,
-    state.feedbackReason,
-    state.feedbackWordId,
-    state.hint,
-    state.activeId,
-    content,
-  ]);
+  }, [state.phase, content]);
 
   useEffect(() => {
     if (state.phase !== 'revealing' || !content || !state.feedbackWordId) return;
@@ -157,7 +140,9 @@ export function App() {
 
   const replay = () => {
     if (content && state.activeId) {
-      void audio.play(content.audio[`${state.activeId}-prompt`]);
+      void audio.play(
+        content.audio[`${state.activeId}-desc-${state.descriptionIndex + 1}`],
+      );
     }
   };
 
@@ -171,7 +156,9 @@ export function App() {
   const cancelQuit = () => {
     setQuitOpen(false);
     if (content && state.activeId && state.phase === 'playing') {
-      void audio.play(content.audio[`${state.activeId}-prompt`]);
+      void audio.play(
+        content.audio[`${state.activeId}-desc-${state.descriptionIndex + 1}`],
+      );
     }
   };
 

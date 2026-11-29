@@ -6,7 +6,11 @@ import type { Word } from './types';
 const words: Word[] = Array.from({ length: 4 }, (_, index) => ({
   id: `word-${index}`,
   label: `word ${index}`,
-  prompt: `Kde je word ${index}?`,
+  descriptions: [
+    `Popis ${index}.`,
+    `Podrobnější popis ${index}.`,
+    `Nejkonkrétnější popis ${index}.`,
+  ],
   fact: `Fact ${index}.`,
 }));
 
@@ -55,7 +59,7 @@ describe('gameReducer', () => {
     expect(next.attempts).toBe(0);
   });
 
-  it('counts distinct wrong attempts, repeats, and reveals after the third', () => {
+  it('advances the description on every miss and reveals after the third', () => {
     const state = beginRound();
     const active = state.activeId!;
     const wrongIds = state.board.filter((id) => id !== active);
@@ -63,23 +67,20 @@ describe('gameReducer', () => {
     let current = gameReducer(state, { type: 'SELECT_WORD', id: wrongIds[0] });
     expect(current.phase).toBe('wrong');
     expect(current.attempts).toBe(1);
-    expect(current.hint).toBe('none');
+    expect(current.descriptionIndex).toBe(1);
+    expect(current.feedbackReason).toBe('retry');
 
     current = gameReducer(current, { type: 'RETRY' });
     expect(current.phase).toBe('playing');
+    expect(current.descriptionIndex).toBe(1);
 
     current = gameReducer(current, { type: 'SELECT_WORD', id: wrongIds[0] });
     expect(current.phase).toBe('wrong');
-    expect(current.attempts).toBe(1);
-    expect(current.feedbackReason).toBe('try-another');
+    expect(current.attempts).toBe(2);
+    expect(current.descriptionIndex).toBe(2);
 
     current = gameReducer(current, { type: 'RETRY' });
     current = gameReducer(current, { type: 'SELECT_WORD', id: wrongIds[1] });
-    expect(current.attempts).toBe(2);
-    expect(current.hint).toBe('fact');
-
-    current = gameReducer(current, { type: 'RETRY' });
-    current = gameReducer(current, { type: 'SELECT_WORD', id: wrongIds[2] });
     expect(current.phase).toBe('revealing');
     expect(current.attempts).toBe(MAX_ATTEMPTS);
     expect(current.solved).toContain(active);
@@ -89,6 +90,7 @@ describe('gameReducer', () => {
     const next = gameReducer(current, { type: 'ADVANCE' });
     expect(next.phase).toBe('playing');
     expect(next.activeId).toBe(state.order[1]);
+    expect(next.descriptionIndex).toBe(0);
   });
 
   it('completes after every word is solved', () => {

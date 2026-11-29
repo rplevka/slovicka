@@ -1,14 +1,31 @@
 import json
+from xml.etree import ElementTree
 
 from click.testing import CliRunner
 
 from assetgen.cli import cli
+from assetgen.mock import mock_image_svg
 
 
 def invoke(runner: CliRunner, args: list[str]):
     result = runner.invoke(cli, args)
     assert result.exit_code == 0, result.output
     return result
+
+
+def test_mock_image_does_not_show_target_label():
+    svg = mock_image_svg(
+        label="traktor",
+        icon="🚜",
+        color="#D95C4A",
+        category_name="Zemědělské stroje",
+    )
+    root = ElementTree.fromstring(svg)
+    visible_text = " ".join(
+        element.text or "" for element in root.iter() if element.tag.endswith("text")
+    ).lower()
+    assert "traktor" not in visible_text
+    assert "zemědělské stroje" in visible_text
 
 
 def test_mock_pipeline(tmp_path):
@@ -35,14 +52,14 @@ def test_mock_pipeline(tmp_path):
         ],
     )
 
-    assert len(list((out / "audio").rglob("*.wav"))) == 48
+    assert len(list((out / "audio").rglob("*.wav"))) == 68
     assert len(list((out / "images").rglob("*.svg"))) == 8
     assert len(list((out / "animations").rglob("*.svg"))) == 8
 
     audio_manifest = json.loads((out / "audio" / "tts-manifest.json").read_text())
     image_manifest = json.loads((out / "images" / "images-manifest.json").read_text())
     animation_manifest = json.loads((out / "animations" / "animations-manifest.json").read_text())
-    assert len(audio_manifest["items"]) == 48
+    assert len(audio_manifest["items"]) == 68
     assert len(image_manifest["items"]) == 8
     assert len(animation_manifest["items"]) == 8
 
@@ -119,7 +136,7 @@ def test_ids_filter(tmp_path):
     )
 
     assert len(list((out / "images").rglob("*.svg"))) == 1
-    assert len(list((out / "audio").rglob("*.wav"))) == 4
+    assert len(list((out / "audio").rglob("*.wav"))) == 6
     assert len(list((out / "animations").rglob("*.svg"))) == 1
 
     invoke(

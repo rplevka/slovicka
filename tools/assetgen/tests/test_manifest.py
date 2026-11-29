@@ -33,6 +33,16 @@ def test_invalid_id(manifest_path, tmp_path):
         load_manifest(file)
 
 
+def test_description_must_not_name_target(manifest_path, tmp_path):
+    data = json.loads(manifest_path.read_text(encoding="utf-8"))
+    label = data["words"][0]["label"]
+    data["words"][0]["descriptions"][0] = f"Je to {label}."
+    file = tmp_path / "spoiler.json"
+    file.write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
+    with pytest.raises(ValidationError, match="must not contain the target label"):
+        load_manifest(file)
+
+
 def test_yaml_manifest(manifest_path, tmp_path):
     data = json.loads(manifest_path.read_text(encoding="utf-8"))
     file = tmp_path / "manifest.yaml"

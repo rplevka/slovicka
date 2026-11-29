@@ -15,7 +15,7 @@ export function WelcomeScreen({ onStart, muted, onToggleMute }: WelcomeScreenPro
       </div>
       <Mascot />
       <h1 className="title">Slovíčka</h1>
-      <p className="subtitle">Poslechni slovo a ťukni na obrázek.</p>
+      <p className="subtitle">Poslechni popis a ťukni na obrázek.</p>
       <button type="button" className="primary-button" onClick={onStart}>
         Začít
       </button>
