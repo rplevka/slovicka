@@ -36,42 +36,44 @@ export function GameScreen({
 
   return (
     <div className="game">
-      <div className="topbar">
-        <button
-          type="button"
-          className="icon-button"
-          onClick={onQuit}
-          aria-label="Domů"
-          disabled={state.phase !== 'playing'}
-        >
-          ←
-        </button>
-        <div
-          className="progress"
-          aria-label={`${state.solved.length} z ${state.words.length} slov`}
-        >
-          {state.words.map((word, index) => (
-            <span
-              key={word.id}
-              className={`dot ${index < state.solved.length ? 'is-filled' : ''}`}
-            />
-          ))}
-        </div>
-        <MuteButton muted={muted} onToggle={onToggleMute} />
-      </div>
-
-      <div className="prompt-panel">
-        <div className="prompt-row">
-          <p className="prompt-description">{description}</p>
+      <div className="game-header">
+        <div className="topbar">
           <button
             type="button"
-            className="replay-button"
-            onClick={onReplay}
-            aria-label="Přehrát popis"
-            title="Přehrát popis"
+            className="icon-button"
+            onClick={onQuit}
+            aria-label="Domů"
+            disabled={state.phase !== 'playing'}
           >
-            🔊
+            ←
           </button>
+          <div
+            className="progress"
+            aria-label={`${state.solved.length} z ${state.words.length} slov`}
+          >
+            {state.words.map((word, index) => (
+              <span
+                key={word.id}
+                className={`dot ${index < state.solved.length ? 'is-filled' : ''}`}
+              />
+            ))}
+          </div>
+          <MuteButton muted={muted} onToggle={onToggleMute} />
+        </div>
+
+        <div className="prompt-panel">
+          <div className="prompt-row">
+            <p className="prompt-description">{description}</p>
+            <button
+              type="button"
+              className="replay-button"
+              onClick={onReplay}
+              aria-label="Přehrát popis"
+              title="Přehrát popis"
+            >
+              🔊
+            </button>
+          </div>
         </div>
       </div>
 

@@ -301,6 +301,12 @@ button:focus-visible {
   gap: 8px;
 }
 
+.game-header {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
 .progress {
   max-width: 60%;
   display: flex;
@@ -580,6 +586,55 @@ button:focus-visible {
 
   .mascot {
     font-size: 4rem;
+  }
+}
+
+@media (max-width: 700px) and (orientation: portrait) {
+  .game-header {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    padding-bottom: 4px;
+    background: var(--cream);
+  }
+
+  .icon-button {
+    width: 44px;
+    height: 44px;
+    min-width: 44px;
+  }
+
+  .replay-button {
+    width: 44px;
+    height: 44px;
+  }
+
+  .prompt-description {
+    font-size: 1rem;
+  }
+
+  .board {
+    gap: 8px;
+  }
+}
+
+@media (max-width: 480px) and (orientation: portrait) {
+  .board {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .card {
+    border-radius: 18px;
+  }
+}
+
+@media (min-width: 481px) and (max-width: 700px) and (orientation: portrait) {
+  .board {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .board .card:last-child:nth-child(3n + 1) {
+    grid-column: 2;
   }
 }
 
