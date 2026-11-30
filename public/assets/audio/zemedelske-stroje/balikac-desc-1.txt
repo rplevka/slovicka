@@ -1,0 +1,1 @@
+Je to stroj, který jezdí po poli a sbírá pokosenou trávu.

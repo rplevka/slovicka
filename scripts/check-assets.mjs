@@ -9,7 +9,7 @@ const contentFile = process.env.CONTENT_FILE
 const assetsRoot = path.join(root, 'public/assets');
 const imageManifestFile = path.join(assetsRoot, 'images/images-manifest.json');
 const audioManifestFile = path.join(assetsRoot, 'audio/tts-manifest.json');
-const SUPPORTED_CONTENT_VERSION = 2;
+const SUPPORTED_CONTENT_VERSION = 3;
 const MIN_DESCRIPTIONS = 2;
 const MAX_DESCRIPTIONS = 3;
 
@@ -73,7 +73,8 @@ for (const word of content.words) {
     });
   }
 
-  if (typeof word.fact !== 'string' || !word.fact.trim()) {
+  const hasFact = typeof word.fact === 'string' && word.fact.trim().length > 0;
+  if (word.fact !== undefined && !hasFact) {
     problems.push(`content:${word.id}:fact`);
   }
   if (
@@ -92,7 +93,9 @@ for (const word of content.words) {
     typeof content.correctTemplate === 'string'
       ? content.correctTemplate
       : 'To je {{label}}.';
-  expectedAudioText.set(`${word.id}-fact`, word.fact);
+  if (hasFact) {
+    expectedAudioText.set(`${word.id}-fact`, word.fact);
+  }
   expectedAudioText.set(
     `${word.id}-correct`,
     typeof word.correct === 'string'

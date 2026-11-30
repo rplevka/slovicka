@@ -27,3 +27,9 @@ To refresh the page after generating new images, rebuild the modern/vintage WebP
 - **Copy summary** copies a plain-text list of the current choices for pasting into chat.
 
 The server exposes `GET /api/votes`, `POST /api/votes`, `POST /api/custom` and `GET /api/health` in addition to the static files. Votes and custom images are ordinary files under `.art-preview/`; back them up or edit them there if needed.
+
+## Czech voice bake-off
+
+`tts.html` compares Czech TTS samples on the same real app line. Each sample has a 1–5 star rating and an optional note; **Save ratings** writes `.art-preview/tts-votes.json` and appends each save to `tts-votes-history.jsonl`. Draft ratings stay in the browser's `localStorage`.
+
+The first set compares six Czech voices on `eleven_v4`, then Anna and Petr on `eleven_multilingual_v2`, `eleven_v3` and (Anna only) `eleven_flash_v2_5`. The MP3 files live in `.art-preview/tts/`. The server exposes `GET /api/tts-votes` and `POST /api/tts-votes` for this page, separate from the artwork votes.

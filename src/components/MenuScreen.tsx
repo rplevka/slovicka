@@ -22,7 +22,7 @@ export function MenuScreen({ category, onOpen, muted, onToggleMute }: MenuScreen
         </span>
         <span className="category-text">
           <span className="category-name">{category.name}</span>
-          <span className="category-hint">Stroje, které pomáhají na poli.</span>
+          <span className="category-hint">Stroje, zvířata a místa na farmě.</span>
         </span>
         <span className="category-arrow" aria-hidden="true">
           ›

@@ -4,7 +4,7 @@ const BASE = import.meta.env.BASE_URL;
 const CONTENT_URL = `${BASE}content/zemedelske-stroje.json`;
 const IMAGE_MANIFEST_URL = `${BASE}assets/images/images-manifest.json`;
 const AUDIO_MANIFEST_URL = `${BASE}assets/audio/tts-manifest.json`;
-const SUPPORTED_CONTENT_VERSION = 2;
+const SUPPORTED_CONTENT_VERSION = 3;
 
 function assetUrl(file: string, version?: string | null): string {
   const query = version ? `?v=${encodeURIComponent(version)}` : '';

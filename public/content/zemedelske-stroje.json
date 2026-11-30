@@ -1,25 +1,26 @@
 {
-  "version": 2,
+  "version": 3,
   "category": {
     "id": "zemedelske-stroje",
-    "name": "Zemědělské stroje",
-    "intro": "Zemědělské stroje! Najdeme stroje, které pomáhají na poli.",
+    "name": "Farma",
+    "intro": "Farma! Najdeme stroje, zvířata a místa na farmě.",
     "icon": "tractor"
   },
   "revealTemplate": "To je ono. Tady je {{label}}.",
+  "correctTemplate": "To je {{label}}.",
   "words": [
     {
       "id": "traktor",
       "label": "traktor",
       "fact": "Traktor tahá pluh.",
-      "subject": "a modern green John Deere farm tractor, current production model, complete machine, three-quarter front-left view, no trailer, no plow attached, no other machines",
+      "subject": "a modern green John Deere farm tractor, current production model, driver in the cab, complete machine, three-quarter front-left view, working in a field, no trailer, no plow attached, no other machines",
       "composition": "single object, centered, whole machine visible, fills about 70% of the frame",
       "visualConflicts": [
+        "prives",
         "pluh",
-        "přívěs",
         "kombajn"
       ],
-      "animation": "gentle idle: the tractor vibrates slightly, wheels still, no camera movement; seamless loop; no new objects",
+      "animation": "the tractor idles and moves slowly forward, driver visible, dust; seamless loop; no camera movement",
       "placeholderIcon": "🚜",
       "placeholderColor": "#D95C4A",
       "descriptions": [
@@ -33,14 +34,14 @@
       "id": "kombajn",
       "label": "kombajn",
       "fact": "Kombajn sklízí obilí.",
-      "subject": "a green and yellow combine harvester with a wide header, complete machine, three-quarter front-left view, no tractor, no trailer, no other machines",
+      "subject": "a modern green and yellow John Deere combine harvester with a wide header, driver in the cab, complete machine, three-quarter front-left view, harvesting a grain field, no tractor, no trailer, no other machines",
       "composition": "single object, centered, whole machine visible, fills about 70% of the frame",
       "visualConflicts": [
         "traktor",
-        "přívěs",
+        "prives",
         "pluh"
       ],
-      "animation": "the combine header turns slowly and a small stream of grain falls into the tank; seamless loop; no camera movement",
+      "animation": "the header turns, the combine moves slowly forward, grain dust; seamless loop; no camera movement",
       "placeholderIcon": "🌾",
       "placeholderColor": "#E6B85C",
       "descriptions": [
@@ -54,14 +55,14 @@
       "id": "pluh",
       "label": "pluh",
       "fact": "Pluh obrací půdu.",
-      "subject": "a blue reversible plow, complete implement, three-quarter front-left view, no tractor attached, no other machines, a small strip of turned soil under the blades",
+      "subject": "a modern blue Kverneland reversible plough hitched to a John Deere tractor, driver in the cab, complete working rig, three-quarter front-left view, plough turning soil, no other machines",
       "composition": "single object, centered, whole implement visible, fills about 70% of the frame",
       "visualConflicts": [
-        "traktor",
-        "brány",
-        "válec"
+        "kombajn",
+        "prives",
+        "cisterna"
       ],
-      "animation": "the plow blades turn a small strip of soil; seamless loop; no camera movement",
+      "animation": "the tractor moves forward, the plough blades turn the soil, finished furrows trail behind; seamless loop; no camera movement",
       "placeholderIcon": "⛏️",
       "placeholderColor": "#6E9CC4",
       "descriptions": [
@@ -75,14 +76,14 @@
       "id": "seci-stroj",
       "label": "secí stroj",
       "fact": "Secí stroj seje semínka.",
-      "subject": "a red seed drill with a seed hopper and seed tubes, complete implement, three-quarter front-left view, no tractor attached, no other machines, a few seeds falling into the soil",
+      "subject": "a modern green John Deere 750A seed drill hitched to a John Deere tractor, driver in the cab, complete working rig, three-quarter front-left view, drilling seeds into the soil, no other machines",
       "composition": "single object, centered, whole implement visible, fills about 70% of the frame",
       "visualConflicts": [
-        "traktor",
         "pluh",
-        "postřikovač"
+        "postrikovac",
+        "kombajn"
       ],
-      "animation": "the seed drill rolls forward and small seeds fall into the soil; seamless loop; no camera movement",
+      "animation": "the drill moves forward, the seed tubes release seeds, small dust; seamless loop; no camera movement",
       "placeholderIcon": "🌱",
       "placeholderColor": "#7FAE7A",
       "descriptions": [
@@ -96,14 +97,14 @@
       "id": "postrikovac",
       "label": "postřikovač",
       "fact": "Postřikovač stříká vodu.",
-      "subject": "a yellow trailed sprayer with a wide boom and a round tank, complete implement, three-quarter front-left view, no tractor attached, no other machines, a soft mist under the boom",
+      "subject": "a modern AGRIO Gigant trailed sprayer hitched to a John Deere tractor, driver in the cab, wide blue boom spraying a fine mist, complete working rig, three-quarter view, no other machines",
       "composition": "single object, centered, whole implement visible, fills about 70% of the frame",
       "visualConflicts": [
-        "traktor",
         "cisterna",
-        "seci-stroj"
+        "seci-stroj",
+        "prives"
       ],
-      "animation": "a soft mist sprays from the boom; seamless loop; no camera movement",
+      "animation": "the sprayer moves forward, a fine mist drifts from the boom; seamless loop; no camera movement",
       "placeholderIcon": "💧",
       "placeholderColor": "#6E9CC4",
       "descriptions": [
@@ -117,14 +118,14 @@
       "id": "prives",
       "label": "přívěs",
       "fact": "Přívěs veze úrodu.",
-      "subject": "a green farm trailer with a tipping box and two wheels, complete machine, three-quarter front-left view, no tractor attached, no other machines, a small pile of grain in the box",
+      "subject": "a modern green farm tipping trailer hitched to a John Deere tractor, driver in the cab, grain load, complete working rig, three-quarter view, harvest field, no other machines",
       "composition": "single object, centered, whole machine visible, fills about 70% of the frame",
       "visualConflicts": [
-        "traktor",
         "cisterna",
-        "sběrací vůz"
+        "kombajn",
+        "balikac"
       ],
-      "animation": "the trailer tips slightly and a small pile of grain slides out; seamless loop; no camera movement",
+      "animation": "the tractor tows the trailer forward, a little grain shifts in the box; seamless loop; no camera movement",
       "placeholderIcon": "🚛",
       "placeholderColor": "#7FAE7A",
       "descriptions": [
@@ -138,18 +139,18 @@
       "id": "nakladac",
       "label": "nakladač",
       "fact": "Nakladač zvedá balíky.",
-      "subject": "a yellow farm loader with a front bucket, complete machine, three-quarter front-left view, no other machines, a single hay bale in the bucket",
+      "subject": "a modern green telehandler with a long boom and bale fork, driver in the cab, lifting a round hay bale, complete machine, three-quarter view, field with round bales, no other machines",
       "composition": "single object, centered, whole machine visible, fills about 70% of the frame",
       "visualConflicts": [
         "traktor",
-        "přívěs",
+        "prives",
         "kombajn"
       ],
-      "animation": "the loader arm lifts the bucket slightly; seamless loop; no camera movement",
+      "animation": "the boom lifts the round bale slowly, the driver moves, the telehandler idles; seamless loop; no camera movement",
       "placeholderIcon": "🏗️",
       "placeholderColor": "#E6B85C",
       "descriptions": [
-        "Je to stroj s velkou lžící vpředu.",
+        "Je to velký stroj do farmy. Má dlouhé rameno.",
         "Zvedá těžké balíky a nakládá je na vozík.",
         "Má dlouhé rameno a vidlice. Pomáhá na farmě s těžkou prací."
       ],
@@ -159,14 +160,14 @@
       "id": "sekacka",
       "label": "sekačka",
       "fact": "Sekačka seče trávu.",
-      "subject": "a red rotary mower with a wide cutting deck, complete machine, three-quarter front-left view, no tractor attached, no other machines, a small strip of cut grass behind it",
+      "subject": "a modern red ride-on lawn mower with a wide cutting deck, driver in the seat, complete machine, three-quarter view, cutting a lawn, no other machines",
       "composition": "single object, centered, whole machine visible, fills about 70% of the frame",
       "visualConflicts": [
         "traktor",
-        "mulčovač",
-        "žací stroj"
+        "kombajn",
+        "nakladac"
       ],
-      "animation": "the mower deck vibrates gently and a small strip of cut grass appears; seamless loop; no camera movement",
+      "animation": "the mower moves forward, the deck blades spin, cut grass trails behind; seamless loop; no camera movement",
       "placeholderIcon": "✂️",
       "placeholderColor": "#D95C4A",
       "descriptions": [
@@ -177,81 +178,17 @@
       "correct": "To je sekačka."
     },
     {
-      "id": "valec",
-      "label": "válec",
-      "fact": "Válec rovná půdu.",
-      "subject": "a heavy agricultural roller, complete implement, three-quarter front-left view, no tractor attached, no other machines, a small strip of smoothed soil under the roller",
-      "composition": "single object, centered, whole implement visible, fills about 70% of the frame",
-      "visualConflicts": [
-        "pluh",
-        "brány",
-        "traktor"
-      ],
-      "animation": "the roller turns slowly and smooths a small strip of soil; seamless loop; no camera movement",
-      "placeholderIcon": "🛞",
-      "placeholderColor": "#B08968",
-      "descriptions": [
-        "Je to těžký stroj, který má velký kulatý buben.",
-        "Jezdí po poli a rovná půdu.",
-        "Uhlazuje půdu po orbě. Jezdí pomalu a všechno srovná."
-      ],
-      "correct": "To je válec."
-    },
-    {
-      "id": "brany",
-      "label": "brány",
-      "fact": "Brány kypří půdu.",
-      "subject": "a set of agricultural harrows, complete implement, three-quarter front-left view, no tractor attached, no other machines, a small strip of loosened soil under the tines",
-      "composition": "single object, centered, whole implement visible, fills about 70% of the frame",
-      "visualConflicts": [
-        "pluh",
-        "válec",
-        "traktor"
-      ],
-      "animation": "the harrow tines vibrate gently and loosen a small strip of soil; seamless loop; no camera movement",
-      "placeholderIcon": "⚙️",
-      "placeholderColor": "#7FAE7A",
-      "descriptions": [
-        "Je to nářadí s mnoha hroty, které se tahá po poli.",
-        "Rozbíjí hroudy a kypří půdu.",
-        "Připravuje půdu, aby byla jemná a rovná. Používá se před setím."
-      ],
-      "correct": "To jsou brány.",
-      "reveal": "To je ono. Tady jsou brány."
-    },
-    {
-      "id": "rozmetadlo",
-      "label": "rozmetadlo",
-      "fact": "Rozmetadlo rozhazuje hnůj.",
-      "subject": "a manure spreader with a rotating drum and a wide spread, complete machine, three-quarter front-left view, no tractor attached, no other machines",
-      "composition": "single object, centered, whole machine visible, fills about 70% of the frame",
-      "visualConflicts": [
-        "přívěs",
-        "cisterna",
-        "traktor"
-      ],
-      "animation": "the spreader drum turns and a small arc of material flies out; seamless loop; no camera movement",
-      "placeholderIcon": "🌀",
-      "placeholderColor": "#7FAE7A",
-      "descriptions": [
-        "Je to stroj, který rozhazuje hnůj po poli.",
-        "Má velký buben, který se točí.",
-        "Hnojí půdu, aby rostliny dobře rostly. Rozhazuje materiál do stran."
-      ],
-      "correct": "To je rozmetadlo."
-    },
-    {
       "id": "cisterna",
       "label": "cisterna",
       "fact": "Cisterna veze vodu.",
-      "subject": "a yellow agricultural water tanker trailer with a round tank, complete machine, three-quarter front-left view, no tractor attached, no other machines",
+      "subject": "a modern yellow agricultural water-tanker trailer hitched to a John Deere tractor, driver in the cab, complete working rig, three-quarter view, field, no other machines",
       "composition": "single object, centered, whole machine visible, fills about 70% of the frame",
       "visualConflicts": [
-        "přívěs",
-        "postřikovač",
-        "traktor"
+        "prives",
+        "postrikovac",
+        "balikac"
       ],
-      "animation": "the tanker rolls forward and water sloshes gently inside the tank; seamless loop; no camera movement",
+      "animation": "the tractor tows the tanker forward, water moves slightly in the tank; seamless loop; no camera movement",
       "placeholderIcon": "🚰",
       "placeholderColor": "#6E9CC4",
       "descriptions": [
@@ -262,88 +199,148 @@
       "correct": "To je cisterna."
     },
     {
-      "id": "sberaci-vuz",
-      "label": "sběrací vůz",
-      "fact": "Sběrací vůz sbírá trávu.",
-      "subject": "a green forage wagon with a pick-up and a high box, complete machine, three-quarter front-left view, no tractor attached, no other machines, a small pile of grass in the box",
-      "composition": "single object, centered, whole machine visible, fills about 70% of the frame",
-      "visualConflicts": [
-        "přívěs",
-        "cisterna",
-        "traktor"
-      ],
-      "animation": "the pick-up turns and a small stream of grass rises into the wagon; seamless loop; no camera movement",
-      "placeholderIcon": "🌿",
-      "placeholderColor": "#7FAE7A",
+      "id": "balikac",
+      "label": "balíkovač",
       "descriptions": [
-        "Je to vůz, který sbírá trávu z pole.",
-        "Má vpředu sběrač a vzadu velkou bednu.",
-        "Odváží seno nebo siláž. Na poli ho plní dalším strojem."
+        "Je to stroj, který jezdí po poli a sbírá pokosenou trávu.",
+        "Vpředu má sběrač, který nabírá trávu, a uvnitř ji mačká do velkého kulatého balíku.",
+        "Vzadu se otevře víko a na pole vypadne velký kulatý balík. Je to stroj, který dělá balíky z trávy."
       ],
-      "correct": "To je sběrací vůz."
-    },
-    {
-      "id": "mulcovac",
-      "label": "mulčovač",
-      "fact": "Mulčovač drtí trávu.",
-      "subject": "a red mulcher with a wide cutting deck, complete machine, three-quarter front-left view, no tractor attached, no other machines, a small strip of shredded grass behind it",
-      "composition": "single object, centered, whole machine visible, fills about 70% of the frame",
-      "visualConflicts": [
-        "sekačka",
-        "traktor",
-        "žací stroj"
-      ],
-      "animation": "the mulcher deck vibrates and a small spray of shredded grass appears; seamless loop; no camera movement",
-      "placeholderIcon": "🍃",
-      "placeholderColor": "#D95C4A",
-      "descriptions": [
-        "Je to stroj, který drtí trávu na malé kousky.",
-        "Má široký kryt a rychle se otáčející nože.",
-        "Nechává na zemi jemnou vrstvu posekané trávy."
-      ],
-      "correct": "To je mulčovač."
-    },
-    {
-      "id": "mlaticka",
-      "label": "mlátička",
-      "fact": "Mlátička mlátí obilí.",
-      "subject": "a modern stationary grain threshing machine with an electric motor, safety guards and a grain chute, complete machine, three-quarter front-left view, no tractor attached, no other machines, a small pile of grain",
-      "composition": "single object, centered, whole machine visible, fills about 70% of the frame",
+      "fact": "Balíkovač mačká trávu do velkých kulatých balíků.",
+      "correct": "To je balíkovač.",
+      "subject": "a modern green John Deere round baler hitched to a John Deere tractor, driver in the cab, making a round hay bale, complete working rig, three-quarter rear view, hay field, no other machines",
+      "composition": "the baler is the hero, tractor partly visible at the front, whole baler visible, fills about 70% of the frame",
       "visualConflicts": [
         "kombajn",
-        "traktor",
-        "sběrací vůz"
+        "prives",
+        "cisterna"
       ],
-      "animation": "the belt turns and a small stream of grain falls from the chute; seamless loop; no camera movement",
+      "animation": "the pickup turns, hay feeds into the chamber, the tailgate opens and a round bale drops; tractor moves slowly; seamless loop; no camera movement",
       "placeholderIcon": "🌾",
-      "placeholderColor": "#B08968",
-      "descriptions": [
-        "Je to starý stroj, který zpracovává obilí.",
-        "Má velký řemen a nasypává zrno do pytlů.",
-        "Odděluje zrno od slámy. Dřív jezdil po vesnicích."
-      ],
-      "correct": "To je mlátička."
+      "placeholderColor": "#7FAE7A"
     },
     {
-      "id": "dojici-stroj",
-      "label": "dojicí stroj",
-      "fact": "Dojicí stroj dojí krávy.",
-      "subject": "a small milking machine with hoses and a stainless tank, complete machine, three-quarter view, no cows, no other machines",
-      "composition": "single object, centered, whole machine visible, fills about 70% of the frame",
-      "visualConflicts": [
-        "cisterna",
-        "traktor",
-        "přívěs"
-      ],
-      "animation": "the milking hoses pulse gently and a small drop of milk falls into the tank; seamless loop; no camera movement",
-      "placeholderIcon": "🥛",
-      "placeholderColor": "#B08968",
+      "id": "stodola",
+      "label": "stodola",
       "descriptions": [
-        "Je to stroj, který pomáhá na farmě s mlékem.",
-        "Má hadičky a malou nádrž.",
-        "Pomáhá získat mléko od krav. Dělá to místo rukou."
+        "Je to velká budova na farmě. Uvnitř je seno a sláma.",
+        "Má velká vrata a vysokou střechu. Vejde se do ní spousta sena.",
+        "Stojí u pole a chrání úrodu před deštěm. Poznáš ji podle velkých vrat."
       ],
-      "correct": "To je dojicí stroj."
+      "fact": "Ve stodole se skladuje seno a sláma.",
+      "correct": "To je stodola.",
+      "subject": "a traditional Czech wooden barn with large doors and a pitched roof, complete building, three-quarter view, calm farmyard, field, trees, sky, no people, no other buildings",
+      "composition": "the barn is the hero, whole building visible, fills about 70% of the frame",
+      "visualConflicts": [
+        "kravin",
+        "silo",
+        "kurnik"
+      ],
+      "animation": "the barn doors gently open and close, dust motes in the light; seamless loop; no camera movement",
+      "placeholderIcon": "🏠",
+      "placeholderColor": "#B08968"
+    },
+    {
+      "id": "silo",
+      "label": "silo",
+      "descriptions": [
+        "Je to vysoká věž na farmě. Uvnitř se skladuje zrní.",
+        "Má válcový tvar a stojí na farmě. Zrní se do něj sype shora.",
+        "Je to velká zásobárna pro zrní. Poznáš ji podle vysokého válce."
+      ],
+      "fact": "V silu se skladuje zrní nebo krmivo.",
+      "correct": "To je silo.",
+      "subject": "a modern metal grain silo with a conical roof and ladder, complete structure, three-quarter view, farmyard, field, trees, sky, no people, no other buildings",
+      "composition": "the silo is the hero, whole structure visible, fills about 70% of the frame",
+      "visualConflicts": [
+        "stodola",
+        "kravin",
+        "kurnik"
+      ],
+      "animation": "grain pours into the silo from a chute, fine dust; seamless loop; no camera movement",
+      "placeholderIcon": "🌾",
+      "placeholderColor": "#8A8F98"
+    },
+    {
+      "id": "kravin",
+      "label": "kravín",
+      "descriptions": [
+        "Je to velká budova na farmě. Bydlí v ní krávy.",
+        "Uvnitř jsou stání a velká vrata. Krávy tam dostávají jídlo.",
+        "Poznáš ji podle dlouhé střechy. Je to domov pro krávy."
+      ],
+      "correct": "To je kravín.",
+      "subject": "a modern indoor dairy cowshed, continuous roof overhead, rows of black-and-white cows in stalls on both sides of a central aisle, interior view, no people, no other buildings",
+      "composition": "interior of the cowshed, roof covers the top of the frame, cows under the roof, central aisle",
+      "visualConflicts": [
+        "stodola",
+        "silo",
+        "kurnik"
+      ],
+      "animation": "the cows chew and shift slightly, dust in the light; seamless loop; no camera movement",
+      "placeholderIcon": "🐄",
+      "placeholderColor": "#7FAE7A"
+    },
+    {
+      "id": "obili",
+      "label": "obilí",
+      "descriptions": [
+        "Jsou to zlaté klasy na poli. Uvnitř mají zrníčka.",
+        "Má dlouhé stonky a na konci klasy. Dělá se z něj mouka.",
+        "Na poli tvoří zlaté moře. Sklízí se velkým strojem."
+      ],
+      "fact": "Z obilí se mele mouka a peče chléb.",
+      "correct": "To je obilí.",
+      "subject": "a close-up of ripe golden wheat ears in a field, detailed grain, soft field, trees and sky behind, no machines, no people",
+      "composition": "the wheat ears are the hero, close-up, field and sky softly behind",
+      "visualConflicts": [
+        "seminko",
+        "kurnik"
+      ],
+      "animation": "the wheat sways gently in the wind; seamless loop; no camera movement",
+      "placeholderIcon": "🌾",
+      "placeholderColor": "#E6B85C"
+    },
+    {
+      "id": "seminko",
+      "label": "semínko",
+      "descriptions": [
+        "Je to malé zrnko, ze kterého vyroste rostlina.",
+        "Má tvrdý obal a uvnitř malý zárodek. Vysévá se do půdy.",
+        "Je mnohem menší než fazole. Když ho zasadíš, vyroste z něj květina nebo rostlina."
+      ],
+      "fact": "Ze semínka vyroste nová rostlina.",
+      "correct": "To je semínko.",
+      "subject": "a macro of a few seeds on dark soil, one tiny green sprout emerging, soft farm background, no machines, no people",
+      "composition": "the seed and sprout are the hero, macro close-up, soft field behind",
+      "visualConflicts": [
+        "obili",
+        "kurnik"
+      ],
+      "animation": "the tiny sprout slowly emerges from the seed; seamless loop; no camera movement",
+      "placeholderIcon": "🌱",
+      "placeholderColor": "#7FAE7A"
+    },
+    {
+      "id": "kurnik",
+      "label": "kurník",
+      "descriptions": [
+        "Je to malý domeček na farmě. Bydlí v něm slepice.",
+        "Má malá vrata a uvnitř hnízda. Slepice tam snášejí vejce.",
+        "Poznáš ho podle malých dvířek a slepic kolem. Je to domov pro slepice."
+      ],
+      "fact": "V kurníku slepice snášejí vejce.",
+      "correct": "To je kurník.",
+      "subject": "a small wooden henhouse with a little door and ramp, a few hens around it, farmyard, field, trees, sky, no people, no other buildings",
+      "composition": "the henhouse is the hero, whole building visible, fills about 70% of the frame",
+      "visualConflicts": [
+        "kravin",
+        "stodola",
+        "silo"
+      ],
+      "animation": "the hens peck around, one enters the henhouse; seamless loop; no camera movement",
+      "placeholderIcon": "🐔",
+      "placeholderColor": "#D95C4A"
     }
   ],
   "ui": [
@@ -423,6 +420,5 @@
       "id": "tap-for-sound",
       "text": "Ťukni pro zvuk."
     }
-  ],
-  "correctTemplate": "To je {{label}}."
+  ]
 }

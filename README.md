@@ -1,8 +1,8 @@
 # Slovíčka
 
-Initial version of the Czech vocabulary game for a 5–6-year-old native speaker. The first topic is **Zemědělské stroje**: 16 words on a 4×4 board.
+Initial version of the Czech vocabulary game for a 5–6-year-old native speaker. The first topic is **Farma**: 16 words on a 4×4 board — machines, buildings, crops and seeds.
 
-The app is a static React PWA. It ships generated Czech speech (MP3, Azure `cs-CZ-VlastaNeural`) and a complete set of hand-inked, cross-hatched watercolor illustrations on aged paper for all 16 words. The drawing technique is old-school; the machines are modern 2020s designs.
+The app is a static React PWA. It ships generated Czech speech (MP3, Azure `cs-CZ-VlastaNeural`) and a complete set of hand-inked, cross-hatched watercolor illustrations on aged paper for all 16 words. The drawing technique is old-school; the farm subjects are modern 2020s designs.
 
 ## Run
 
@@ -35,7 +35,7 @@ The Docker image is a multi-stage build: Node 24 builds the Vite app, nginx serv
 
 ## Current scope
 
-- One topic: **Zemědělské stroje**, 16 words, 4×4 board.
+- One topic: **Farma**, 16 words, 4×4 board.
 - Development/test mode: add `?words=8` to the URL for the 8-word 4×2 slice.
 - Hear and read a **description** of the target, then tap the matching picture. The target word is not spoken or shown before feedback.
 - Every word has three descriptions. The first is the assignment; each miss plays the next one.
@@ -59,6 +59,8 @@ public/assets/audio/zemedelske-stroje/*.mp3
 public/assets/audio/categories/*.mp3
 public/assets/audio/ui/*.mp3
 ```
+
+The production set is **115 audio clips**: 16 words × 6 clips, minus the `kravín` fact because that word has no fact, plus the category intro and 19 UI lines. `fact` is optional in the content and asset manifests; when it is absent, the pipeline skips `-fact` and the app goes straight from the final description to the correct/reveal feedback.
 
 For a throwaway mock set, point the toolkit at a temp directory:
 
@@ -108,7 +110,7 @@ The Azure F0 tier rate-limits around 20 requests per minute and the client honor
 
 ## Docker and Portainer
 
-The card art is a Recraft v4.1 raster set in a hand-inked, cross-hatched, soft-watercolor encyclopedia style on aged paper. The machines are modern 2020s designs; the vintage treatment applies only to the drawing technique. The images are square and use a simple field or farmyard setting. A subtle modern manufacturer badge is allowed where appropriate. The style prompt and review checklist live in `tools/assetgen/style/`.
+The card art is a Recraft v4.1 raster set in a hand-inked, cross-hatched, soft-watercolor encyclopedia style on aged paper. The farm subjects are modern 2020s designs; the vintage treatment applies only to the drawing technique. The images are square and use a simple field or farmyard setting. A subtle modern manufacturer badge is allowed where appropriate. The style prompt and review checklist live in `tools/assetgen/style/`; the reusable Recraft custom style is recorded in `tools/assetgen/style/recraft-style.json`.
 
 The app is a static PWA. The production container is nginx serving the Vite `dist`; there is no database and no volume.
 
@@ -211,7 +213,7 @@ A parent-enabled online "AI coach" can be a later experiment, not the default ex
 ## Next steps
 
 1. Child-test the build; watch the loop, the 4×4 board, and how the three descriptions land.
-2. Review the generated illustrations with the child; replace any machine that is unclear at card size.
+2. Review the generated illustrations with the child; replace any subject that is unclear at card size.
 3. Decide whether 16 words on 4×4 is comfortable for the child; the 8-word 4×2 slice remains a test mode.
 4. Add the remaining topics.
 5. Test the PWA install and offline mode on the target tablet.

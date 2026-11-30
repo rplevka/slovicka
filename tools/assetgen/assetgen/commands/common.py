@@ -65,8 +65,8 @@ def build_tts_items(
                         word_id=word.id,
                     ),
                 )
-            items.extend(
-                [
+            if word.fact:
+                items.append(
                     AssetItem(
                         id=f"{word.id}-fact",
                         kind="word",
@@ -75,6 +75,9 @@ def build_tts_items(
                         file_name=f"{word.id}-fact",
                         word_id=word.id,
                     ),
+                )
+            items.extend(
+                [
                     AssetItem(
                         id=f"{word.id}-correct",
                         kind="word",

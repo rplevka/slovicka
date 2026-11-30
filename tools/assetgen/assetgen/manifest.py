@@ -39,7 +39,7 @@ class Word(BaseModel):
     id: str
     label: str
     descriptions: list[str] = Field(min_length=2, max_length=3)
-    fact: str
+    fact: str | None = None
     correct: str | None = None
     reveal: str | None = None
     subject: str

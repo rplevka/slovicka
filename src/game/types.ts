@@ -2,7 +2,7 @@ export interface Word {
   id: string;
   label: string;
   descriptions: string[];
-  fact: string;
+  fact?: string;
   correct?: string;
   reveal?: string;
   subject?: string;

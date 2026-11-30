@@ -7,7 +7,7 @@ import type { AssetManifest, ContentFile } from './types';
 
 function makeContent(overrides: Partial<ContentFile> = {}): ContentFile {
   return {
-    version: 2,
+    version: 3,
     category: {
       id: 'zemedelske-stroje',
       name: 'Zemědělské stroje',
@@ -45,7 +45,7 @@ describe('assertSupportedContent', () => {
   });
 
   it('rejects an old content version', () => {
-    expect(() => assertSupportedContent(makeContent({ version: 1 }))).toThrow(
+    expect(() => assertSupportedContent(makeContent({ version: 2 }))).toThrow(
       /Nepodporovaná verze obsahu/,
     );
   });

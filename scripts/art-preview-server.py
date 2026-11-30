@@ -56,6 +56,17 @@ def read_votes(root: Path) -> dict[str, Any]:
         return {"votes": {}, "updatedAt": None}
 
 
+def read_tts_votes(root: Path) -> dict[str, Any]:
+    path = root / "tts-votes.json"
+    if not path.is_file():
+        return {"ratings": {}, "updatedAt": None}
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+        return data if isinstance(data, dict) else {"ratings": {}, "updatedAt": None}
+    except (OSError, json.JSONDecodeError):
+        return {"ratings": {}, "updatedAt": None}
+
+
 class GalleryHandler(SimpleHTTPRequestHandler):
     server_version = "SlovickaArtPreview/1.0"
 
@@ -74,6 +85,9 @@ class GalleryHandler(SimpleHTTPRequestHandler):
         if path == "/api/votes":
             self.send_json(HTTPStatus.OK, read_votes(self.root))
             return
+        if path == "/api/tts-votes":
+            self.send_json(HTTPStatus.OK, read_tts_votes(self.root))
+            return
         if path == "/api/health":
             self.send_json(HTTPStatus.OK, {"ok": True, "time": utc_now()})
             return
@@ -83,6 +97,9 @@ class GalleryHandler(SimpleHTTPRequestHandler):
         path = urllib.parse.urlparse(self.path).path
         if path == "/api/votes":
             self.handle_votes()
+            return
+        if path == "/api/tts-votes":
+            self.handle_tts_votes()
             return
         if path == "/api/custom":
             self.handle_custom()
@@ -139,6 +156,40 @@ class GalleryHandler(SimpleHTTPRequestHandler):
         with (self.root / "votes-history.jsonl").open("a", encoding="utf-8") as history:
             history.write(json.dumps(stored, ensure_ascii=False) + "\n")
         self.send_json(HTTPStatus.OK, {"ok": True, "savedAt": stored["updatedAt"], "count": len(votes)})
+
+    def handle_tts_votes(self) -> None:
+        payload = self.read_json_body()
+        if payload is None:
+            return
+        ratings = payload.get("ratings", {})
+        if not isinstance(ratings, dict) or len(ratings) > 128:
+            self.send_json(HTTPStatus.BAD_REQUEST, {"ok": False, "error": "invalid ratings"})
+            return
+        clean: dict[str, dict[str, Any]] = {}
+        for sample, rating in ratings.items():
+            if not isinstance(sample, str) or not MACHINE_RE.fullmatch(sample):
+                self.send_json(HTTPStatus.BAD_REQUEST, {"ok": False, "error": "invalid sample"})
+                return
+            if not isinstance(rating, dict):
+                self.send_json(HTTPStatus.BAD_REQUEST, {"ok": False, "error": "invalid rating"})
+                return
+            score = rating.get("score")
+            if not isinstance(score, int) or score < 0 or score > 5:
+                self.send_json(HTTPStatus.BAD_REQUEST, {"ok": False, "error": "score must be 0-5"})
+                return
+            note = rating.get("note", "")
+            if not isinstance(note, str):
+                self.send_json(HTTPStatus.BAD_REQUEST, {"ok": False, "error": "invalid note"})
+                return
+            clean[sample] = {"score": score, "note": note[:500]}
+        stored = {"ratings": clean, "updatedAt": utc_now(), "source": "tts-preview"}
+        atomic_write(
+            self.root / "tts-votes.json",
+            json.dumps(stored, ensure_ascii=False, indent=2).encode(),
+        )
+        with (self.root / "tts-votes-history.jsonl").open("a", encoding="utf-8") as history:
+            history.write(json.dumps(stored, ensure_ascii=False) + "\n")
+        self.send_json(HTTPStatus.OK, {"ok": True, "savedAt": stored["updatedAt"], "count": len(clean)})
 
     def handle_custom_file(self) -> None:
         parsed = urllib.parse.urlparse(self.path)
