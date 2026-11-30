@@ -4,7 +4,7 @@
   "internalId": "doprava",
   "intro": "Doprava! Pojedeme autobusem, vlakem nebo letadlem.",
   "hint": "Jak se jezdí, létá a pluje.",
-  "status": "draft",
+  "status": "words-approved",
   "source": "docs/words.md — 10 témat, pracovní návrh",
   "words": [
     {
@@ -19,7 +19,19 @@
       "fact": "Autobus vozí lidi po městě i mimo něj.",
       "correct": "To je autobus.",
       "note": "Zůstává z návrhu. Dítě zná auto; autobus je větší a zastavuje pro lidi.",
-      "imageIdea": "Moderní městský autobus, řidič, otevřené dveře, lidé nastupují."
+      "imageIdea": "Moderní městský autobus, řidič, otevřené dveře, lidé nastupují.",
+      "subject": "a modern 2020s city bus in blue and white livery, driver in the cab, doors open at a bus stop, a few passengers boarding, complete vehicle, three-quarter front-left view, calm street, trees and sky, no other target vehicles",
+      "composition": "the bus is the hero, whole vehicle visible, fills about 70% of the frame, bus stop and passengers secondary",
+      "visualConflicts": [
+        "tramvaj",
+        "lokomotiva",
+        "letadlo",
+        "vrtulnik",
+        "lod"
+      ],
+      "animation": "the bus idles, the doors open and close, passengers board; seamless loop; no camera movement",
+      "placeholderIcon": "🚌",
+      "placeholderColor": "#D95C4A"
     },
     {
       "id": "tramvaj",
@@ -33,21 +45,45 @@
       "fact": "Tramvaj jezdí po kolejích v ulicích města.",
       "correct": "To je tramvaj.",
       "note": "Zůstává. Městské dítě ji zná; mimo město může být nová.",
-      "imageIdea": "Moderní tramvaj na kolejích v ulici, trolejové dráty, řidič."
+      "imageIdea": "Moderní tramvaj na kolejích v ulici, trolejové dráty, řidič.",
+      "subject": "a modern 2020s city tram in red and white livery on rails set into a street, pantograph touching overhead wires, driver in the cab, complete vehicle, three-quarter front-left view, calm street, trees and sky, no other target vehicles",
+      "composition": "the tram is the hero, whole vehicle visible, fills about 70% of the frame, rails and overhead wires clear",
+      "visualConflicts": [
+        "autobus",
+        "lokomotiva",
+        "letadlo",
+        "vrtulnik",
+        "lod"
+      ],
+      "animation": "the tram moves slowly forward, the pantograph sparks gently, the bell rings; seamless loop; no camera movement",
+      "placeholderIcon": "🚋",
+      "placeholderColor": "#C94C4C"
     },
     {
-      "id": "vlak",
-      "label": "vlak",
+      "id": "lokomotiva",
+      "label": "lokomotiva",
       "kind": "dopravní prostředek",
       "descriptions": [
-        "Je to dlouhý dopravní prostředek, který jede po kolejích.",
-        "Skládá se z lokomotivy a vagónů.",
-        "Vozí lidi i náklad daleko po celé zemi."
+        "Je to stroj, který táhne vagóny po kolejích.",
+        "Má velký motor a kabinu pro strojvedoucího.",
+        "Jezdí v čele vlaku a strojvedoucí ho řídí."
       ],
-      "fact": "Vlak jezdí po kolejích a táhne vagóny.",
-      "correct": "To je vlak.",
-      "note": "Zůstává. Od tramvaje se liší vagóny a dálkovou cestou.",
-      "imageIdea": "Moderní lokomotiva s vagóny na nádraží, kolej, strojvedoucí."
+      "fact": "Lokomotiva táhne vagóny po kolejích.",
+      "correct": "To je lokomotiva.",
+      "note": "Nahrazuje „vlak“ podle vašeho hlasování. Dítě vidí lokomotivu v čele vlaku; popis zdůrazňuje tažení vagónů.",
+      "imageIdea": "Moderní elektrická lokomotiva v čele vagónů, strojvedoucí, trať nebo nádraží.",
+      "subject": "a modern 2020s electric locomotive in red and white livery at the head of two passenger wagons, pantograph on the roof, driver in the cab, complete locomotive, three-quarter front-left view, railway track and calm station platform, no other target vehicles",
+      "composition": "the locomotive is the hero and fills about 60% of the frame, wagons partly visible behind, whole front and side clear",
+      "visualConflicts": [
+        "autobus",
+        "tramvaj",
+        "letadlo",
+        "vrtulnik",
+        "lod"
+      ],
+      "animation": "the locomotive moves slowly forward, wheels turn, the pantograph sparks gently; seamless loop; no camera movement",
+      "placeholderIcon": "🚂",
+      "placeholderColor": "#3B6EA5"
     },
     {
       "id": "letadlo",
@@ -61,7 +97,19 @@
       "fact": "Letadlo létá vysoko nad mraky.",
       "correct": "To je letadlo.",
       "note": "Zůstává. Dobře se pozná podle křídel.",
-      "imageIdea": "Moderní dopravní letadlo na obloze nebo před odletem na letišti."
+      "imageIdea": "Moderní dopravní letadlo na obloze nebo před odletem na letišti.",
+      "subject": "a modern 2020s passenger jet in white and blue livery, pilots in the cockpit, complete aircraft, three-quarter front-left view, taking off or cruising above soft clouds, calm sky, no other target vehicles",
+      "composition": "the aircraft is the hero, whole plane visible, fills about 70% of the frame, clouds and sky simple",
+      "visualConflicts": [
+        "vrtulnik",
+        "autobus",
+        "tramvaj",
+        "lokomotiva",
+        "lod"
+      ],
+      "animation": "the plane moves slowly across the sky, clouds drift; seamless loop; no camera movement",
+      "placeholderIcon": "✈️",
+      "placeholderColor": "#6E9CC4"
     },
     {
       "id": "vrtulnik",
@@ -75,7 +123,19 @@
       "fact": "Vrtulník může vzlétnout kolmo a viset ve vzduchu.",
       "correct": "To je vrtulník.",
       "note": "Zůstává. Výrazná vrtule, vysoká rozlišitelnost.",
-      "imageIdea": "Záchranářský vrtulník s pilotem, přistávací plocha, pole."
+      "imageIdea": "Záchranářský vrtulník s pilotem, přistávací plocha, pole.",
+      "subject": "a modern 2020s rescue helicopter in yellow and red livery, main and tail rotors, pilot in the cockpit, complete aircraft, three-quarter front-left view, hovering over a calm field with a landing pad, no other target vehicles",
+      "composition": "the helicopter is the hero, whole aircraft visible, fills about 70% of the frame, field and sky simple",
+      "visualConflicts": [
+        "letadlo",
+        "autobus",
+        "tramvaj",
+        "lokomotiva",
+        "lod"
+      ],
+      "animation": "the rotors spin, the helicopter hovers and shifts slightly; seamless loop; no camera movement",
+      "placeholderIcon": "🚁",
+      "placeholderColor": "#D9A441"
     },
     {
       "id": "lod",
@@ -89,7 +149,19 @@
       "fact": "Loď pluje po vodě a veze lidi nebo náklad.",
       "correct": "To je loď.",
       "note": "Zůstává. Pluje po vodě, na obrázku může být řeka i moře.",
-      "imageIdea": "Nákladní nebo osobní loď na řece, kapitán, voda a břeh."
+      "imageIdea": "Nákladní nebo osobní loď na řece, kapitán, voda a břeh.",
+      "subject": "a modern 2020s river cargo ship in blue and white livery, captain on the bridge, complete vessel, three-quarter front-left view, calm river with a low bank, trees and sky, no other target vehicles",
+      "composition": "the ship is the hero, whole vessel visible, fills about 70% of the frame, water and bank simple",
+      "visualConflicts": [
+        "autobus",
+        "tramvaj",
+        "lokomotiva",
+        "letadlo",
+        "vrtulnik"
+      ],
+      "animation": "the ship moves slowly forward, water ripples at the bow; seamless loop; no camera movement",
+      "placeholderIcon": "🚢",
+      "placeholderColor": "#3B7EA1"
     },
     {
       "id": "kolobezka",
@@ -103,7 +175,18 @@
       "fact": "Na koloběžce se odrážíš nohou od země.",
       "correct": "To je koloběžka.",
       "note": "Zůstává. Dítě možná zná odrážedlo; popis zdůrazňuje odrážení.",
-      "imageIdea": "Dítě na koloběžce v parku, přilba, odráží se nohou."
+      "imageIdea": "Dítě na koloběžce v parku, přilba, odráží se nohou.",
+      "subject": "a child riding a modern kick scooter on a park path, wearing a helmet, one foot kicking the ground, complete scooter and child, three-quarter side view, calm park, trees and sky, no bicycle",
+      "composition": "the scooter and child are the hero, whole scooter visible, fills about 65% of the frame",
+      "visualConflicts": [
+        "jizdni-kolo",
+        "autobus",
+        "tramvaj",
+        "lokomotiva"
+      ],
+      "animation": "the child kicks the ground, the scooter rolls forward; seamless loop; no camera movement",
+      "placeholderIcon": "🛴",
+      "placeholderColor": "#7FAE7A"
     },
     {
       "id": "jizdni-kolo",
@@ -117,7 +200,18 @@
       "fact": "Na jízdním kole šlapeš do pedálů.",
       "correct": "To je jízdní kolo.",
       "note": "Zůstává. Popis neříká celé „jízdní kolo“, jen jeho části.",
-      "imageIdea": "Jízdní kolo s cyklistou na stezce, košík, zvonek."
+      "imageIdea": "Jízdní kolo s cyklistou na stezce, košík, zvonek.",
+      "subject": "a child riding a modern bicycle on a park path, wearing a helmet, hands on the handlebars, complete bicycle and child, three-quarter side view, calm park, trees and sky, no kick scooter",
+      "composition": "the bicycle and child are the hero, whole bicycle visible, fills about 65% of the frame",
+      "visualConflicts": [
+        "kolobezka",
+        "autobus",
+        "tramvaj",
+        "lokomotiva"
+      ],
+      "animation": "the pedals turn, the wheels spin, the child rides forward; seamless loop; no camera movement",
+      "placeholderIcon": "🚲",
+      "placeholderColor": "#4C8C4A"
     },
     {
       "id": "semafor",
@@ -131,7 +225,18 @@
       "fact": "Semafor svítí červená, oranžová a zelená.",
       "correct": "To je semafor.",
       "note": "Zůstává. Barvy a křižovatka jsou konkrétní.",
-      "imageIdea": "Semafor na křižovatce, červená a zelená světla, auta."
+      "imageIdea": "Semafor na křižovatce, červená a zelená světla, auta.",
+      "subject": "a modern traffic light at a city intersection, red and green lights clearly visible, a few cars waiting, complete signal head and pole, three-quarter view, calm street, trees and sky, no zebra crossing in the foreground",
+      "composition": "the traffic light is the hero, whole signal head visible, fills about 60% of the frame, cars secondary",
+      "visualConflicts": [
+        "prechod",
+        "autobus",
+        "tramvaj",
+        "lokomotiva"
+      ],
+      "animation": "the lights change from red to green, cars start moving; seamless loop; no camera movement",
+      "placeholderIcon": "🚦",
+      "placeholderColor": "#D95C4A"
     },
     {
       "id": "prechod",
@@ -145,7 +250,18 @@
       "fact": "Přes přechod se chodí na druhou stranu silnice.",
       "correct": "To je přechod.",
       "note": "Zůstává. Zebra je jasný vizuální znak.",
-      "imageIdea": "Přechod pro chodce s bílými pruhy, chodec, auto zastavuje."
+      "imageIdea": "Přechod pro chodce s bílými pruhy, chodec, auto zastavuje.",
+      "subject": "a zebra pedestrian crossing on a calm city street, a pedestrian walking across, a car stopped before the stripes, complete crossing visible, three-quarter view, trees and sky, no traffic light in the foreground",
+      "composition": "the zebra crossing is the hero, the white stripes fill the lower half, pedestrian and stopped car secondary",
+      "visualConflicts": [
+        "semafor",
+        "autobus",
+        "tramvaj",
+        "lokomotiva"
+      ],
+      "animation": "the pedestrian walks across, the car waits; seamless loop; no camera movement",
+      "placeholderIcon": "🚸",
+      "placeholderColor": "#E6B85C"
     },
     {
       "id": "zastavka",
@@ -159,7 +275,18 @@
       "fact": "Na zastávce lidé čekají na autobus nebo tramvaj.",
       "correct": "To je zastávka.",
       "note": "Nahrazuje „nastupovat“ z původního návrhu. Konkrétní místo, lépe se kreslí.",
-      "imageIdea": "Autobusová zastávka s přístřeškem, označení, lidé čekají."
+      "imageIdea": "Autobusová zastávka s přístřeškem, označení, lidé čekají.",
+      "subject": "a modern bus stop with a small shelter, a sign with a line number, two people waiting, a city bus approaching in the background, complete stop, three-quarter view, calm street, trees and sky, no train station or airport",
+      "composition": "the bus stop shelter and sign are the hero, whole stop visible, fills about 65% of the frame, bus secondary",
+      "visualConflicts": [
+        "nadrazi",
+        "letiste",
+        "tramvaj",
+        "lokomotiva"
+      ],
+      "animation": "the bus approaches, the people look up, the shelter stays still; seamless loop; no camera movement",
+      "placeholderIcon": "🚏",
+      "placeholderColor": "#6E9CC4"
     },
     {
       "id": "nadrazi",
@@ -173,7 +300,18 @@
       "fact": "Z nádraží odjíždějí vlaky.",
       "correct": "To je nádraží.",
       "note": "Nahrazuje „cestovat“. Budova s vlakem, konkrétní.",
-      "imageIdea": "Vlakové nádraží, hala, nástupiště, vlak a cestující."
+      "imageIdea": "Vlakové nádraží, hala, nástupiště, vlak a cestující.",
+      "subject": "a traditional Czech railway station building with a clock and large windows, a platform with a modern locomotive and wagons, a few passengers with luggage, complete station, three-quarter view, calm sky, no airport",
+      "composition": "the station building is the hero, whole building visible, fills about 70% of the frame, train and platform secondary",
+      "visualConflicts": [
+        "letiste",
+        "zastavka",
+        "autobus",
+        "tramvaj"
+      ],
+      "animation": "the train arrives slowly, passengers wait, the station clock hands move; seamless loop; no camera movement",
+      "placeholderIcon": "🚉",
+      "placeholderColor": "#8A8F98"
     },
     {
       "id": "letiste",
@@ -187,7 +325,18 @@
       "fact": "Z letiště odlétají letadla do jiných zemí.",
       "correct": "To je letiště.",
       "note": "Nahrazuje „brzdit“. Letadlo a hala, konkrétní.",
-      "imageIdea": "Letiště, odbavovací hala, letadlo za oknem, cestující s kufry."
+      "imageIdea": "Letiště, odbavovací hala, letadlo za oknem, cestující s kufry.",
+      "subject": "a modern airport terminal with a large glass hall, a passenger jet visible outside, travelers with suitcases inside, complete terminal, three-quarter view, calm sky, no train station",
+      "composition": "the terminal hall is the hero, whole hall visible, fills about 70% of the frame, aircraft and travelers secondary",
+      "visualConflicts": [
+        "nadrazi",
+        "zastavka",
+        "autobus",
+        "tramvaj"
+      ],
+      "animation": "travelers walk with suitcases, the aircraft taxis outside; seamless loop; no camera movement",
+      "placeholderIcon": "🛫",
+      "placeholderColor": "#6E9CC4"
     },
     {
       "id": "kufr",
@@ -201,7 +350,18 @@
       "fact": "Do kufru si sbalíš věci na cestu.",
       "correct": "To je kufr.",
       "note": "Nahrazuje „zatáčet“. Cestovní předmět, dobře se pozná.",
-      "imageIdea": "Cestovní kufr s kolečky a držadlem, na letišti nebo v hale."
+      "imageIdea": "Cestovní kufr s kolečky a držadlem, na letišti nebo v hale.",
+      "subject": "a modern hard-shell travel suitcase with wheels and a handle, standing upright in an airport hall, a small luggage tag, complete suitcase, three-quarter view, calm hall, no people",
+      "composition": "the suitcase is the hero, whole object visible, fills about 65% of the frame",
+      "visualConflicts": [
+        "letiste",
+        "autobus",
+        "tramvaj",
+        "lokomotiva"
+      ],
+      "animation": "the suitcase wheels roll slightly, the handle moves; seamless loop; no camera movement",
+      "placeholderIcon": "🧳",
+      "placeholderColor": "#B08968"
     },
     {
       "id": "volant",
@@ -215,7 +375,18 @@
       "fact": "Volantem řidič otáčí auto doleva nebo doprava.",
       "correct": "To je volant.",
       "note": "Nahrazuje „rychlý“. Část auta, kterou dítě vidí.",
-      "imageIdea": "Interiér auta, ruce řidiče na volantu, palubní deska."
+      "imageIdea": "Interiér auta, ruce řidiče na volantu, palubní deska.",
+      "subject": "a modern car interior from the driver seat, a round steering wheel with a clean dashboard, the driver hands on the wheel, complete wheel visible, three-quarter view, calm road through the windshield, no other target vehicles",
+      "composition": "the steering wheel is the hero, whole wheel visible, fills about 60% of the frame, dashboard secondary",
+      "visualConflicts": [
+        "autobus",
+        "tramvaj",
+        "lokomotiva",
+        "letadlo"
+      ],
+      "animation": "the hands turn the wheel slightly left and right, the road shifts; seamless loop; no camera movement",
+      "placeholderIcon": "🛞",
+      "placeholderColor": "#5B5142"
     },
     {
       "id": "helma",
@@ -229,7 +400,18 @@
       "fact": "Helma chrání hlavu při jízdě i při práci.",
       "correct": "To je helma.",
       "note": "Nahrazuje „hlučný“. Ochranný předmět, známý z kola.",
-      "imageIdea": "Cyklistická helma s páskem, vedle kolo nebo dítě."
+      "imageIdea": "Cyklistická helma s páskem, vedle kolo nebo dítě.",
+      "subject": "a modern bicycle helmet with a clear strap and vents, resting on a wooden bench beside a bicycle, complete helmet, three-quarter view, calm park, trees and sky, no rider",
+      "composition": "the helmet is the hero, whole helmet visible, fills about 60% of the frame, bicycle partly visible",
+      "visualConflicts": [
+        "jizdni-kolo",
+        "kolobezka",
+        "autobus",
+        "tramvaj"
+      ],
+      "animation": "the helmet strap sways slightly, light moves on the shell; seamless loop; no camera movement",
+      "placeholderIcon": "⛑️",
+      "placeholderColor": "#D95C4A"
     }
   ]
 }

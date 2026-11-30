@@ -6,7 +6,7 @@
 
 Tento dokument zachycuje aktuální návrh kategorií a slov. Slova zatím nejsou jednotlivě finálně potvrzena.
 
-**Aktuální stav (30. 11. 2026):** Téma **Doprava a cestování** má zpracované kandidáty a popisy v `docs/word-candidates/doprava.json` a čeká na review v `words.html`. Ostatní témata jsou zatím původní pracovní návrh.
+**Aktuální stav (30. 11. 2026):** Slova tématu **Doprava a cestování** jsou odsouhlasená a mají plné texty v `docs/word-candidates/doprava.json`; obrázky čekají na review v `doprava-images.html`. Ostatní témata jsou zatím původní pracovní návrh.
 
 ## 1. Doma
 
@@ -105,9 +105,11 @@ Tento dokument zachycuje aktuální návrh kategorií a slov. Slova zatím nejso
 
 ## 6. Doprava a cestování
 
+**Stav:** slova odsouhlasena 30. 11. 2026; plné texty v `docs/word-candidates/doprava.json`.
+
 1. autobus
 2. tramvaj
-3. vlak
+3. lokomotiva
 4. letadlo
 5. vrtulník
 6. loď
@@ -115,12 +117,12 @@ Tento dokument zachycuje aktuální návrh kategorií a slov. Slova zatím nejso
 8. jízdní kolo
 9. semafor
 10. přechod
-11. brzdit
-12. zatáčet
-13. cestovat
-14. nastupovat
-15. rychlý
-16. hlučný
+11. zastávka
+12. nádraží
+13. letiště
+14. kufr
+15. volant
+16. helma
 
 ## 7. Lidské tělo a smysly
 

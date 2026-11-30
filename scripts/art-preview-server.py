@@ -78,6 +78,17 @@ def read_word_votes(root: Path) -> dict[str, Any]:
         return {"votes": {}, "updatedAt": None}
 
 
+def read_image_votes(root: Path) -> dict[str, Any]:
+    path = root / "image-votes.json"
+    if not path.is_file():
+        return {"votes": {}, "updatedAt": None}
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+        return data if isinstance(data, dict) else {"votes": {}, "updatedAt": None}
+    except (OSError, json.JSONDecodeError):
+        return {"votes": {}, "updatedAt": None}
+
+
 class GalleryHandler(SimpleHTTPRequestHandler):
     server_version = "SlovickaArtPreview/1.0"
 
@@ -102,6 +113,9 @@ class GalleryHandler(SimpleHTTPRequestHandler):
         if path == "/api/word-votes":
             self.send_json(HTTPStatus.OK, read_word_votes(self.root))
             return
+        if path == "/api/image-votes":
+            self.send_json(HTTPStatus.OK, read_image_votes(self.root))
+            return
         if path == "/api/health":
             self.send_json(HTTPStatus.OK, {"ok": True, "time": utc_now()})
             return
@@ -117,6 +131,9 @@ class GalleryHandler(SimpleHTTPRequestHandler):
             return
         if path == "/api/word-votes":
             self.handle_word_votes()
+            return
+        if path == "/api/image-votes":
+            self.handle_image_votes()
             return
         if path == "/api/custom":
             self.handle_custom()
@@ -265,6 +282,64 @@ class GalleryHandler(SimpleHTTPRequestHandler):
             json.dumps(stored, ensure_ascii=False, indent=2).encode(),
         )
         with (self.root / "word-votes-history.jsonl").open("a", encoding="utf-8") as history:
+            history.write(json.dumps(stored, ensure_ascii=False) + "\n")
+        self.send_json(HTTPStatus.OK, {"ok": True, "savedAt": stored["updatedAt"], "count": len(clean)})
+
+    def handle_image_votes(self) -> None:
+        payload = self.read_json_body()
+        if payload is None:
+            return
+        votes = payload.get("votes", {})
+        if not isinstance(votes, dict) or len(votes) > 32:
+            self.send_json(HTTPStatus.BAD_REQUEST, {"ok": False, "error": "invalid votes"})
+            return
+        clean: dict[str, dict[str, Any]] = {}
+        for topic, topic_votes in votes.items():
+            if not isinstance(topic, str) or not MACHINE_RE.fullmatch(topic):
+                self.send_json(HTTPStatus.BAD_REQUEST, {"ok": False, "error": "invalid topic"})
+                return
+            if not isinstance(topic_votes, dict) or len(topic_votes) > 64:
+                self.send_json(HTTPStatus.BAD_REQUEST, {"ok": False, "error": "invalid image votes"})
+                return
+            clean_topic: dict[str, dict[str, Any]] = {}
+            for word, vote in topic_votes.items():
+                if not isinstance(word, str) or not MACHINE_RE.fullmatch(word):
+                    self.send_json(HTTPStatus.BAD_REQUEST, {"ok": False, "error": "invalid word"})
+                    return
+                if not isinstance(vote, dict) or vote.get("status") not in {
+                    "keep",
+                    "improve",
+                    "regenerate",
+                    "drop",
+                }:
+                    self.send_json(
+                        HTTPStatus.BAD_REQUEST,
+                        {"ok": False, "error": "invalid status"},
+                    )
+                    return
+                score = vote.get("score")
+                if not isinstance(score, int) or score < 0 or score > 5:
+                    self.send_json(
+                        HTTPStatus.BAD_REQUEST,
+                        {"ok": False, "error": "score must be 0-5"},
+                    )
+                    return
+                note = vote.get("note", "")
+                if not isinstance(note, str):
+                    self.send_json(HTTPStatus.BAD_REQUEST, {"ok": False, "error": "invalid note"})
+                    return
+                clean_topic[word] = {
+                    "status": vote["status"],
+                    "score": score,
+                    "note": note[:500],
+                }
+            clean[topic] = clean_topic
+        stored = {"votes": clean, "updatedAt": utc_now(), "source": "image-preview"}
+        atomic_write(
+            self.root / "image-votes.json",
+            json.dumps(stored, ensure_ascii=False, indent=2).encode(),
+        )
+        with (self.root / "image-votes-history.jsonl").open("a", encoding="utf-8") as history:
             history.write(json.dumps(stored, ensure_ascii=False) + "\n")
         self.send_json(HTTPStatus.OK, {"ok": True, "savedAt": stored["updatedAt"], "count": len(clean)})
 

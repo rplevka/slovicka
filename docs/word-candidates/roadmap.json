@@ -4,7 +4,7 @@
     {
       "id": "doprava",
       "name": "Doprava a cestování",
-      "status": "draft",
+      "status": "words-approved",
       "intro": "Doprava! Pojedeme autobusem, vlakem nebo letadlem.",
       "hint": "Jak se jezdí, létá a pluje."
     },

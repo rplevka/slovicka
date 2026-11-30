@@ -45,3 +45,9 @@ python3 scripts/build-word-candidates.py
 ```
 
 to merge them into `.art-preview/word-candidates.json`. A topic with no source file appears in the page as “waiting” with no words. The server exposes `GET /api/word-votes` and `POST /api/word-votes` for this page.
+
+## Topic image cards
+
+Once a topic's words are settled, its generated cards are reviewed in a topic-specific page. The first one is `doprava-images.html`; it reads the same `word-candidates.json` and expects full images at `.art-preview/<topic>/<word>.webp` and thumbnails at `.art-preview/<topic>/thumbs/<word>.webp`. Each card can be marked **keep / improve / regenerate / drop**, rated 1–5, and given a note. **Uložit hlasování** writes `.art-preview/image-votes.json` and appends to `image-votes-history.jsonl`.
+
+The server exposes `GET /api/image-votes` and `POST /api/image-votes` for this page.
