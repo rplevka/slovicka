@@ -11,6 +11,17 @@ The files in this folder are the single source of truth for the visual style.
 
 Do not copy the style prompt into individual prompts. The tools load it from here, so every asset uses the same text. If the style changes, change it in one place and regenerate.
 
+## Recraft custom style
+
+The approved old-encyclopedia look is saved as a reusable Recraft style:
+
+- **Name:** Slovicka old encyclopedia
+- **Style ID:** `2effd99f-8a91-4e2b-ad17-461765657c1d`
+- **Model:** `recraftv4_1_raster`
+- **Recipe:** `tools/assetgen/style/recraft-style.json`
+
+Use it by passing `input_style_id` to Recraft `generate_image` or `image_to_image`; do not also pass `input_style`. The prompt should describe the subject, modern machine design, action, driver and simple farm background. Do not re-describe the style in the prompt.
+
 ## The one rule
 
 A consistent style comes from four things staying the same:

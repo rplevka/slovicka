@@ -1,0 +1,31 @@
+{
+  "name": "Slovicka old encyclopedia",
+  "style_id": "2effd99f-8a91-4e2b-ad17-461765657c1d",
+  "model": "recraftv4_1_raster",
+  "private": true,
+  "created_at": "2026-11-30",
+  "style_prompt": "Hand-inked, cross-hatched illustration with soft watercolor tint on aged paper, old encyclopedia hand illustration style, realistic. Muted natural palette, fine ink linework, visible crosshatching, subtle watercolor washes, warm aged-paper texture. Clearly drawn, not photographic. Square composition, no border, no frame, no text, no logos.",
+  "reference_images": [
+    {
+      "name": "traktor",
+      "url": "https://img.recraft.ai/tia7wQWIRT5K6jRAA6re5AAguvzaqClTGE4JSko2QIg/raw:1/plain/abs://prod/images/427e4b2b-e856-49f0-9a34-ad31f4ed57b2"
+    },
+    {
+      "name": "kombajn",
+      "url": "https://img.recraft.ai/8LaCRbHh7qOMk1pKwXyD0x8tp8LQYsRyseBML_j6RgU/raw:1/plain/abs://prod/images/4f14b981-2962-40b4-b65c-b06f099b1591"
+    },
+    {
+      "name": "kurnik",
+      "url": "https://img.recraft.ai/T1kY-Ion3os4n8f7HzQSfc8zg08Tc_V0dR638HjZj68/raw:1/plain/abs://prod/images/110238ea-6f0d-4296-a5b8-5c09bff335fa"
+    },
+    {
+      "name": "stodola",
+      "url": "https://img.recraft.ai/v9Dw24BUNSCS5mhBdpl2sH5lNIwTT5bZ1i_sv8S2d2U/raw:1/plain/abs://prod/images/d8c2abfd-2701-443a-8b0f-1151388f94ef"
+    },
+    {
+      "name": "sekacka",
+      "url": "https://img.recraft.ai/6lHnX-ioGO14VxarWNEH2GseeOpOv0Hea7ycK0GetCQ/raw:1/plain/abs://prod/images/25dda556-c76b-40ae-8cc6-169cea857a21"
+    }
+  ],
+  "usage": "Pass style_id as input_style_id to Recraft generate_image/image_to_image. Do not combine input_style_id with input_style. Omit model to use recraftv4_1_raster, or pass recraftv4_1_raster explicitly. The text prompt should describe the subject, modern machine design, action, driver and simple farm background; the style itself should not be re-described."
+}

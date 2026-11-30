@@ -23,6 +23,7 @@ To refresh the page after generating new images, rebuild the modern/vintage WebP
 - **Select** one candidate per machine; clicking a different candidate on the same machine replaces that machine's vote. A vote can also be cleared per machine, or all votes cleared at once.
 - **Save choices** sends the current draft to the server, which writes `.art-preview/votes.json`. Saving again overwrites the file with the latest choices, and each save appends a line to `.art-preview/votes-history.jsonl`.
 - **Custom URL**: each machine has a form that downloads an http(s) image through the server into `.art-preview/references/custom/` and selects it. Only JPEG, PNG, WebP and GIF up to 15 MB are accepted.
+- **File upload**: each machine also has a file picker that posts the image bytes directly to the server and saves them in the same custom folder. This is the way to use an image that exists only in the chat or on the local device.
 - **Copy summary** copies a plain-text list of the current choices for pasting into chat.
 
 The server exposes `GET /api/votes`, `POST /api/votes`, `POST /api/custom` and `GET /api/health` in addition to the static files. Votes and custom images are ordinary files under `.art-preview/`; back them up or edit them there if needed.
