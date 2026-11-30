@@ -2,7 +2,7 @@
 
 Initial version of the Czech vocabulary game for a 5–6-year-old native speaker. The first topic is **Farma**: 16 words on a 4×4 board — machines, buildings, crops and seeds.
 
-The app is a static React PWA. It ships generated Czech speech (MP3, Azure `cs-CZ-VlastaNeural`) and a complete set of hand-inked, cross-hatched watercolor illustrations on aged paper for all 16 words. The drawing technique is old-school; the farm subjects are modern 2020s designs.
+The app is a static React PWA. It ships generated Czech speech (MP3, ElevenLabs **Kristýna** on `eleven_v4`) and a complete set of hand-inked, cross-hatched watercolor illustrations on aged paper for all 16 words. The drawing technique is old-school; the farm subjects are modern 2020s designs.
 
 ## Run
 
@@ -71,9 +71,25 @@ cd tools/assetgen
   --out ../../.tmp/mock-assets
 ```
 
-Do not run the mock provider against `public/assets`: it replaces the committed Azure audio and Recraft artwork with placeholder WAV/SVG files.
+Do not run the mock provider against `public/assets`: it replaces the committed speech and Recraft artwork with placeholder WAV/SVG files.
 
-Mock TTS writes short beep WAV placeholders. Production speech uses Azure Speech with the dedicated provider:
+Mock TTS writes short beep WAV placeholders. The shipped Farma set uses **ElevenLabs Kristýna** on `eleven_v4`:
+
+```dotenv
+TTS_PROVIDER=elevenlabs
+ELEVENLABS_API_KEY=...
+ELEVENLABS_VOICE_ID=ddTFUOkzYhNsqPMyUMfA
+ELEVENLABS_MODEL=eleven_v4
+ELEVENLABS_OUTPUT_FORMAT=mp3_44100_128
+ELEVENLABS_LANGUAGE_CODE=cs
+ELEVENLABS_STABILITY=0.5
+ELEVENLABS_SIMILARITY_BOOST=0.75
+ELEVENLABS_USE_SPEAKER_BOOST=true
+```
+
+`ELEVENLABS_STYLE` and `ELEVENLABS_SPEED` are optional; `eleven_v4` does not support speed. The provider sends plain text (no SSML) and does not trim silence. The direct ElevenLabs API on the **free plan** rejects library voices with HTTP 402, so this set was generated through the ElevenLabs MCP; regenerating it through the API needs a paid plan or the MCP route.
+
+Azure Vlasta remains the fallback voice:
 
 ```dotenv
 TTS_PROVIDER=azure
@@ -93,36 +109,21 @@ TTS_TRIM_TRAILING_MS=60
 TTS_TRIM_THRESHOLD_DB=-45
 ```
 
-Vlasta has no Azure style/role presets. The provider uses `prosody` for rate and pitch and `mstts:silence` to shorten sentence pauses. Azure pads short clips to a minimum length, so the toolkit also trims leading/trailing silence with ffmpeg after synthesis.
+Vlasta has no Azure style/role presets. The Azure provider uses `prosody` for rate and pitch and `mstts:silence` to shorten sentence pauses. Azure pads short clips to a minimum length, so the toolkit also trims leading/trailing silence with ffmpeg after synthesis.
 
 The only native Czech Azure voices are Vlasta (female) and Antonín (male). Some multilingual voices list Czech as a secondary locale, but they speak it with a foreign accent; Antonín is the alternative if Vlasta does not fit. For higher fidelity, set `AZURE_OUTPUT_FORMAT=audio-48khz-192kbitrate-mono-mp3` before regenerating.
-
-ElevenLabs is available as an alternative TTS provider for voice experiments, but the shipped build still uses Azure. To use it, set:
-
-```dotenv
-TTS_PROVIDER=elevenlabs
-ELEVENLABS_API_KEY=...
-ELEVENLABS_VOICE_ID=...
-ELEVENLABS_MODEL=eleven_v4
-ELEVENLABS_OUTPUT_FORMAT=mp3_44100_128
-ELEVENLABS_LANGUAGE_CODE=cs
-ELEVENLABS_STABILITY=0.5
-ELEVENLABS_SIMILARITY_BOOST=0.75
-ELEVENLABS_USE_SPEAKER_BOOST=true
-```
-
-`ELEVENLABS_STYLE` and `ELEVENLABS_SPEED` are optional; `eleven_v4` does not support speed. The provider sends plain text (no SSML) and does not trim silence.
 
 Keep provider keys in `tools/assetgen/.env` only; it is git-ignored. Generate the production speech with:
 
 ```bash
 cd tools/assetgen
-.venv/bin/assetgen tts --provider azure \
+.venv/bin/assetgen tts --provider elevenlabs \
+  --voice ddTFUOkzYhNsqPMyUMfA --model eleven_v4 \
   --manifest ../../public/content/zemedelske-stroje.json \
   --force --concurrency 1
 ```
 
-The Azure F0 tier rate-limits around 20 requests per minute and the client honors `Retry-After`. The app reads the manifests, so file formats can change from WAV/SVG to MP3/WebP without app changes.
+For the Azure fallback, use `--provider azure` with the Azure settings above. The Azure F0 tier rate-limits around 20 requests per minute and the client honors `Retry-After`. The app reads the manifests, so file formats can change from WAV/SVG to MP3/WebP without app changes.
 
 ## Docker and Portainer
 
