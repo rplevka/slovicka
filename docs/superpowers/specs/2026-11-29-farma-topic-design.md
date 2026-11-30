@@ -133,7 +133,7 @@ Removed: `mlátička`, `válec`, `brány`, `rozmetadlo`, `sběrací vůz`, `mul�
 - Remove old image and audio assets for the seven removed words.
 - Reuse existing audio where the text and voice settings are unchanged; regenerate changed lines and the category intro.
 - Add 7 new word sets: `balikovač` plus six farm words.
-- Remove stale audio/image manifest entries; `check-assets` must report 16 images and 115 audio clips.
+- Remove stale audio/image manifest entries; `check-assets` must report 16 images and 120 audio clips.
 - The content file stays `public/content/zemedelske-stroje.json`; only the display name/intro change.
 - Update `MenuScreen` hint text, README and design docs.
 

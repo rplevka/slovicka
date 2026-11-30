@@ -13,6 +13,9 @@ import { createInitialState, gameReducer } from './game/reducer';
 import type { GameContent } from './game/types';
 
 const MIN_FEEDBACK_MS = 700;
+const NEXT_ROUND_PAUSE_MS = 900;
+const LAST_WORD_PAUSE_MS = 600;
+const NEXT_PHRASE_COUNT = 5;
 
 export function App() {
   const [content, setContent] = useState<GameContent | null>(null);
@@ -65,21 +68,26 @@ export function App() {
     if (state.phase !== 'correct' || !content || !state.feedbackWordId) return;
     let cancelled = false;
     const praiseId = `ui-praise-${1 + Math.floor(Math.random() * 5)}`;
-    void Promise.all([
-      audio.sequence([
+    const isLast = state.solved.length >= state.words.length;
+    const intermezzo = isLast
+      ? undefined
+      : content.audio[nextPhraseId()] ?? content.audio['ui-next-1'];
+    void audio
+      .sequence([
         content.audio[praiseId] ?? content.audio['ui-praise-1'],
         content.audio[`${state.feedbackWordId}-correct`],
         content.audio[`${state.feedbackWordId}-fact`],
-      ]),
-      delay(900),
-    ]).then(() => {
-      if (!cancelled) dispatch({ type: 'ADVANCE' });
-    });
+        intermezzo,
+      ])
+      .then(() => delay(isLast ? LAST_WORD_PAUSE_MS : NEXT_ROUND_PAUSE_MS))
+      .then(() => {
+        if (!cancelled) dispatch({ type: 'ADVANCE' });
+      });
     return () => {
       cancelled = true;
       audio.stop();
     };
-  }, [state.phase, state.feedbackWordId, content]);
+  }, [state.phase, state.feedbackWordId, state.solved.length, state.words.length, content]);
 
   useEffect(() => {
     if (state.phase !== 'wrong' || !content) return;
@@ -87,9 +95,12 @@ export function App() {
     const retryId = `ui-retry-${1 + Math.floor(Math.random() * 4)}`;
     const retryUrl = content.audio[retryId] ?? content.audio['ui-retry-1'];
 
-    void Promise.all([audio.sequence([retryUrl]), delay(MIN_FEEDBACK_MS)]).then(() => {
-      if (!cancelled) dispatch({ type: 'RETRY' });
-    });
+    void audio
+      .sequence([retryUrl])
+      .then(() => delay(MIN_FEEDBACK_MS))
+      .then(() => {
+        if (!cancelled) dispatch({ type: 'RETRY' });
+      });
     return () => {
       cancelled = true;
       audio.stop();
@@ -99,20 +110,25 @@ export function App() {
   useEffect(() => {
     if (state.phase !== 'revealing' || !content || !state.feedbackWordId) return;
     let cancelled = false;
-    void Promise.all([
-      audio.sequence([
+    const isLast = state.solved.length >= state.words.length;
+    const intermezzo = isLast
+      ? undefined
+      : content.audio[nextPhraseId()] ?? content.audio['ui-next-1'];
+    void audio
+      .sequence([
         content.audio[`${state.feedbackWordId}-reveal`],
         content.audio[`${state.feedbackWordId}-fact`],
-      ]),
-      delay(1100),
-    ]).then(() => {
-      if (!cancelled) dispatch({ type: 'ADVANCE' });
-    });
+        intermezzo,
+      ])
+      .then(() => delay(isLast ? LAST_WORD_PAUSE_MS : NEXT_ROUND_PAUSE_MS))
+      .then(() => {
+        if (!cancelled) dispatch({ type: 'ADVANCE' });
+      });
     return () => {
       cancelled = true;
       audio.stop();
     };
-  }, [state.phase, state.feedbackWordId, content]);
+  }, [state.phase, state.feedbackWordId, state.solved.length, state.words.length, content]);
 
   useEffect(() => {
     if (state.phase !== 'intro' || !content) return;
@@ -250,4 +266,8 @@ function delay(ms: number): Promise<void> {
   return new Promise((resolve) => {
     window.setTimeout(resolve, ms);
   });
+}
+
+function nextPhraseId(): string {
+  return `ui-next-${1 + Math.floor(Math.random() * NEXT_PHRASE_COUNT)}`;
 }

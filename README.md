@@ -60,7 +60,7 @@ public/assets/audio/categories/*.mp3
 public/assets/audio/ui/*.mp3
 ```
 
-The production set is **115 audio clips**: 16 words × 6 clips, minus the `kravín` fact because that word has no fact, plus the category intro and 19 UI lines. `fact` is optional in the content and asset manifests; when it is absent, the pipeline skips `-fact` and the app goes straight from the final description to the correct/reveal feedback.
+The production set is **120 audio clips**: 16 words × 6 clips, minus the `kravín` fact because that word has no fact, plus the category intro, 19 UI lines and 5 next-round phrases. `fact` is optional in the content and asset manifests; when it is absent, the pipeline skips `-fact` and the app goes straight from the final description to the correct/reveal feedback.
 
 For a throwaway mock set, point the toolkit at a temp directory:
 

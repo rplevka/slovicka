@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T16:47:51.034320Z",
+  "generatedAt": "2026-11-30T19:13:20.222638Z",
   "category": "zemedelske-stroje",
   "provider": "elevenlabs",
   "voice": "ddTFUOkzYhNsqPMyUMfA",
@@ -1292,6 +1292,71 @@
       "voice": "ddTFUOkzYhNsqPMyUMfA",
       "format": "mp3",
       "bytes": 30961
+    },
+    {
+      "id": "ui-next-1",
+      "kind": "ui",
+      "text": "Jdeme na další!",
+      "file": "audio/ui/next-1.mp3",
+      "duration": 1.44,
+      "hash": "7eabfd1df461cf0f1c5fb15460d218ffc89c52aacb91d8c76d356f307e36bf3c",
+      "provider": "elevenlabs",
+      "model": "eleven_v4",
+      "voice": "ddTFUOkzYhNsqPMyUMfA",
+      "format": "mp3",
+      "bytes": 41410
+    },
+    {
+      "id": "ui-next-2",
+      "kind": "ui",
+      "text": "Zkusíme další.",
+      "file": "audio/ui/next-2.mp3",
+      "duration": 1.36,
+      "hash": "e09f8b885af7e9e964392d78fe5663eee9d225e2009b4493376070d45395d880",
+      "provider": "elevenlabs",
+      "model": "eleven_v4",
+      "voice": "ddTFUOkzYhNsqPMyUMfA",
+      "format": "mp3",
+      "bytes": 40156
+    },
+    {
+      "id": "ui-next-3",
+      "kind": "ui",
+      "text": "Tak co bude následovat?",
+      "file": "audio/ui/next-3.mp3",
+      "duration": 2.08,
+      "hash": "4389e1f38aeec99ecc44445f05b733be41a61cefeb421e34cd17c75776b1a386",
+      "provider": "elevenlabs",
+      "model": "eleven_v4",
+      "voice": "ddTFUOkzYhNsqPMyUMfA",
+      "format": "mp3",
+      "bytes": 51441
+    },
+    {
+      "id": "ui-next-4",
+      "kind": "ui",
+      "text": "Další hádanka!",
+      "file": "audio/ui/next-4.mp3",
+      "duration": 1.44,
+      "hash": "a0f21554ba81f10e82d771da9c615ddecef5f97e51c0d3ac651bbefa3afe804e",
+      "provider": "elevenlabs",
+      "model": "eleven_v4",
+      "voice": "ddTFUOkzYhNsqPMyUMfA",
+      "format": "mp3",
+      "bytes": 41410
+    },
+    {
+      "id": "ui-next-5",
+      "kind": "ui",
+      "text": "A teď něco nového.",
+      "file": "audio/ui/next-5.mp3",
+      "duration": 1.84,
+      "hash": "49cf0bbcd348dd5e7016456b8a8ea86933cbe92eaf5fb7471745a9c478b26fc1",
+      "provider": "elevenlabs",
+      "model": "eleven_v4",
+      "voice": "ddTFUOkzYhNsqPMyUMfA",
+      "format": "mp3",
+      "bytes": 47680
     },
     {
       "id": "ui-play",

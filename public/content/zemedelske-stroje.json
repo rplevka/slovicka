@@ -419,6 +419,26 @@
     {
       "id": "tap-for-sound",
       "text": "Ťukni pro zvuk."
+    },
+    {
+      "id": "next-1",
+      "text": "Jdeme na další!"
+    },
+    {
+      "id": "next-2",
+      "text": "Zkusíme další."
+    },
+    {
+      "id": "next-3",
+      "text": "Tak co bude následovat?"
+    },
+    {
+      "id": "next-4",
+      "text": "Další hádanka!"
+    },
+    {
+      "id": "next-5",
+      "text": "A teď něco nového."
     }
   ]
 }

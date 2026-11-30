@@ -49,6 +49,9 @@ vi.mock('./game/content', () => {
   for (let index = 1; index <= 4; index += 1) {
     audioUrls[`ui-retry-${index}`] = `ui-retry-${index}.mp3`;
   }
+  for (let index = 1; index <= 5; index += 1) {
+    audioUrls[`ui-next-${index}`] = `ui-next-${index}.mp3`;
+  }
 
   return {
     loadGameContent: vi.fn().mockResolvedValue({
@@ -122,7 +125,7 @@ describe('App', () => {
     expect(screen.getByLabelText('0 z 4 slov')).toBeTruthy();
   });
 
-  it('plays praise, the target word, and its fact after a correct answer', async () => {
+  it('plays praise, the target word, its fact, and a next-round phrase after a correct answer', async () => {
     await startGame();
     const index = targetIndex();
 
@@ -133,6 +136,7 @@ describe('App', () => {
     const urls = playedUrls();
     expect(urls.some((url) => url.startsWith('ui-praise-'))).toBe(true);
     expect(urls).toContain(`word-${index}-fact.mp3`);
+    expect(urls.some((url) => url.startsWith('ui-next-'))).toBe(true);
   });
 
   it('advances the clue on a miss and never plays the wrong card name', async () => {
