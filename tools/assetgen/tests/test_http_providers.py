@@ -1,4 +1,5 @@
 import base64
+import json
 
 import httpx
 import respx
@@ -81,6 +82,51 @@ def test_azure_tts_ssml(monkeypatch):
     assert result.provider == "azure"
     assert result.ext == "mp3"
     assert result.data == audio
+
+
+def test_elevenlabs_tts_request(monkeypatch):
+    monkeypatch.setenv("TTS_PROVIDER", "elevenlabs")
+    monkeypatch.setenv("ELEVENLABS_API_KEY", "secret")
+    monkeypatch.setenv("ELEVENLABS_VOICE_ID", "voice123")
+    monkeypatch.setenv("ELEVENLABS_MODEL", "eleven_v4")
+    monkeypatch.setenv("ELEVENLABS_OUTPUT_FORMAT", "mp3_44100_128")
+    monkeypatch.setenv("ELEVENLABS_LANGUAGE_CODE", "cs")
+    monkeypatch.setenv("ELEVENLABS_STABILITY", "0.4")
+    monkeypatch.setenv("ELEVENLABS_SIMILARITY_BOOST", "0.8")
+    monkeypatch.setenv("ELEVENLABS_USE_SPEAKER_BOOST", "true")
+    monkeypatch.delenv("ELEVENLABS_STYLE", raising=False)
+    monkeypatch.delenv("ELEVENLABS_SPEED", raising=False)
+    audio = b"ID3\x04\x00\x00\x00\x00\x00\x00"
+
+    with respx.mock(assert_all_called=False) as mock:
+        route = mock.post(
+            "https://api.elevenlabs.io/v1/text-to-speech/voice123?output_format=mp3_44100_128",
+        ).mock(
+            return_value=httpx.Response(
+                200,
+                content=audio,
+                headers={"content-type": "audio/mpeg"},
+            ),
+        )
+        result = synthesize(text="Ahoj & <světe>", voice=None, model=None, fmt="mp3")
+
+    assert route.called
+    request = route.calls[0].request
+    assert request.headers["xi-api-key"] == "secret"
+    assert request.headers["Accept"] == "audio/mpeg"
+    body = json.loads(request.content)
+    assert body["text"] == "Ahoj & <světe>"
+    assert body["model_id"] == "eleven_v4"
+    assert body["language_code"] == "cs"
+    assert body["voice_settings"] == {
+        "stability": 0.4,
+        "similarity_boost": 0.8,
+        "use_speaker_boost": True,
+    }
+    assert result.provider == "elevenlabs"
+    assert result.ext == "mp3"
+    assert result.data == audio
+    assert result.voice == "voice123"
 
 
 def test_image_http_base64(monkeypatch):

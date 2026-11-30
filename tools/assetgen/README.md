@@ -110,6 +110,8 @@ Each tool has a provider selected by CLI flag or `.env`.
 | `mock` | Short-beep WAV | SVG placeholder card | Animated SVG placeholder |
 | `manual` | — | Writes prompts only | Writes prompts only |
 | `http` | Calls `TTS_URL` | Calls `IMAGE_URL` | Calls `ANIMATION_URL` |
+| `azure` | Azure Speech SSML | — | — |
+| `elevenlabs` | ElevenLabs text-to-speech | — | — |
 
 Use `mock` for the game skeleton and pipeline tests. Use `manual` until you have an image generator. Use `http` when the endpoint and credentials are ready.
 

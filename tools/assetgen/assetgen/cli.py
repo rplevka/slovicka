@@ -93,7 +93,11 @@ def cli() -> None:
 
 @cli.command()
 @common_options
-@click.option("--provider", type=click.Choice(["mock", "http", "azure"]), default=None)
+@click.option(
+    "--provider",
+    type=click.Choice(["mock", "http", "azure", "elevenlabs"]),
+    default=None,
+)
 @click.option("--voice", default=None)
 @click.option("--model", default=None)
 @click.option("--format", "fmt", default=None)

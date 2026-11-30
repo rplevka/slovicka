@@ -97,7 +97,23 @@ Vlasta has no Azure style/role presets. The provider uses `prosody` for rate and
 
 The only native Czech Azure voices are Vlasta (female) and Antonín (male). Some multilingual voices list Czech as a secondary locale, but they speak it with a foreign accent; Antonín is the alternative if Vlasta does not fit. For higher fidelity, set `AZURE_OUTPUT_FORMAT=audio-48khz-192kbitrate-mono-mp3` before regenerating.
 
-Keep the key in `tools/assetgen/.env` only; it is git-ignored. Generate the production speech with:
+ElevenLabs is available as an alternative TTS provider for voice experiments, but the shipped build still uses Azure. To use it, set:
+
+```dotenv
+TTS_PROVIDER=elevenlabs
+ELEVENLABS_API_KEY=...
+ELEVENLABS_VOICE_ID=...
+ELEVENLABS_MODEL=eleven_v4
+ELEVENLABS_OUTPUT_FORMAT=mp3_44100_128
+ELEVENLABS_LANGUAGE_CODE=cs
+ELEVENLABS_STABILITY=0.5
+ELEVENLABS_SIMILARITY_BOOST=0.75
+ELEVENLABS_USE_SPEAKER_BOOST=true
+```
+
+`ELEVENLABS_STYLE` and `ELEVENLABS_SPEED` are optional; `eleven_v4` does not support speed. The provider sends plain text (no SSML) and does not trim silence.
+
+Keep provider keys in `tools/assetgen/.env` only; it is git-ignored. Generate the production speech with:
 
 ```bash
 cd tools/assetgen

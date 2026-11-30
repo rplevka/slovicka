@@ -13,6 +13,7 @@ from assetgen.mock import mock_wav
 from assetgen.prompts import render_json_template
 from assetgen.providers.azure_tts import synthesize_azure
 from assetgen.providers.base import GeneratedAsset
+from assetgen.providers.elevenlabs_tts import synthesize_elevenlabs
 
 
 def synthesize(
@@ -37,6 +38,9 @@ def synthesize(
 
     if provider == "azure":
         return synthesize_azure(text=text, voice=voice, model=model, fmt=fmt)
+
+    if provider == "elevenlabs":
+        return synthesize_elevenlabs(text=text, voice=voice, model=model, fmt=fmt)
 
     if provider == "http":
         url = require_env("TTS_URL")
@@ -91,4 +95,4 @@ def synthesize(
             voice=resolved_voice,
         )
 
-    raise ValueError(f"Unsupported TTS provider: {provider}. Use mock or http.")
+    raise ValueError(f"Unsupported TTS provider: {provider}. Use mock, http, azure or elevenlabs.")

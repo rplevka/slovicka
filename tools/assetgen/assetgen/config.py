@@ -65,6 +65,16 @@ def env_bool(name: str, default: bool = False) -> bool:
     return value.lower() in {"1", "true", "yes", "on"}
 
 
+def env_float(name: str, default: float | None = None) -> float | None:
+    value = env(name)
+    if value is None:
+        return default
+    try:
+        return float(value)
+    except ValueError:
+        return default
+
+
 def env_json(name: str, default: dict[str, Any] | None = None) -> dict[str, Any]:
     value = env(name)
     if value is None:

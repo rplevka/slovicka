@@ -48,8 +48,14 @@ def run_tts(
     prune: bool,
 ) -> int:
     provider = provider or env("TTS_PROVIDER", "mock") or "mock"
-    voice = voice if voice is not None else (env("TTS_VOICE", "") or "")
-    model = model if model is not None else (env("TTS_MODEL", "") or "")
+    if provider == "elevenlabs":
+        voice = voice if voice is not None else (env("ELEVENLABS_VOICE_ID", "") or "")
+        model = (
+            model if model is not None else (env("ELEVENLABS_MODEL", "eleven_v4") or "eleven_v4")
+        )
+    else:
+        voice = voice if voice is not None else (env("TTS_VOICE", "") or "")
+        model = model if model is not None else (env("TTS_MODEL", "") or "")
     if provider == "mock":
         voice = voice or "mock"
         model = model or "mock"
@@ -95,11 +101,25 @@ def run_tts(
             env("TTS_TRIM_THRESHOLD_DB", "") or "",
         ],
     )
+    elevenlabs_signature = "|".join(
+        [
+            env("ELEVENLABS_URL", "") or "",
+            env("ELEVENLABS_OUTPUT_FORMAT", "") or "",
+            env("ELEVENLABS_LANGUAGE_CODE", "") or "",
+            env("ELEVENLABS_STABILITY", "") or "",
+            env("ELEVENLABS_SIMILARITY_BOOST", "") or "",
+            env("ELEVENLABS_STYLE", "") or "",
+            env("ELEVENLABS_USE_SPEAKER_BOOST", "") or "",
+            env("ELEVENLABS_SPEED", "") or "",
+        ],
+    )
 
     def process(item: AssetItem) -> tuple[str, str, dict[str, Any] | str]:
         hash_parts = [item.text, voice, model, fmt, provider]
         if provider == "azure":
             hash_parts.append(azure_signature)
+        elif provider == "elevenlabs":
+            hash_parts.append(elevenlabs_signature)
         item_hash = sha256_text("|".join(hash_parts))
         previous_entry = previous.get(item.id)
         if (
