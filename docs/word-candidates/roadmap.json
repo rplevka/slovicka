@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "topics": [
+    {
+      "id": "doprava",
+      "name": "Doprava a cestování",
+      "status": "draft",
+      "intro": "Doprava! Pojedeme autobusem, vlakem nebo letadlem.",
+      "hint": "Jak se jezdí, létá a pluje."
+    },
+    {
+      "id": "doma",
+      "name": "Doma",
+      "status": "waiting",
+      "intro": "Doma! Najdeme věci, které máme v pokoji a v kuchyni.",
+      "hint": "Věci, se kterými si hrajeme a které nám pomáhají."
+    },
+    {
+      "id": "jidlo",
+      "name": "Jídlo a vaření",
+      "status": "waiting",
+      "intro": "Jídlo! Co dobrého uvaříme?",
+      "hint": "Potraviny, kuchyňské náčiní a vaření."
+    },
+    {
+      "id": "obleceni",
+      "name": "Oblečení a oblékání",
+      "status": "waiting",
+      "intro": "Oblečení! Co si dnes vezmeme na sebe?",
+      "hint": "Kusy oblečení a oblékání."
+    },
+    {
+      "id": "priroda",
+      "name": "Příroda a počasí",
+      "status": "waiting",
+      "intro": "Příroda! Podíváme se na louku, do lesa a na oblohu.",
+      "hint": "Přírodní místa, počasí a rostliny."
+    },
+    {
+      "id": "zahrada",
+      "name": "Na zahradě",
+      "status": "waiting",
+      "intro": "Zahrada! Co roste na záhoně a čím se o něj staráme?",
+      "hint": "Zahradní nářadí, rostliny a práce na zahradě."
+    },
+    {
+      "id": "telo",
+      "name": "Lidské tělo a smysly",
+      "status": "waiting",
+      "intro": "Tělo! Poznáme, co máme na sobě a co umíme.",
+      "hint": "Části těla a smysly."
+    },
+    {
+      "id": "stavba",
+      "name": "Stavba a nářadí",
+      "status": "waiting",
+      "intro": "Stavba! Čím se staví dům a co k tomu patří?",
+      "hint": "Nářadí, materiál a stavění."
+    },
+    {
+      "id": "prace",
+      "name": "Práce a povolání",
+      "status": "waiting",
+      "intro": "Práce! Kdo nám pomáhá a co dělá?",
+      "hint": "Povolání a činnosti."
+    },
+    {
+      "id": "mesto",
+      "name": "Město a okolí",
+      "status": "waiting",
+      "intro": "Město! Projdeme se po náměstí a po ulici.",
+      "hint": "Místa ve městě a kolem něj."
+    }
+  ]
+}

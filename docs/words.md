@@ -6,6 +6,8 @@
 
 Tento dokument zachycuje aktuální návrh kategorií a slov. Slova zatím nejsou jednotlivě finálně potvrzena.
 
+**Aktuální stav (30. 11. 2026):** Téma **Doprava a cestování** má zpracované kandidáty a popisy v `docs/word-candidates/doprava.json` a čeká na review v `words.html`. Ostatní témata jsou zatím původní pracovní návrh.
+
 ## 1. Doma
 
 1. pohovka

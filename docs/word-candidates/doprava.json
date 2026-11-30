@@ -1,0 +1,235 @@
+{
+  "id": "doprava",
+  "name": "Doprava a cestování",
+  "internalId": "doprava",
+  "intro": "Doprava! Pojedeme autobusem, vlakem nebo letadlem.",
+  "hint": "Jak se jezdí, létá a pluje.",
+  "status": "draft",
+  "source": "docs/words.md — 10 témat, pracovní návrh",
+  "words": [
+    {
+      "id": "autobus",
+      "label": "autobus",
+      "kind": "dopravní prostředek",
+      "descriptions": [
+        "Je to velký vůz, do kterého se vejde hodně lidí.",
+        "Jezdí po silnici a zastavuje, aby lidé mohli nastoupit.",
+        "Má velká okna a dveře, kterými lidé nastupují."
+      ],
+      "fact": "Autobus vozí lidi po městě i mimo něj.",
+      "correct": "To je autobus.",
+      "note": "Zůstává z návrhu. Dítě zná auto; autobus je větší a zastavuje pro lidi.",
+      "imageIdea": "Moderní městský autobus, řidič, otevřené dveře, lidé nastupují."
+    },
+    {
+      "id": "tramvaj",
+      "label": "tramvaj",
+      "kind": "dopravní prostředek",
+      "descriptions": [
+        "Jezdí po kolejích, které jsou zapuštěné v ulici.",
+        "Bere elektřinu z drátů nad sebou.",
+        "Vozí lidi po městě a zvoní, když má přednost."
+      ],
+      "fact": "Tramvaj jezdí po kolejích v ulicích města.",
+      "correct": "To je tramvaj.",
+      "note": "Zůstává. Městské dítě ji zná; mimo město může být nová.",
+      "imageIdea": "Moderní tramvaj na kolejích v ulici, trolejové dráty, řidič."
+    },
+    {
+      "id": "vlak",
+      "label": "vlak",
+      "kind": "dopravní prostředek",
+      "descriptions": [
+        "Je to dlouhý dopravní prostředek, který jede po kolejích.",
+        "Skládá se z lokomotivy a vagónů.",
+        "Vozí lidi i náklad daleko po celé zemi."
+      ],
+      "fact": "Vlak jezdí po kolejích a táhne vagóny.",
+      "correct": "To je vlak.",
+      "note": "Zůstává. Od tramvaje se liší vagóny a dálkovou cestou.",
+      "imageIdea": "Moderní lokomotiva s vagóny na nádraží, kolej, strojvedoucí."
+    },
+    {
+      "id": "letadlo",
+      "label": "letadlo",
+      "kind": "dopravní prostředek",
+      "descriptions": [
+        "Je to stroj, který létá vysoko na obloze.",
+        "Má křídla a motory, které ho pohánějí vpřed.",
+        "Veze lidi na dovolenou přes moře i do jiných zemí."
+      ],
+      "fact": "Letadlo létá vysoko nad mraky.",
+      "correct": "To je letadlo.",
+      "note": "Zůstává. Dobře se pozná podle křídel.",
+      "imageIdea": "Moderní dopravní letadlo na obloze nebo před odletem na letišti."
+    },
+    {
+      "id": "vrtulnik",
+      "label": "vrtulník",
+      "kind": "dopravní prostředek",
+      "descriptions": [
+        "Je to stroj, který létá a má velké otáčející se vrtule.",
+        "Dokáže vzlétnout kolmo nahoru a viset ve vzduchu.",
+        "Pomáhá při záchraně lidí a přepravě nákladu."
+      ],
+      "fact": "Vrtulník může vzlétnout kolmo a viset ve vzduchu.",
+      "correct": "To je vrtulník.",
+      "note": "Zůstává. Výrazná vrtule, vysoká rozlišitelnost.",
+      "imageIdea": "Záchranářský vrtulník s pilotem, přistávací plocha, pole."
+    },
+    {
+      "id": "lod",
+      "label": "loď",
+      "kind": "dopravní prostředek",
+      "descriptions": [
+        "Je to velký dopravní prostředek, který pluje po vodě.",
+        "Má trup, palubu a často i komín.",
+        "Veze lidi nebo náklad po řekách a mořích."
+      ],
+      "fact": "Loď pluje po vodě a veze lidi nebo náklad.",
+      "correct": "To je loď.",
+      "note": "Zůstává. Pluje po vodě, na obrázku může být řeka i moře.",
+      "imageIdea": "Nákladní nebo osobní loď na řece, kapitán, voda a břeh."
+    },
+    {
+      "id": "kolobezka",
+      "label": "koloběžka",
+      "kind": "dopravní prostředek",
+      "descriptions": [
+        "Je to malý dopravní prostředek se dvěma kolečky.",
+        "Jezdí se na ní tak, že se odrážíš jednou nohou od země.",
+        "Má řídítka a někdy i brzdu."
+      ],
+      "fact": "Na koloběžce se odrážíš nohou od země.",
+      "correct": "To je koloběžka.",
+      "note": "Zůstává. Dítě možná zná odrážedlo; popis zdůrazňuje odrážení.",
+      "imageIdea": "Dítě na koloběžce v parku, přilba, odráží se nohou."
+    },
+    {
+      "id": "jizdni-kolo",
+      "label": "jízdní kolo",
+      "kind": "dopravní prostředek",
+      "descriptions": [
+        "Má dvě kola, pedály a řetěz.",
+        "Jezdíš na něm tak, že šlapeš do pedálů.",
+        "Může mít košík, zvonek a brzdy."
+      ],
+      "fact": "Na jízdním kole šlapeš do pedálů.",
+      "correct": "To je jízdní kolo.",
+      "note": "Zůstává. Popis neříká celé „jízdní kolo“, jen jeho části.",
+      "imageIdea": "Jízdní kolo s cyklistou na stezce, košík, zvonek."
+    },
+    {
+      "id": "semafor",
+      "label": "semafor",
+      "kind": "zařízení",
+      "descriptions": [
+        "Je to zařízení na křižovatce, které řídí dopravu.",
+        "Svítí červená, oranžová a zelená.",
+        "Podle jeho světel řidiči vědí, kdy mají stát a kdy jet."
+      ],
+      "fact": "Semafor svítí červená, oranžová a zelená.",
+      "correct": "To je semafor.",
+      "note": "Zůstává. Barvy a křižovatka jsou konkrétní.",
+      "imageIdea": "Semafor na křižovatce, červená a zelená světla, auta."
+    },
+    {
+      "id": "prechod",
+      "label": "přechod",
+      "kind": "místo",
+      "descriptions": [
+        "Je to místo na silnici, kde lidé chodí na druhou stranu.",
+        "Má bílé pruhy, kterým se říká zebra.",
+        "Řidiči před ním musí zastavit a pustit chodce."
+      ],
+      "fact": "Přes přechod se chodí na druhou stranu silnice.",
+      "correct": "To je přechod.",
+      "note": "Zůstává. Zebra je jasný vizuální znak.",
+      "imageIdea": "Přechod pro chodce s bílými pruhy, chodec, auto zastavuje."
+    },
+    {
+      "id": "zastavka",
+      "label": "zastávka",
+      "kind": "místo",
+      "descriptions": [
+        "Je to místo, kde autobus nebo tramvaj zastavují.",
+        "Bývá tam označení s číslem linky a někdy i přístřešek.",
+        "Lidé tam čekají, než přijede jejich spoj."
+      ],
+      "fact": "Na zastávce lidé čekají na autobus nebo tramvaj.",
+      "correct": "To je zastávka.",
+      "note": "Nahrazuje „nastupovat“ z původního návrhu. Konkrétní místo, lépe se kreslí.",
+      "imageIdea": "Autobusová zastávka s přístřeškem, označení, lidé čekají."
+    },
+    {
+      "id": "nadrazi",
+      "label": "nádraží",
+      "kind": "místo",
+      "descriptions": [
+        "Je to velká budova, odkud odjíždějí vlaky.",
+        "Bývá tam hala s pokladnami a nástupišti.",
+        "Lidé tam čekají na vlak a kupují si jízdenky."
+      ],
+      "fact": "Z nádraží odjíždějí vlaky.",
+      "correct": "To je nádraží.",
+      "note": "Nahrazuje „cestovat“. Budova s vlakem, konkrétní.",
+      "imageIdea": "Vlakové nádraží, hala, nástupiště, vlak a cestující."
+    },
+    {
+      "id": "letiste",
+      "label": "letiště",
+      "kind": "místo",
+      "descriptions": [
+        "Je to velké místo, odkud odlétají letadla.",
+        "Bývá tam dlouhá hala, kde lidé čekají na odlet.",
+        "Před odletem se lidé musí odbavit a projít kontrolou."
+      ],
+      "fact": "Z letiště odlétají letadla do jiných zemí.",
+      "correct": "To je letiště.",
+      "note": "Nahrazuje „brzdit“. Letadlo a hala, konkrétní.",
+      "imageIdea": "Letiště, odbavovací hala, letadlo za oknem, cestující s kufry."
+    },
+    {
+      "id": "kufr",
+      "label": "kufr",
+      "kind": "věc",
+      "descriptions": [
+        "Je to velká taška s držadlem, do které se balí věci na cestu.",
+        "Má tvar obdélníku a často i kolečka.",
+        "Na dovolené si do něj sbalíš oblečení."
+      ],
+      "fact": "Do kufru si sbalíš věci na cestu.",
+      "correct": "To je kufr.",
+      "note": "Nahrazuje „zatáčet“. Cestovní předmět, dobře se pozná.",
+      "imageIdea": "Cestovní kufr s kolečky a držadlem, na letišti nebo v hale."
+    },
+    {
+      "id": "volant",
+      "label": "volant",
+      "kind": "věc",
+      "descriptions": [
+        "Je to kruh, který drží řidič v autě.",
+        "Otáčí se jím doleva a doprava.",
+        "Určuje, kterým směrem auto jede."
+      ],
+      "fact": "Volantem řidič otáčí auto doleva nebo doprava.",
+      "correct": "To je volant.",
+      "note": "Nahrazuje „rychlý“. Část auta, kterou dítě vidí.",
+      "imageIdea": "Interiér auta, ruce řidiče na volantu, palubní deska."
+    },
+    {
+      "id": "helma",
+      "label": "helma",
+      "kind": "věc",
+      "descriptions": [
+        "Je to tvrdá ochrana hlavy.",
+        "Nosí ji cyklisté, motorkáři i stavbaři.",
+        "Má pásek, který ji drží na hlavě."
+      ],
+      "fact": "Helma chrání hlavu při jízdě i při práci.",
+      "correct": "To je helma.",
+      "note": "Nahrazuje „hlučný“. Ochranný předmět, známý z kola.",
+      "imageIdea": "Cyklistická helma s páskem, vedle kolo nebo dítě."
+    }
+  ]
+}

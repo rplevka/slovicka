@@ -33,3 +33,15 @@ The server exposes `GET /api/votes`, `POST /api/votes`, `POST /api/custom` and `
 `tts.html` compares Czech TTS samples on the same real app line. Each sample has a 1–5 star rating and an optional note; **Save ratings** writes `.art-preview/tts-votes.json` and appends each save to `tts-votes-history.jsonl`. Draft ratings stay in the browser's `localStorage`.
 
 The first set compares six Czech voices on `eleven_v4`, then Anna and Petr on `eleven_multilingual_v2`, `eleven_v3` and (Anna only) `eleven_flash_v2_5`. The MP3 files live in `.art-preview/tts/`. The server exposes `GET /api/tts-votes` and `POST /api/tts-votes` for this page, separate from the artwork votes.
+
+## Word candidates
+
+`words.html` is the review page for new topics. It shows the full Czech clues, fact and correction for each candidate word, plus a note and an image idea. Each word can be marked **keep / improve / replace / drop**, rated 1–5 for wording, and given a note or a replacement word. **Uložit hlasování** writes `.art-preview/word-votes.json` and appends each save to `word-votes-history.jsonl`.
+
+The tracked source is one file per topic in `docs/word-candidates/<topic>.json`, plus `docs/word-candidates/roadmap.json` for the planned topics. Run:
+
+```bash
+python3 scripts/build-word-candidates.py
+```
+
+to merge them into `.art-preview/word-candidates.json`. A topic with no source file appears in the page as “waiting” with no words. The server exposes `GET /api/word-votes` and `POST /api/word-votes` for this page.
