@@ -325,13 +325,17 @@ class GalleryHandler(SimpleHTTPRequestHandler):
                     )
                     return
                 note = vote.get("note", "")
-                if not isinstance(note, str):
-                    self.send_json(HTTPStatus.BAD_REQUEST, {"ok": False, "error": "invalid note"})
+                version = vote.get("version", "")
+                image = vote.get("image", "")
+                if not isinstance(note, str) or not isinstance(version, str) or not isinstance(image, str):
+                    self.send_json(HTTPStatus.BAD_REQUEST, {"ok": False, "error": "invalid text"})
                     return
                 clean_topic[word] = {
                     "status": vote["status"],
                     "score": score,
                     "note": note[:500],
+                    "version": version[:32],
+                    "image": image[:300],
                 }
             clean[topic] = clean_topic
         stored = {"votes": clean, "updatedAt": utc_now(), "source": "image-preview"}

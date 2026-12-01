@@ -51,3 +51,15 @@ to merge them into `.art-preview/word-candidates.json`. A topic with no source f
 Once a topic's words are settled, its generated cards are reviewed in a topic-specific page. The first one is `doprava-images.html`; it reads the same `word-candidates.json` and expects full images at `.art-preview/<topic>/<word>.webp` and thumbnails at `.art-preview/<topic>/thumbs/<word>.webp`. Each card can be marked **keep / improve / regenerate / drop**, rated 1–5, and given a note. **Uložit hlasování** writes `.art-preview/image-votes.json` and appends to `image-votes-history.jsonl`.
 
 The server exposes `GET /api/image-votes` and `POST /api/image-votes` for this page.
+
+### Image version history
+
+Each image card has a version carousel: arrows, a horizontal thumbnail strip, and a “Hlasujete pro: vN” label. The selected version is what a vote records; the vote payload carries `version` and `image`, so a previous version can be approved instead of the current one.
+
+Build or refresh the history after adding backups:
+
+```bash
+tools/assetgen/.venv/bin/python scripts/build-image-history.py --topic doprava
+```
+
+The script scans `.art-preview/<topic>/fallbacks/<word>-*.webp`, removes duplicates by content hash, orders the versions oldest-to-newest, generates fallback thumbnails under `fallbacks/thumbs/`, and writes `.art-preview/<topic>/history.json`. The current image is always the last entry.
