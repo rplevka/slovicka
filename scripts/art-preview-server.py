@@ -338,14 +338,18 @@ class GalleryHandler(SimpleHTTPRequestHandler):
                     "image": image[:300],
                 }
             clean[topic] = clean_topic
-        stored = {"votes": clean, "updatedAt": utc_now(), "source": "image-preview"}
+        existing = read_image_votes(self.root).get("votes", {})
+        if not isinstance(existing, dict):
+            existing = {}
+        merged = {**existing, **clean}
+        stored = {"votes": merged, "updatedAt": utc_now(), "source": "image-preview"}
         atomic_write(
             self.root / "image-votes.json",
             json.dumps(stored, ensure_ascii=False, indent=2).encode(),
         )
         with (self.root / "image-votes-history.jsonl").open("a", encoding="utf-8") as history:
             history.write(json.dumps(stored, ensure_ascii=False) + "\n")
-        self.send_json(HTTPStatus.OK, {"ok": True, "savedAt": stored["updatedAt"], "count": len(clean)})
+        self.send_json(HTTPStatus.OK, {"ok": True, "savedAt": stored["updatedAt"], "count": len(merged)})
 
     def handle_custom_file(self) -> None:
         parsed = urllib.parse.urlparse(self.path)

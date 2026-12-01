@@ -54,6 +54,8 @@ def main() -> None:
         entries: list[Path] = []
         seen: set[str] = {current_hash}
         for backup in backups:
+            if backup.stem.endswith("-thumb"):
+                continue
             if backup.suffix.lower() not in FALLBACK_SUFFIXES:
                 continue
             backup_hash = digest(backup)

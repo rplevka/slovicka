@@ -63,3 +63,11 @@ tools/assetgen/.venv/bin/python scripts/build-image-history.py --topic doprava
 ```
 
 The script scans `.art-preview/<topic>/fallbacks/<word>-*.webp`, removes duplicates by content hash, orders the versions oldest-to-newest, generates fallback thumbnails under `fallbacks/thumbs/`, and writes `.art-preview/<topic>/history.json`. The current image is always the last entry.
+
+The Farma finals gallery (`finals.html`) uses the same carousel. Its history is built with:
+
+```bash
+tools/assetgen/.venv/bin/python scripts/build-image-history.py --topic finals
+```
+
+and its cards come from `.art-preview/finals/cards.json`. Farma votes are stored under the `farma` topic; the server merges image votes per topic, so the Farma and Doprava galleries do not overwrite each other.
