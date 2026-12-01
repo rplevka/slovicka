@@ -1,0 +1,18 @@
+{
+  "topics": [
+    {
+      "id": "zemedelske-stroje",
+      "name": "Farma",
+      "hint": "Stroje, zvířata a místa na farmě.",
+      "icon": "🚜",
+      "content": "content/zemedelske-stroje.json"
+    },
+    {
+      "id": "doprava",
+      "name": "Doprava a cestování",
+      "hint": "Jak se jezdí, létá a pluje.",
+      "icon": "🚌",
+      "content": "content/doprava.json"
+    }
+  ]
+}

@@ -1,8 +1,8 @@
 # Slovíčka
 
-Initial version of the Czech vocabulary game for a 5–6-year-old native speaker. The first topic is **Farma**: 16 words on a 4×4 board — machines, buildings, crops and seeds.
+Initial version of the Czech vocabulary game for a 5–6-year-old native speaker. The app has two topics: **Farma** and **Doprava a cestování**, each 16 words on a 4×4 board.
 
-The app is a static React PWA. It ships generated Czech speech (MP3, ElevenLabs **Kristýna** on `eleven_v4`) and a complete set of hand-inked, cross-hatched watercolor illustrations on aged paper for all 16 words. The drawing technique is old-school; the farm subjects are modern 2020s designs.
+The app is a static React PWA. It ships generated Czech speech (MP3, ElevenLabs **Kristýna** on `eleven_v4`) and a complete set of hand-inked, cross-hatched watercolor illustrations on aged paper for all 32 words. The drawing technique is old-school; the farm and transport subjects are modern 2020s designs.
 
 ## Run
 
@@ -35,13 +35,14 @@ The Docker image is a multi-stage build: Node 24 builds the Vite app, nginx serv
 
 ## Current scope
 
-- One topic: **Farma**, 16 words, 4×4 board.
+- Two topics: **Farma** and **Doprava a cestování**, each 16 words, 4×4 board.
 - Development/test mode: add `?words=8` to the URL for the 8-word 4×2 slice.
 - Hear and read a **description** of the target, then tap the matching picture. The target word is not spoken or shown before feedback.
 - Every word has three descriptions. The first is the assignment; each miss plays the next one.
 - Three attempts per word, then reveal; no score, no timer. Every miss counts, including tapping the same card twice.
 - Feedback is varied: five praise phrases and four retry phrases, chosen at random. A miss never names the card the child tapped.
 - On a correct answer or reveal, the app shows the target word, speaks it, and plays its fact.
+- After the feedback, a random next-round phrase and a pause separate it from the next clue.
 - Quit confirmation, mute, progress dots, completion celebration.
 - PWA manifest and a service worker; assets are cached on first use.
 - No accounts, ads, tracking, or external links.
@@ -51,16 +52,20 @@ The Docker image is a multi-stage build: Node 24 builds the Vite app, nginx serv
 The app expects:
 
 ```
+public/content/topics.json
 public/content/zemedelske-stroje.json
+public/content/doprava.json
 public/assets/images/images-manifest.json
 public/assets/audio/tts-manifest.json
 public/assets/images/zemedelske-stroje/*.webp
+public/assets/images/doprava/*.webp
 public/assets/audio/zemedelske-stroje/*.mp3
+public/assets/audio/doprava/*.mp3
 public/assets/audio/categories/*.mp3
 public/assets/audio/ui/*.mp3
 ```
 
-The production set is **120 audio clips**: 16 words × 6 clips, minus the `kravín` fact because that word has no fact, plus the category intro, 19 UI lines and 5 next-round phrases. `fact` is optional in the content and asset manifests; when it is absent, the pipeline skips `-fact` and the app goes straight from the final description to the correct/reveal feedback.
+The combined set is **217 audio clips**: Farma has 120 (95 word clips, the category intro and 24 shared UI lines) and Doprava has 97 (96 word clips and its category intro). The 24 UI lines are shared between topics. `fact` is optional in the content and asset manifests; when it is absent, the pipeline skips `-fact` and the app goes straight from the final description to the correct/reveal feedback.
 
 For a throwaway mock set, point the toolkit at a temp directory:
 

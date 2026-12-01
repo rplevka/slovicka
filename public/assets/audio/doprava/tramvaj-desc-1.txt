@@ -1,0 +1,1 @@
+Jezdí po kolejích, které jsou zapuštěné v ulici.

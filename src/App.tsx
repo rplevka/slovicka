@@ -8,9 +8,9 @@ import { MenuScreen } from './components/MenuScreen';
 import { QuitDialog } from './components/QuitDialog';
 import { WelcomeScreen } from './components/WelcomeScreen';
 import { audio } from './game/audio';
-import { loadGameContent } from './game/content';
+import { loadGameContent, loadTopics } from './game/content';
 import { createInitialState, gameReducer } from './game/reducer';
-import type { GameContent } from './game/types';
+import type { GameContent, TopicSummary } from './game/types';
 
 const MIN_FEEDBACK_MS = 700;
 const NEXT_ROUND_PAUSE_MS = 900;
@@ -19,6 +19,7 @@ const NEXT_PHRASE_COUNT = 5;
 
 export function App() {
   const [content, setContent] = useState<GameContent | null>(null);
+  const [topics, setTopics] = useState<TopicSummary[]>([]);
   const [error, setError] = useState<string | null>(null);
   const [state, dispatch] = useReducer(gameReducer, createInitialState());
   const [muted, setMuted] = useState(() => {
@@ -32,16 +33,19 @@ export function App() {
 
   useEffect(() => {
     let cancelled = false;
-    loadGameContent()
-      .then((loaded) => {
-        if (cancelled) return;
-        setContent(loaded);
-        dispatch({ type: 'LOAD_WORDS', words: loaded.words });
-      })
-      .catch((loadError: unknown) => {
-        if (cancelled) return;
-        setError(loadError instanceof Error ? loadError.message : 'Neznámá chyba.');
-      });
+    void (async () => {
+      const loadedTopics = await loadTopics();
+      const first = loadedTopics[0];
+      if (!first) throw new Error('Žádné téma k hraní.');
+      const loaded = await loadGameContent(first);
+      if (cancelled) return;
+      setTopics(loadedTopics);
+      setContent(loaded);
+      dispatch({ type: 'LOAD_WORDS', words: loaded.words });
+    })().catch((loadError: unknown) => {
+      if (cancelled) return;
+      setError(loadError instanceof Error ? loadError.message : 'Neznámá chyba.');
+    });
     return () => {
       cancelled = true;
     };
@@ -212,6 +216,22 @@ export function App() {
 
   const toggleMute = () => setMuted((value) => !value);
 
+  const openTopic = (topic: TopicSummary) => {
+    if (content?.category.id === topic.id) {
+      dispatch({ type: 'OPEN_CATEGORY' });
+      return;
+    }
+    void loadGameContent(topic)
+      .then((loaded) => {
+        setContent(loaded);
+        dispatch({ type: 'LOAD_WORDS', words: loaded.words });
+        dispatch({ type: 'OPEN_CATEGORY' });
+      })
+      .catch((loadError: unknown) => {
+        setError(loadError instanceof Error ? loadError.message : 'Neznámá chyba.');
+      });
+  };
+
   return (
     <div className="app">
       {state.phase === 'welcome' && (
@@ -219,8 +239,8 @@ export function App() {
       )}
       {state.phase === 'menu' && (
         <MenuScreen
-          category={content.category}
-          onOpen={() => dispatch({ type: 'OPEN_CATEGORY' })}
+          topics={topics}
+          onOpen={openTopic}
           muted={muted}
           onToggleMute={toggleMute}
         />
@@ -228,7 +248,7 @@ export function App() {
       {state.phase === 'intro' && (
         <CategoryIntro
           category={content.category}
-          imageUrl={content.images['traktor']}
+          imageUrl={content.images[content.words[0]?.id ?? '']}
           onPlay={play}
           onBack={() => dispatch({ type: 'GO_MENU' })}
           muted={muted}

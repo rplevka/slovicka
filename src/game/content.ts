@@ -1,7 +1,7 @@
-import type { AssetManifest, ContentFile, GameContent } from './types';
+import type { AssetManifest, ContentFile, GameContent, TopicSummary } from './types';
 
 const BASE = import.meta.env.BASE_URL;
-const CONTENT_URL = `${BASE}content/zemedelske-stroje.json`;
+const TOPICS_URL = `${BASE}content/topics.json`;
 const IMAGE_MANIFEST_URL = `${BASE}assets/images/images-manifest.json`;
 const AUDIO_MANIFEST_URL = `${BASE}assets/audio/tts-manifest.json`;
 const SUPPORTED_CONTENT_VERSION = 3;
@@ -36,9 +36,17 @@ async function fetchJson<T>(url: string): Promise<T> {
   return (await response.json()) as T;
 }
 
-export async function loadGameContent(): Promise<GameContent> {
+export async function loadTopics(): Promise<TopicSummary[]> {
+  const data = await fetchJson<{ topics: TopicSummary[] }>(TOPICS_URL);
+  if (!Array.isArray(data.topics) || data.topics.length === 0) {
+    throw new Error('Seznam témat je prázdný.');
+  }
+  return data.topics;
+}
+
+export async function loadGameContent(topic: TopicSummary): Promise<GameContent> {
   const [content, images, audio] = await Promise.all([
-    fetchJson<ContentFile>(CONTENT_URL),
+    fetchJson<ContentFile>(`${BASE}${topic.content}`),
     fetchJson<AssetManifest>(IMAGE_MANIFEST_URL),
     fetchJson<AssetManifest>(AUDIO_MANIFEST_URL),
   ]);
@@ -61,7 +69,7 @@ export async function loadGameContent(): Promise<GameContent> {
   const words = sliceParam === '8' ? content.words.slice(0, 8) : content.words;
 
   return {
-    category: content.category,
+    category: { ...content.category, hint: topic.hint, icon: topic.icon },
     words,
     ui: Object.fromEntries(content.ui.map((line) => [line.id, line.text])),
     images: imageMap,

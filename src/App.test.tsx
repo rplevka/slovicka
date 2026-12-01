@@ -54,6 +54,15 @@ vi.mock('./game/content', () => {
   }
 
   return {
+    loadTopics: vi.fn().mockResolvedValue([
+      {
+        id: 'zemedelske-stroje',
+        name: 'Zemědělské stroje',
+        hint: 'Stroje, které pomáhají na poli.',
+        icon: '🚜',
+        content: 'content/zemedelske-stroje.json',
+      },
+    ]),
     loadGameContent: vi.fn().mockResolvedValue({
       category: {
         id: 'zemedelske-stroje',

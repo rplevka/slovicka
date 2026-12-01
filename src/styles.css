@@ -218,6 +218,14 @@ button:focus-visible {
   gap: 12px;
 }
 
+.category-list {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
 .category-card {
   width: min(560px, 100%);
   display: flex;

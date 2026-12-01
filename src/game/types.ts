@@ -22,7 +22,16 @@ export interface Category {
   id: string;
   name: string;
   intro: string;
+  hint?: string;
   icon?: string;
+}
+
+export interface TopicSummary {
+  id: string;
+  name: string;
+  hint: string;
+  icon: string;
+  content: string;
 }
 
 export interface ContentFile {

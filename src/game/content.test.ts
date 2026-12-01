@@ -87,7 +87,13 @@ describe('loadGameContent', () => {
       .mockResolvedValueOnce(jsonResponse(audio));
     vi.stubGlobal('fetch', fetchMock);
 
-    const loaded = await loadGameContent();
+    const loaded = await loadGameContent({
+      id: 'zemedelske-stroje',
+      name: 'Farma',
+      hint: 'Stroje, zvířata a místa na farmě.',
+      icon: '🚜',
+      content: 'content/zemedelske-stroje.json',
+    });
 
     expect(loaded.images.traktor).toBe(
       '/assets/images/zemedelske-stroje/traktor.svg?v=2026-11-29T20%3A00%3A00.000Z',

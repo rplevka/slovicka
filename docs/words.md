@@ -6,7 +6,7 @@
 
 Tento dokument zachycuje aktuální návrh kategorií a slov. Slova zatím nejsou jednotlivě finálně potvrzena.
 
-**Aktuální stav (30. 11. 2026):** Slova tématu **Doprava a cestování** jsou odsouhlasená a mají plné texty v `docs/word-candidates/doprava.json`; obrázky čekají na review v `doprava-images.html`. Ostatní témata jsou zatím původní pracovní návrh.
+**Aktuální stav (1. 12. 2026):** Téma **Doprava a cestování** má odsouhlasená slova i obrázky a je integrované v aplikaci. Ostatní témata jsou zatím původní pracovní návrh.
 
 ## 1. Doma
 
