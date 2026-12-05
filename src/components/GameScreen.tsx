@@ -72,6 +72,7 @@ export function GameScreen({
               type="button"
               className="replay-button"
               onClick={onReplay}
+              disabled={state.phase !== 'playing'}
               aria-label={isWordMode ? 'Přehrát slovo' : 'Přehrát popis'}
               title={isWordMode ? 'Přehrát slovo' : 'Přehrát popis'}
             >

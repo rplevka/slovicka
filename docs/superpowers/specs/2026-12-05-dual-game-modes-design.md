@@ -55,7 +55,7 @@ Replace the single "Hrát" button with:
 ```
 Jak budeme hádat?
 
-[ 🔤 Podle slova ]        [ 💬 Podle popisu ]
+[ 📖 Podle slova ]        [ 💡 Podle popisu ]
   Uslyšíš slovo.             Uslyšíš nápovědu.
 ```
 

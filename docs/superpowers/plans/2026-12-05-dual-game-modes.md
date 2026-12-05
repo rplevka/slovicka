@@ -214,8 +214,8 @@ Expected: FAIL because the intro still has one `Hrát` button and no word-mode p
 - Import `GameMode`.
 - Change `onPlay` to `(mode: GameMode) => void`.
 - Replace the single primary button with two mode cards:
-  - `Podle slova`, hint `Uslyšíš slovo.`, icon `🔤`, calls `onPlay('word')`.
-  - `Podle popisu`, hint `Uslyšíš nápovědu.`, icon `💬`, calls `onPlay('description')`.
+  - `Podle slova`, hint `Uslyšíš slovo.`, icon `📖`, calls `onPlay('word')`.
+  - `Podle popisu`, hint `Uslyšíš nápovědu.`, icon `💡`, calls `onPlay('description')`.
 
 `App.tsx`:
 - Import `GameMode` and `GameState`.

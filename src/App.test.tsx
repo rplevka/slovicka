@@ -172,6 +172,30 @@ describe('App', () => {
     );
   });
 
+  it('plays the target fact as a hint only after the second word-mode miss', async () => {
+    await startGame('word');
+    const index = wordTargetIndex();
+    const wrongIds = ['word-0', 'word-1', 'word-2', 'word-3'].filter(
+      (id) => id !== `word-${index}`,
+    );
+
+    fireEvent.click(cardFor(wrongIds[0]));
+    await waitFor(() => expect(playedUrls().some((url) => url.startsWith('ui-retry-'))).toBe(true));
+    expect(playedUrls().some((url) => url.endsWith('-fact.mp3'))).toBe(false);
+    await waitFor(() =>
+      expect(
+        (screen.getByRole('button', { name: 'Přehrát slovo' }) as HTMLButtonElement)
+          .disabled,
+      ).toBe(false),
+    );
+
+    fireEvent.click(cardFor(wrongIds[1]));
+    await waitFor(() => expect(playedUrls()).toContain(`word-${index}-fact.mp3`));
+    expect(screen.getByText(`word ${index}`)).toBeTruthy();
+    expect(playedUrls()).not.toContain(`word-${wrongIds[0]}-fact.mp3`);
+    expect(playedUrls()).not.toContain(`word-${wrongIds[1]}-fact.mp3`);
+  });
+
   it('plays praise, the target word, its fact, and a next-round phrase after a correct answer', async () => {
     await startGame();
     const index = targetIndex();
@@ -198,5 +222,6 @@ describe('App', () => {
     const urls = playedUrls();
     expect(urls).not.toContain(`word-${wrongIndex}-correct.mp3`);
     expect(urls.some((url) => url.endsWith('-desc-1.mp3'))).toBe(false);
+    expect(urls.some((url) => url.endsWith('-fact.mp3'))).toBe(false);
   });
 });

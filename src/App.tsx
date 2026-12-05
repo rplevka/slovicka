@@ -9,7 +9,7 @@ import { QuitDialog } from './components/QuitDialog';
 import { WelcomeScreen } from './components/WelcomeScreen';
 import { audio } from './game/audio';
 import { loadGameContent, loadTopics } from './game/content';
-import { createInitialState, gameReducer } from './game/reducer';
+import { createInitialState, gameReducer, MAX_ATTEMPTS } from './game/reducer';
 import type { GameMode, GameState } from './game/reducer';
 import type { GameContent, TopicSummary } from './game/types';
 
@@ -108,7 +108,7 @@ export function App() {
     const retryId = `ui-retry-${1 + Math.floor(Math.random() * 4)}`;
     const retryUrl = content.audio[retryId] ?? content.audio['ui-retry-1'];
     const sequence = [retryUrl];
-    if (state.mode === 'word' && state.attempts === 2 && state.activeId) {
+    if (state.mode === 'word' && state.attempts === MAX_ATTEMPTS - 1 && state.activeId) {
       const hintUrl = content.audio[`${state.activeId}-fact`];
       if (hintUrl) sequence.push(hintUrl);
     }

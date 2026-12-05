@@ -66,7 +66,7 @@ public/assets/audio/categories/*.mp3
 public/assets/audio/ui/*.mp3
 ```
 
-The combined set is **249 audio clips**: Farma has 136 and Doprava has 113. That includes the 32 word-mode `-prompt.mp3` clips, the category intros, and the 24 shared UI lines. `fact` is optional in the content and asset manifests; when it is absent, the pipeline skips `-fact` and the app goes straight from the final description to the correct/reveal feedback. Topic content is version 4 and every word has a `prompt`.
+The combined set is **249 unique audio clips**: Farma contributes 136 (111 topic clips + intro + 24 shared UI lines) and Doprava contributes 113 (112 topic clips + intro). The 24 UI lines are shared between topics. The 32 word-mode `-prompt.mp3` clips are included. `fact` is optional in the content and asset manifests; when it is absent, the pipeline skips `-fact` and the app goes straight from the final description to the correct/reveal feedback. Topic content is version 4 and every word has a `prompt`.
 
 For a throwaway mock set, point the toolkit at a temp directory:
 
