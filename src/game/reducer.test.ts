@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 
 import { createInitialState, gameReducer, MAX_ATTEMPTS } from './reducer';
+import type { GameMode } from './reducer';
 import type { Word } from './types';
 
 const words: Word[] = Array.from({ length: 4 }, (_, index) => ({
@@ -14,11 +15,11 @@ const words: Word[] = Array.from({ length: 4 }, (_, index) => ({
   fact: `Fact ${index}.`,
 }));
 
-function beginRound() {
+function beginRound(mode: GameMode = 'description') {
   let state = gameReducer(createInitialState(), { type: 'LOAD_WORDS', words });
   state = gameReducer(state, { type: 'START' });
   state = gameReducer(state, { type: 'OPEN_CATEGORY' });
-  return gameReducer(state, { type: 'BEGIN_ROUND' });
+  return gameReducer(state, { type: 'BEGIN_ROUND', mode });
 }
 
 describe('gameReducer', () => {
@@ -33,12 +34,29 @@ describe('gameReducer', () => {
     state = gameReducer(state, { type: 'OPEN_CATEGORY' });
     expect(state.phase).toBe('intro');
 
-    state = gameReducer(state, { type: 'BEGIN_ROUND' });
+    state = gameReducer(state, { type: 'BEGIN_ROUND', mode: 'description' });
     expect(state.phase).toBe('playing');
+    expect(state.mode).toBe('description');
     expect(state.board).toHaveLength(4);
     expect(state.order).toHaveLength(4);
     expect(state.activeId).toBe(state.order[0]);
     expect(state.solved).toEqual([]);
+  });
+
+  it('stores the chosen mode and resets it when leaving the intro', () => {
+    let state = gameReducer(createInitialState(), { type: 'LOAD_WORDS', words });
+    state = gameReducer(state, { type: 'START' });
+    state = gameReducer(state, { type: 'OPEN_CATEGORY' });
+    expect(state.mode).toBeNull();
+
+    state = gameReducer(state, { type: 'BEGIN_ROUND', mode: 'word' });
+    expect(state.mode).toBe('word');
+    expect(gameReducer(state, { type: 'RESTART' }).mode).toBe('word');
+
+    state = gameReducer(state, { type: 'GO_MENU' });
+    expect(state.mode).toBeNull();
+    state = gameReducer(state, { type: 'OPEN_CATEGORY' });
+    expect(state.mode).toBeNull();
   });
 
   it('accepts the active word and advances', () => {
@@ -93,6 +111,24 @@ describe('gameReducer', () => {
     expect(next.descriptionIndex).toBe(0);
   });
 
+  it('does not advance the clue in word mode', () => {
+    const state = beginRound('word');
+    const active = state.activeId!;
+    const wrongId = state.board.find((id) => id !== active)!;
+
+    let current = gameReducer(state, { type: 'SELECT_WORD', id: wrongId });
+    expect(current.phase).toBe('wrong');
+    expect(current.mode).toBe('word');
+    expect(current.attempts).toBe(1);
+    expect(current.descriptionIndex).toBe(0);
+
+    current = gameReducer(current, { type: 'RETRY' });
+    current = gameReducer(current, { type: 'SELECT_WORD', id: wrongId });
+    expect(current.phase).toBe('wrong');
+    expect(current.attempts).toBe(2);
+    expect(current.descriptionIndex).toBe(0);
+  });
+
   it('clamps at the last clue for a two-description word', () => {
     const twoClueWords = words.map((word) => ({
       ...word,
@@ -101,7 +137,7 @@ describe('gameReducer', () => {
     let state = gameReducer(createInitialState(), { type: 'LOAD_WORDS', words: twoClueWords });
     state = gameReducer(state, { type: 'START' });
     state = gameReducer(state, { type: 'OPEN_CATEGORY' });
-    state = gameReducer(state, { type: 'BEGIN_ROUND' });
+    state = gameReducer(state, { type: 'BEGIN_ROUND', mode: 'description' });
     const active = state.activeId!;
     const wrongId = state.board.find((id) => id !== active)!;
 

@@ -7,7 +7,7 @@ import type { AssetManifest, ContentFile } from './types';
 
 function makeContent(overrides: Partial<ContentFile> = {}): ContentFile {
   return {
-    version: 3,
+    version: 4,
     category: {
       id: 'zemedelske-stroje',
       name: 'Zemědělské stroje',
@@ -18,6 +18,7 @@ function makeContent(overrides: Partial<ContentFile> = {}): ContentFile {
       {
         id: 'traktor',
         label: 'traktor',
+        prompt: 'Kde je traktor?',
         descriptions: ['Je to velký stroj.', 'Má velká kola.'],
         fact: 'Traktor tahá pluh.',
       },
@@ -45,7 +46,7 @@ describe('assertSupportedContent', () => {
   });
 
   it('rejects an old content version', () => {
-    expect(() => assertSupportedContent(makeContent({ version: 2 }))).toThrow(
+    expect(() => assertSupportedContent(makeContent({ version: 3 }))).toThrow(
       /Nepodporovaná verze obsahu/,
     );
   });
@@ -54,6 +55,12 @@ describe('assertSupportedContent', () => {
     const content = makeContent();
     content.words[0].descriptions = ['Jen jeden popis.'];
     expect(() => assertSupportedContent(content)).toThrow(/2 až 3 popisy/);
+  });
+
+  it('rejects a word without a word-mode prompt', () => {
+    const content = makeContent();
+    delete content.words[0].prompt;
+    expect(() => assertSupportedContent(content)).toThrow(/nemá slovní zadání/);
   });
 });
 

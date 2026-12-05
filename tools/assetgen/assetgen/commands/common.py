@@ -54,6 +54,17 @@ def build_tts_items(
         for word in manifest.words:
             if not _word_selected(word, id_set):
                 continue
+            if word.prompt:
+                items.append(
+                    AssetItem(
+                        id=f"{word.id}-prompt",
+                        kind="word",
+                        text=word.prompt,
+                        rel_dir=manifest.category.id,
+                        file_name=f"{word.id}-prompt",
+                        word_id=word.id,
+                    ),
+                )
             for description_index, description in enumerate(word.descriptions, start=1):
                 items.append(
                     AssetItem(

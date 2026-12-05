@@ -10,12 +10,21 @@ import { WelcomeScreen } from './components/WelcomeScreen';
 import { audio } from './game/audio';
 import { loadGameContent, loadTopics } from './game/content';
 import { createInitialState, gameReducer } from './game/reducer';
+import type { GameMode, GameState } from './game/reducer';
 import type { GameContent, TopicSummary } from './game/types';
 
 const MIN_FEEDBACK_MS = 700;
 const NEXT_ROUND_PAUSE_MS = 900;
 const LAST_WORD_PAUSE_MS = 600;
 const NEXT_PHRASE_COUNT = 5;
+
+function activePromptUrl(state: GameState, content: GameContent): string | undefined {
+  if (!state.activeId) return undefined;
+  if (state.mode === 'word') {
+    return content.audio[`${state.activeId}-prompt`];
+  }
+  return content.audio[`${state.activeId}-desc-${state.descriptionIndex + 1}`];
+}
 
 export function App() {
   const [content, setContent] = useState<GameContent | null>(null);
@@ -61,12 +70,12 @@ export function App() {
   }, [muted]);
 
   useEffect(() => {
-    if (state.phase !== 'playing' || !state.activeId || !content) return;
-    void audio.play(
-      content.audio[`${state.activeId}-desc-${state.descriptionIndex + 1}`],
-    );
+    if (state.phase !== 'playing' || !content) return;
+    const promptUrl = activePromptUrl(state, content);
+    if (!promptUrl) return;
+    void audio.play(promptUrl);
     return () => audio.stop();
-  }, [state.phase, state.activeId, state.descriptionIndex, content]);
+  }, [state.phase, state.activeId, state.mode, state.descriptionIndex, content]);
 
   useEffect(() => {
     if (state.phase !== 'correct' || !content || !state.feedbackWordId) return;
@@ -98,9 +107,14 @@ export function App() {
     let cancelled = false;
     const retryId = `ui-retry-${1 + Math.floor(Math.random() * 4)}`;
     const retryUrl = content.audio[retryId] ?? content.audio['ui-retry-1'];
+    const sequence = [retryUrl];
+    if (state.mode === 'word' && state.attempts === 2 && state.activeId) {
+      const hintUrl = content.audio[`${state.activeId}-fact`];
+      if (hintUrl) sequence.push(hintUrl);
+    }
 
     void audio
-      .sequence([retryUrl])
+      .sequence(sequence)
       .then(() => delay(MIN_FEEDBACK_MS))
       .then(() => {
         if (!cancelled) dispatch({ type: 'RETRY' });
@@ -109,7 +123,7 @@ export function App() {
       cancelled = true;
       audio.stop();
     };
-  }, [state.phase, content]);
+  }, [state.phase, state.mode, state.attempts, state.activeId, content]);
 
   useEffect(() => {
     if (state.phase !== 'revealing' || !content || !state.feedbackWordId) return;
@@ -153,16 +167,15 @@ export function App() {
     dispatch({ type: 'START' });
   };
 
-  const play = () => {
+  const play = (mode: GameMode) => {
     audio.stop();
-    dispatch({ type: 'BEGIN_ROUND' });
+    dispatch({ type: 'BEGIN_ROUND', mode });
   };
 
   const replay = () => {
-    if (content && state.activeId) {
-      void audio.play(
-        content.audio[`${state.activeId}-desc-${state.descriptionIndex + 1}`],
-      );
+    if (content) {
+      const promptUrl = activePromptUrl(state, content);
+      if (promptUrl) void audio.play(promptUrl);
     }
   };
 
@@ -175,10 +188,9 @@ export function App() {
 
   const cancelQuit = () => {
     setQuitOpen(false);
-    if (content && state.activeId && state.phase === 'playing') {
-      void audio.play(
-        content.audio[`${state.activeId}-desc-${state.descriptionIndex + 1}`],
-      );
+    if (content && state.phase === 'playing') {
+      const promptUrl = activePromptUrl(state, content);
+      if (promptUrl) void audio.play(promptUrl);
     }
   };
 

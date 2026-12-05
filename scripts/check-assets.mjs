@@ -7,7 +7,7 @@ const topicsFile = path.join(root, 'public/content/topics.json');
 const assetsRoot = path.join(root, 'public/assets');
 const imageManifestFile = path.join(assetsRoot, 'images/images-manifest.json');
 const audioManifestFile = path.join(assetsRoot, 'audio/tts-manifest.json');
-const SUPPORTED_CONTENT_VERSION = 3;
+const SUPPORTED_CONTENT_VERSION = 4;
 const MIN_DESCRIPTIONS = 2;
 const MAX_DESCRIPTIONS = 3;
 
@@ -68,6 +68,11 @@ for (const file of contentFiles) {
     const label = typeof word.label === 'string' ? word.label.trim() : '';
     if (!label) {
       problems.push(`content:${word.id}:label`);
+    }
+    if (typeof word.prompt !== 'string' || !word.prompt.trim()) {
+      problems.push(`content:${word.id}:prompt`);
+    } else {
+      addExpectedAudio(`${word.id}-prompt`, word.prompt);
     }
     expectedImages.add(word.id);
     if (!images.has(word.id) || !fileExists(images.get(word.id))) {

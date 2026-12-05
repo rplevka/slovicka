@@ -2,6 +2,7 @@
 
 **Date:** 2026-11-28
 **Status:** initial app implemented with generated Czech speech and encyclopedia-style artwork
+**Gameplay update:** the app now supports both word-based and description-based rounds; see [`2026-12-05-dual-game-modes-design.md`](2026-12-05-dual-game-modes-design.md). Sections below describe the original description-mode baseline where they differ.
 **Working title:** Slovíčka (vocabulary game)
 **Product language:** Czech
 **Target:** native Czech children, 5–6 years old (preschool), with basic vocabulary

@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "category": {
     "id": "doprava",
     "name": "Doprava a cestování",
@@ -33,7 +33,8 @@
       ],
       "animation": "the bus idles, the doors open and close, passengers board; seamless loop; no camera movement",
       "placeholderIcon": "🚌",
-      "placeholderColor": "#D95C4A"
+      "placeholderColor": "#D95C4A",
+      "prompt": "Kde je autobus?"
     },
     {
       "id": "tramvaj",
@@ -59,7 +60,8 @@
       ],
       "animation": "the tram moves slowly forward, the pantograph sparks gently, the bell rings; seamless loop; no camera movement",
       "placeholderIcon": "🚋",
-      "placeholderColor": "#C94C4C"
+      "placeholderColor": "#C94C4C",
+      "prompt": "Kde je tramvaj?"
     },
     {
       "id": "lokomotiva",
@@ -85,7 +87,8 @@
       ],
       "animation": "the locomotive moves slowly forward, wheels turn, the pantograph sparks gently; seamless loop; no camera movement",
       "placeholderIcon": "🚂",
-      "placeholderColor": "#3B6EA5"
+      "placeholderColor": "#3B6EA5",
+      "prompt": "Kde je lokomotiva?"
     },
     {
       "id": "letadlo",
@@ -111,7 +114,8 @@
       ],
       "animation": "the plane moves slowly across the sky, clouds drift; seamless loop; no camera movement",
       "placeholderIcon": "✈️",
-      "placeholderColor": "#6E9CC4"
+      "placeholderColor": "#6E9CC4",
+      "prompt": "Kde je letadlo?"
     },
     {
       "id": "vrtulnik",
@@ -137,7 +141,8 @@
       ],
       "animation": "the rotors spin, the helicopter hovers and shifts slightly; seamless loop; no camera movement",
       "placeholderIcon": "🚁",
-      "placeholderColor": "#D9A441"
+      "placeholderColor": "#D9A441",
+      "prompt": "Kde je vrtulník?"
     },
     {
       "id": "lod",
@@ -163,7 +168,8 @@
       ],
       "animation": "the ship moves slowly forward, water ripples at the bow; seamless loop; no camera movement",
       "placeholderIcon": "🚢",
-      "placeholderColor": "#3B7EA1"
+      "placeholderColor": "#3B7EA1",
+      "prompt": "Kde je loď?"
     },
     {
       "id": "kolobezka",
@@ -188,7 +194,8 @@
       ],
       "animation": "the child kicks the ground, the scooter rolls forward; seamless loop; no camera movement",
       "placeholderIcon": "🛴",
-      "placeholderColor": "#7FAE7A"
+      "placeholderColor": "#7FAE7A",
+      "prompt": "Kde je koloběžka?"
     },
     {
       "id": "jizdni-kolo",
@@ -213,7 +220,8 @@
       ],
       "animation": "the pedals turn, the wheels spin, the child rides forward; seamless loop; no camera movement",
       "placeholderIcon": "🚲",
-      "placeholderColor": "#4C8C4A"
+      "placeholderColor": "#4C8C4A",
+      "prompt": "Kde je jízdní kolo?"
     },
     {
       "id": "semafor",
@@ -238,7 +246,8 @@
       ],
       "animation": "the lights change from red to green, cars start moving; seamless loop; no camera movement",
       "placeholderIcon": "🚦",
-      "placeholderColor": "#D95C4A"
+      "placeholderColor": "#D95C4A",
+      "prompt": "Kde je semafor?"
     },
     {
       "id": "prechod",
@@ -263,7 +272,8 @@
       ],
       "animation": "the pedestrian walks across, the car waits; seamless loop; no camera movement",
       "placeholderIcon": "🚸",
-      "placeholderColor": "#E6B85C"
+      "placeholderColor": "#E6B85C",
+      "prompt": "Kde je přechod?"
     },
     {
       "id": "zastavka",
@@ -288,7 +298,8 @@
       ],
       "animation": "the bus approaches, the people look up, the shelter stays still; seamless loop; no camera movement",
       "placeholderIcon": "🚏",
-      "placeholderColor": "#6E9CC4"
+      "placeholderColor": "#6E9CC4",
+      "prompt": "Kde je zastávka?"
     },
     {
       "id": "nadrazi",
@@ -313,7 +324,8 @@
       ],
       "animation": "the train arrives slowly, passengers wait, the station clock hands move; seamless loop; no camera movement",
       "placeholderIcon": "🚉",
-      "placeholderColor": "#8A8F98"
+      "placeholderColor": "#8A8F98",
+      "prompt": "Kde je nádraží?"
     },
     {
       "id": "letiste",
@@ -338,7 +350,8 @@
       ],
       "animation": "travelers walk with suitcases, the aircraft taxis outside; seamless loop; no camera movement",
       "placeholderIcon": "🛫",
-      "placeholderColor": "#6E9CC4"
+      "placeholderColor": "#6E9CC4",
+      "prompt": "Kde je letiště?"
     },
     {
       "id": "kufr",
@@ -363,7 +376,8 @@
       ],
       "animation": "the suitcase wheels roll slightly, the handle moves; seamless loop; no camera movement",
       "placeholderIcon": "🧳",
-      "placeholderColor": "#B08968"
+      "placeholderColor": "#B08968",
+      "prompt": "Kde je kufr?"
     },
     {
       "id": "volant",
@@ -388,7 +402,8 @@
       ],
       "animation": "the hands turn the wheel slightly left and right, the road shifts; seamless loop; no camera movement",
       "placeholderIcon": "🛞",
-      "placeholderColor": "#5B5142"
+      "placeholderColor": "#5B5142",
+      "prompt": "Kde je volant?"
     },
     {
       "id": "helma",
@@ -413,13 +428,14 @@
       ],
       "animation": "the helmet strap sways slightly, light moves on the shell; seamless loop; no camera movement",
       "placeholderIcon": "⛑️",
-      "placeholderColor": "#D95C4A"
+      "placeholderColor": "#D95C4A",
+      "prompt": "Kde je helma?"
     }
   ],
   "ui": [
     {
       "id": "welcome",
-      "text": "Ahoj! Budeme hledat obrázky. Poslechni popis a ťukni na obrázek."
+      "text": "Ahoj! Budeme hledat obrázky. Poslechni zadání a ťukni na obrázek."
     },
     {
       "id": "praise-1",

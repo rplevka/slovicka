@@ -37,8 +37,9 @@ The Docker image is a multi-stage build: Node 24 builds the Vite app, nginx serv
 
 - Two topics: **Farma** and **Doprava a cestování**, each 16 words, 4×4 board.
 - Development/test mode: add `?words=8` to the URL for the 8-word 4×2 slice.
-- Hear and read a **description** of the target, then tap the matching picture. The target word is not spoken or shown before feedback.
-- Every word has three descriptions. The first is the assignment; each miss plays the next one.
+- Before each round, choose **Podle slova** or **Podle popisu** on the category intro.
+- **Podle slova** shows and speaks the target word (`Kde je traktor?`); the child taps the matching picture. The fact is played as a hint after the second miss.
+- **Podle popisu** hides the target word and plays a description instead. Every word has three descriptions; the first is the assignment and each miss plays the next one.
 - Three attempts per word, then reveal; no score, no timer. Every miss counts, including tapping the same card twice.
 - Feedback is varied: five praise phrases and four retry phrases, chosen at random. A miss never names the card the child tapped.
 - On a correct answer or reveal, the app shows the target word, speaks it, and plays its fact.
@@ -65,7 +66,7 @@ public/assets/audio/categories/*.mp3
 public/assets/audio/ui/*.mp3
 ```
 
-The combined set is **217 audio clips**: Farma has 120 (95 word clips, the category intro and 24 shared UI lines) and Doprava has 97 (96 word clips and its category intro). The 24 UI lines are shared between topics. `fact` is optional in the content and asset manifests; when it is absent, the pipeline skips `-fact` and the app goes straight from the final description to the correct/reveal feedback.
+The combined set is **249 audio clips**: Farma has 136 and Doprava has 113. That includes the 32 word-mode `-prompt.mp3` clips, the category intros, and the 24 shared UI lines. `fact` is optional in the content and asset manifests; when it is absent, the pipeline skips `-fact` and the app goes straight from the final description to the correct/reveal feedback. Topic content is version 4 and every word has a `prompt`.
 
 For a throwaway mock set, point the toolkit at a temp directory:
 
@@ -201,7 +202,7 @@ The service worker uses network-first for content and manifests and stale-while-
 
 ```
 src/
-  App.tsx                 screens, audio choreography, description ladder, feedback variants
+  App.tsx                 screens, mode-aware audio, description ladder, feedback variants
   game/reducer.ts         pure game state machine
   game/reducer.test.ts    unit tests
   game/shuffle.ts         Fisher–Yates + seeded RNG for tests
@@ -226,7 +227,7 @@ docs/                     vision, word list, design doc
 
 ## Questions and LLM
 
-The app uses author-written descriptions and feedback, all generated at build time. Each word has three clues; praise and retry phrases also have several variants. Runtime LLM generation is intentionally not in the main loop: for a 5–6-year-old it adds latency, cost, failure modes, moderation, privacy exposure, and loss of offline play.
+The app uses author-written prompts, descriptions, and feedback, all generated at build time. Each word has a word-mode prompt and three description-mode clues; praise and retry phrases also have several variants. Runtime LLM generation is intentionally not in the main loop: for a 5–6-year-old it adds latency, cost, failure modes, moderation, privacy exposure, and loss of offline play.
 
 To add variety, edit the descriptions or UI lines in `public/content/zemedelske-stroje.json`, regenerate the affected TTS clips, and rebuild. A future optional `variants` command could draft clues with an LLM for human review, but the shipped audio must remain static and reviewed.
 
@@ -234,7 +235,7 @@ A parent-enabled online "AI coach" can be a later experiment, not the default ex
 
 ## Next steps
 
-1. Child-test the build; watch the loop, the 4×4 board, and how the three descriptions land.
+1. Child-test both modes; watch which one the child chooses and how the three descriptions land.
 2. Review the generated illustrations with the child; replace any subject that is unclear at card size.
 3. Decide whether 16 words on 4×4 is comfortable for the child; the 8-word 4×2 slice remains a test mode.
 4. Add the remaining topics.

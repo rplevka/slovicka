@@ -12,9 +12,11 @@ export type Phase =
   | 'complete';
 
 export type FeedbackReason = 'praise' | 'retry' | 'reveal';
+export type GameMode = 'word' | 'description';
 
 export interface GameState {
   phase: Phase;
+  mode: GameMode | null;
   words: Word[];
   board: string[];
   order: string[];
@@ -31,7 +33,7 @@ export type GameAction =
   | { type: 'LOAD_WORDS'; words: Word[] }
   | { type: 'START' }
   | { type: 'OPEN_CATEGORY' }
-  | { type: 'BEGIN_ROUND' }
+  | { type: 'BEGIN_ROUND'; mode: GameMode }
   | { type: 'SELECT_WORD'; id: string }
   | { type: 'ADVANCE' }
   | { type: 'RETRY' }
@@ -43,6 +45,7 @@ export const MAX_ATTEMPTS = 3;
 export function createInitialState(words: Word[] = []): GameState {
   return {
     phase: 'welcome',
+    mode: null,
     words,
     board: [],
     order: [],
@@ -63,9 +66,9 @@ export function gameReducer(state: GameState, action: GameAction): GameState {
     case 'START':
       return { ...state, phase: 'menu' };
     case 'OPEN_CATEGORY':
-      return { ...state, phase: 'intro' };
+      return { ...state, phase: 'intro', mode: null };
     case 'BEGIN_ROUND':
-      return beginRound(state);
+      return beginRound(state, action.mode);
     case 'SELECT_WORD':
       return selectWord(state, action.id);
     case 'ADVANCE':
@@ -78,11 +81,12 @@ export function gameReducer(state: GameState, action: GameAction): GameState {
         feedbackReason: null,
       };
     case 'RESTART':
-      return beginRound(state);
+      return beginRound(state, state.mode ?? 'description');
     case 'GO_MENU':
       return {
         ...state,
         phase: 'menu',
+        mode: null,
         board: [],
         order: [],
         orderIndex: 0,
@@ -98,7 +102,7 @@ export function gameReducer(state: GameState, action: GameAction): GameState {
   }
 }
 
-function beginRound(state: GameState): GameState {
+function beginRound(state: GameState, mode: GameMode): GameState {
   if (state.words.length === 0) return state;
   const ids = state.words.map((word) => word.id);
   const board = shuffle(ids);
@@ -106,6 +110,7 @@ function beginRound(state: GameState): GameState {
   return {
     ...state,
     phase: 'playing',
+    mode,
     board,
     order,
     orderIndex: 0,
@@ -135,7 +140,10 @@ function selectWord(state: GameState, id: string): GameState {
   const activeWord = state.words.find((word) => word.id === state.activeId);
   const maxDescriptionIndex = Math.max(0, (activeWord?.descriptions.length ?? 1) - 1);
   const attempts = state.attempts + 1;
-  const descriptionIndex = Math.min(state.descriptionIndex + 1, maxDescriptionIndex);
+  const descriptionIndex =
+    state.mode === 'description'
+      ? Math.min(state.descriptionIndex + 1, maxDescriptionIndex)
+      : 0;
 
   if (attempts >= MAX_ATTEMPTS) {
     return {

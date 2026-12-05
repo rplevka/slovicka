@@ -4,7 +4,7 @@ const BASE = import.meta.env.BASE_URL;
 const TOPICS_URL = `${BASE}content/topics.json`;
 const IMAGE_MANIFEST_URL = `${BASE}assets/images/images-manifest.json`;
 const AUDIO_MANIFEST_URL = `${BASE}assets/audio/tts-manifest.json`;
-const SUPPORTED_CONTENT_VERSION = 3;
+const SUPPORTED_CONTENT_VERSION = 4;
 
 function assetUrl(file: string, version?: string | null): string {
   const query = version ? `?v=${encodeURIComponent(version)}` : '';
@@ -18,6 +18,9 @@ export function assertSupportedContent(content: ContentFile): void {
     );
   }
   for (const word of content.words) {
+    if (typeof word.prompt !== 'string' || !word.prompt.trim()) {
+      throw new Error(`Slovo ${word.id} nemá slovní zadání.`);
+    }
     if (
       !Array.isArray(word.descriptions) ||
       word.descriptions.length < 2 ||

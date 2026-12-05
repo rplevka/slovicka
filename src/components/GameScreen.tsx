@@ -32,6 +32,8 @@ export function GameScreen({
         Math.min(state.descriptionIndex, activeWord.descriptions.length - 1)
       ]
     : '';
+  const isWordMode = state.mode === 'word';
+  const promptText = isWordMode ? (activeWord?.label ?? '') : description;
   const feedback = feedbackText(state, activeWord);
 
   return (
@@ -63,13 +65,15 @@ export function GameScreen({
 
         <div className="prompt-panel">
           <div className="prompt-row">
-            <p className="prompt-description">{description}</p>
+            <p className={`prompt-description ${isWordMode ? 'prompt-word' : ''}`}>
+              {promptText}
+            </p>
             <button
               type="button"
               className="replay-button"
               onClick={onReplay}
-              aria-label="Přehrát popis"
-              title="Přehrát popis"
+              aria-label={isWordMode ? 'Přehrát slovo' : 'Přehrát popis'}
+              title={isWordMode ? 'Přehrát slovo' : 'Přehrát popis'}
             >
               🔊
             </button>

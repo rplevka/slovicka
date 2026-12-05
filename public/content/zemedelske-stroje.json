@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "category": {
     "id": "zemedelske-stroje",
     "name": "Farma",
@@ -28,7 +28,8 @@
         "Má kabinu, motor a vzadu závěs. Tahá za sebou různé nářadí.",
         "Na poli ho uvidíš nejčastěji. Je to stroj, který táhne ostatní nářadí."
       ],
-      "correct": "To je traktor."
+      "correct": "To je traktor.",
+      "prompt": "Kde je traktor?"
     },
     {
       "id": "kombajn",
@@ -49,7 +50,8 @@
         "Vpředu má široký žací stroj a uvnitř skladuje zrní.",
         "Sklízí obilí a nechává za sebou slámu. Je to král sklizně."
       ],
-      "correct": "To je kombajn."
+      "correct": "To je kombajn.",
+      "prompt": "Kde je kombajn?"
     },
     {
       "id": "pluh",
@@ -70,7 +72,8 @@
         "Má velké radlice, které se noří do země.",
         "Dělá v půdě dlouhé brázdy. Používá se, když se připravuje pole."
       ],
-      "correct": "To je pluh."
+      "correct": "To je pluh.",
+      "prompt": "Kde je pluh?"
     },
     {
       "id": "seci-stroj",
@@ -91,7 +94,8 @@
         "Má zásobník na semínka a hadičky, kterými padají dolů.",
         "Dává semínka do řádků, aby z nich vyrostla úroda."
       ],
-      "correct": "To je secí stroj."
+      "correct": "To je secí stroj.",
+      "prompt": "Kde je secí stroj?"
     },
     {
       "id": "postrikovac",
@@ -112,7 +116,8 @@
         "Stříká jemnou mlhu na rostliny na poli.",
         "Pomáhá rostlinám růst a chránit je před škůdci. Má dlouhá ramena do stran."
       ],
-      "correct": "To je postřikovač."
+      "correct": "To je postřikovač.",
+      "prompt": "Kde je postřikovač?"
     },
     {
       "id": "prives",
@@ -133,7 +138,8 @@
         "Má korbu a kola. Veze úrodu z pole.",
         "Odváží obilí, trávu nebo dřevo z pole. Jezdí po silnici i po poli."
       ],
-      "correct": "To je přívěs."
+      "correct": "To je přívěs.",
+      "prompt": "Kde je přívěs?"
     },
     {
       "id": "nakladac",
@@ -154,7 +160,8 @@
         "Zvedá těžké balíky a nakládá je na vozík.",
         "Má dlouhé rameno a vidlice. Pomáhá na farmě s těžkou prací."
       ],
-      "correct": "To je nakladač."
+      "correct": "To je nakladač.",
+      "prompt": "Kde je nakladač?"
     },
     {
       "id": "sekacka",
@@ -175,7 +182,8 @@
         "Má široký nůž a jezdí po zahradě.",
         "Nechává za sebou krátký, rovný trávník. Používá se na zahradě."
       ],
-      "correct": "To je sekačka."
+      "correct": "To je sekačka.",
+      "prompt": "Kde je sekačka?"
     },
     {
       "id": "cisterna",
@@ -196,7 +204,8 @@
         "Veze vodu na pole nebo do města.",
         "Má kulatý sud a hadici. Používá se, když je sucho."
       ],
-      "correct": "To je cisterna."
+      "correct": "To je cisterna.",
+      "prompt": "Kde je cisterna?"
     },
     {
       "id": "balikac",
@@ -217,7 +226,8 @@
       ],
       "animation": "the pickup turns, hay feeds into the chamber, the tailgate opens and a round bale drops; tractor moves slowly; seamless loop; no camera movement",
       "placeholderIcon": "🌾",
-      "placeholderColor": "#7FAE7A"
+      "placeholderColor": "#7FAE7A",
+      "prompt": "Kde je balíkovač?"
     },
     {
       "id": "stodola",
@@ -238,7 +248,8 @@
       ],
       "animation": "the barn doors gently open and close, dust motes in the light; seamless loop; no camera movement",
       "placeholderIcon": "🏠",
-      "placeholderColor": "#B08968"
+      "placeholderColor": "#B08968",
+      "prompt": "Kde je stodola?"
     },
     {
       "id": "silo",
@@ -259,7 +270,8 @@
       ],
       "animation": "grain pours into the silo from a chute, fine dust; seamless loop; no camera movement",
       "placeholderIcon": "🌾",
-      "placeholderColor": "#8A8F98"
+      "placeholderColor": "#8A8F98",
+      "prompt": "Kde je silo?"
     },
     {
       "id": "kravin",
@@ -279,7 +291,8 @@
       ],
       "animation": "the cows chew and shift slightly, dust in the light; seamless loop; no camera movement",
       "placeholderIcon": "🐄",
-      "placeholderColor": "#7FAE7A"
+      "placeholderColor": "#7FAE7A",
+      "prompt": "Kde je kravín?"
     },
     {
       "id": "obili",
@@ -299,7 +312,8 @@
       ],
       "animation": "the wheat sways gently in the wind; seamless loop; no camera movement",
       "placeholderIcon": "🌾",
-      "placeholderColor": "#E6B85C"
+      "placeholderColor": "#E6B85C",
+      "prompt": "Kde je obilí?"
     },
     {
       "id": "seminko",
@@ -319,7 +333,8 @@
       ],
       "animation": "the tiny sprout slowly emerges from the seed; seamless loop; no camera movement",
       "placeholderIcon": "🌱",
-      "placeholderColor": "#7FAE7A"
+      "placeholderColor": "#7FAE7A",
+      "prompt": "Kde je semínko?"
     },
     {
       "id": "kurnik",
@@ -340,13 +355,14 @@
       ],
       "animation": "the hens peck around, one enters the henhouse; seamless loop; no camera movement",
       "placeholderIcon": "🐔",
-      "placeholderColor": "#D95C4A"
+      "placeholderColor": "#D95C4A",
+      "prompt": "Kde je kurník?"
     }
   ],
   "ui": [
     {
       "id": "welcome",
-      "text": "Ahoj! Budeme hledat obrázky. Poslechni popis a ťukni na obrázek."
+      "text": "Ahoj! Budeme hledat obrázky. Poslechni zadání a ťukni na obrázek."
     },
     {
       "id": "praise-1",

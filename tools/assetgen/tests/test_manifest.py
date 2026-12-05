@@ -33,6 +33,15 @@ def test_invalid_id(manifest_path, tmp_path):
         load_manifest(file)
 
 
+def test_prompt_is_preserved(manifest_path, tmp_path):
+    data = json.loads(manifest_path.read_text(encoding="utf-8"))
+    data["words"][0]["prompt"] = "Kde je traktor?"
+    file = tmp_path / "with-prompt.json"
+    file.write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
+    manifest = load_manifest(file)
+    assert manifest.words[0].prompt == "Kde je traktor?"
+
+
 def test_description_must_not_name_target(manifest_path, tmp_path):
     data = json.loads(manifest_path.read_text(encoding="utf-8"))
     label = data["words"][0]["label"]

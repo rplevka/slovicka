@@ -174,6 +174,7 @@ Each word:
 {
   "id": "traktor",
   "label": "traktor",
+  "prompt": "Kde je traktor?",
   "descriptions": [
     "Je to velký stroj na velkých kolech. Jezdí po poli a pomáhá farmářům.",
     "Má kabinu, motor a vzadu závěs. Tahá za sebou různé nářadí.",
@@ -192,8 +193,9 @@ Each word:
 ```
 
 - `id` must be an ASCII slug; it becomes the file name.
-- `descriptions` are 2–3 Czech clues. The first is the assignment; each miss advances to the next. They must not contain the target word.
-- `label` is the word revealed after a correct answer or reveal.
+- `prompt` is the spoken word-mode assignment, for example `Kde je traktor?`. It is optional in the generic manifest but required by the app's build check.
+- `descriptions` are 2–3 Czech clues. The first is the description-mode assignment; each miss advances to the next. They must not contain the target word.
+- `label` is the word shown in word mode and revealed after a correct answer or reveal in description mode.
 - `fact` is Czech; it is spoken and written after the answer. The descriptions are spoken and written instead of the target word.
 - `correct` and `reveal` are optional natural phrases; the templates supply defaults. Use them for irregular grammar, for example `To jsou brány.`
 - `subject` and `composition` are English art direction.
@@ -259,6 +261,7 @@ Generated files:
 audio/<category>/<word>-desc-1.mp3
 audio/<category>/<word>-desc-2.mp3
 audio/<category>/<word>-desc-3.mp3
+audio/<category>/<word>-prompt.mp3
 audio/<category>/<word>-fact.mp3
 audio/<category>/<word>-correct.mp3
 audio/<category>/<word>-reveal.mp3

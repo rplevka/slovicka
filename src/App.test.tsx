@@ -11,24 +11,28 @@ vi.mock('./game/content', () => {
     {
       id: 'word-0',
       label: 'word 0',
+      prompt: 'Kde je word 0?',
       descriptions: ['Popis 0.', 'Popis 0b.'],
       fact: 'Fact 0.',
     },
     {
       id: 'word-1',
       label: 'word 1',
+      prompt: 'Kde je word 1?',
       descriptions: ['Popis 1.', 'Popis 1b.'],
       fact: 'Fact 1.',
     },
     {
       id: 'word-2',
       label: 'word 2',
+      prompt: 'Kde je word 2?',
       descriptions: ['Popis 2.', 'Popis 2b.'],
       fact: 'Fact 2.',
     },
     {
       id: 'word-3',
       label: 'word 3',
+      prompt: 'Kde je word 3?',
       descriptions: ['Popis 3.', 'Popis 3b.'],
       fact: 'Fact 3.',
     },
@@ -39,6 +43,7 @@ vi.mock('./game/content', () => {
     word.descriptions.forEach((_, index) => {
       audioUrls[`${word.id}-desc-${index + 1}`] = `${word.id}-desc-${index + 1}.mp3`;
     });
+    audioUrls[`${word.id}-prompt`] = `${word.id}-prompt.mp3`;
     audioUrls[`${word.id}-fact`] = `${word.id}-fact.mp3`;
     audioUrls[`${word.id}-correct`] = `${word.id}-correct.mp3`;
     audioUrls[`${word.id}-reveal`] = `${word.id}-reveal.mp3`;
@@ -91,7 +96,7 @@ afterEach(() => {
   vi.clearAllMocks();
 });
 
-async function startGame() {
+async function openIntro() {
   render(<App />);
 
   expect(await screen.findByText('Slovíčka')).toBeTruthy();
@@ -100,15 +105,28 @@ async function startGame() {
   expect(screen.getByText('Vyber si téma')).toBeTruthy();
   fireEvent.click(screen.getByRole('button', { name: /Zemědělské stroje/ }));
 
-  expect(screen.getByText('Hrát')).toBeTruthy();
-  fireEvent.click(screen.getByRole('button', { name: 'Hrát' }));
+  expect(screen.getByRole('button', { name: /Podle slova/ })).toBeTruthy();
+}
 
-  await screen.findByText(/^Popis \d/);
+async function startGame(mode: 'word' | 'description' = 'description') {
+  await openIntro();
+  fireEvent.click(
+    screen.getByRole('button', {
+      name: mode === 'word' ? /Podle slova/ : /Podle popisu/,
+    }),
+  );
+
+  await screen.findByText(mode === 'word' ? /^word \d$/ : /^Popis \d/);
 }
 
 function targetIndex(): number {
   const text = screen.getByText(/^Popis \d/).textContent ?? '';
   return Number(text.match(/^Popis (\d)/)?.[1]);
+}
+
+function wordTargetIndex(): number {
+  const text = screen.getByText(/^word \d$/).textContent ?? '';
+  return Number(text.match(/^word (\d)$/)?.[1]);
 }
 
 function cardFor(id: string): HTMLElement {
@@ -125,6 +143,14 @@ function playedUrls(): string[] {
 }
 
 describe('App', () => {
+  it('offers word and description modes on the category intro', async () => {
+    await openIntro();
+
+    expect(screen.getByRole('button', { name: /Podle slova/ })).toBeTruthy();
+    expect(screen.getByRole('button', { name: /Podle popisu/ })).toBeTruthy();
+    expect(screen.queryByRole('button', { name: 'Hrát' })).toBeNull();
+  });
+
   it('walks from welcome to the board with neutral card labels', async () => {
     await startGame();
 
@@ -132,6 +158,18 @@ describe('App', () => {
     expect(cards).toHaveLength(4);
     expect(screen.queryByRole('button', { name: 'word 0' })).toBeNull();
     expect(screen.getByLabelText('0 z 4 slov')).toBeTruthy();
+  });
+
+  it('shows and plays the target word in word mode', async () => {
+    await startGame('word');
+    const index = wordTargetIndex();
+
+    expect(screen.getByText(`word ${index}`)).toBeTruthy();
+    await waitFor(() =>
+      expect(vi.mocked(audio.play).mock.calls.some(([url]) => url === `word-${index}-prompt.mp3`)).toBe(
+        true,
+      ),
+    );
   });
 
   it('plays praise, the target word, its fact, and a next-round phrase after a correct answer', async () => {

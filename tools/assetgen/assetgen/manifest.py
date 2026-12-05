@@ -38,6 +38,7 @@ class Word(BaseModel):
 
     id: str
     label: str
+    prompt: str | None = None
     descriptions: list[str] = Field(min_length=2, max_length=3)
     fact: str | None = None
     correct: str | None = None

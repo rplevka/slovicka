@@ -1,6 +1,7 @@
 export interface Word {
   id: string;
   label: string;
+  prompt?: string;
   descriptions: string[];
   fact?: string;
   correct?: string;
