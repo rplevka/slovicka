@@ -62,6 +62,15 @@ describe('assertSupportedContent', () => {
     delete content.words[0].prompt;
     expect(() => assertSupportedContent(content)).toThrow(/nemá slovní zadání/);
   });
+
+  it('rejects a description that contains the lemma', () => {
+    const content = makeContent();
+    content.words[0].label = 'velký slon';
+    content.words[0].lemma = 'velký';
+    content.words[0].prompt = 'Kde je velký slon?';
+    content.words[0].descriptions = ['Je to velký tvor.', 'Má rád vodu.'];
+    expect(() => assertSupportedContent(content)).toThrow(/prozrazuje lemma/);
+  });
 });
 
 describe('loadGameContent', () => {

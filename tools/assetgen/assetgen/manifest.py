@@ -43,6 +43,8 @@ class Word(BaseModel):
     fact: str | None = None
     correct: str | None = None
     reveal: str | None = None
+    kind: str | None = None
+    lemma: str | None = None
     subject: str
     composition: str | None = None
     visual_conflicts: list[str] = Field(default_factory=list, alias="visualConflicts")
@@ -80,12 +82,18 @@ class Word(BaseModel):
     @model_validator(mode="after")
     def check_descriptions_do_not_name_target(self) -> Word:
         label = self.label.casefold()
-        if not label:
+        lemma = (self.lemma or "").casefold()
+        if not label and not lemma:
             return self
         for description in self.descriptions:
-            if label in description.casefold():
+            lowered = description.casefold()
+            if label and label in lowered:
                 raise ValueError(
                     f"description must not contain the target label {self.label!r}",
+                )
+            if lemma and lemma in lowered:
+                raise ValueError(
+                    f"description must not contain the target lemma {self.lemma!r}",
                 )
         return self
 

@@ -9,6 +9,13 @@
       "hint": "Jak se jezdí, létá a pluje."
     },
     {
+      "id": "protiklady",
+      "name": "Protiklady",
+      "status": "words-candidates",
+      "intro": "Protiklady! Velký, malý, horký, studený. Najdeme, co k sobě patří.",
+      "hint": "Přídavná jména a jejich opaky."
+    },
+    {
       "id": "doma",
       "name": "Doma",
       "status": "waiting",

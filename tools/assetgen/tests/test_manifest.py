@@ -61,6 +61,18 @@ def test_description_count_is_two_or_three(manifest_path, tmp_path):
         load_manifest(file)
 
 
+def test_description_must_not_name_lemma(manifest_path, tmp_path):
+    data = json.loads(manifest_path.read_text(encoding="utf-8"))
+    word = data["words"][0]
+    word["label"] = "velký slon"
+    word["lemma"] = "velký"
+    word["descriptions"][0] = "Je to velký tvor."
+    file = tmp_path / "lemma-spoiler.json"
+    file.write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
+    with pytest.raises(ValidationError, match="target lemma"):
+        load_manifest(file)
+
+
 def test_yaml_manifest(manifest_path, tmp_path):
     data = json.loads(manifest_path.read_text(encoding="utf-8"))
     file = tmp_path / "manifest.yaml"

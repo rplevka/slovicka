@@ -66,6 +66,7 @@ for (const file of contentFiles) {
 
   for (const word of content.words) {
     const label = typeof word.label === 'string' ? word.label.trim() : '';
+    const lemma = typeof word.lemma === 'string' ? word.lemma.trim() : '';
     if (!label) {
       problems.push(`content:${word.id}:label`);
     }
@@ -95,6 +96,11 @@ for (const file of contentFiles) {
           text.toLocaleLowerCase('cs').includes(label.toLocaleLowerCase('cs'))
         ) {
           problems.push(`content:${id}:spoiler`);
+        } else if (
+          lemma &&
+          text.toLocaleLowerCase('cs').includes(lemma.toLocaleLowerCase('cs'))
+        ) {
+          problems.push(`content:${id}:spoiler-lemma`);
         }
         addExpectedAudio(id, text);
       });

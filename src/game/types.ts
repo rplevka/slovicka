@@ -1,6 +1,9 @@
 export interface Word {
   id: string;
   label: string;
+  kind?: string;
+  wordType?: string;
+  lemma?: string;
   prompt?: string;
   descriptions: string[];
   fact?: string;

@@ -1,0 +1,56 @@
+# Protiklady (adjective topic) plan
+
+**Status:** words awaiting approval. No artwork or audio generated yet.
+**Candidate source:** `docs/word-candidates/protiklady.json`
+**Review page:** `words.html` in the art-preview gallery (`http://nas.lan:8090/words.html`)
+
+## Goal
+
+Add a 16-card **Protiklady** topic made from 8 opposite adjective pairs. Each card targets an adjective in a concrete Czech phrase, for example `velký slon` / `malý slon`.
+
+## Decisions
+
+- Use phrase labels, not bare adjectives: `velký slon`, not `velký`. This avoids Czech gender agreement breaking the game.
+- Store the bare adjective as `lemma` and the phrase as `label`.
+- Keep both existing modes: `Podle slova` shows/speaks the phrase; `Podle popisu` hides it and uses three clues.
+- Descriptions must not contain the phrase or the lemma.
+- Each pair shares a noun and a reference scale in the artwork so the contrast is visible on separate cards.
+- The topic is not added to `topics.json` until its words, artwork, and audio are approved and complete.
+- No new game engine: the current content schema, audio pipeline, and mode selection handle this topic.
+
+## Candidate set (16 words = 8 pairs)
+
+| Pair | Cards |
+|---|---|
+| Size | `velký slon`, `malý slon` |
+| Length | `dlouhý had`, `krátký had` |
+| Height | `vysoký dům`, `nízký dům` |
+| Speed | `rychlý vlak`, `pomalý šnek` |
+| Temperature | `horký čaj`, `studený čaj` |
+| Wet/dry | `mokrý pes`, `suchý pes` |
+| Clean/dirty | `čistý talíř`, `špinavý talíř` |
+| Emotion | `veselý kluk`, `smutný kluk` |
+
+Reserve pairs for later or swaps: `široká cesta` / `úzká cesta`, `plný koš` / `prázdný koš`, `starý dům` / `nový dům`.
+
+## Approval gate
+
+1. Product owner reviews `words.html` or the list above.
+2. Lock the 16 labels and wording. Mark `docs/word-candidates/protiklady.json` as `words-approved`.
+3. Only then generate artwork and audio.
+
+## After approval
+
+1. Copy the approved candidate to `public/content/protiklady.json`; keep version 4 and add `reveal`, art-direction fields, and placeholder metadata.
+2. Generate 16 illustrations with the same style/reference rules as the other topics. For each pair, use the same framing and the same reference object; do not generate art before approval.
+3. Review the illustrated cards; regenerate any pair whose contrast is unclear.
+4. Generate ElevenLabs Kristýna audio for 16 prompts, 48 descriptions, 16 facts, 16 corrections, 16 reveals, and the topic intro.
+5. Add `protiklady` to `public/content/topics.json`, run `npm run check:assets`, `npm test`, `npm run build`, and the Python assetgen checks.
+6. Deploy through the normal GHCR + Portainer flow.
+
+## Validation additions already implemented
+
+- `lemma` and `wordType` are accepted in app content types.
+- Runtime content validation rejects a description containing the word's `lemma`.
+- Build-time `check-assets` rejects the same leak.
+- Assetgen's Pydantic model accepts `lemma` and rejects it in descriptions.

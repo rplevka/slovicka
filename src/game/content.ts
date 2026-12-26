@@ -28,6 +28,16 @@ export function assertSupportedContent(content: ContentFile): void {
     ) {
       throw new Error(`Slovo ${word.id} nemá 2 až 3 popisy.`);
     }
+    if (typeof word.lemma === 'string' && word.lemma.trim()) {
+      const lemma = word.lemma.toLocaleLowerCase('cs');
+      if (
+        word.descriptions.some((description) =>
+          description.toLocaleLowerCase('cs').includes(lemma),
+        )
+      ) {
+        throw new Error(`Popis slova ${word.id} prozrazuje lemma ${word.lemma}.`);
+      }
+    }
   }
 }
 

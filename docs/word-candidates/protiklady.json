@@ -1,0 +1,283 @@
+{
+  "id": "protiklady",
+  "name": "Protiklady",
+  "internalId": "protiklady",
+  "intro": "Protiklady! Velký, malý, horký, studený. Najdeme, co k sobě patří.",
+  "hint": "Přídavná jména a jejich opaky.",
+  "status": "words-candidates",
+  "source": "brainstorm 2026-12-26 — 8 opozičních párů",
+  "words": [
+    {
+      "id": "velky-slon",
+      "label": "velký slon",
+      "kind": "přídavné jméno",
+      "wordType": "adjective",
+      "lemma": "velký",
+      "prompt": "Kde je velký slon?",
+      "descriptions": [
+        "Je to šedé zvíře s dlouhým chobotem. Žije v Africe a v zoo.",
+        "Má široké uši a silné nohy. Na hřbetě unese těžký náklad.",
+        "Je to obrovské zvíře. Dospělý samec váží jako několik aut."
+      ],
+      "fact": "Velký slon má velké uši a chobot.",
+      "correct": "To je velký slon.",
+      "note": "Opak: malý slon. Stejné zvíře, stejné měřítko i stejné dítě v obrázku, jen výrazně větší.",
+      "imageIdea": "Dospělý africký slon vedle dítěte, které mu sahá zhruba po břicho."
+    },
+    {
+      "id": "maly-slon",
+      "label": "malý slon",
+      "kind": "přídavné jméno",
+      "wordType": "adjective",
+      "lemma": "malý",
+      "prompt": "Kde je malý slon?",
+      "descriptions": [
+        "Je to šedé zvíře s chobotem. Ještě se učilo chodit.",
+        "Má krátké nohy a velké uši. Ještě nedorostl do velikosti své mámy.",
+        "Je to slůně. Na hřbetě unese jen jedno dítě."
+      ],
+      "fact": "Malý slon se drží blízko mámy.",
+      "correct": "To je malý slon.",
+      "note": "Opak: velký slon. Stejné dítě a stejné měřítko jako u velkého slona; slůně je nižší než dítě.",
+      "imageIdea": "Slůně vedle stejného dítěte; dítě je vyšší než slůně."
+    },
+    {
+      "id": "dlouhy-had",
+      "label": "dlouhý had",
+      "kind": "přídavné jméno",
+      "wordType": "adjective",
+      "lemma": "dlouhý",
+      "prompt": "Kde je dlouhý had?",
+      "descriptions": [
+        "Je to plaz bez nohou. Plazí se po větvi.",
+        "Má šupinaté tělo a rozeklaný jazyk. Visí z větve až k zemi.",
+        "Je to had, který se táhne přes celou větev. Ještě mu chybí kousek k zemi."
+      ],
+      "fact": "Dlouhý had se ovine kolem větve.",
+      "correct": "To je dlouhý had.",
+      "note": "Opak: krátký had. Stejná větev a stejné měřítko; dlouhý had zaplní celou větev.",
+      "imageIdea": "Had natažený podél celé větve, hlava na jednom konci a ocas na druhém."
+    },
+    {
+      "id": "kratky-had",
+      "label": "krátký had",
+      "kind": "přídavné jméno",
+      "wordType": "adjective",
+      "lemma": "krátký",
+      "prompt": "Kde je krátký had?",
+      "descriptions": [
+        "Je to plaz bez nohou. Sedí stočený na kameni.",
+        "Má šupinaté tělo a rozeklaný jazyk. Vejde se na dlaň.",
+        "Je to had, kterému stačí malý kamínek. Ocas mu sotva vyčnívá."
+      ],
+      "fact": "Krátký had se vejde na kámen.",
+      "correct": "To je krátký had.",
+      "note": "Opak: dlouhý had. Stejná větev jako u dlouhého hada, ale had zabírá jen její malou část.",
+      "imageIdea": "Stejná větev jako u dlouhého hada, ale had je krátký a zbytek větve je prázdný."
+    },
+    {
+      "id": "vysoky-dum",
+      "label": "vysoký dům",
+      "kind": "přídavné jméno",
+      "wordType": "adjective",
+      "lemma": "vysoký",
+      "prompt": "Kde je vysoký dům?",
+      "descriptions": [
+        "Je to stavba s mnoha okny a střechou.",
+        "Má několik pater. Lidé v něm bydlí.",
+        "Je to dům, který ční nad okolní stromy. Střecha je až na obloze."
+      ],
+      "fact": "Vysoký dům má mnoho pater.",
+      "correct": "To je vysoký dům.",
+      "note": "Opak: nízký dům. Stejný strom a stejné dítě v obrázku, jen dům je výrazně vyšší.",
+      "imageIdea": "Dům s pěti patry vedle stejného stromu a dítěte; převyšuje vzrostlý strom."
+    },
+    {
+      "id": "nizky-dum",
+      "label": "nízký dům",
+      "kind": "přídavné jméno",
+      "wordType": "adjective",
+      "lemma": "nízký",
+      "prompt": "Kde je nízký dům?",
+      "descriptions": [
+        "Je to stavba s okny a střechou.",
+        "Má jen jedno patro. Vejde se do něj jedna rodina.",
+        "Střecha je hned nad okny. Dům se schová pod korunu stromu."
+      ],
+      "fact": "Nízký dům má jen jedno patro.",
+      "correct": "To je nízký dům.",
+      "note": "Opak: vysoký dům. Stejný strom a stejné dítě jako u vysokého domu; střecha je pod korunou stromu.",
+      "imageIdea": "Přízemní domek vedle stejného stromu a dítěte; střecha je pod korunou stromu."
+    },
+    {
+      "id": "rychly-vlak",
+      "label": "rychlý vlak",
+      "kind": "přídavné jméno",
+      "wordType": "adjective",
+      "lemma": "rychlý",
+      "prompt": "Kde je rychlý vlak?",
+      "descriptions": [
+        "Je to dopravní prostředek, který jezdí po kolejích.",
+        "Má vagóny a lokomotivu. Veze lidi na dlouhé cesty.",
+        "Je to vlak, který se řítí po kolejích. Za sebou nechává dlouhé pruhy."
+      ],
+      "fact": "Rychlý vlak jede po kolejích.",
+      "correct": "To je rychlý vlak.",
+      "note": "Opak: pomalý šnek. Rychlost je staticky těžká; vlak dostane pruhy rychlosti, šnek klidnou stopu.",
+      "imageIdea": "Moderní vlak v pohybu, šikmé pruhy rychlosti a jiskry z pantografu."
+    },
+    {
+      "id": "pomaly-snek",
+      "label": "pomalý šnek",
+      "kind": "přídavné jméno",
+      "wordType": "adjective",
+      "lemma": "pomalý",
+      "prompt": "Kde je pomalý šnek?",
+      "descriptions": [
+        "Je to malé zvíře s ulitou na zádech.",
+        "Má měkké tělo a tykadla. Žije na zahradě.",
+        "Je to šnek, který leze po listu. Za celý den se posune jen kousek."
+      ],
+      "fact": "Pomalý šnek leze po listu.",
+      "correct": "To je pomalý šnek.",
+      "note": "Opak: rychlý vlak. Žádné pruhy rychlosti; šnek je klidný a má za sebou jen krátkou stopu.",
+      "imageIdea": "Šnek s ulitou na velkém listu, vedle malý kamínek a krátká stopa."
+    },
+    {
+      "id": "horky-caj",
+      "label": "horký čaj",
+      "kind": "přídavné jméno",
+      "wordType": "adjective",
+      "lemma": "horký",
+      "prompt": "Kde je horký čaj?",
+      "descriptions": [
+        "Je to nápoj v šálku. Dospělí ho pijí po obědě.",
+        "Z šálku stoupá pára. Musí se nechat chvíli vychladnout.",
+        "Je to čaj, který se vaří z sáčku. Sahat na šálek bolí."
+      ],
+      "fact": "Horký čaj se musí nechat vychladnout.",
+      "correct": "To je horký čaj.",
+      "note": "Opak: studený čaj. Stejný šálek; horký má hustou páru, studený led.",
+      "imageIdea": "Stejný šálek jako u studeného čaje, z něj stoupá hustá pára."
+    },
+    {
+      "id": "studeny-caj",
+      "label": "studený čaj",
+      "kind": "přídavné jméno",
+      "wordType": "adjective",
+      "lemma": "studený",
+      "prompt": "Kde je studený čaj?",
+      "descriptions": [
+        "Je to nápoj v šálku. Dá se pít hned.",
+        "V šálku plave kostka ledu. Nikdo se o něj nespálí.",
+        "Je to čaj, který vytáhneme z lednice. Osvěží v létě."
+      ],
+      "fact": "Studený čaj se pije s ledem.",
+      "correct": "To je studený čaj.",
+      "note": "Opak: horký čaj. Stejný šálek, ale s kostkami ledu a kapkami na skle; žádná pára.",
+      "imageIdea": "Stejný šálek jako u horkého čaje, s kostkami ledu a kapkami na skle."
+    },
+    {
+      "id": "mokry-pes",
+      "label": "mokrý pes",
+      "kind": "přídavné jméno",
+      "wordType": "adjective",
+      "lemma": "mokrý",
+      "prompt": "Kde je mokrý pes?",
+      "descriptions": [
+        "Je to zvíře, které má rád lidi. Má srst a ocas.",
+        "Právě vylezl z vody. Z uší mu kapky stékají na zem.",
+        "Je to pes, který se třese. Kolem něj cáká voda."
+      ],
+      "fact": "Mokrý pes se otřásá.",
+      "correct": "To je mokrý pes.",
+      "note": "Opak: suchý pes. Stejný pes; mokrý má kapky a louži, suchý načechranou srst.",
+      "imageIdea": "Stejný pes jako u suchého psa, mokrá srst, kapky vody a louže pod nohama."
+    },
+    {
+      "id": "suchy-pes",
+      "label": "suchý pes",
+      "kind": "přídavné jméno",
+      "wordType": "adjective",
+      "lemma": "suchý",
+      "prompt": "Kde je suchý pes?",
+      "descriptions": [
+        "Je to zvíře, které má rád lidi. Má srst a ocas.",
+        "Sedí na dece a jeho srst je hebká. Žádné kapky kolem něj nejsou.",
+        "Je to pes, který se právě otřel ručníkem. Chlupy mu stojí."
+      ],
+      "fact": "Suchý pes se může schovat pod deku.",
+      "correct": "To je suchý pes.",
+      "note": "Opak: mokrý pes. Stejný pes na dece, načechraná srst, žádné kapky.",
+      "imageIdea": "Stejný pes jako u mokrého psa, na dece, suchá načechraná srst."
+    },
+    {
+      "id": "cisty-talir",
+      "label": "čistý talíř",
+      "kind": "přídavné jméno",
+      "wordType": "adjective",
+      "lemma": "čistý",
+      "prompt": "Kde je čistý talíř?",
+      "descriptions": [
+        "Je to nádoba, ze které se jí. Je kulatý a bílý.",
+        "Po mytí je prázdný. Žádné drobky ani omáčka na něm nejsou.",
+        "Je to talíř připravený na jídlo. Leskne se."
+      ],
+      "fact": "Čistý talíř čeká na jídlo.",
+      "correct": "To je čistý talíř.",
+      "note": "Opak: špinavý talíř. Stejný bílý talíř; čistý je prázdný a lesklý, špinavý má zbytky.",
+      "imageIdea": "Stejný bílý talíř jako u špinavého, prázdný a lesklý, čistá lžíce vedle."
+    },
+    {
+      "id": "spinavy-talir",
+      "label": "špinavý talíř",
+      "kind": "přídavné jméno",
+      "wordType": "adjective",
+      "lemma": "špinavý",
+      "prompt": "Kde je špinavý talíř?",
+      "descriptions": [
+        "Je to nádoba, ze které se jí. Je kulatý a bílý.",
+        "Zůstaly na něm drobky a olejové skvrny. Někdo ho ještě neumyl.",
+        "Je to talíř po obědě. Vidlička na něm leží mezi zbytky."
+      ],
+      "fact": "Špinavý talíř se musí umýt.",
+      "correct": "To je špinavý talíř.",
+      "note": "Opak: čistý talíř. Stejný bílý talíř se zbytky jídla, drobky a mastnými skvrnami.",
+      "imageIdea": "Stejný bílý talíř jako u čistého, zbytky jídla, drobky a mastné skvrny."
+    },
+    {
+      "id": "vesely-kluk",
+      "label": "veselý kluk",
+      "kind": "přídavné jméno",
+      "wordType": "adjective",
+      "lemma": "veselý",
+      "prompt": "Kde je veselý kluk?",
+      "descriptions": [
+        "Je to dítě. Má hnědé vlasy a modré tričko.",
+        "Má pusu od ucha k uchu. Oči se mu smějí.",
+        "Je to kluk, který se raduje. Právě dostal dárek."
+      ],
+      "fact": "Veselý kluk se směje.",
+      "correct": "To je veselý kluk.",
+      "note": "Opak: smutný kluk. Stejný chlapec; veselý se široce usmívá, smutný má slzy.",
+      "imageIdea": "Stejný chlapec jako u smutného kluka, široký úsměv, oči vzhůru, ruce nad hlavou."
+    },
+    {
+      "id": "smutny-kluk",
+      "label": "smutný kluk",
+      "kind": "přídavné jméno",
+      "wordType": "adjective",
+      "lemma": "smutný",
+      "prompt": "Kde je smutný kluk?",
+      "descriptions": [
+        "Je to dítě. Má hnědé vlasy a modré tričko.",
+        "Má svěšené koutky úst. Oči má plné slz.",
+        "Je to kluk, kterému se něco nepovedlo. Dívá se do země."
+      ],
+      "fact": "Smutný kluk potřebuje pohladit.",
+      "correct": "To je smutný kluk.",
+      "note": "Opak: veselý kluk. Stejný chlapec; svěšená ústa, slza a ramena dolů.",
+      "imageIdea": "Stejný chlapec jako u veselého kluka, svěšená ústa, slza a ramena dolů."
+    }
+  ]
+}
