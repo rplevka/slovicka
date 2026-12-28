@@ -521,6 +521,19 @@ button:focus-visible {
   line-height: 1.1;
 }
 
+.prompt-instruction {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.95rem;
+  font-weight: 750;
+}
+
+.prompt-opposite {
+  font-size: clamp(1.15rem, 3.2vw, 1.6rem);
+  font-weight: 780;
+  line-height: 1.25;
+}
+
 .replay-button {
   width: 54px;
   height: 54px;

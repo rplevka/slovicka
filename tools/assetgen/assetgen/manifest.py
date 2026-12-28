@@ -45,6 +45,7 @@ class Word(BaseModel):
     reveal: str | None = None
     kind: str | None = None
     lemma: str | None = None
+    opposite_id: str | None = Field(default=None, alias="oppositeId")
     subject: str
     composition: str | None = None
     visual_conflicts: list[str] = Field(default_factory=list, alias="visualConflicts")

@@ -4,6 +4,7 @@ export interface Word {
   kind?: string;
   wordType?: string;
   lemma?: string;
+  oppositeId?: string;
   prompt?: string;
   descriptions: string[];
   fact?: string;

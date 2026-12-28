@@ -17,9 +17,19 @@ export function assertSupportedContent(content: ContentFile): void {
       `Nepodporovaná verze obsahu ${content.version}; očekává se ${SUPPORTED_CONTENT_VERSION}.`,
     );
   }
+  const wordIds = new Set(content.words.map((word) => word.id));
   for (const word of content.words) {
     if (typeof word.prompt !== 'string' || !word.prompt.trim()) {
       throw new Error(`Slovo ${word.id} nemá slovní zadání.`);
+    }
+    if (word.oppositeId !== undefined) {
+      if (!wordIds.has(word.oppositeId) || word.oppositeId === word.id) {
+        throw new Error(`Slovo ${word.id} má neplatný protiklad ${word.oppositeId}.`);
+      }
+      const opposite = content.words.find((item) => item.id === word.oppositeId);
+      if (opposite?.oppositeId !== word.id) {
+        throw new Error(`Protiklad slova ${word.id} není vzájemný.`);
+      }
     }
     if (
       !Array.isArray(word.descriptions) ||

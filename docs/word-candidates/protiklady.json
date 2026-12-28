@@ -13,7 +13,7 @@
       "kind": "přídavné jméno",
       "wordType": "adjective",
       "lemma": "velký",
-      "prompt": "Kde je velký slon?",
+      "prompt": "Najdi protiklad k malému slonovi.",
       "descriptions": [
         "Je to šedé zvíře s dlouhým chobotem. Žije v Africe a v zoo.",
         "Má široké uši a silné nohy. Na hřbetě unese těžký náklad.",
@@ -22,7 +22,8 @@
       "fact": "Velký slon má velké uši a chobot.",
       "correct": "To je velký slon.",
       "note": "Opak: malý slon. Stejné zvíře, stejné měřítko i stejné dítě v obrázku, jen výrazně větší.",
-      "imageIdea": "Dospělý africký slon vedle malého chlapce v šedém tričku; chlapec stojí čelem a sahá slonovi zhruba po ucho."
+      "imageIdea": "Dospělý africký slon vedle malého chlapce v šedém tričku; chlapec stojí čelem a sahá slonovi zhruba po ucho.",
+      "oppositeId": "maly-slon"
     },
     {
       "id": "maly-slon",
@@ -30,7 +31,7 @@
       "kind": "přídavné jméno",
       "wordType": "adjective",
       "lemma": "malý",
-      "prompt": "Kde je malý slon?",
+      "prompt": "Najdi protiklad k velkému slonovi.",
       "descriptions": [
         "Je to šedé zvíře s chobotem. Ještě se učilo chodit.",
         "Má krátké nohy a velké uši. Ještě nedorostl do velikosti své mámy.",
@@ -39,7 +40,8 @@
       "fact": "Malý slon se drží blízko mámy.",
       "correct": "To je malý slon.",
       "note": "Opak: velký slon. Stejné dítě a stejné měřítko jako u velkého slona; slůně je nižší než dítě.",
-      "imageIdea": "Slůně vedle stejného dítěte; dítě je vyšší než slůně."
+      "imageIdea": "Slůně vedle stejného dítěte; dítě je vyšší než slůně.",
+      "oppositeId": "velky-slon"
     },
     {
       "id": "dlouhy-had",
@@ -47,7 +49,7 @@
       "kind": "přídavné jméno",
       "wordType": "adjective",
       "lemma": "dlouhý",
-      "prompt": "Kde je dlouhý had?",
+      "prompt": "Najdi protiklad ke krátkému hadovi.",
       "descriptions": [
         "Je to plaz bez nohou. Plazí se po větvi.",
         "Má šupinaté tělo a rozeklaný jazyk. Visí z větve až k zemi.",
@@ -56,7 +58,8 @@
       "fact": "Dlouhý had se ovine kolem větve.",
       "correct": "To je dlouhý had.",
       "note": "Opak: krátký had. Stejná větev a stejné měřítko; dlouhý had zaplní celou větev.",
-      "imageIdea": "Had natažený podél celé větve, hlava na jednom konci a ocas na druhém."
+      "imageIdea": "Had natažený podél celé větve, hlava na jednom konci a ocas na druhém.",
+      "oppositeId": "kratky-had"
     },
     {
       "id": "kratky-had",
@@ -64,7 +67,7 @@
       "kind": "přídavné jméno",
       "wordType": "adjective",
       "lemma": "krátký",
-      "prompt": "Kde je krátký had?",
+      "prompt": "Najdi protiklad k dlouhému hadovi.",
       "descriptions": [
         "Je to plaz bez nohou. Sedí stočený na kameni.",
         "Má šupinaté tělo a rozeklaný jazyk. Vejde se na dlaň.",
@@ -73,7 +76,8 @@
       "fact": "Krátký had se vejde na kámen.",
       "correct": "To je krátký had.",
       "note": "Opak: dlouhý had. Stejná větev jako u dlouhého hada, ale had zabírá jen její malou část.",
-      "imageIdea": "Stejná větev jako u dlouhého hada, ale had je krátký a zbytek větve je prázdný."
+      "imageIdea": "Stejná větev jako u dlouhého hada, ale had je krátký a zbytek větve je prázdný.",
+      "oppositeId": "dlouhy-had"
     },
     {
       "id": "vysoky-dum",
@@ -81,7 +85,7 @@
       "kind": "přídavné jméno",
       "wordType": "adjective",
       "lemma": "vysoký",
-      "prompt": "Kde je vysoký dům?",
+      "prompt": "Najdi protiklad k nízkému domu.",
       "descriptions": [
         "Je to stavba s mnoha okny a střechou.",
         "Má několik pater. Lidé v něm bydlí.",
@@ -90,7 +94,8 @@
       "fact": "Vysoký dům má mnoho pater.",
       "correct": "To je vysoký dům.",
       "note": "Opak: nízký dům. Stejný strom a stejné dítě v obrázku, jen dům je výrazně vyšší.",
-      "imageIdea": "Dům s pěti patry vedle stejného stromu a dítěte; převyšuje vzrostlý strom."
+      "imageIdea": "Dům s pěti patry vedle stejného stromu a dítěte; převyšuje vzrostlý strom.",
+      "oppositeId": "nizky-dum"
     },
     {
       "id": "nizky-dum",
@@ -98,7 +103,7 @@
       "kind": "přídavné jméno",
       "wordType": "adjective",
       "lemma": "nízký",
-      "prompt": "Kde je nízký dům?",
+      "prompt": "Najdi protiklad k vysokému domu.",
       "descriptions": [
         "Je to stavba s okny a střechou.",
         "Má jen jedno patro. Vejde se do něj jedna rodina.",
@@ -107,7 +112,8 @@
       "fact": "Nízký dům má jen jedno patro.",
       "correct": "To je nízký dům.",
       "note": "Opak: vysoký dům. Stejný strom a stejné dítě jako u vysokého domu; střecha je pod korunou stromu.",
-      "imageIdea": "Přízemní domek vedle stejného stromu a dítěte; střecha je pod korunou stromu."
+      "imageIdea": "Přízemní domek vedle stejného stromu a dítěte; střecha je pod korunou stromu.",
+      "oppositeId": "vysoky-dum"
     },
     {
       "id": "rychly-vlak",
@@ -115,7 +121,7 @@
       "kind": "přídavné jméno",
       "wordType": "adjective",
       "lemma": "rychlý",
-      "prompt": "Kde je rychlý vlak?",
+      "prompt": "Najdi protiklad k pomalému šnekovi.",
       "descriptions": [
         "Je to dopravní prostředek, který jezdí po kolejích.",
         "Má vagóny a lokomotivu. Veze lidi na dlouhé cesty.",
@@ -124,7 +130,8 @@
       "fact": "Rychlý vlak jede po kolejích.",
       "correct": "To je rychlý vlak.",
       "note": "Opak: pomalý šnek. Rychlost je staticky těžká; vlak dostane pruhy rychlosti, šnek klidnou stopu.",
-      "imageIdea": "Moderní vlak v pohybu, šikmé pruhy rychlosti a jiskry z pantografu."
+      "imageIdea": "Moderní vlak v pohybu, šikmé pruhy rychlosti a jiskry z pantografu.",
+      "oppositeId": "pomaly-snek"
     },
     {
       "id": "pomaly-snek",
@@ -132,7 +139,7 @@
       "kind": "přídavné jméno",
       "wordType": "adjective",
       "lemma": "pomalý",
-      "prompt": "Kde je pomalý šnek?",
+      "prompt": "Najdi protiklad k rychlému vlaku.",
       "descriptions": [
         "Je to malé zvíře s ulitou na zádech.",
         "Má měkké tělo a tykadla. Žije na zahradě.",
@@ -141,7 +148,8 @@
       "fact": "Pomalý šnek leze po listu.",
       "correct": "To je pomalý šnek.",
       "note": "Opak: rychlý vlak. Žádné pruhy rychlosti; šnek je klidný a má za sebou jen krátkou stopu.",
-      "imageIdea": "Šnek s ulitou na velkém listu, vedle malý kamínek a krátká stopa."
+      "imageIdea": "Šnek s ulitou na velkém listu, vedle malý kamínek a krátká stopa.",
+      "oppositeId": "rychly-vlak"
     },
     {
       "id": "horky-caj",
@@ -149,7 +157,7 @@
       "kind": "přídavné jméno",
       "wordType": "adjective",
       "lemma": "horký",
-      "prompt": "Kde je horký čaj?",
+      "prompt": "Najdi protiklad ke studenému čaji.",
       "descriptions": [
         "Je to nápoj v šálku. Dospělí ho pijí po obědě.",
         "Z šálku stoupá pára. Musí se nechat chvíli vychladnout.",
@@ -158,7 +166,8 @@
       "fact": "Horký čaj se musí nechat vychladnout.",
       "correct": "To je horký čaj.",
       "note": "Opak: studený čaj. Stejný šálek; horký má hustou páru, studený led.",
-      "imageIdea": "Stejný šálek jako u studeného čaje, z něj stoupá hustá pára."
+      "imageIdea": "Stejný šálek jako u studeného čaje, z něj stoupá hustá pára.",
+      "oppositeId": "studeny-caj"
     },
     {
       "id": "studeny-caj",
@@ -166,7 +175,7 @@
       "kind": "přídavné jméno",
       "wordType": "adjective",
       "lemma": "studený",
-      "prompt": "Kde je studený čaj?",
+      "prompt": "Najdi protiklad k horkému čaji.",
       "descriptions": [
         "Je to nápoj v šálku. Dá se pít hned.",
         "V šálku plave kostka ledu. Nikdo se o něj nespálí.",
@@ -175,7 +184,8 @@
       "fact": "Studený čaj se pije s ledem.",
       "correct": "To je studený čaj.",
       "note": "Opak: horký čaj. Stejný šálek, ale s kostkami ledu a kapkami na skle; žádná pára.",
-      "imageIdea": "Stejný šálek jako u horkého čaje, s kostkami ledu a kapkami na skle."
+      "imageIdea": "Stejný šálek jako u horkého čaje, s kostkami ledu a kapkami na skle.",
+      "oppositeId": "horky-caj"
     },
     {
       "id": "mokry-pes",
@@ -183,7 +193,7 @@
       "kind": "přídavné jméno",
       "wordType": "adjective",
       "lemma": "mokrý",
-      "prompt": "Kde je mokrý pes?",
+      "prompt": "Najdi protiklad k suchému psovi.",
       "descriptions": [
         "Je to zvíře, které má rád lidi. Má srst a ocas.",
         "Právě vylezl z vody. Z uší mu kapky stékají na zem.",
@@ -192,7 +202,8 @@
       "fact": "Mokrý pes se otřásá.",
       "correct": "To je mokrý pes.",
       "note": "Opak: suchý pes. Stejný pes; mokrý má kapky a louži, suchý načechranou srst.",
-      "imageIdea": "Stejný pes jako u suchého psa, mokrá srst, kapky vody a louže pod nohama."
+      "imageIdea": "Stejný pes jako u suchého psa, mokrá srst, kapky vody a louže pod nohama.",
+      "oppositeId": "suchy-pes"
     },
     {
       "id": "suchy-pes",
@@ -200,7 +211,7 @@
       "kind": "přídavné jméno",
       "wordType": "adjective",
       "lemma": "suchý",
-      "prompt": "Kde je suchý pes?",
+      "prompt": "Najdi protiklad k mokrému psovi.",
       "descriptions": [
         "Je to zvíře, které má rád lidi. Má srst a ocas.",
         "Sedí na dece a jeho srst je hebká. Žádné kapky kolem něj nejsou.",
@@ -209,7 +220,8 @@
       "fact": "Suchý pes se může schovat pod deku.",
       "correct": "To je suchý pes.",
       "note": "Opak: mokrý pes. Stejný pes na dece, načechraná srst, žádné kapky.",
-      "imageIdea": "Stejný pes jako u mokrého psa, na dece, suchá načechraná srst."
+      "imageIdea": "Stejný pes jako u mokrého psa, na dece, suchá načechraná srst.",
+      "oppositeId": "mokry-pes"
     },
     {
       "id": "cisty-talir",
@@ -217,7 +229,7 @@
       "kind": "přídavné jméno",
       "wordType": "adjective",
       "lemma": "čistý",
-      "prompt": "Kde je čistý talíř?",
+      "prompt": "Najdi protiklad ke špinavému talíři.",
       "descriptions": [
         "Je to nádoba, ze které se jí. Je kulatý a bílý.",
         "Po mytí je prázdný. Žádné drobky ani omáčka na něm nejsou.",
@@ -226,7 +238,8 @@
       "fact": "Čistý talíř čeká na jídlo.",
       "correct": "To je čistý talíř.",
       "note": "Opak: špinavý talíř. Stejný bílý talíř; čistý je prázdný a lesklý, špinavý má zbytky.",
-      "imageIdea": "Stejný bílý talíř jako u špinavého, prázdný a lesklý, čistá lžíce vedle."
+      "imageIdea": "Stejný bílý talíř jako u špinavého, prázdný a lesklý, čistá lžíce vedle.",
+      "oppositeId": "spinavy-talir"
     },
     {
       "id": "spinavy-talir",
@@ -234,7 +247,7 @@
       "kind": "přídavné jméno",
       "wordType": "adjective",
       "lemma": "špinavý",
-      "prompt": "Kde je špinavý talíř?",
+      "prompt": "Najdi protiklad k čistému talíři.",
       "descriptions": [
         "Je to nádoba, ze které se jí. Je kulatý a bílý.",
         "Zůstaly na něm drobky a olejové skvrny. Někdo ho ještě neumyl.",
@@ -243,7 +256,8 @@
       "fact": "Špinavý talíř se musí umýt.",
       "correct": "To je špinavý talíř.",
       "note": "Opak: čistý talíř. Stejný bílý talíř se zbytky jídla, drobky a mastnými skvrnami.",
-      "imageIdea": "Stejný bílý talíř jako u čistého, zbytky jídla, drobky a mastné skvrny."
+      "imageIdea": "Stejný bílý talíř jako u čistého, zbytky jídla, drobky a mastné skvrny.",
+      "oppositeId": "cisty-talir"
     },
     {
       "id": "vesely-kluk",
@@ -251,7 +265,7 @@
       "kind": "přídavné jméno",
       "wordType": "adjective",
       "lemma": "veselý",
-      "prompt": "Kde je veselý kluk?",
+      "prompt": "Najdi protiklad ke smutnému chlapci.",
       "descriptions": [
         "Je to dítě. Má hnědé vlasy a modré tričko.",
         "Má pusu od ucha k uchu. Oči se mu smějí.",
@@ -260,7 +274,8 @@
       "fact": "Veselý kluk se směje.",
       "correct": "To je veselý kluk.",
       "note": "Opak: smutný kluk. Stejný chlapec; veselý se široce usmívá, smutný má slzy.",
-      "imageIdea": "Stejný chlapec jako u smutného kluka, široký úsměv, oči vzhůru, ruce nad hlavou."
+      "imageIdea": "Stejný chlapec jako u smutného kluka, široký úsměv, ruce nad hlavou, celé tělo včetně nohou a bot.",
+      "oppositeId": "smutny-kluk"
     },
     {
       "id": "smutny-kluk",
@@ -268,7 +283,7 @@
       "kind": "přídavné jméno",
       "wordType": "adjective",
       "lemma": "smutný",
-      "prompt": "Kde je smutný kluk?",
+      "prompt": "Najdi protiklad k veselému chlapci.",
       "descriptions": [
         "Je to dítě. Má hnědé vlasy a modré tričko.",
         "Má svěšené koutky úst. Oči má plné slz.",
@@ -277,7 +292,8 @@
       "fact": "Smutný kluk potřebuje pohladit.",
       "correct": "To je smutný kluk.",
       "note": "Opak: veselý kluk. Stejný chlapec; svěšená ústa, slza a ramena dolů.",
-      "imageIdea": "Stejný chlapec jako u veselého kluka, svěšená ústa, slza a ramena dolů."
+      "imageIdea": "Stejný chlapec jako u veselého kluka, svěšená ústa, slza a ramena dolů.",
+      "oppositeId": "vesely-kluk"
     }
   ],
   "approvedAt": "2026-12-28"

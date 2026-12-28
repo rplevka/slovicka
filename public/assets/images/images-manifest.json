@@ -612,11 +612,11 @@
       "label": "veselý kluk",
       "file": "images/protiklady/vesely-kluk.webp",
       "expectedFile": "images/protiklady/vesely-kluk.webp",
-      "hash": "eb5d74ac71945ad155c49be2b91bf49afd28fdfc85d47f23bf43cee39ebbec22",
+      "hash": "275456f12836f2242acefac1900a5f0e6107013fdadeb57db02c93654f1673be",
       "provider": "recraft",
       "model": "recraftv4_1_raster",
       "status": "generated",
-      "bytes": 400322,
+      "bytes": 328730,
       "width": 1024,
       "height": 1024
     },

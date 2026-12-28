@@ -27,13 +27,30 @@ export function GameScreen({
     .map((id) => wordById.get(id))
     .filter((word): word is Word => Boolean(word));
 
-  const description = activeWord
-    ? activeWord.descriptions[
-        Math.min(state.descriptionIndex, activeWord.descriptions.length - 1)
+  const isOppositeMode = Boolean(activeWord?.oppositeId);
+  const clueWord = activeWord?.oppositeId
+    ? wordById.get(activeWord.oppositeId)
+    : activeWord;
+  const description = clueWord
+    ? clueWord.descriptions[
+        Math.min(state.descriptionIndex, clueWord.descriptions.length - 1)
       ]
     : '';
   const isWordMode = state.mode === 'word';
-  const promptText = isWordMode ? (activeWord?.label ?? '') : description;
+  const promptText = isWordMode
+    ? isOppositeMode
+      ? (activeWord?.prompt ?? activeWord?.label ?? '')
+      : (activeWord?.label ?? '')
+    : description;
+  const promptClass = isWordMode
+    ? isOppositeMode
+      ? 'prompt-opposite'
+      : 'prompt-word'
+    : '';
+  const instruction =
+    isOppositeMode && !isWordMode
+      ? (content.ui['opposite'] ?? 'Najdi protiklad.')
+      : '';
   const feedback = feedbackText(state, activeWord);
 
   return (
@@ -64,10 +81,9 @@ export function GameScreen({
         </div>
 
         <div className="prompt-panel">
+          {instruction && <p className="prompt-instruction">{instruction}</p>}
           <div className="prompt-row">
-            <p className={`prompt-description ${isWordMode ? 'prompt-word' : ''}`}>
-              {promptText}
-            </p>
+            <p className={`prompt-description ${promptClass}`}>{promptText}</p>
             <button
               type="button"
               className="replay-button"

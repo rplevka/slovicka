@@ -9,22 +9,15 @@ import { QuitDialog } from './components/QuitDialog';
 import { WelcomeScreen } from './components/WelcomeScreen';
 import { audio } from './game/audio';
 import { loadGameContent, loadTopics } from './game/content';
+import { activePromptUrls } from './game/prompt';
 import { createInitialState, gameReducer, MAX_ATTEMPTS } from './game/reducer';
-import type { GameMode, GameState } from './game/reducer';
+import type { GameMode } from './game/reducer';
 import type { GameContent, TopicSummary } from './game/types';
 
 const MIN_FEEDBACK_MS = 700;
 const NEXT_ROUND_PAUSE_MS = 900;
 const LAST_WORD_PAUSE_MS = 600;
 const NEXT_PHRASE_COUNT = 5;
-
-function activePromptUrl(state: GameState, content: GameContent): string | undefined {
-  if (!state.activeId) return undefined;
-  if (state.mode === 'word') {
-    return content.audio[`${state.activeId}-prompt`];
-  }
-  return content.audio[`${state.activeId}-desc-${state.descriptionIndex + 1}`];
-}
 
 export function App() {
   const [content, setContent] = useState<GameContent | null>(null);
@@ -71,11 +64,11 @@ export function App() {
 
   useEffect(() => {
     if (state.phase !== 'playing' || !content) return;
-    const promptUrl = activePromptUrl(state, content);
-    if (!promptUrl) return;
-    void audio.play(promptUrl);
+    const urls = activePromptUrls(state, content);
+    if (urls.length === 0) return;
+    void audio.sequence(urls);
     return () => audio.stop();
-  }, [state.phase, state.activeId, state.mode, state.descriptionIndex, content]);
+  }, [state.phase, state.activeId, state.mode, state.descriptionIndex, state.words, content]);
 
   useEffect(() => {
     if (state.phase !== 'correct' || !content || !state.feedbackWordId) return;
@@ -174,8 +167,8 @@ export function App() {
 
   const replay = () => {
     if (content) {
-      const promptUrl = activePromptUrl(state, content);
-      if (promptUrl) void audio.play(promptUrl);
+      const urls = activePromptUrls(state, content);
+      if (urls.length > 0) void audio.sequence(urls);
     }
   };
 
@@ -189,8 +182,8 @@ export function App() {
   const cancelQuit = () => {
     setQuitOpen(false);
     if (content && state.phase === 'playing') {
-      const promptUrl = activePromptUrl(state, content);
-      if (promptUrl) void audio.play(promptUrl);
+      const urls = activePromptUrls(state, content);
+      if (urls.length > 0) void audio.sequence(urls);
     }
   };
 

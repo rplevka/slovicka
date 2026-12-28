@@ -1,6 +1,6 @@
 # Protiklady (adjective topic) plan
 
-**Status:** implemented 2026-12-28. 16 illustrations generated; 113 Protiklady audio clips generated with Azure Vlasta as a temporary fallback. **TODO:** regenerate all 113 Protiklady clips with ElevenLabs Kristýna via the ElevenLabs MCP after the free quota resets on 2026-12-30 21:28 UTC (needs ~4,015 characters); do not use the direct ElevenLabs API.
+**Status:** implemented 2026-12-28. 16 illustrations generated; 114 Protiklady audio clips generated with Azure Vlasta as a temporary fallback. **TODO:** regenerate all 114 Protiklady clips with ElevenLabs Kristýna via the ElevenLabs MCP after the free quota resets on 2026-12-30 21:28 UTC (needs ~4,275 characters); do not use the direct ElevenLabs API.
 **Candidate source:** `docs/word-candidates/protiklady.json`
 **Review page:** `words.html` in the art-preview gallery (`http://nas.lan:8090/words.html`)
 
@@ -12,7 +12,9 @@ Add a 16-card **Protiklady** topic made from 8 opposite adjective pairs. Each ca
 
 - Use phrase labels, not bare adjectives: `velký slon`, not `velký`. This avoids Czech gender agreement breaking the game.
 - Store the bare adjective as `lemma` and the phrase as `label`.
-- Keep both existing modes: `Podle slova` shows/speaks the phrase; `Podle popisu` hides it and uses three clues.
+- Keep both existing modes, but the task is opposite-finding: the prompt names or describes the **cue** card; the child taps its **opposite**. Both cards stay on the board.
+- `Podle slova` prompts with the cue in the dative: “Najdi protiklad ke smutnému chlapci.” for target `veselý kluk`.
+- `Podle popisu` describes the cue card, preceded by the shared audio `Najdi protiklad.`; the child taps the opposite card.
 - Descriptions must not contain the phrase or the lemma.
 - Each pair shares a noun and a reference scale in the artwork so the contrast is visible on separate cards.
 - The topic is not added to `topics.json` until its words, artwork, and audio are approved and complete.
@@ -36,7 +38,7 @@ Reserve pairs for later or swaps: `široká cesta` / `úzká cesta`, `plný koš
 ## TODO: regenerate Protiklady in ElevenLabs Kristýna
 
 - Wait until the ElevenLabs MCP free quota resets on **2026-12-30 21:28 UTC** (or upgrade the workspace).
-- Generate all 113 Protiklady clips through the **ElevenLabs MCP**, voice `ddTFUOkzYhNsqPMyUMfA` on `eleven_v4`. Do not use the direct ElevenLabs API key.
+- Generate all 114 Protiklady clips through the **ElevenLabs MCP**, voice `ddTFUOkzYhNsqPMyUMfA` on `eleven_v4`. Do not use the direct ElevenLabs API key.
 - Replace the temporary Azure Vlasta clips and update their audio-manifest provider/voice fields.
 - Run `npm run check:assets`, tests, build, and redeploy.
 

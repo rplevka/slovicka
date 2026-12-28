@@ -71,6 +71,23 @@ describe('assertSupportedContent', () => {
     content.words[0].descriptions = ['Je to velký tvor.', 'Má rád vodu.'];
     expect(() => assertSupportedContent(content)).toThrow(/prozrazuje lemma/);
   });
+
+  it('requires opposite pairs to be reciprocal', () => {
+    const content = makeContent();
+    content.words[0].oppositeId = 'pes';
+    content.words.push({
+      id: 'pes',
+      label: 'pes',
+      prompt: 'Najdi protiklad k traktoru.',
+      descriptions: ['Je to zvíře.', 'Má ocas.'],
+      fact: 'Pes štěká.',
+      oppositeId: 'traktor',
+    });
+    expect(() => assertSupportedContent(content)).not.toThrow();
+
+    content.words[1].oppositeId = undefined;
+    expect(() => assertSupportedContent(content)).toThrow(/není vzájemný/);
+  });
 });
 
 describe('loadGameContent', () => {

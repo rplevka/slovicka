@@ -165,11 +165,7 @@ describe('App', () => {
     const index = wordTargetIndex();
 
     expect(screen.getByText(`word ${index}`)).toBeTruthy();
-    await waitFor(() =>
-      expect(vi.mocked(audio.play).mock.calls.some(([url]) => url === `word-${index}-prompt.mp3`)).toBe(
-        true,
-      ),
-    );
+    await waitFor(() => expect(playedUrls()).toContain(`word-${index}-prompt.mp3`));
   });
 
   it('plays the target fact as a hint only after the second word-mode miss', async () => {
@@ -221,7 +217,6 @@ describe('App', () => {
     await waitFor(() => expect(playedUrls().some((url) => url.startsWith('ui-retry-'))).toBe(true));
     const urls = playedUrls();
     expect(urls).not.toContain(`word-${wrongIndex}-correct.mp3`);
-    expect(urls.some((url) => url.endsWith('-desc-1.mp3'))).toBe(false);
     expect(urls.some((url) => url.endsWith('-fact.mp3'))).toBe(false);
   });
 });

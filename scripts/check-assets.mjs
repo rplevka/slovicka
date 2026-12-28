@@ -64,11 +64,26 @@ for (const file of contentFiles) {
     problems.push(`content:${content.category.id}:correctTemplate`);
   }
 
+  const wordIds = new Set(content.words.map((item) => item.id));
   for (const word of content.words) {
     const label = typeof word.label === 'string' ? word.label.trim() : '';
     const lemma = typeof word.lemma === 'string' ? word.lemma.trim() : '';
     if (!label) {
       problems.push(`content:${word.id}:label`);
+    }
+    if (word.oppositeId !== undefined) {
+      if (
+        typeof word.oppositeId !== 'string' ||
+        word.oppositeId === word.id ||
+        !wordIds.has(word.oppositeId)
+      ) {
+        problems.push(`content:${word.id}:oppositeId`);
+      } else {
+        const opposite = content.words.find((item) => item.id === word.oppositeId);
+        if (opposite?.oppositeId !== word.id) {
+          problems.push(`content:${word.id}:oppositeId-asymmetric`);
+        }
+      }
     }
     if (typeof word.prompt !== 'string' || !word.prompt.trim()) {
       problems.push(`content:${word.id}:prompt`);

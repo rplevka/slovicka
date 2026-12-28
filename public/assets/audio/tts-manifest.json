@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T15:59:12.365Z",
+  "generatedAt": "2026-12-28T23:33:06.520Z",
   "category": "protiklady",
   "provider": "mixed",
   "voice": "mixed",
@@ -347,15 +347,15 @@
     {
       "id": "cisty-talir-prompt",
       "kind": "word",
-      "text": "Kde je čistý talíř?",
+      "text": "Najdi protiklad ke špinavému talíři.",
       "file": "audio/protiklady/cisty-talir-prompt.mp3",
-      "duration": 1.346,
-      "hash": "ccf4f8aeb790580447f0c10867349058e5420c7b0ea4c48189583db3be17695f",
+      "duration": 2.092,
+      "hash": "06675ff8c072b1d1e382243e421ff18c5c0101ea56c1781e7f94be963b573117",
       "provider": "azure",
       "model": "",
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
-      "bytes": 12429
+      "bytes": 20925
     },
     {
       "id": "cisty-talir-reveal",
@@ -438,15 +438,15 @@
     {
       "id": "dlouhy-had-prompt",
       "kind": "word",
-      "text": "Kde je dlouhý had?",
+      "text": "Najdi protiklad ke krátkému hadovi.",
       "file": "audio/protiklady/dlouhy-had-prompt.mp3",
-      "duration": 1.224,
-      "hash": "384f12ce49f53b7e606ddb5bbf211efe209a8708a537bb634c7288611bd4dafa",
+      "duration": 2.151,
+      "hash": "6031f8975f3a157d4cfcbf932feb2b92ad9ad3853d303efb47776056df00c2cb",
       "provider": "azure",
       "model": "",
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
-      "bytes": 10701
+      "bytes": 20829
     },
     {
       "id": "dlouhy-had-reveal",
@@ -633,15 +633,15 @@
     {
       "id": "horky-caj-prompt",
       "kind": "word",
-      "text": "Kde je horký čaj?",
+      "text": "Najdi protiklad ke studenému čaji.",
       "file": "audio/protiklady/horky-caj-prompt.mp3",
-      "duration": 1.224,
-      "hash": "4831699b02e6b43c5b5ea62e58e314b7045b47886089ec3fbc1bcb8f676b77f0",
+      "duration": 2.015,
+      "hash": "170eede618292cf809c4283d20477928dff22e8a30f9ddd38fe1298aeced9d1d",
       "provider": "azure",
       "model": "",
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
-      "bytes": 11013
+      "bytes": 19773
     },
     {
       "id": "horky-caj-reveal",
@@ -997,15 +997,15 @@
     {
       "id": "kratky-had-prompt",
       "kind": "word",
-      "text": "Kde je krátký had?",
+      "text": "Najdi protiklad k dlouhému hadovi.",
       "file": "audio/protiklady/kratky-had-prompt.mp3",
-      "duration": 1.263,
-      "hash": "87076f457f6095c9eef8d8357bbbf5213184a7df6396339e0747f2edf0ca02a4",
+      "duration": 1.935,
+      "hash": "ceaecbe0f6eb1daea0c35404847db07b1b0d9952a974c33f602ad04c9966d405",
       "provider": "azure",
       "model": "",
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
-      "bytes": 11757
+      "bytes": 18429
     },
     {
       "id": "kratky-had-reveal",
@@ -1712,15 +1712,15 @@
     {
       "id": "maly-slon-prompt",
       "kind": "word",
-      "text": "Kde je malý slon?",
+      "text": "Najdi protiklad k velkému slonovi.",
       "file": "audio/protiklady/maly-slon-prompt.mp3",
-      "duration": 1.152,
-      "hash": "2242ff4913e6588af93bc547fe9ea211f17d6068a37dde317aae4e6a473cd91d",
+      "duration": 2.069,
+      "hash": "1caff84a442aa3290f5312131684ae0309bcc5238ab5e1d395be9a21fe4c530f",
       "provider": "azure",
       "model": "",
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
-      "bytes": 10221
+      "bytes": 19197
     },
     {
       "id": "maly-slon-reveal",
@@ -1803,15 +1803,15 @@
     {
       "id": "mokry-pes-prompt",
       "kind": "word",
-      "text": "Kde je mokrý pes?",
+      "text": "Najdi protiklad k suchému psovi.",
       "file": "audio/protiklady/mokry-pes-prompt.mp3",
-      "duration": 1.176,
-      "hash": "4ea5decf7befe1d15ec3939f84bcaba269dc18a079fd0bb86470756419f1daae",
+      "duration": 1.873,
+      "hash": "064339259b905d92f1a724ff8a5d738ea2997570bd09834ab307218a8ef65609",
       "provider": "azure",
       "model": "",
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
-      "bytes": 10365
+      "bytes": 18213
     },
     {
       "id": "mokry-pes-reveal",
@@ -2076,15 +2076,15 @@
     {
       "id": "nizky-dum-prompt",
       "kind": "word",
-      "text": "Kde je nízký dům?",
+      "text": "Najdi protiklad k vysokému domu.",
       "file": "audio/protiklady/nizky-dum-prompt.mp3",
-      "duration": 1.224,
-      "hash": "0160f01926033c0eeff8687ec0fd6d71f2571999d00613b65547d0095e3dd784",
+      "duration": 1.919,
+      "hash": "5886736f7e8c884b76059fcee6e7f6321fac8deb4c80d4b884ed72de64b0e346",
       "provider": "azure",
       "model": "",
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
-      "bytes": 11181
+      "bytes": 19437
     },
     {
       "id": "nizky-dum-reveal",
@@ -2349,15 +2349,15 @@
     {
       "id": "pomaly-snek-prompt",
       "kind": "word",
-      "text": "Kde je pomalý šnek?",
+      "text": "Najdi protiklad k rychlému vlaku.",
       "file": "audio/protiklady/pomaly-snek-prompt.mp3",
-      "duration": 1.275,
-      "hash": "5b2f5ee72c6b2d42d9de8617c33b594af49e998d4cf6eeb11074fb43770272ca",
+      "duration": 1.962,
+      "hash": "337cc3907ed4edd73ca8b807959eb36cbd8459312581ba92c212c2166c326f31",
       "provider": "azure",
       "model": "",
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
-      "bytes": 11421
+      "bytes": 18453
     },
     {
       "id": "pomaly-snek-reveal",
@@ -2726,15 +2726,15 @@
     {
       "id": "rychly-vlak-prompt",
       "kind": "word",
-      "text": "Kde je rychlý vlak?",
+      "text": "Najdi protiklad k pomalému šnekovi.",
       "file": "audio/protiklady/rychly-vlak-prompt.mp3",
-      "duration": 1.152,
-      "hash": "6fa251f338bb3ca433868a6d9a755f8ce19e12e1120e84bf077768bba8fb40a1",
+      "duration": 1.966,
+      "hash": "3024164a46e3ed7b7a7daa7a094bf04fa1dc4c997f8d73f45bc1eba03b02f8fa",
       "provider": "azure",
       "model": "",
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
-      "bytes": 10413
+      "bytes": 20133
     },
     {
       "id": "rychly-vlak-reveal",
@@ -3272,15 +3272,15 @@
     {
       "id": "smutny-kluk-prompt",
       "kind": "word",
-      "text": "Kde je smutný kluk?",
+      "text": "Najdi protiklad k veselému chlapci.",
       "file": "audio/protiklady/smutny-kluk-prompt.mp3",
-      "duration": 1.232,
-      "hash": "087af05aab656183fe45d0fefe5e8d458dbe2eb78b0522fa69c1de4f774a461e",
+      "duration": 2.083,
+      "hash": "c42524400ad1be0764a4ac78a517c20ebb6299ab022cb0c210e225bd26268072",
       "provider": "azure",
       "model": "",
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
-      "bytes": 11469
+      "bytes": 20325
     },
     {
       "id": "smutny-kluk-reveal",
@@ -3363,15 +3363,15 @@
     {
       "id": "spinavy-talir-prompt",
       "kind": "word",
-      "text": "Kde je špinavý talíř?",
+      "text": "Najdi protiklad k čistému talíři.",
       "file": "audio/protiklady/spinavy-talir-prompt.mp3",
-      "duration": 1.356,
-      "hash": "0616615f2154ff8f72b17631a41386884bef6ec65a985146224e2d5e562da304",
+      "duration": 2.013,
+      "hash": "f0f6e37d786a08c40dea9e5a7ad55a9631399fb26de85a726972d5c88b524041",
       "provider": "azure",
       "model": "",
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
-      "bytes": 12621
+      "bytes": 20493
     },
     {
       "id": "spinavy-talir-reveal",
@@ -3545,15 +3545,15 @@
     {
       "id": "studeny-caj-prompt",
       "kind": "word",
-      "text": "Kde je studený čaj?",
+      "text": "Najdi protiklad k horkému čaji.",
       "file": "audio/protiklady/studeny-caj-prompt.mp3",
-      "duration": 1.296,
-      "hash": "eac2649da5f8e3355d46082f6757e7bc4241d8c532468c3cca3f75a054c8a0f8",
+      "duration": 1.859,
+      "hash": "ebfe459b97701831cb5c62ee21fb6f85f616770f699509252f3e774bb3d4e13b",
       "provider": "azure",
       "model": "",
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
-      "bytes": 12189
+      "bytes": 18741
     },
     {
       "id": "studeny-caj-reveal",
@@ -3636,15 +3636,15 @@
     {
       "id": "suchy-pes-prompt",
       "kind": "word",
-      "text": "Kde je suchý pes?",
+      "text": "Najdi protiklad k mokrému psovi.",
       "file": "audio/protiklady/suchy-pes-prompt.mp3",
-      "duration": 1.152,
-      "hash": "993344eb87ef281e4478d6c384b814ab4640ad61f558dc338c50fc93d55eec8d",
+      "duration": 1.801,
+      "hash": "5dba4b45bd5cb0e474a6186a6b88e94cca9556b49d36608b7d5b7b9560925c18",
       "provider": "azure",
       "model": "",
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
-      "bytes": 10533
+      "bytes": 18237
     },
     {
       "id": "suchy-pes-reveal",
@@ -3959,6 +3959,19 @@
       "bytes": 47680
     },
     {
+      "id": "ui-opposite",
+      "kind": "ui",
+      "text": "Najdi protiklad.",
+      "file": "audio/ui/opposite.mp3",
+      "duration": 1.152,
+      "hash": "ba5b5733c35030112660f87451b8b5c86330668505db00a44fec39d362d991e9",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 10893
+    },
+    {
       "id": "ui-play",
       "kind": "ui",
       "text": "Hrát",
@@ -4221,15 +4234,15 @@
     {
       "id": "velky-slon-prompt",
       "kind": "word",
-      "text": "Kde je velký slon?",
+      "text": "Najdi protiklad k malému slonovi.",
       "file": "audio/protiklady/velky-slon-prompt.mp3",
-      "duration": 1.2,
-      "hash": "ee033270d6c5fbc06d12094d41ec8f78d8fdeb819c01821ec14d5a5f33198f0d",
+      "duration": 1.895,
+      "hash": "b9a2317810ae77275c95ff1fd0aad8740ff98d2876ffa2a5b7c81a6f7e848951",
       "provider": "azure",
       "model": "",
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
-      "bytes": 11589
+      "bytes": 18885
     },
     {
       "id": "velky-slon-reveal",
@@ -4312,15 +4325,15 @@
     {
       "id": "vesely-kluk-prompt",
       "kind": "word",
-      "text": "Kde je veselý kluk?",
+      "text": "Najdi protiklad ke smutnému chlapci.",
       "file": "audio/protiklady/vesely-kluk-prompt.mp3",
-      "duration": 1.2,
-      "hash": "61bebfa2f9796c74015d602efb15b38ba37fa49236a6c82d8b70be47a8a1924b",
+      "duration": 2.144,
+      "hash": "98c9163d4df558e81b4677b22d5a04bbaa1c7169ad6ea9f2e2f23e2ecad81c8d",
       "provider": "azure",
       "model": "",
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
-      "bytes": 11157
+      "bytes": 20877
     },
     {
       "id": "vesely-kluk-reveal",
@@ -4585,15 +4598,15 @@
     {
       "id": "vysoky-dum-prompt",
       "kind": "word",
-      "text": "Kde je vysoký dům?",
+      "text": "Najdi protiklad k nízkému domu.",
       "file": "audio/protiklady/vysoky-dum-prompt.mp3",
-      "duration": 1.2,
-      "hash": "2fabdf4c0d82cf7844847ba59ab6717fcec3a6ee93fc939a0fcf220c0815f24b",
+      "duration": 1.869,
+      "hash": "6c2b646667adf50300806623d0fb8af70a4030fcf8b967441bbc4d713c8332c3",
       "provider": "azure",
       "model": "",
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
-      "bytes": 11061
+      "bytes": 18237
     },
     {
       "id": "vysoky-dum-reveal",
