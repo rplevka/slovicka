@@ -1,6 +1,6 @@
 # Protiklady (adjective topic) plan
 
-**Status:** words awaiting approval. No artwork or audio generated yet.
+**Status:** implemented 2026-12-28. 16 illustrations generated; 113 Protiklady audio clips generated with Azure Vlasta as a temporary fallback. **TODO:** regenerate all 113 Protiklady clips with ElevenLabs Kristýna via the ElevenLabs MCP after the free quota resets on 2026-12-30 21:28 UTC (needs ~4,015 characters); do not use the direct ElevenLabs API.
 **Candidate source:** `docs/word-candidates/protiklady.json`
 **Review page:** `words.html` in the art-preview gallery (`http://nas.lan:8090/words.html`)
 
@@ -32,6 +32,13 @@ Add a 16-card **Protiklady** topic made from 8 opposite adjective pairs. Each ca
 | Emotion | `veselý kluk`, `smutný kluk` |
 
 Reserve pairs for later or swaps: `široká cesta` / `úzká cesta`, `plný koš` / `prázdný koš`, `starý dům` / `nový dům`.
+
+## TODO: regenerate Protiklady in ElevenLabs Kristýna
+
+- Wait until the ElevenLabs MCP free quota resets on **2026-12-30 21:28 UTC** (or upgrade the workspace).
+- Generate all 113 Protiklady clips through the **ElevenLabs MCP**, voice `ddTFUOkzYhNsqPMyUMfA` on `eleven_v4`. Do not use the direct ElevenLabs API key.
+- Replace the temporary Azure Vlasta clips and update their audio-manifest provider/voice fields.
+- Run `npm run check:assets`, tests, build, and redeploy.
 
 ## Approval gate
 

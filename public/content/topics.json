@@ -13,6 +13,13 @@
       "hint": "Jak se jezdí, létá a pluje.",
       "icon": "🚌",
       "content": "content/doprava.json"
+    },
+    {
+      "id": "protiklady",
+      "name": "Protiklady",
+      "hint": "Přídavná jména a jejich opaky.",
+      "icon": "↔️",
+      "content": "content/protiklady.json"
     }
   ]
 }

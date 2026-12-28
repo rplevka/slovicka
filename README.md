@@ -1,8 +1,8 @@
 # Slovíčka
 
-Initial version of the Czech vocabulary game for a 5–6-year-old native speaker. The app has two topics: **Farma** and **Doprava a cestování**, each 16 words on a 4×4 board.
+Initial version of the Czech vocabulary game for a 5–6-year-old native speaker. The app has three topics: **Farma**, **Doprava a cestování**, and **Protiklady**, each 16 words on a 4×4 board.
 
-The app is a static React PWA. It ships generated Czech speech (MP3, ElevenLabs **Kristýna** on `eleven_v4`) and a complete set of hand-inked, cross-hatched watercolor illustrations on aged paper for all 32 words. The drawing technique is old-school; the farm and transport subjects are modern 2020s designs.
+The app is a static React PWA. It ships generated Czech speech (MP3, ElevenLabs **Kristýna** on `eleven_v4`; **Protiklady** currently uses the Azure **Vlasta** fallback) and hand-inked, cross-hatched watercolor illustrations on aged paper for all 48 words. The drawing technique is old-school; the farm and transport subjects are modern 2020s designs. Protiklady uses paired scenes with shared reference objects.
 
 ## Run
 
@@ -35,7 +35,7 @@ The Docker image is a multi-stage build: Node 24 builds the Vite app, nginx serv
 
 ## Current scope
 
-- Two topics: **Farma** and **Doprava a cestování**, each 16 words, 4×4 board.
+- Three topics: **Farma**, **Doprava a cestování**, and **Protiklady**, each 16 words, 4×4 board.
 - Development/test mode: add `?words=8` to the URL for the 8-word 4×2 slice.
 - Before each round, choose **Podle slova** or **Podle popisu** on the category intro.
 - **Podle slova** shows and speaks the target word (`Kde je traktor?`); the child taps the matching picture. The fact is played as a hint after the second miss.
@@ -56,17 +56,20 @@ The app expects:
 public/content/topics.json
 public/content/zemedelske-stroje.json
 public/content/doprava.json
+public/content/protiklady.json
 public/assets/images/images-manifest.json
 public/assets/audio/tts-manifest.json
 public/assets/images/zemedelske-stroje/*.webp
 public/assets/images/doprava/*.webp
+public/assets/images/protiklady/*.webp
 public/assets/audio/zemedelske-stroje/*.mp3
 public/assets/audio/doprava/*.mp3
+public/assets/audio/protiklady/*.mp3
 public/assets/audio/categories/*.mp3
 public/assets/audio/ui/*.mp3
 ```
 
-The combined set is **249 unique audio clips**: Farma contributes 136 (111 topic clips + intro + 24 shared UI lines) and Doprava contributes 113 (112 topic clips + intro). The 24 UI lines are shared between topics. The 32 word-mode `-prompt.mp3` clips are included. `fact` is optional in the content and asset manifests; when it is absent, the pipeline skips `-fact` and the app goes straight from the final description to the correct/reveal feedback. Topic content is version 4 and every word has a `prompt`.
+The combined set is **362 unique audio clips**: Farma contributes 136 (111 topic clips + intro + 24 shared UI lines), Doprava contributes 113 (112 topic clips + intro), and Protiklady contributes 113 (112 topic clips + intro). The 24 UI lines are shared between topics. The 48 word-mode `-prompt.mp3` clips are included. `fact` is optional in the content and asset manifests; when it is absent, the pipeline skips `-fact` and the app goes straight from the final description to the correct/reveal feedback. Topic content is version 4 and every word has a `prompt`.
 
 For a throwaway mock set, point the toolkit at a temp directory:
 
@@ -79,7 +82,7 @@ cd tools/assetgen
 
 Do not run the mock provider against `public/assets`: it replaces the committed speech and Recraft artwork with placeholder WAV/SVG files.
 
-Mock TTS writes short beep WAV placeholders. The shipped Farma set uses **ElevenLabs Kristýna** on `eleven_v4`:
+Mock TTS writes short beep WAV placeholders. The shipped Farma and Doprava sets use **ElevenLabs Kristýna** on `eleven_v4`:
 
 ```dotenv
 TTS_PROVIDER=elevenlabs
@@ -93,7 +96,7 @@ ELEVENLABS_SIMILARITY_BOOST=0.75
 ELEVENLABS_USE_SPEAKER_BOOST=true
 ```
 
-`ELEVENLABS_STYLE` and `ELEVENLABS_SPEED` are optional; `eleven_v4` does not support speed. The provider sends plain text (no SSML) and does not trim silence. The direct ElevenLabs API on the **free plan** rejects library voices with HTTP 402, so this set was generated through the ElevenLabs MCP; regenerating it through the API needs a paid plan or the MCP route.
+`ELEVENLABS_STYLE` and `ELEVENLABS_SPEED` are optional; `eleven_v4` does not support speed. The provider sends plain text (no SSML) and does not trim silence. The direct ElevenLabs API on the **free plan** rejects library voices with HTTP 402, so the Farma/Doprava set was generated through the ElevenLabs MCP; regenerating it through the API needs a paid plan or the MCP route. The **Protiklady** clips currently use Azure Vlasta because the direct API returned 402 and the MCP free tier had only 729 characters left versus roughly 4,000 needed for this topic.
 
 Azure Vlasta remains the fallback voice:
 
@@ -129,7 +132,7 @@ cd tools/assetgen
   --force --concurrency 1
 ```
 
-For the Azure fallback, use `--provider azure` with the Azure settings above. The Azure F0 tier rate-limits around 20 requests per minute and the client honors `Retry-After`. The app reads the manifests, so file formats can change from WAV/SVG to MP3/WebP without app changes.
+For the Azure fallback, use `--provider azure --voice cs-CZ-VlastaNeural` with the Azure settings above. The Azure F0 tier rate-limits around 20 requests per minute and the client honors `Retry-After`. The app reads the manifests, so file formats can change from WAV/SVG to MP3/WebP without app changes. Protiklady is the current Azure fallback topic; after the ElevenLabs MCP free quota resets, regenerate it through the ElevenLabs MCP, not the direct API key.
 
 ## Docker and Portainer
 
@@ -239,4 +242,5 @@ A parent-enabled online "AI coach" can be a later experiment, not the default ex
 2. Review the generated illustrations with the child; replace any subject that is unclear at card size.
 3. Decide whether 16 words on 4×4 is comfortable for the child; the 8-word 4×2 slice remains a test mode.
 4. Add the remaining topics.
+5. Regenerate Protiklady through ElevenLabs MCP after the Dec 30 quota reset; keep the direct API out of it.
 5. Test the PWA install and offline mode on the target tablet.

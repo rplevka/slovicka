@@ -4,7 +4,7 @@
   "internalId": "protiklady",
   "intro": "Protiklady! Velký, malý, horký, studený. Najdeme, co k sobě patří.",
   "hint": "Přídavná jména a jejich opaky.",
-  "status": "words-candidates",
+  "status": "words-approved",
   "source": "brainstorm 2026-12-26 — 8 opozičních párů",
   "words": [
     {
@@ -22,7 +22,7 @@
       "fact": "Velký slon má velké uši a chobot.",
       "correct": "To je velký slon.",
       "note": "Opak: malý slon. Stejné zvíře, stejné měřítko i stejné dítě v obrázku, jen výrazně větší.",
-      "imageIdea": "Dospělý africký slon vedle dítěte, které mu sahá zhruba po břicho."
+      "imageIdea": "Dospělý africký slon vedle malého chlapce v šedém tričku; chlapec stojí čelem a sahá slonovi zhruba po ucho."
     },
     {
       "id": "maly-slon",
@@ -279,5 +279,6 @@
       "note": "Opak: veselý kluk. Stejný chlapec; svěšená ústa, slza a ramena dolů.",
       "imageIdea": "Stejný chlapec jako u veselého kluka, svěšená ústa, slza a ramena dolů."
     }
-  ]
+  ],
+  "approvedAt": "2026-12-28"
 }

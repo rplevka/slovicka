@@ -1,0 +1,511 @@
+{
+  "version": 4,
+  "category": {
+    "id": "protiklady",
+    "name": "Protiklady",
+    "intro": "Protiklady! Velký, malý, horký, studený. Najdeme, co k sobě patří.",
+    "icon": "opposites"
+  },
+  "revealTemplate": "To je ono. Tady je {{label}}.",
+  "correctTemplate": "To je {{label}}.",
+  "words": [
+    {
+      "id": "velky-slon",
+      "label": "velký slon",
+      "kind": "přídavné jméno",
+      "wordType": "adjective",
+      "lemma": "velký",
+      "prompt": "Kde je velký slon?",
+      "descriptions": [
+        "Je to šedé zvíře s dlouhým chobotem. Žije v Africe a v zoo.",
+        "Má široké uši a silné nohy. Na hřbetě unese těžký náklad.",
+        "Je to obrovské zvíře. Dospělý samec váží jako několik aut."
+      ],
+      "fact": "Velký slon má velké uši a chobot.",
+      "correct": "To je velký slon.",
+      "subject": "a large adult African elephant beside a small Czech boy with short brown hair, a grey T-shirt and beige shorts; the boy faces the viewer with both feet pointing forward, anatomically correct legs; the elephant towers over the boy; both full body, centered, simple savanna background with a low horizon and soft crosshatched sky, no other animals",
+      "composition": "single subject, centered, whole subject visible, fills about 70% of the frame, same framing and reference as the opposite card",
+      "visualConflicts": [
+        "maly-slon"
+      ],
+      "animation": "the elephant shifts its weight and flaps its ears; no camera movement; seamless loop; no other objects",
+      "placeholderIcon": "🐘",
+      "placeholderColor": "#8A7F70",
+      "note": "Opak: malý slon. Stejné zvíře, stejné měřítko i stejné dítě v obrázku, jen výrazně větší.",
+      "imageIdea": "Dospělý africký slon vedle dítěte, které mu sahá zhruba po břicho."
+    },
+    {
+      "id": "maly-slon",
+      "label": "malý slon",
+      "kind": "přídavné jméno",
+      "wordType": "adjective",
+      "lemma": "malý",
+      "prompt": "Kde je malý slon?",
+      "descriptions": [
+        "Je to šedé zvíře s chobotem. Ještě se učilo chodit.",
+        "Má krátké nohy a velké uši. Ještě nedorostl do velikosti své mámy.",
+        "Je to slůně. Na hřbetě unese jen jedno dítě."
+      ],
+      "fact": "Malý slon se drží blízko mámy.",
+      "correct": "To je malý slon.",
+      "subject": "a small baby African elephant beside the same Czech child with short brown hair, grey T-shirt and beige shorts, the child taller than the calf, both full body, same savanna background and framing as the large elephant card, no other animals",
+      "composition": "single subject, centered, whole subject visible, fills about 70% of the frame, same framing and reference as the opposite card",
+      "visualConflicts": [
+        "velky-slon"
+      ],
+      "animation": "the calf shifts its weight and flaps its ears; no camera movement; seamless loop; no other objects",
+      "placeholderIcon": "🐘",
+      "placeholderColor": "#8A7F70",
+      "note": "Opak: velký slon. Stejné dítě a stejné měřítko jako u velkého slona; slůně je nižší než dítě.",
+      "imageIdea": "Slůně vedle stejného dítěte; dítě je vyšší než slůně."
+    },
+    {
+      "id": "dlouhy-had",
+      "label": "dlouhý had",
+      "kind": "přídavné jméno",
+      "wordType": "adjective",
+      "lemma": "dlouhý",
+      "prompt": "Kde je dlouhý had?",
+      "descriptions": [
+        "Je to plaz bez nohou. Plazí se po větvi.",
+        "Má šupinaté tělo a rozeklaný jazyk. Visí z větve až k zemi.",
+        "Je to had, který se táhne přes celou větev. Ještě mu chybí kousek k zemi."
+      ],
+      "fact": "Dlouhý had se ovine kolem větve.",
+      "correct": "To je dlouhý had.",
+      "subject": "a very long green grass snake stretched along an entire straight wooden branch, body covering almost the whole branch, both ends visible, simple garden background, same branch as the short snake card, no other animals",
+      "composition": "single subject, centered, whole subject visible, fills about 70% of the frame, same framing and reference as the opposite card",
+      "visualConflicts": [
+        "kratky-had"
+      ],
+      "animation": "the snake slowly flicks its tongue; no camera movement; seamless loop; no other objects",
+      "placeholderIcon": "🐍",
+      "placeholderColor": "#7FAE7A",
+      "note": "Opak: krátký had. Stejná větev a stejné měřítko; dlouhý had zaplní celou větev.",
+      "imageIdea": "Had natažený podél celé větve, hlava na jednom konci a ocas na druhém."
+    },
+    {
+      "id": "kratky-had",
+      "label": "krátký had",
+      "kind": "přídavné jméno",
+      "wordType": "adjective",
+      "lemma": "krátký",
+      "prompt": "Kde je krátký had?",
+      "descriptions": [
+        "Je to plaz bez nohou. Sedí stočený na kameni.",
+        "Má šupinaté tělo a rozeklaný jazyk. Vejde se na dlaň.",
+        "Je to had, kterému stačí malý kamínek. Ocas mu sotva vyčnívá."
+      ],
+      "fact": "Krátký had se vejde na kámen.",
+      "correct": "To je krátký had.",
+      "subject": "a short green grass snake coiled on the middle of the same straight wooden branch, covering only a small part, same branch and framing as the long snake card, simple garden background, no other animals",
+      "composition": "single subject, centered, whole subject visible, fills about 70% of the frame, same framing and reference as the opposite card",
+      "visualConflicts": [
+        "dlouhy-had"
+      ],
+      "animation": "the snake slowly flicks its tongue; no camera movement; seamless loop; no other objects",
+      "placeholderIcon": "🐍",
+      "placeholderColor": "#7FAE7A",
+      "note": "Opak: dlouhý had. Stejná větev jako u dlouhého hada, ale had zabírá jen její malou část.",
+      "imageIdea": "Stejná větev jako u dlouhého hada, ale had je krátký a zbytek větve je prázdný."
+    },
+    {
+      "id": "vysoky-dum",
+      "label": "vysoký dům",
+      "kind": "přídavné jméno",
+      "wordType": "adjective",
+      "lemma": "vysoký",
+      "prompt": "Kde je vysoký dům?",
+      "descriptions": [
+        "Je to stavba s mnoha okny a střechou.",
+        "Má několik pater. Lidé v něm bydlí.",
+        "Je to dům, který ční nad okolní stromy. Střecha je až na obloze."
+      ],
+      "fact": "Vysoký dům má mnoho pater.",
+      "correct": "To je vysoký dům.",
+      "subject": "a tall five-storey modern Czech town house beside the same tall tree and the same Czech child in blue T-shirt and beige shorts, house much taller than the tree and child, full building, simple street background, no other buildings",
+      "composition": "single subject, centered, whole subject visible, fills about 70% of the frame, same framing and reference as the opposite card",
+      "visualConflicts": [
+        "nizky-dum"
+      ],
+      "animation": "curtains move slightly in an open window; no camera movement; seamless loop; no other objects",
+      "placeholderIcon": "🏢",
+      "placeholderColor": "#B08968",
+      "note": "Opak: nízký dům. Stejný strom a stejné dítě v obrázku, jen dům je výrazně vyšší.",
+      "imageIdea": "Dům s pěti patry vedle stejného stromu a dítěte; převyšuje vzrostlý strom."
+    },
+    {
+      "id": "nizky-dum",
+      "label": "nízký dům",
+      "kind": "přídavné jméno",
+      "wordType": "adjective",
+      "lemma": "nízký",
+      "prompt": "Kde je nízký dům?",
+      "descriptions": [
+        "Je to stavba s okny a střechou.",
+        "Má jen jedno patro. Vejde se do něj jedna rodina.",
+        "Střecha je hned nad okny. Dům se schová pod korunu stromu."
+      ],
+      "fact": "Nízký dům má jen jedno patro.",
+      "correct": "To je nízký dům.",
+      "subject": "a low single-storey Czech cottage beside the same tall tree and the same Czech child, roof below the tree crown, full building, same street background and framing as the tall house card, no other buildings",
+      "composition": "single subject, centered, whole subject visible, fills about 70% of the frame, same framing and reference as the opposite card",
+      "visualConflicts": [
+        "vysoky-dum"
+      ],
+      "animation": "smoke curls from the chimney; no camera movement; seamless loop; no other objects",
+      "placeholderIcon": "🏠",
+      "placeholderColor": "#B08968",
+      "note": "Opak: vysoký dům. Stejný strom a stejné dítě jako u vysokého domu; střecha je pod korunou stromu.",
+      "imageIdea": "Přízemní domek vedle stejného stromu a dítěte; střecha je pod korunou stromu."
+    },
+    {
+      "id": "rychly-vlak",
+      "label": "rychlý vlak",
+      "kind": "přídavné jméno",
+      "wordType": "adjective",
+      "lemma": "rychlý",
+      "prompt": "Kde je rychlý vlak?",
+      "descriptions": [
+        "Je to dopravní prostředek, který jezdí po kolejích.",
+        "Má vagóny a lokomotivu. Veze lidi na dlouhé cesty.",
+        "Je to vlak, který se řítí po kolejích. Za sebou nechává dlouhé pruhy."
+      ],
+      "fact": "Rychlý vlak jede po kolejích.",
+      "correct": "To je rychlý vlak.",
+      "subject": "a modern red and white electric passenger train speeding along a straight railway, front three-quarter view, speed lines and slight motion blur, simple field background with low horizon, no other vehicles",
+      "composition": "single subject, centered, whole subject visible, fills about 70% of the frame, same framing and reference as the opposite card",
+      "visualConflicts": [
+        "pomaly-snek"
+      ],
+      "animation": "the train moves slightly forward with speed lines; no camera movement; seamless loop; no other objects",
+      "placeholderIcon": "🚄",
+      "placeholderColor": "#D95C4A",
+      "note": "Opak: pomalý šnek. Rychlost je staticky těžká; vlak dostane pruhy rychlosti, šnek klidnou stopu.",
+      "imageIdea": "Moderní vlak v pohybu, šikmé pruhy rychlosti a jiskry z pantografu."
+    },
+    {
+      "id": "pomaly-snek",
+      "label": "pomalý šnek",
+      "kind": "přídavné jméno",
+      "wordType": "adjective",
+      "lemma": "pomalý",
+      "prompt": "Kde je pomalý šnek?",
+      "descriptions": [
+        "Je to malé zvíře s ulitou na zádech.",
+        "Má měkké tělo a tykadla. Žije na zahradě.",
+        "Je to šnek, který leze po listu. Za celý den se posune jen kousek."
+      ],
+      "fact": "Pomalý šnek leze po listu.",
+      "correct": "To je pomalý šnek.",
+      "subject": "a garden snail with a spiral shell crawling slowly on a large green leaf, short faint slime trail, calm simple garden background, no speed lines",
+      "composition": "single subject, centered, whole subject visible, fills about 70% of the frame, same framing and reference as the opposite card",
+      "visualConflicts": [
+        "rychly-vlak"
+      ],
+      "animation": "the snail slowly extends its tentacles; no camera movement; seamless loop; no other objects",
+      "placeholderIcon": "🐌",
+      "placeholderColor": "#E6B85C",
+      "note": "Opak: rychlý vlak. Žádné pruhy rychlosti; šnek je klidný a má za sebou jen krátkou stopu.",
+      "imageIdea": "Šnek s ulitou na velkém listu, vedle malý kamínek a krátká stopa."
+    },
+    {
+      "id": "horky-caj",
+      "label": "horký čaj",
+      "kind": "přídavné jméno",
+      "wordType": "adjective",
+      "lemma": "horký",
+      "prompt": "Kde je horký čaj?",
+      "descriptions": [
+        "Je to nápoj v šálku. Dospělí ho pijí po obědě.",
+        "Z šálku stoupá pára. Musí se nechat chvíli vychladnout.",
+        "Je to čaj, který se vaří z sáčku. Sahat na šálek bolí."
+      ],
+      "fact": "Horký čaj se musí nechat vychladnout.",
+      "correct": "To je horký čaj.",
+      "subject": "a white porcelain teacup filled with hot amber tea, thick curling steam rising, on a wooden table, centered, simple warm background",
+      "composition": "single subject, centered, whole subject visible, fills about 70% of the frame, same framing and reference as the opposite card",
+      "visualConflicts": [
+        "studeny-caj"
+      ],
+      "animation": "steam curls upward from the cup; no camera movement; seamless loop; no other objects",
+      "placeholderIcon": "☕",
+      "placeholderColor": "#D95C4A",
+      "note": "Opak: studený čaj. Stejný šálek; horký má hustou páru, studený led.",
+      "imageIdea": "Stejný šálek jako u studeného čaje, z něj stoupá hustá pára."
+    },
+    {
+      "id": "studeny-caj",
+      "label": "studený čaj",
+      "kind": "přídavné jméno",
+      "wordType": "adjective",
+      "lemma": "studený",
+      "prompt": "Kde je studený čaj?",
+      "descriptions": [
+        "Je to nápoj v šálku. Dá se pít hned.",
+        "V šálku plave kostka ledu. Nikdo se o něj nespálí.",
+        "Je to čaj, který vytáhneme z lednice. Osvěží v létě."
+      ],
+      "fact": "Studený čaj se pije s ledem.",
+      "correct": "To je studený čaj.",
+      "subject": "the same white porcelain teacup filled with cold amber tea and several ice cubes, condensation droplets on the cup, no steam, on the same wooden table and framing as the hot tea card",
+      "composition": "single subject, centered, whole subject visible, fills about 70% of the frame, same framing and reference as the opposite card",
+      "visualConflicts": [
+        "horky-caj"
+      ],
+      "animation": "ice cubes shift slightly in the cup and condensation drips; no camera movement; seamless loop; no other objects",
+      "placeholderIcon": "🧊",
+      "placeholderColor": "#6E9CC4",
+      "note": "Opak: horký čaj. Stejný šálek, ale s kostkami ledu a kapkami na skle; žádná pára.",
+      "imageIdea": "Stejný šálek jako u horkého čaje, s kostkami ledu a kapkami na skle."
+    },
+    {
+      "id": "mokry-pes",
+      "label": "mokrý pes",
+      "kind": "přídavné jméno",
+      "wordType": "adjective",
+      "lemma": "mokrý",
+      "prompt": "Kde je mokrý pes?",
+      "descriptions": [
+        "Je to zvíře, které má rád lidi. Má srst a ocas.",
+        "Právě vylezl z vody. Z uší mu kapky stékají na zem.",
+        "Je to pes, který se třese. Kolem něj cáká voda."
+      ],
+      "fact": "Mokrý pes se otřásá.",
+      "correct": "To je mokrý pes.",
+      "subject": "a medium-sized brown dog with a blue collar, soaking wet fur, shaking off water with droplets flying, small puddle under paws, full dog, simple garden background",
+      "composition": "single subject, centered, whole subject visible, fills about 70% of the frame, same framing and reference as the opposite card",
+      "visualConflicts": [
+        "suchy-pes"
+      ],
+      "animation": "the wet dog shakes off water droplets; no camera movement; seamless loop; no other objects",
+      "placeholderIcon": "🐕",
+      "placeholderColor": "#6E9CC4",
+      "note": "Opak: suchý pes. Stejný pes; mokrý má kapky a louži, suchý načechranou srst.",
+      "imageIdea": "Stejný pes jako u suchého psa, mokrá srst, kapky vody a louže pod nohama."
+    },
+    {
+      "id": "suchy-pes",
+      "label": "suchý pes",
+      "kind": "přídavné jméno",
+      "wordType": "adjective",
+      "lemma": "suchý",
+      "prompt": "Kde je suchý pes?",
+      "descriptions": [
+        "Je to zvíře, které má rád lidi. Má srst a ocas.",
+        "Sedí na dece a jeho srst je hebká. Žádné kapky kolem něj nejsou.",
+        "Je to pes, který se právě otřel ručníkem. Chlupy mu stojí."
+      ],
+      "fact": "Suchý pes se může schovat pod deku.",
+      "correct": "To je suchý pes.",
+      "subject": "the same medium-sized brown dog with a blue collar, dry fluffy fur, sitting calmly on a beige blanket, no water droplets, same framing and garden background as the wet dog card",
+      "composition": "single subject, centered, whole subject visible, fills about 70% of the frame, same framing and reference as the opposite card",
+      "visualConflicts": [
+        "mokry-pes"
+      ],
+      "animation": "the dry dog breathes calmly and wags its tail slightly; no camera movement; seamless loop; no other objects",
+      "placeholderIcon": "🐕",
+      "placeholderColor": "#B08968",
+      "note": "Opak: mokrý pes. Stejný pes na dece, načechraná srst, žádné kapky.",
+      "imageIdea": "Stejný pes jako u mokrého psa, na dece, suchá načechraná srst."
+    },
+    {
+      "id": "cisty-talir",
+      "label": "čistý talíř",
+      "kind": "přídavné jméno",
+      "wordType": "adjective",
+      "lemma": "čistý",
+      "prompt": "Kde je čistý talíř?",
+      "descriptions": [
+        "Je to nádoba, ze které se jí. Je kulatý a bílý.",
+        "Po mytí je prázdný. Žádné drobky ani omáčka na něm nejsou.",
+        "Je to talíř připravený na jídlo. Leskne se."
+      ],
+      "fact": "Čistý talíř čeká na jídlo.",
+      "correct": "To je čistý talíř.",
+      "subject": "a white ceramic dinner plate on a wooden table, completely clean and empty, softly gleaming, a clean silver fork beside it, slightly angled top view, simple background",
+      "composition": "single subject, centered, whole subject visible, fills about 70% of the frame, same framing and reference as the opposite card",
+      "visualConflicts": [
+        "spinavy-talir"
+      ],
+      "animation": "a soft gleam moves across the clean plate; no camera movement; seamless loop; no other objects",
+      "placeholderIcon": "🍽️",
+      "placeholderColor": "#6E9CC4",
+      "note": "Opak: špinavý talíř. Stejný bílý talíř; čistý je prázdný a lesklý, špinavý má zbytky.",
+      "imageIdea": "Stejný bílý talíř jako u špinavého, prázdný a lesklý, čistá lžíce vedle."
+    },
+    {
+      "id": "spinavy-talir",
+      "label": "špinavý talíř",
+      "kind": "přídavné jméno",
+      "wordType": "adjective",
+      "lemma": "špinavý",
+      "prompt": "Kde je špinavý talíř?",
+      "descriptions": [
+        "Je to nádoba, ze které se jí. Je kulatý a bílý.",
+        "Zůstaly na něm drobky a olejové skvrny. Někdo ho ještě neumyl.",
+        "Je to talíř po obědě. Vidlička na něm leží mezi zbytky."
+      ],
+      "fact": "Špinavý talíř se musí umýt.",
+      "correct": "To je špinavý talíř.",
+      "subject": "the same white ceramic dinner plate on the same wooden table, dirty with food scraps, crumbs and greasy smears, a used fork beside it, same angle and framing as the clean plate card",
+      "composition": "single subject, centered, whole subject visible, fills about 70% of the frame, same framing and reference as the opposite card",
+      "visualConflicts": [
+        "cisty-talir"
+      ],
+      "animation": "a small fly circles briefly over the dirty plate; no camera movement; seamless loop; no other objects",
+      "placeholderIcon": "🍽️",
+      "placeholderColor": "#B08968",
+      "note": "Opak: čistý talíř. Stejný bílý talíř se zbytky jídla, drobky a mastnými skvrnami.",
+      "imageIdea": "Stejný bílý talíř jako u čistého, zbytky jídla, drobky a mastné skvrny."
+    },
+    {
+      "id": "vesely-kluk",
+      "label": "veselý kluk",
+      "kind": "přídavné jméno",
+      "wordType": "adjective",
+      "lemma": "veselý",
+      "prompt": "Kde je veselý kluk?",
+      "descriptions": [
+        "Je to dítě. Má hnědé vlasy a modré tričko.",
+        "Má pusu od ucha k uchu. Oči se mu smějí.",
+        "Je to kluk, který se raduje. Právě dostal dárek."
+      ],
+      "fact": "Veselý kluk se směje.",
+      "correct": "To je veselý kluk.",
+      "subject": "a young Czech boy with short brown hair, a blue T-shirt and beige shorts, laughing broadly with arms raised happily, full body, simple warm background, hand-inked illustration",
+      "composition": "single subject, centered, whole subject visible, fills about 70% of the frame, same framing and reference as the opposite card",
+      "visualConflicts": [
+        "smutny-kluk"
+      ],
+      "animation": "the happy boy bounces slightly with raised arms; no camera movement; seamless loop; no other objects",
+      "placeholderIcon": "😄",
+      "placeholderColor": "#E6B85C",
+      "note": "Opak: smutný kluk. Stejný chlapec; veselý se široce usmívá, smutný má slzy.",
+      "imageIdea": "Stejný chlapec jako u smutného kluka, široký úsměv, oči vzhůru, ruce nad hlavou."
+    },
+    {
+      "id": "smutny-kluk",
+      "label": "smutný kluk",
+      "kind": "přídavné jméno",
+      "wordType": "adjective",
+      "lemma": "smutný",
+      "prompt": "Kde je smutný kluk?",
+      "descriptions": [
+        "Je to dítě. Má hnědé vlasy a modré tričko.",
+        "Má svěšené koutky úst. Oči má plné slz.",
+        "Je to kluk, kterému se něco nepovedlo. Dívá se do země."
+      ],
+      "fact": "Smutný kluk potřebuje pohladit.",
+      "correct": "To je smutný kluk.",
+      "subject": "the same young Czech boy with short brown hair, a blue T-shirt and beige shorts, sad expression with downturned mouth, a tear on his cheek, slumped shoulders, same framing and background as the happy boy card",
+      "composition": "single subject, centered, whole subject visible, fills about 70% of the frame, same framing and reference as the opposite card",
+      "visualConflicts": [
+        "vesely-kluk"
+      ],
+      "animation": "the sad boy breathes slowly and a tear rolls down his cheek; no camera movement; seamless loop; no other objects",
+      "placeholderIcon": "😢",
+      "placeholderColor": "#6E9CC4",
+      "note": "Opak: veselý kluk. Stejný chlapec; svěšená ústa, slza a ramena dolů.",
+      "imageIdea": "Stejný chlapec jako u veselého kluka, svěšená ústa, slza a ramena dolů."
+    }
+  ],
+  "ui": [
+    {
+      "id": "welcome",
+      "text": "Ahoj! Budeme hledat obrázky. Poslechni zadání a ťukni na obrázek."
+    },
+    {
+      "id": "praise-1",
+      "text": "Výborně!"
+    },
+    {
+      "id": "praise-2",
+      "text": "Přesně tak!"
+    },
+    {
+      "id": "praise-3",
+      "text": "Správně!"
+    },
+    {
+      "id": "praise-4",
+      "text": "Skvělé!"
+    },
+    {
+      "id": "praise-5",
+      "text": "Povedlo se!"
+    },
+    {
+      "id": "retry-1",
+      "text": "Zkus to znovu."
+    },
+    {
+      "id": "retry-2",
+      "text": "To není ono. Zkus to znovu."
+    },
+    {
+      "id": "retry-3",
+      "text": "Ještě jednou. Poslouchej."
+    },
+    {
+      "id": "retry-4",
+      "text": "Zkus jiný obrázek."
+    },
+    {
+      "id": "complete",
+      "text": "Hotovo! Našli jsme 16 slov."
+    },
+    {
+      "id": "quit",
+      "text": "Chceš skončit?"
+    },
+    {
+      "id": "quit-yes",
+      "text": "Ano"
+    },
+    {
+      "id": "quit-no",
+      "text": "Ne, hrát dál."
+    },
+    {
+      "id": "play",
+      "text": "Hrát"
+    },
+    {
+      "id": "again",
+      "text": "Znovu"
+    },
+    {
+      "id": "home",
+      "text": "Domů"
+    },
+    {
+      "id": "continue",
+      "text": "Pokračovat"
+    },
+    {
+      "id": "tap-for-sound",
+      "text": "Ťukni pro zvuk."
+    },
+    {
+      "id": "next-1",
+      "text": "Jdeme na další!"
+    },
+    {
+      "id": "next-2",
+      "text": "Zkusíme další."
+    },
+    {
+      "id": "next-3",
+      "text": "Tak co bude následovat?"
+    },
+    {
+      "id": "next-4",
+      "text": "Další hádanka!"
+    },
+    {
+      "id": "next-5",
+      "text": "A teď něco nového."
+    }
+  ]
+}
