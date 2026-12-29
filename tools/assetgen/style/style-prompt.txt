@@ -1,23 +1,19 @@
-Hand-inked, cross-hatched illustration with soft watercolor tint on aged paper.
-
-Subject age:
-Always depict a modern 2020s machine or object, current production design, with modern cabs, tires, hydraulics, safety guards, and materials. The old-school treatment applies to the drawing technique, not the machine's age. Do not turn modern machines into vintage or antique designs.
+Modern hand-inked and watercolored encyclopedia illustration.
 
 Look and feel:
-Old encyclopedia hand-illustration style, realistic but clearly drawn by hand.
-Fine ink linework, visible crosshatching, subtle watercolor washes, warm aged-paper ground.
-Muted natural palette: cream paper, soft red, muted green, mustard yellow, dusty blue, warm brown.
-Soft diffuse daylight, gentle ink shadows, no glossy plastic and no photorealistic camera texture.
-Consistent three-quarter view from the front-left, slightly above the subject, unless the subject reads better from the front.
+Fine black ink engraving with clean contours and balanced crosshatching, over soft transparent watercolor washes on a clean bright white background.
+Medium ink density: clear black contours, fine crosshatching in shadows and some midtones, visible stippling only where it adds detail. Watercolor washes remain clearly visible.
+Natural, restrained color saturation: clear and lively but not neon and not washed out. Use warm brown, amber, soft blue, muted green, golden yellow, and vermilion accents in measured areas.
+Contemporary 2020s subjects, objects, clothing, and vehicles, drawn with historical botanical-lithograph technique. Never make the subject, clothes, or props look vintage or antique.
+No sepia, no yellow cast, no aged or cream paper, no stains, no faded colors, no vintage styling.
+
+Botanical reference:
+Borrow only the scientific engraving precision, fine hatching and stippling, and rich but restrained color of 19th-century botanical lithographs. Do not copy their cream paper, decorative borders, captions, or surrounding plants. No botanical leaves, berries, flowers, or extra props unless they are the subject.
 
 Composition:
-One single subject, centered, complete and uncropped, filling about 70% of the frame.
-A simple field or farmyard setting with a low horizon and a soft crosshatched sky is allowed.
-A small function cue attached to the subject is allowed (soil under a plow, grass behind a mower, grain in a trailer), but no separate scenery and no other machines.
-No other objects that could be named as separate vocabulary words.
-
-Rules:
+One clear subject, centered, complete and uncropped, filling about 70% of the frame.
+Clean bright white background. A small patch of ground, grass, or simple context is allowed only when the subject needs it.
+Square 1:1 composition, 1024x1024.
 No text, no letters, no numbers, no logos, no brand names, no watermarks.
 No borders, no frames, no decorative panels.
 Child-safe, friendly, inclusive; no scary elements, no realistic weapons, no gore.
-Clean edges, high quality, square 1:1 composition, 1024x1024.

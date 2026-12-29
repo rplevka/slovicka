@@ -1,6 +1,6 @@
 # Protiklady (adjective topic) plan
 
-**Status:** implemented 2026-12-28. 16 illustrations generated; 114 Protiklady audio clips generated with Azure Vlasta as a temporary fallback. **TODO:** regenerate all 114 Protiklady clips with ElevenLabs Kristýna via the ElevenLabs MCP after the free quota resets on 2026-12-30 21:28 UTC (needs ~4,275 characters); do not use the direct ElevenLabs API.
+**Status:** implemented 2026-12-28. All 16 illustrations regenerated on 2026-12-29 in the approved clean-white, medium-ink botanical-lithograph style; 114 Protiklady audio clips generated with Azure Vlasta as a temporary fallback. **TODO:** regenerate all 114 Protiklady clips with ElevenLabs Kristýna via the ElevenLabs MCP after the free quota resets on 2026-12-30 21:28 UTC (needs ~4,275 characters); do not use the direct ElevenLabs API.
 **Candidate source:** `docs/word-candidates/protiklady.json`
 **Review page:** `words.html` in the art-preview gallery (`http://nas.lan:8090/words.html`)
 
@@ -51,7 +51,7 @@ Reserve pairs for later or swaps: `široká cesta` / `úzká cesta`, `plný koš
 ## After approval
 
 1. Copy the approved candidate to `public/content/protiklady.json`; keep version 4 and add `reveal`, art-direction fields, and placeholder metadata.
-2. Generate 16 illustrations with the same style/reference rules as the other topics. For each pair, use the same framing and the same reference object; do not generate art before approval.
+2. Generate 16 illustrations with the same style/reference rules as the other topics. For each pair, use the same framing and the same reference object; do not generate art before approval. **Done 2026-12-29:** regenerated the full set in the approved white-ground, medium-ink style.
 3. Review the illustrated cards; regenerate any pair whose contrast is unclear.
 4. Generate ElevenLabs Kristýna audio for 16 prompts, 48 descriptions, 16 facts, 16 corrections, 16 reveals, and the topic intro.
 5. Add `protiklady` to `public/content/topics.json`, run `npm run check:assets`, `npm test`, `npm run build`, and the Python assetgen checks.

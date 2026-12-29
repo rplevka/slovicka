@@ -2,7 +2,7 @@
 
 Initial version of the Czech vocabulary game for a 5–6-year-old native speaker. The app has three topics: **Farma**, **Doprava a cestování**, and **Protiklady**, each 16 words on a 4×4 board.
 
-The app is a static React PWA. It ships generated Czech speech (MP3, ElevenLabs **Kristýna** on `eleven_v4`; **Protiklady** currently uses the Azure **Vlasta** fallback) and hand-inked, cross-hatched watercolor illustrations on aged paper for all 48 words. The drawing technique is old-school; the farm and transport subjects are modern 2020s designs. Protiklady uses paired scenes with shared reference objects.
+The app is a static React PWA. It ships generated Czech speech (MP3, ElevenLabs **Kristýna** on `eleven_v4`; **Protiklady** currently uses the Azure **Vlasta** fallback) and hand-inked, cross-hatched watercolor illustrations with modern 2020s subjects for all 48 words. **Protiklady** uses the approved clean-white botanical-lithograph technique with medium ink density; **Farma** and **Doprava a cestování** still use the earlier aged-paper set. Protiklady uses paired scenes with shared reference objects.
 
 ## Run
 
@@ -137,7 +137,7 @@ For the Azure fallback, use `--provider azure --voice cs-CZ-VlastaNeural` with t
 
 ## Docker and Portainer
 
-The card art is a Recraft v4.1 raster set in a hand-inked, cross-hatched, soft-watercolor encyclopedia style on aged paper. The farm subjects are modern 2020s designs; the vintage treatment applies only to the drawing technique. The images are square and use a simple field or farmyard setting. A subtle modern manufacturer badge is allowed where appropriate. The style prompt and review checklist live in `tools/assetgen/style/`; the reusable Recraft custom style is recorded in `tools/assetgen/style/recraft-style.json`.
+The card art is a Recraft v4.1 raster set in a hand-inked, cross-hatched, soft-watercolor botanical-lithograph style. The approved look has a clean bright white ground, medium ink density, restrained natural color, and modern 2020s subjects; the historical technique applies only to the drawing. Protiklady uses this style. Farma and Doprava still use the earlier aged-paper set and await regeneration. Images are square; a small ground or context patch is allowed, and a subtle modern manufacturer badge is allowed where appropriate. The style prompt, review checklist, and retired-style notes live in `tools/assetgen/style/`; the current recipe is recorded in `tools/assetgen/style/recraft-style.json`.
 
 The app is a static PWA. The production container is nginx serving the Vite `dist`; there is no database and no volume.
 
@@ -215,7 +215,7 @@ src/
   components/             welcome, menu, intro, board, completion, quit dialog
 public/
   content/                game content
-  assets/                 generated speech and encyclopedia-style artwork
+  assets/                 generated speech and botanical-lithograph-style artwork
   icons/                  app icon
   manifest.webmanifest    PWA manifest
   sw.js                   offline cache

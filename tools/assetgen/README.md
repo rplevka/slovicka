@@ -10,7 +10,7 @@ The game never calls these tools. They write static files into `public/assets/`,
 
 The most important part is the **style prompt**. Every image and animation is generated from the same style block in `style/style-prompt.txt`, plus the same style-reference image. That is how the 176 illustrations stay consistent.
 
-The approved old-encyclopedia look is also saved as a reusable Recraft custom style. See `style/recraft-style.json` for the style ID and reference recipe; pass it as `input_style_id` in Recraft.
+The approved look uses the botanical-lithograph technique with a clean bright white ground, restrained watercolor color, medium ink density, and modern 2020s subjects. It uses `recraftv4_1_raster` directly without a custom style. See `style/recraft-style.json` for the recipe and retired custom styles; do not pass their IDs as `input_style_id`.
 
 ## Stack
 

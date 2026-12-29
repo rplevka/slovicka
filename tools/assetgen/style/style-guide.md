@@ -8,63 +8,86 @@ The files in this folder are the single source of truth for the visual style.
 | `negative-prompt.txt` | What must not appear. Appended to every prompt. |
 | `style-reference-subject.txt` | The subject of the one style-reference image. |
 | `style-guide.md` | This document: palette, rules, review checklist. |
+| `recraft-style.json` | Recraft model, approved settings, reference, and retired styles. |
 
 Do not copy the style prompt into individual prompts. The tools load it from here, so every asset uses the same text. If the style changes, change it in one place and regenerate.
 
-## Recraft custom style
+## Approved look: botanical-lithograph technique, modern subject, white ground
 
-The approved old-encyclopedia look is saved as a reusable Recraft style:
+The approved style is a modern hand-inked and watercolored encyclopedia illustration. It borrows the **engraving precision and restrained color of 19th-century botanical lithographs**, not their aged paper or antique subjects.
 
-- **Name:** Slovicka old encyclopedia
-- **Style ID:** `2effd99f-8a91-4e2b-ad17-461765657c1d`
-- **Model:** `recraftv4_1_raster`
-- **Recipe:** `tools/assetgen/style/recraft-style.json`
+Approved on 2026-12-29 with the medium ink-density test:
 
-Use it by passing `input_style_id` to Recraft `generate_image` or `image_to_image`; do not also pass `input_style`. The prompt should describe the subject, modern machine design, action, driver and simple farm background. Do not re-describe the style in the prompt.
+- **Ground:** clean bright white. No cream paper, yellow cast, sepia, stains, or aged-paper texture.
+- **Ink density:** medium. Clear black contours, balanced fine crosshatching in shadows and some midtones, visible watercolor washes.
+- **Color:** natural, restrained saturation. Clear and lively, not neon, not washed out.
+- **Botanical reference:** technique only. No decorative leaves, berries, flowers, or props unless they are the subject itself.
+- **Subject age:** contemporary 2020s people, objects, clothes, and machines. The technique is historical; the subject is not.
+- **Background:** mostly clean white. A small patch of ground, grass, or simple context is allowed when the subject needs it.
+- **Composition:** centered, complete, uncropped, about 70% of the frame, square 1:1 at 1024×1024.
+
+### Recraft recipe
+
+Use `recraftv4_1_raster` with **no** `input_style_id` or `input_style`. Prepend `style-prompt.txt` to every subject prompt. See `recraft-style.json` for the full recipe and the retired custom styles.
+
+Two custom styles are retired:
+
+- `Slovicka old encyclopedia` (`2effd99f-8a91-4e2b-ad17-461765657c1d`) produced aged yellow paper and muted sepia colors.
+- `Slovicka botanical lithograph modern` (`eea548cd-f349-4155-bb8b-ca7018fc70ed`) copied the reference's cream paper, border, and plate captions.
+
+Do not reuse either style.
+
+### Current coverage
+
+- **Protiklady:** all 16 cards use this approved style.
+- **Farma and Doprava a cestování:** still use the earlier aged-paper set; regenerate them in this approved style later.
 
 ## The one rule
 
 A consistent style comes from four things staying the same:
 
 1. The same **style prompt**.
-2. The same **style-reference image** (used as an image reference, if the provider supports it).
-3. The same **model, seed, and sampler settings**.
+2. The same **technique reference and subject rules**.
+3. The same **model and settings**.
 4. The same **post-processing** (resize, crop, background).
 
-If one changes, regenerate the style reference and re-check a sample before regenerating everything.
+If one changes, regenerate a sample and get approval before regenerating a full topic.
 
 ## Palette
 
 | Name | Hex | Use |
 |---|---|---|
-| Cream | `#F7F1E7` | Background, cards |
-| Soft red | `#D95C4A` | Tractor, accents, warmth |
-| Muted green | `#7FAE7A` | Combine, trailer, plants |
-| Mustard yellow | `#E6B85C` | Loader, sprayer, highlights |
-| Dusty blue | `#6E9CC4` | Plow, water, cool accents |
-| Warm brown | `#B08968` | Soil, wood, shadows |
+| Clean white | `#FFFFFF` | Background |
+| Ink black | `#1E1E1C` | Contours, crosshatching, small shadow accents |
+| Warm brown | `#8A6240` | Wood, fur, soil, warm shadows |
+| Amber | `#C98A35` | Tea, bread, warm accents |
+| Soft blue | `#6F93B7` | Water, sky accent, cool shadows |
+| Muted green | `#6F986C` | Grass, leaves, plants |
+| Golden yellow | `#D6B45C` | Warm highlights, straw, grain |
+| Vermilion | `#C75D48` | Small strong accents, trains, fruit |
 
-Keep the palette warm and low-saturation. No neon, no pure black, no pure white.
+Keep color clear but restrained. No neon, no oversaturation, no muddy sepia wash, no yellow paper cast. White should stay bright and clean.
 
 ## Composition
 
-- One target per image. The target fills about 70% of the frame.
-- Centered, complete, uncropped. Generous empty margin.
-- Aged-paper cream ground with fine crosshatching and a subtle watercolor wash.
-- A simple field or farmyard setting with a low horizon and a soft crosshatched sky is allowed.
-- Soft diffuse daylight; gentle ink shadows, no glossy plastic.
-- Consistent three-quarter view from the front-left, slightly above the subject. For flat objects, clothing, and body-part close-ups, a straight front view is allowed.
-- No busy scenery, no extra props, no other target words.
-- A small function cue attached to the subject is allowed: soil under a plow, grain in a combine, water in a watering can. It must not introduce another vocabulary word.
-- No text, letters, numbers, logos, brand names, watermarks, borders, or frames.
+- One clear target per image, or one deliberate comparison pair. The target fills about 70% of the frame.
+- Centered, complete, uncropped. Generous white margin.
+- Clean bright white ground with fine crosshatching and transparent watercolor washes.
+- A small patch of ground, grass, or simple context is allowed when it helps the subject read. Keep it small and do not add a full landscape unless the scene needs one.
+- Soft diffuse light; gentle ink shadows, no glossy plastic.
+- Consistent three-quarter view from the front-left, slightly above the subject, unless a straight front view reads better.
+- No busy scenery, decorative botanical props, or unrelated objects.
+- A small function cue attached to the subject is allowed: soil under a plow, steam over tea, droplets around a wet dog. It must not introduce another vocabulary word.
+- No text, letters, numbers, logos, brand names, watermarks, borders, frames, or fake plate captions.
 - 1:1 composition, 1024×1024. The app can crop to 4:3 or square.
 
 ## Characters
 
-- Use friendly, stylized characters with soft rounded features and diverse skin tones.
+- Use friendly, stylized characters with natural features and diverse skin tones.
 - No photorealistic faces, no uncanny detail.
 - For body parts, use one consistent character across the whole category and highlight the target part with a soft glow or ring.
 - Avoid stereotypes in jobs and roles: show women and men in different professions, different ages, different skin tones.
+- Keep clothing modern and current: plain T-shirts, hoodies, jeans, shorts, sneakers, modern workwear. No period costumes.
 
 ## Subject prompts
 
@@ -85,7 +108,7 @@ Avoid abstract adjectives and verbs in the subject. Show the concrete scene:
 
 - For `pohodlný`, show `a soft armchair with a cushion, clearly comfortable and inviting`, not "comfortable".
 - For `zametat`, show `a broom sweeping dust into a small pile, a clear action pose`, not "sweeping".
-- For `mokrý`, show `a yellow raincoat with visible water droplets`, not "wet".
+- For `mokrý`, show `a modern dog shaking off water, droplets flying`, not just "wet".
 
 ## Negative prompt
 
@@ -98,8 +121,8 @@ The tools append `visualConflicts` to the final prompt. Keep the list short: the
 1. Run `npm run style-reference` with the provider you will use for the real images.
 2. Review the result against this guide. If it is wrong, adjust `style-prompt.txt` or the reference subject and regenerate.
 3. Keep the approved reference image. Copy it to `style/style-reference.png` and commit it. Use it as the image reference for every subsequent generation (image-to-image or the provider's reference feature). If the provider's API accepts a reference image, set `IMAGE_REFERENCE=style/style-reference.png` and add `"reference":"{{reference}}"` to `IMAGE_BODY`.
-4. Use the same model and seed where possible.
-5. Generate one test word (for example, `traktor`) and compare it side by side with the reference before generating the rest.
+4. Use the same model and settings.
+5. Generate one test word and compare it side by side with the reference before generating the rest. Use `vysoky-dum` or `horky-caj` for a quick style check.
 
 The style-reference prompt is assembled from `style-prompt.txt` + `style-reference-subject.txt` + `negative-prompt.txt`. Do not edit a separate copy.
 
@@ -108,15 +131,17 @@ The style-reference prompt is assembled from `style-prompt.txt` + `style-referen
 For every generated image:
 
 - [ ] Recognizable in about one second at card size.
-- [ ] The target is the only obvious object.
+- [ ] The target is the only obvious subject.
 - [ ] No other target words from the same category are recognizable.
 - [ ] No text, letters, numbers, logos, or watermarks.
-- [ ] Matches the ink hatching, watercolor tint, aged paper, palette, and camera of the style reference.
+- [ ] Matches the medium ink density, restrained watercolor color, clean white ground, and camera of the approved style.
+- [ ] No aged paper, cream ground, sepia cast, yellow cast, border, caption, or decorative botanical props.
+- [ ] Subject, clothes, and props look current and modern, not vintage or antique.
 - [ ] The whole object is visible; nothing important is cropped.
 - [ ] The object is accurate: a child who loves the topic will notice wrong parts.
 - [ ] Safe, friendly, inclusive; no scary details, no stereotypes.
 - [ ] No AI artifacts: extra wheels, extra limbs, melted parts, floating objects.
-- [ ] The field or farmyard background supports the machine without clutter or masking problems.
+- [ ] Background supports the subject without clutter or masking problems.
 
 If an image fails, fix the subject prompt first, then the reference, then the style prompt. Do not fix individual images by hand unless you also update the prompt, or the style will drift.
 
@@ -125,7 +150,7 @@ If an image fails, fix the subject prompt first, then the reference, then the st
 Animations are optional and only for words that need motion. Use the same style prompt and the same style-reference image as the still.
 
 - Short, seamless loop, 1–3 seconds.
-- Gentle motion: idle bob, slight rotation, small function cue (dust, grain, water).
+- Gentle motion: idle bob, slight rotation, small function cue (dust, grain, water, steam).
 - No camera cuts, no camera shake, no zoom.
 - No new objects, no text, no logos.
 - The still image and the animation must match exactly in style, lighting, and background.
@@ -136,11 +161,26 @@ Animations are optional and only for words that need motion. Use the same style 
 ### Agriculture machinery (`Zemědělské stroje`)
 
 - Accuracy matters. Use reference photos of current 2020s machines.
-- The drawing technique is vintage; the machines are modern. Do not make a modern machine look antique.
+- The drawing technique is historical; the machines are modern. Do not make a modern machine look antique.
 - Distinct silhouettes and colors: tractor green/yellow (modern John Deere-style), combine green/yellow, plow blue, seeder red, sprayer yellow, trailer green, loader yellow, mower red.
 - Show the whole machine. A child who loves machinery will notice a missing wheel, a wrong header, or a tractor that is not a tractor.
 - Do not attach a tractor to an implement unless the word is the tractor. The implement cards must stand alone.
 - Modern manufacturer badges are allowed where approved (for example John Deere). Avoid invented lettering, captions, and random text.
+
+### Transport (`Doprava a cestování`)
+
+- Show current 2020s vehicles and street furniture, not retro vehicles.
+- One clear silhouette per card; avoid a second vehicle unless the scene needs it.
+- Use small ground or sky patches only when they help the vehicle read.
+- No route signs with legible text, no license plates, no brand logos.
+
+### Protiklady (opposites)
+
+- Each pair shares a noun and a clear visual scale: the same child, a comparable branch, a visible height difference, the same table or setting where possible.
+- Both cards must remain understandable on their own; the contrast must be obvious at a glance.
+- Keep the approved clean white ground, medium ink density, and restrained watercolor palette.
+- No decorative botanical props or leaves around objects.
+- Example pairs: huge elephant beside a small child vs calf beside the same child; hot ceramic cup with steam vs the same ceramic cup with ice cubes; clean plate vs dirty plate; happy boy vs sad boy.
 
 ### Body parts (`Tělo`)
 
