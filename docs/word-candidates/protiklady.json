@@ -20,9 +20,9 @@
         "Co je protikladem malého slona?"
       ],
       "descriptions": [
-        "Je to šedé zvíře s dlouhým chobotem. Žije v Africe a v zoo.",
-        "Má široké uši a silné nohy. Na hřbetě unese těžký náklad.",
-        "Je to obrovské zvíře. Dospělý samec váží jako několik aut."
+        "Je to obrovské zvíře s chobotem. Mnohem větší než dítě, které stojí vedle něj.",
+        "Má široké uši a silné nohy. Dospělý samec váží jako několik aut.",
+        "Je to dospělý slon. Svou velikostí převyšuje všechna ostatní zvířata v zoo."
       ],
       "fact": "Velký slon má velké uši a chobot.",
       "correct": "To je velký slon.",
@@ -43,9 +43,9 @@
         "Co je protikladem velkého slona?"
       ],
       "descriptions": [
-        "Je to šedé zvíře s chobotem. Ještě se učilo chodit.",
-        "Má krátké nohy a velké uši. Ještě nedorostl do velikosti své mámy.",
-        "Je to slůně. Na hřbetě unese jen jedno dítě."
+        "Je to slůně s chobotem. Ještě se učilo chodit a sahá klukovi sotva po pás.",
+        "Má krátké nohy a velké uši. Ještě nedorostlo do velikosti své mámy.",
+        "Je to úplně maličké mládě. Je mnohem menší než kluk vedle něj."
       ],
       "fact": "Malý slon se drží blízko mámy.",
       "correct": "To je malý slon.",
@@ -66,9 +66,9 @@
         "Co je protikladem krátkého hada?"
       ],
       "descriptions": [
-        "Je to plaz bez nohou. Plazí se po větvi.",
-        "Má šupinaté tělo a rozeklaný jazyk. Visí z větve až k zemi.",
-        "Je to had, který se táhne přes celou větev. Ještě mu chybí kousek k zemi."
+        "Je to had bez nohou. Táhne se po celé větvi od jednoho konce skoro k druhému.",
+        "Má šupinaté tělo a rozeklaný jazyk. Visí z větve až skoro k zemi.",
+        "Je to had, který se vine přes celou větev. Je tak natažený, že mu ocas visí až u země."
       ],
       "fact": "Dlouhý had se ovine kolem větve.",
       "correct": "To je dlouhý had.",
@@ -89,8 +89,8 @@
         "Co je protikladem dlouhého hada?"
       ],
       "descriptions": [
-        "Je to plaz bez nohou. Leze po dlouhé větvi.",
-        "Má šupinaté tělo a rozeklaný jazyk. Vejde se na dlaň.",
+        "Je to had bez nohou. Na dlouhé větvi zabere jen malý kousek.",
+        "Má šupinaté tělo a rozeklaný jazyk. Celý se vejde na dlaň.",
         "Je to had, který zabere jen malý kousek větve. Zbytek větve je prázdný."
       ],
       "fact": "Krátký had zabere jen kousek větve.",
@@ -112,9 +112,9 @@
         "Co je protikladem nízkého domu?"
       ],
       "descriptions": [
-        "Je to stavba s mnoha okny a střechou.",
-        "Má několik pater. Lidé v něm bydlí.",
-        "Je to dům, který ční nad okolní stromy. Střecha je až na obloze."
+        "Je to stavba s mnoha okny. Má pět pater a převyšuje strom vedle sebe.",
+        "Má několik pater. Lidé v něm bydlí až v pátém patře.",
+        "Je to dům, který ční nad okolní stromy. Jeho střecha je až na obloze."
       ],
       "fact": "Vysoký dům má mnoho pater.",
       "correct": "To je vysoký dům.",
@@ -135,8 +135,8 @@
         "Co je protikladem vysokého domu?"
       ],
       "descriptions": [
-        "Je to stavba s okny a střechou.",
-        "Má jen jedno patro. Vejde se do něj jedna rodina.",
+        "Je to stavba s okny a střechou. Má jen jedno patro.",
+        "Má jen přízemí. Vejde se do něj jedna rodina.",
         "Střecha je hned nad okny. Dům se schová pod korunu stromu."
       ],
       "fact": "Nízký dům má jen jedno patro.",
@@ -158,9 +158,9 @@
         "Co je protikladem pomalého šneka?"
       ],
       "descriptions": [
-        "Je to dopravní prostředek, který jezdí po kolejích.",
-        "Má vagóny a lokomotivu. Veze lidi na dlouhé cesty.",
-        "Je to vlak, který se řítí po kolejích. Za sebou nechává dlouhé pruhy."
+        "Je to dopravní prostředek, který se řítí po kolejích. Za sebou nechává dlouhé pruhy.",
+        "Má vagóny a lokomotivu. Letí jako blesk a ostatní vlaky sotva stíhá.",
+        "Je to vlak, který sviští po kolejích. Než se naděješ, je pryč."
       ],
       "fact": "Rychlý vlak jede po kolejích.",
       "correct": "To je rychlý vlak.",
@@ -181,9 +181,9 @@
         "Co je protikladem rychlého vlaku?"
       ],
       "descriptions": [
-        "Je to malé zvíře s ulitou na zádech.",
-        "Má měkké tělo a tykadla. Žije na zahradě.",
-        "Je to šnek, který leze po listu. Za celý den se posune jen kousek."
+        "Je to malé zvíře s ulitou na zádech. Plazí se velmi pomalu.",
+        "Má měkké tělo a tykadla. Za celý den se posune jen o kousek.",
+        "Je to šnek, který leze po listu. Trvá mu dlouho, než přejde z jednoho konce na druhý."
       ],
       "fact": "Pomalý šnek leze po listu.",
       "correct": "To je pomalý šnek.",
@@ -204,9 +204,9 @@
         "Co je protikladem studeného čaje?"
       ],
       "descriptions": [
-        "Je to nápoj v šálku. Dospělí ho pijí po obědě.",
-        "Z šálku stoupá pára. Musí se nechat chvíli vychladnout.",
-        "Je to čaj, který se vaří z sáčku. Sahat na šálek bolí."
+        "Je to nápoj v bílém šálku. Stoupá z něj hustá pára.",
+        "Šálek je rozpálený, až se ho nesmíš dotknout. Musí chvíli vychladnout.",
+        "Je to čaj, který se právě zalil vroucí vodou. Sahat na šálek bolí."
       ],
       "fact": "Horký čaj se musí nechat vychladnout.",
       "correct": "To je horký čaj.",
@@ -227,9 +227,9 @@
         "Co je protikladem horkého čaje?"
       ],
       "descriptions": [
-        "Je to nápoj v šálku. Dá se pít hned.",
-        "V šálku plave kostka ledu. Nikdo se o něj nespálí.",
-        "Je to čaj, který vytáhneme z lednice. Osvěží v létě."
+        "Je to nápoj v bílém šálku. Uvnitř plave kostka ledu a šálek je orosený.",
+        "V šálku plavou kostky ledu. Dá se pít hned a nikdo se o něj nespálí.",
+        "Je to čaj, který vytáhneme z lednice. Osvěží v horkém dni."
       ],
       "fact": "Studený čaj se pije s ledem.",
       "correct": "To je studený čaj.",
@@ -250,9 +250,9 @@
         "Co je protikladem suchého psa?"
       ],
       "descriptions": [
-        "Je to zvíře, které má rád lidi. Má srst a ocas.",
-        "Právě vylezl z vody. Z uší mu kapky stékají na zem.",
-        "Je to pes, který se třese. Kolem něj cáká voda."
+        "Je to zvíře, které má rádo lidi. Z uší mu stékají kapky vody.",
+        "Právě vylezl z vody. Srst má slepenou a kolem něj cáká voda.",
+        "Je to pes, který se třese. Kolem něj létají kapky a pod tlapami je louže."
       ],
       "fact": "Mokrý pes se otřásá.",
       "correct": "To je mokrý pes.",
@@ -273,9 +273,9 @@
         "Co je protikladem mokrého psa?"
       ],
       "descriptions": [
-        "Je to zvíře, které má rád lidi. Má srst a ocas.",
-        "Sedí na dece a jeho srst je hebká. Žádné kapky kolem něj nejsou.",
-        "Je to pes, který se právě otřel ručníkem. Chlupy mu stojí."
+        "Je to zvíře, které má rádo lidi. Sedí na dece a jeho srst je načechraná.",
+        "Srst má hebkou a nadýchanou. Žádné kapky kolem něj nejsou.",
+        "Je to pes, který se právě otřel ručníkem. Chlupy mu stojí a nikde není ani kapka."
       ],
       "fact": "Suchý pes se může schovat pod deku.",
       "correct": "To je suchý pes.",
@@ -296,9 +296,9 @@
         "Co je protikladem špinavého talíře?"
       ],
       "descriptions": [
-        "Je to nádoba, ze které se jí. Je kulatý a bílý.",
+        "Je to nádoba, ze které se jí. Je prázdný a leskne se.",
         "Po mytí je prázdný. Žádné drobky ani omáčka na něm nejsou.",
-        "Je to talíř připravený na jídlo. Leskne se."
+        "Je to talíř připravený na jídlo. Je umytý a čeká na oběd."
       ],
       "fact": "Čistý talíř čeká na jídlo.",
       "correct": "To je čistý talíř.",
@@ -319,9 +319,9 @@
         "Co je protikladem čistého talíře?"
       ],
       "descriptions": [
-        "Je to nádoba, ze které se jí. Je kulatý a bílý.",
-        "Zůstaly na něm drobky a olejové skvrny. Někdo ho ještě neumyl.",
-        "Je to talíř po obědě. Vidlička na něm leží mezi zbytky."
+        "Je to nádoba, ze které se jí. Zůstaly na něm drobky jídla.",
+        "Má na sobě mastné skvrny a zbytky omáčky. Někdo ho ještě neumyl.",
+        "Je to talíř po obědě. Vidlička na něm leží mezi zbytky jídla."
       ],
       "fact": "Špinavý talíř se musí umýt.",
       "correct": "To je špinavý talíř.",
@@ -342,9 +342,9 @@
         "Co je protikladem smutného chlapce?"
       ],
       "descriptions": [
-        "Je to dítě. Má hnědé vlasy a modré tričko.",
-        "Má pusu od ucha k uchu. Oči se mu smějí.",
-        "Je to kluk, který se raduje. Právě dostal dárek."
+        "Je to dítě s hnědými vlasy a v modrém tričku. Směje se od ucha k uchu.",
+        "Má široký úsměv a oči se mu smějí. Radostně zvedá ruce.",
+        "Je to kluk, který se raduje. Právě dostal dárek a radostně výská."
       ],
       "fact": "Veselý kluk se směje.",
       "correct": "To je veselý kluk.",
@@ -365,9 +365,9 @@
         "Co je protikladem veselého chlapce?"
       ],
       "descriptions": [
-        "Je to dítě. Má hnědé vlasy a modré tričko.",
+        "Je to dítě s hnědými vlasy a v modrém tričku. Hlavu má svěšenou a kouká do země.",
         "Má svěšené koutky úst. Oči má plné slz.",
-        "Je to kluk, kterému se něco nepovedlo. Dívá se do země."
+        "Je to kluk, kterému se něco nepovedlo. Dívá se do země a potřebuje pohladit."
       ],
       "fact": "Smutný kluk potřebuje pohladit.",
       "correct": "To je smutný kluk.",

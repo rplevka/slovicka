@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T00:26:29.878Z",
+  "generatedAt": "2026-12-29T08:34:31.176Z",
   "category": "protiklady",
   "provider": "mixed",
   "voice": "mixed",
@@ -295,15 +295,15 @@
     {
       "id": "cisty-talir-desc-1",
       "kind": "word",
-      "text": "Je to nádoba, ze které se jí. Je kulatý a bílý.",
+      "text": "Je to nádoba, ze které se jí. Je prázdný a leskne se.",
       "file": "audio/protiklady/cisty-talir-desc-1.mp3",
-      "duration": 3.464,
-      "hash": "e6f91b8c13e9e9031d4b50812359a5be8b4cce2185ab80b90636a25fb6631b3b",
+      "duration": 3.66,
+      "hash": "7c30106e2c268ec44454c3b141a9cac9aaaf7f507b1ea61089b78c6ff75178da",
       "provider": "azure",
       "model": "",
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
-      "bytes": 33045
+      "bytes": 34653
     },
     {
       "id": "cisty-talir-desc-2",
@@ -321,15 +321,15 @@
     {
       "id": "cisty-talir-desc-3",
       "kind": "word",
-      "text": "Je to talíř připravený na jídlo. Leskne se.",
+      "text": "Je to talíř připravený na jídlo. Je umytý a čeká na oběd.",
       "file": "audio/protiklady/cisty-talir-desc-3.mp3",
-      "duration": 2.67,
-      "hash": "957eb1a09cb9f5946c2a61e9fcd6279315f16c616da56768df41c508132c8a8b",
+      "duration": 3.839,
+      "hash": "2559bddcf645ef75c15efd637ae3e1ba003053031be4ab8d9e6d719104554e3e",
       "provider": "azure",
       "model": "",
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
-      "bytes": 25101
+      "bytes": 35925
     },
     {
       "id": "cisty-talir-fact",
@@ -425,41 +425,41 @@
     {
       "id": "dlouhy-had-desc-1",
       "kind": "word",
-      "text": "Je to plaz bez nohou. Plazí se po větvi.",
+      "text": "Je to had bez nohou. Táhne se po celé větvi od jednoho konce skoro k druhému.",
       "file": "audio/protiklady/dlouhy-had-desc-1.mp3",
-      "duration": 2.591,
-      "hash": "aa1a4148cab83f8b3bf9fbd78fd8002448d7feb8b9d26a004e7bc8422024e405",
+      "duration": 4.621,
+      "hash": "e50d88ed8ab04dc216c660ce13e83aa30acb4d1f0056a8bb8ebf742aa26ed328",
       "provider": "azure",
       "model": "",
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
-      "bytes": 23661
+      "bytes": 42813
     },
     {
       "id": "dlouhy-had-desc-2",
       "kind": "word",
-      "text": "Má šupinaté tělo a rozeklaný jazyk. Visí z větve až k zemi.",
+      "text": "Má šupinaté tělo a rozeklaný jazyk. Visí z větve až skoro k zemi.",
       "file": "audio/protiklady/dlouhy-had-desc-2.mp3",
-      "duration": 4.007,
-      "hash": "c7dc7b3f917a325460380f4610fff0272da51e5e748b171c3618e70c1ad4bcd0",
+      "duration": 4.4,
+      "hash": "6d9f5d3980f159f34f0ba31cf2e1b66346b9f0b08af4b10f0fd5725a85a4c0fc",
       "provider": "azure",
       "model": "",
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
-      "bytes": 36189
+      "bytes": 39645
     },
     {
       "id": "dlouhy-had-desc-3",
       "kind": "word",
-      "text": "Je to had, který se táhne přes celou větev. Ještě mu chybí kousek k zemi.",
+      "text": "Je to had, který se vine přes celou větev. Je tak natažený, že mu ocas visí až u země.",
       "file": "audio/protiklady/dlouhy-had-desc-3.mp3",
-      "duration": 4.476,
-      "hash": "ba0f09ccb9482c0a856a4ecb88d93d69e288664073b9d9b8ed4fd825028f5c0c",
+      "duration": 5.535,
+      "hash": "cd127ddd3aefe25dced7ebfe65fc11c24d36d6d7fd79e7a687723c511a05c1dc",
       "provider": "azure",
       "model": "",
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
-      "bytes": 41877
+      "bytes": 51645
     },
     {
       "id": "dlouhy-had-fact",
@@ -659,41 +659,41 @@
     {
       "id": "horky-caj-desc-1",
       "kind": "word",
-      "text": "Je to nápoj v šálku. Dospělí ho pijí po obědě.",
+      "text": "Je to nápoj v bílém šálku. Stoupá z něj hustá pára.",
       "file": "audio/protiklady/horky-caj-desc-1.mp3",
-      "duration": 3.109,
-      "hash": "413073cbfd4a9c5a4c56a5a4c2e87d4bc52ba372f0d8a450c1c5d3628d3c77a1",
+      "duration": 3.641,
+      "hash": "489acfba4c95f010bc984de6f868fd4e74018e3003224bac792f971dd5d03313",
       "provider": "azure",
       "model": "",
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
-      "bytes": 28149
+      "bytes": 33093
     },
     {
       "id": "horky-caj-desc-2",
       "kind": "word",
-      "text": "Z šálku stoupá pára. Musí se nechat chvíli vychladnout.",
+      "text": "Šálek je rozpálený, až se ho nesmíš dotknout. Musí chvíli vychladnout.",
       "file": "audio/protiklady/horky-caj-desc-2.mp3",
-      "duration": 3.364,
-      "hash": "33752146ff45e7f52c99970935fb3ca50a877b3acf5d417245c8cc04bc8596ed",
+      "duration": 4.583,
+      "hash": "0c96fe4af1ee22f9fd746ea7e5469db1f6c3b5ab21edb9e25892958924a629df",
       "provider": "azure",
       "model": "",
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
-      "bytes": 31605
+      "bytes": 42909
     },
     {
       "id": "horky-caj-desc-3",
       "kind": "word",
-      "text": "Je to čaj, který se vaří z sáčku. Sahat na šálek bolí.",
+      "text": "Je to čaj, který se právě zalil vroucí vodou. Sahat na šálek bolí.",
       "file": "audio/protiklady/horky-caj-desc-3.mp3",
-      "duration": 3.721,
-      "hash": "626c91d8214f07d2863b44d50f2890a214cd9a20b05da2330506ff269b4776c3",
+      "duration": 4.282,
+      "hash": "1b045549f223620d70bca04487f53fabd4263fed526d5e4f818114429f603288",
       "provider": "azure",
       "model": "",
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
-      "bytes": 34413
+      "bytes": 39165
     },
     {
       "id": "horky-caj-fact",
@@ -1062,28 +1062,28 @@
     {
       "id": "kratky-had-desc-1",
       "kind": "word",
-      "text": "Je to plaz bez nohou. Leze po dlouhé větvi.",
+      "text": "Je to had bez nohou. Na dlouhé větvi zabere jen malý kousek.",
       "file": "audio/protiklady/kratky-had-desc-1.mp3",
-      "duration": 2.673,
-      "hash": "967ac6fbc7afad084c4445f34b989f5e82eb7296269615442c50a78635617ece",
+      "duration": 3.799,
+      "hash": "5e52ebdc4a107fb710af5eb19ca7bf00c6bfb3851ab9372bcaa472fb62bb73fd",
       "provider": "azure",
       "model": "",
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
-      "bytes": 24789
+      "bytes": 35205
     },
     {
       "id": "kratky-had-desc-2",
       "kind": "word",
-      "text": "Má šupinaté tělo a rozeklaný jazyk. Vejde se na dlaň.",
+      "text": "Má šupinaté tělo a rozeklaný jazyk. Celý se vejde na dlaň.",
       "file": "audio/protiklady/kratky-had-desc-2.mp3",
-      "duration": 3.647,
-      "hash": "f970b4a69c8c27783a109f9fc3ddc99afa48421f3278a24016b75e2364e7e886",
+      "duration": 3.893,
+      "hash": "555d89ca45f86d7e9742061675a7addc6615b644335025ba8febade75c9bb682",
       "provider": "azure",
       "model": "",
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
-      "bytes": 32805
+      "bytes": 35157
     },
     {
       "id": "kratky-had-desc-3",
@@ -1816,41 +1816,41 @@
     {
       "id": "maly-slon-desc-1",
       "kind": "word",
-      "text": "Je to šedé zvíře s chobotem. Ještě se učilo chodit.",
+      "text": "Je to slůně s chobotem. Ještě se učilo chodit a sahá klukovi sotva po pás.",
       "file": "audio/protiklady/maly-slon-desc-1.mp3",
-      "duration": 3.316,
-      "hash": "bb3cd8dc09fff13765e78ff06df42b16800758f6670db1b6d797e376c4563894",
+      "duration": 4.641,
+      "hash": "f400ae066341250a6fceef4c3cac36d8937506a4fcf91328da68a932ba33a443",
       "provider": "azure",
       "model": "",
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
-      "bytes": 30669
+      "bytes": 44397
     },
     {
       "id": "maly-slon-desc-2",
       "kind": "word",
-      "text": "Má krátké nohy a velké uši. Ještě nedorostl do velikosti své mámy.",
+      "text": "Má krátké nohy a velké uši. Ještě nedorostlo do velikosti své mámy.",
       "file": "audio/protiklady/maly-slon-desc-2.mp3",
-      "duration": 4.417,
-      "hash": "b093c5c23ab47bea54e71476bfedd239cefcf25fa66174b3b4957760c751e3da",
+      "duration": 4.496,
+      "hash": "6bc7cfbc6bd12f781d5b15223f6f95e08d834a9fb49c03f089131650757c12b6",
       "provider": "azure",
       "model": "",
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
-      "bytes": 41325
+      "bytes": 42069
     },
     {
       "id": "maly-slon-desc-3",
       "kind": "word",
-      "text": "Je to slůně. Na hřbetě unese jen jedno dítě.",
+      "text": "Je to úplně maličké mládě. Je mnohem menší než kluk vedle něj.",
       "file": "audio/protiklady/maly-slon-desc-3.mp3",
-      "duration": 2.984,
-      "hash": "3d97eaf1c2dfb68d97a70995df4cdf8d5e787d626e6ff6db11a2bd150648537a",
+      "duration": 3.818,
+      "hash": "8d02c03b7c648ff19c4d66511ffc2e2bd709ec5ea8921d8c0b85221b159e76af",
       "provider": "azure",
       "model": "",
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
-      "bytes": 27549
+      "bytes": 35757
     },
     {
       "id": "maly-slon-fact",
@@ -1946,41 +1946,41 @@
     {
       "id": "mokry-pes-desc-1",
       "kind": "word",
-      "text": "Je to zvíře, které má rád lidi. Má srst a ocas.",
+      "text": "Je to zvíře, které má rádo lidi. Z uší mu stékají kapky vody.",
       "file": "audio/protiklady/mokry-pes-desc-1.mp3",
-      "duration": 3.558,
-      "hash": "1099166f2622b7276ddc870f365dddcb359cda22f88a1d512e82a8f1c2c9d680",
+      "duration": 4.07,
+      "hash": "8f517029421abb145f904f989ba4131da23f437a9c825b471dbe3dd19ce36ddf",
       "provider": "azure",
       "model": "",
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
-      "bytes": 33885
+      "bytes": 37557
     },
     {
       "id": "mokry-pes-desc-2",
       "kind": "word",
-      "text": "Právě vylezl z vody. Z uší mu kapky stékají na zem.",
+      "text": "Právě vylezl z vody. Srst má slepenou a kolem něj cáká voda.",
       "file": "audio/protiklady/mokry-pes-desc-2.mp3",
-      "duration": 3.765,
-      "hash": "41a156a465c166397e015857318d274818ed77a76ab95261967472081f402dda",
+      "duration": 4.15,
+      "hash": "20dbdd316ff8775dea3e1e0454375cc99479a6c1f512abafe22fbf88cfcf12d9",
       "provider": "azure",
       "model": "",
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
-      "bytes": 33093
+      "bytes": 36549
     },
     {
       "id": "mokry-pes-desc-3",
       "kind": "word",
-      "text": "Je to pes, který se třese. Kolem něj cáká voda.",
+      "text": "Je to pes, který se třese. Kolem něj létají kapky a pod tlapami je louže.",
       "file": "audio/protiklady/mokry-pes-desc-3.mp3",
-      "duration": 3.116,
-      "hash": "2f1ccc751b8df3d2e12e6a64fd6ab393a4e773d0657c603c96c3da8ca482015f",
+      "duration": 4.438,
+      "hash": "d573c778ba3b2b5c09407352b6e265076f2044bf935887a53a80177501cb109d",
       "provider": "azure",
       "model": "",
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
-      "bytes": 28869
+      "bytes": 41181
     },
     {
       "id": "mokry-pes-fact",
@@ -2258,28 +2258,28 @@
     {
       "id": "nizky-dum-desc-1",
       "kind": "word",
-      "text": "Je to stavba s okny a střechou.",
+      "text": "Je to stavba s okny a střechou. Má jen jedno patro.",
       "file": "audio/protiklady/nizky-dum-desc-1.mp3",
-      "duration": 1.827,
-      "hash": "c7cbafb0778e87db1ed0f516b62e862f2c4e45f5dd4b14db1fab9fe10f8e8f28",
+      "duration": 2.976,
+      "hash": "29b46f48424e2d37c4ee73b86dc1bf83da53ef81ffb5a77d2d685af0f3a4bfa0",
       "provider": "azure",
       "model": "",
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
-      "bytes": 18141
+      "bytes": 29517
     },
     {
       "id": "nizky-dum-desc-2",
       "kind": "word",
-      "text": "Má jen jedno patro. Vejde se do něj jedna rodina.",
+      "text": "Má jen přízemí. Vejde se do něj jedna rodina.",
       "file": "audio/protiklady/nizky-dum-desc-2.mp3",
-      "duration": 2.928,
-      "hash": "fc24aeb9bb64a2fb2536e75125e0162b65b08520725163ef3e035a1eaed89fb1",
+      "duration": 2.948,
+      "hash": "b077506ee7db5a6667ebf3374f09335ce6ea107a3d5209fff3b75f4cb41e8963",
       "provider": "azure",
       "model": "",
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
-      "bytes": 26685
+      "bytes": 26469
     },
     {
       "id": "nizky-dum-desc-3",
@@ -2570,41 +2570,41 @@
     {
       "id": "pomaly-snek-desc-1",
       "kind": "word",
-      "text": "Je to malé zvíře s ulitou na zádech.",
+      "text": "Je to malé zvíře s ulitou na zádech. Plazí se velmi pomalu.",
       "file": "audio/protiklady/pomaly-snek-desc-1.mp3",
-      "duration": 2.221,
-      "hash": "1d12913982d52b9441259e1dff312e351d6a8ea10e0e8d800a1221aca6ef1ee4",
+      "duration": 3.636,
+      "hash": "7766b76b2b7afa2b29ca47fb03a66368aac3056a47e29c885c3c9bb29f41a88e",
       "provider": "azure",
       "model": "",
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
-      "bytes": 20685
+      "bytes": 33837
     },
     {
       "id": "pomaly-snek-desc-2",
       "kind": "word",
-      "text": "Má měkké tělo a tykadla. Žije na zahradě.",
+      "text": "Má měkké tělo a tykadla. Za celý den se posune jen o kousek.",
       "file": "audio/protiklady/pomaly-snek-desc-2.mp3",
-      "duration": 2.688,
-      "hash": "ec88f9800ecf19ed6ea76c535fc9edab38db814ead370e2ac1f871ba9c979319",
+      "duration": 4.064,
+      "hash": "74392a1b245039730946cae8650885a8f5fd6d6a1afcd1a8e390c5ae20d9e24c",
       "provider": "azure",
       "model": "",
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
-      "bytes": 24549
+      "bytes": 37581
     },
     {
       "id": "pomaly-snek-desc-3",
       "kind": "word",
-      "text": "Je to šnek, který leze po listu. Za celý den se posune jen kousek.",
+      "text": "Je to šnek, který leze po listu. Trvá mu dlouho, než přejde z jednoho konce na druhý.",
       "file": "audio/protiklady/pomaly-snek-desc-3.mp3",
-      "duration": 4.267,
-      "hash": "6a27520c9cd3ce7e3349827b51143066e85e5cb36cc6584d88d7bc91aab8060a",
+      "duration": 5.218,
+      "hash": "2a2dad6a48c0edfcb5b93f1c21b696b59605e66a2dc56c30cf454248f13473d1",
       "provider": "azure",
       "model": "",
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
-      "bytes": 39189
+      "bytes": 48117
     },
     {
       "id": "pomaly-snek-fact",
@@ -2986,41 +2986,41 @@
     {
       "id": "rychly-vlak-desc-1",
       "kind": "word",
-      "text": "Je to dopravní prostředek, který jezdí po kolejích.",
+      "text": "Je to dopravní prostředek, který se řítí po kolejích. Za sebou nechává dlouhé pruhy.",
       "file": "audio/protiklady/rychly-vlak-desc-1.mp3",
-      "duration": 2.775,
-      "hash": "5102106ceee11264e60dd8dd0460f60e4d057ef3d0979c4643d0f51595104333",
+      "duration": 4.992,
+      "hash": "add64796611889a1359d0158fe58419e8df58ba86d05536f5b884b5e9e4f2db8",
       "provider": "azure",
       "model": "",
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
-      "bytes": 27693
+      "bytes": 45741
     },
     {
       "id": "rychly-vlak-desc-2",
       "kind": "word",
-      "text": "Má vagóny a lokomotivu. Veze lidi na dlouhé cesty.",
+      "text": "Má vagóny a lokomotivu. Letí jako blesk a ostatní vlaky sotva stíhá.",
       "file": "audio/protiklady/rychly-vlak-desc-2.mp3",
-      "duration": 3.341,
-      "hash": "9fd7e911a20e5d38504f3357abf3f9861cef81419c2099c69f3ab98a01dbc58c",
+      "duration": 4.716,
+      "hash": "8ac2775ae72d91b3c75ee0d751515091cdafe9140b235b9218ef944a5d9c4cbe",
       "provider": "azure",
       "model": "",
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
-      "bytes": 30837
+      "bytes": 43605
     },
     {
       "id": "rychly-vlak-desc-3",
       "kind": "word",
-      "text": "Je to vlak, který se řítí po kolejích. Za sebou nechává dlouhé pruhy.",
+      "text": "Je to vlak, který sviští po kolejích. Než se naděješ, je pryč.",
       "file": "audio/protiklady/rychly-vlak-desc-3.mp3",
-      "duration": 4.145,
-      "hash": "6325d93684d168a7ce47c70190250196ed447931d8385dfe785ebd088c083cbe",
+      "duration": 3.825,
+      "hash": "e8ecd37f9a0ee1bcd771b8bda329a0e3260b85e8e94303f1509be6d7fc4a292f",
       "provider": "azure",
       "model": "",
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
-      "bytes": 39429
+      "bytes": 36741
     },
     {
       "id": "rychly-vlak-fact",
@@ -3571,15 +3571,15 @@
     {
       "id": "smutny-kluk-desc-1",
       "kind": "word",
-      "text": "Je to dítě. Má hnědé vlasy a modré tričko.",
+      "text": "Je to dítě s hnědými vlasy a v modrém tričku. Hlavu má svěšenou a kouká do země.",
       "file": "audio/protiklady/smutny-kluk-desc-1.mp3",
-      "duration": 3.07,
-      "hash": "83b37690f030f9963b80cfce83961a05b3eac97820aa4da0bf7792c97b3ad175",
+      "duration": 4.947,
+      "hash": "a6977bb9f4c26f760d702f19a0aca3b15c1ec344354e585ce05550878b42b09e",
       "provider": "azure",
       "model": "",
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
-      "bytes": 27165
+      "bytes": 46461
     },
     {
       "id": "smutny-kluk-desc-2",
@@ -3597,15 +3597,15 @@
     {
       "id": "smutny-kluk-desc-3",
       "kind": "word",
-      "text": "Je to kluk, kterému se něco nepovedlo. Dívá se do země.",
+      "text": "Je to kluk, kterému se něco nepovedlo. Dívá se do země a potřebuje pohladit.",
       "file": "audio/protiklady/smutny-kluk-desc-3.mp3",
-      "duration": 3.269,
-      "hash": "f8b6c295801286260f1a3870b2e6a060437d4523ad784c3217e4c231012ea9c2",
+      "duration": 4.519,
+      "hash": "404037d9ea08c17605290744f3445f8ca11a2a56491fcbd7dc5289a608da1d6d",
       "provider": "azure",
       "model": "",
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
-      "bytes": 32181
+      "bytes": 44133
     },
     {
       "id": "smutny-kluk-fact",
@@ -3701,41 +3701,41 @@
     {
       "id": "spinavy-talir-desc-1",
       "kind": "word",
-      "text": "Je to nádoba, ze které se jí. Je kulatý a bílý.",
+      "text": "Je to nádoba, ze které se jí. Zůstaly na něm drobky jídla.",
       "file": "audio/protiklady/spinavy-talir-desc-1.mp3",
-      "duration": 3.435,
-      "hash": "e6f91b8c13e9e9031d4b50812359a5be8b4cce2185ab80b90636a25fb6631b3b",
+      "duration": 3.791,
+      "hash": "885e86429431b73d4028a8db900022c2c0be086c62be6edc0ade8b525b1a99e9",
       "provider": "azure",
       "model": "",
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
-      "bytes": 32709
+      "bytes": 36165
     },
     {
       "id": "spinavy-talir-desc-2",
       "kind": "word",
-      "text": "Zůstaly na něm drobky a olejové skvrny. Někdo ho ještě neumyl.",
+      "text": "Má na sobě mastné skvrny a zbytky omáčky. Někdo ho ještě neumyl.",
       "file": "audio/protiklady/spinavy-talir-desc-2.mp3",
-      "duration": 3.62,
-      "hash": "0c77e93fc79635d717d97c4ebc87cb8678a4ecea90b69c0159f4eeff7a3416d3",
+      "duration": 4.267,
+      "hash": "515d8ae6709996fbcefeb229a5fbccbd3d5a26d3cb776811986e2583c75f18ea",
       "provider": "azure",
       "model": "",
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
-      "bytes": 36669
+      "bytes": 40581
     },
     {
       "id": "spinavy-talir-desc-3",
       "kind": "word",
-      "text": "Je to talíř po obědě. Vidlička na něm leží mezi zbytky.",
+      "text": "Je to talíř po obědě. Vidlička na něm leží mezi zbytky jídla.",
       "file": "audio/protiklady/spinavy-talir-desc-3.mp3",
-      "duration": 3.346,
-      "hash": "c5ffc070074944b2d74e925512f2b89ab7a0a14178cc8ea9da86884e7cbd0516",
+      "duration": 3.721,
+      "hash": "809a1e9f98ed7e7362e7dc0236be418288585ecbc20f06bffb3edd2085ba80b2",
       "provider": "azure",
       "model": "",
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
-      "bytes": 31893
+      "bytes": 34821
     },
     {
       "id": "spinavy-talir-fact",
@@ -3922,41 +3922,41 @@
     {
       "id": "studeny-caj-desc-1",
       "kind": "word",
-      "text": "Je to nápoj v šálku. Dá se pít hned.",
+      "text": "Je to nápoj v bílém šálku. Uvnitř plave kostka ledu a šálek je orosený.",
       "file": "audio/protiklady/studeny-caj-desc-1.mp3",
-      "duration": 2.592,
-      "hash": "1ad23ae766269d20275604309aa79bd5456c75009748fdc35e41f4ce7068c5bf",
+      "duration": 4.729,
+      "hash": "6c07f08bff172187d0c63458f9a2553f7602620aca134044c6dac0bc7320fbae",
       "provider": "azure",
       "model": "",
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
-      "bytes": 23325
+      "bytes": 43053
     },
     {
       "id": "studeny-caj-desc-2",
       "kind": "word",
-      "text": "V šálku plave kostka ledu. Nikdo se o něj nespálí.",
+      "text": "V šálku plavou kostky ledu. Dá se pít hned a nikdo se o něj nespálí.",
       "file": "audio/protiklady/studeny-caj-desc-2.mp3",
-      "duration": 3.342,
-      "hash": "1a9b2c303816ad894504fd883a1c03f300a9326d6534325a0552d5fe8955cc75",
+      "duration": 4.453,
+      "hash": "5288ac3b3c000d063d03497b737edb354e98c009fcd99b94bcf5f707e993573f",
       "provider": "azure",
       "model": "",
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
-      "bytes": 31701
+      "bytes": 41349
     },
     {
       "id": "studeny-caj-desc-3",
       "kind": "word",
-      "text": "Je to čaj, který vytáhneme z lednice. Osvěží v létě.",
+      "text": "Je to čaj, který vytáhneme z lednice. Osvěží v horkém dni.",
       "file": "audio/protiklady/studeny-caj-desc-3.mp3",
-      "duration": 3.401,
-      "hash": "8f896d2dd81e99b8e8c91e2cdad10a5c8e01c10898a1ec8af97f3103212c3b41",
+      "duration": 3.738,
+      "hash": "2152efce01354352f40940d72419dc683f24ab0dc1829a73647b15a652af427b",
       "provider": "azure",
       "model": "",
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
-      "bytes": 30405
+      "bytes": 33405
     },
     {
       "id": "studeny-caj-fact",
@@ -4052,41 +4052,41 @@
     {
       "id": "suchy-pes-desc-1",
       "kind": "word",
-      "text": "Je to zvíře, které má rád lidi. Má srst a ocas.",
+      "text": "Je to zvíře, které má rádo lidi. Sedí na dece a jeho srst je načechraná.",
       "file": "audio/protiklady/suchy-pes-desc-1.mp3",
-      "duration": 3.54,
-      "hash": "1099166f2622b7276ddc870f365dddcb359cda22f88a1d512e82a8f1c2c9d680",
+      "duration": 4.687,
+      "hash": "ca6ab56019894d15e1bc1da023d2352c0e50e844999713c988d6efeb4c58adc2",
       "provider": "azure",
       "model": "",
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
-      "bytes": 33837
+      "bytes": 42861
     },
     {
       "id": "suchy-pes-desc-2",
       "kind": "word",
-      "text": "Sedí na dece a jeho srst je hebká. Žádné kapky kolem něj nejsou.",
+      "text": "Srst má hebkou a nadýchanou. Žádné kapky kolem něj nejsou.",
       "file": "audio/protiklady/suchy-pes-desc-2.mp3",
-      "duration": 4.115,
-      "hash": "a00a9492dfecd323fdbfd1b417ba055bf96949c5622fb08e399ed5775748ace1",
+      "duration": 3.772,
+      "hash": "9630599dc98de5514b46e3cf0bd55fb97469b1439ab6f9d6de6e3b112a70ecb3",
       "provider": "azure",
       "model": "",
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
-      "bytes": 40029
+      "bytes": 35877
     },
     {
       "id": "suchy-pes-desc-3",
       "kind": "word",
-      "text": "Je to pes, který se právě otřel ručníkem. Chlupy mu stojí.",
+      "text": "Je to pes, který se právě otřel ručníkem. Chlupy mu stojí a nikde není ani kapka.",
       "file": "audio/protiklady/suchy-pes-desc-3.mp3",
-      "duration": 3.72,
-      "hash": "4aa58426f97be3d077091579a41f6fca6add1d47a342ec75d53994ba68db6590",
+      "duration": 5.171,
+      "hash": "41f57ac93d356603aaa606150151f2d4877777ae615a2f7a2b9ccc0af52abac7",
       "provider": "azure",
       "model": "",
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
-      "bytes": 35733
+      "bytes": 49653
     },
     {
       "id": "suchy-pes-fact",
@@ -4715,41 +4715,41 @@
     {
       "id": "velky-slon-desc-1",
       "kind": "word",
-      "text": "Je to šedé zvíře s dlouhým chobotem. Žije v Africe a v zoo.",
+      "text": "Je to obrovské zvíře s chobotem. Mnohem větší než dítě, které stojí vedle něj.",
       "file": "audio/protiklady/velky-slon-desc-1.mp3",
-      "duration": 3.831,
-      "hash": "71f87004c0ff0574ea6f2cd9bd03b868bc226dd16275aed77ccc3c34203b7dde",
+      "duration": 4.831,
+      "hash": "32cf6b86c5a6a6888614f70ab346adb03234498e13b6f796c71fd8af66179eee",
       "provider": "azure",
       "model": "",
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
-      "bytes": 34893
+      "bytes": 44949
     },
     {
       "id": "velky-slon-desc-2",
       "kind": "word",
-      "text": "Má široké uši a silné nohy. Na hřbetě unese těžký náklad.",
+      "text": "Má široké uši a silné nohy. Dospělý samec váží jako několik aut.",
       "file": "audio/protiklady/velky-slon-desc-2.mp3",
-      "duration": 4.099,
-      "hash": "932e8d08f9892e38112b78c05fd1e8428d860c44301f189d017fefccbcc2fdf2",
+      "duration": 4.464,
+      "hash": "33e906ecdedc33bbb59c3cc912ec341826bfb255443d950621dbe2a5777afe14",
       "provider": "azure",
       "model": "",
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
-      "bytes": 36861
+      "bytes": 40653
     },
     {
       "id": "velky-slon-desc-3",
       "kind": "word",
-      "text": "Je to obrovské zvíře. Dospělý samec váží jako několik aut.",
+      "text": "Je to dospělý slon. Svou velikostí převyšuje všechna ostatní zvířata v zoo.",
       "file": "audio/protiklady/velky-slon-desc-3.mp3",
-      "duration": 3.876,
-      "hash": "7e6b9e3cf43fd647698e49bd7ef821dfa0dd1e4d8bb733d3ac7a8f99cb142853",
+      "duration": 4.643,
+      "hash": "7c36fd9f3e3766c526ccb86744e824c5bac58d05438939fb695da7c3e4ccb027",
       "provider": "azure",
       "model": "",
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
-      "bytes": 36477
+      "bytes": 43293
     },
     {
       "id": "velky-slon-fact",
@@ -4845,41 +4845,41 @@
     {
       "id": "vesely-kluk-desc-1",
       "kind": "word",
-      "text": "Je to dítě. Má hnědé vlasy a modré tričko.",
+      "text": "Je to dítě s hnědými vlasy a v modrém tričku. Směje se od ucha k uchu.",
       "file": "audio/protiklady/vesely-kluk-desc-1.mp3",
-      "duration": 3.056,
-      "hash": "83b37690f030f9963b80cfce83961a05b3eac97820aa4da0bf7792c97b3ad175",
+      "duration": 4.412,
+      "hash": "be0d224a56e05f5f953a8286b36b38501b35ec9e25a50dfaede1e6cbcc3a9780",
       "provider": "azure",
       "model": "",
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
-      "bytes": 27045
+      "bytes": 41445
     },
     {
       "id": "vesely-kluk-desc-2",
       "kind": "word",
-      "text": "Má pusu od ucha k uchu. Oči se mu smějí.",
+      "text": "Má široký úsměv a oči se mu smějí. Radostně zvedá ruce.",
       "file": "audio/protiklady/vesely-kluk-desc-2.mp3",
-      "duration": 2.7,
-      "hash": "0a3023ecb22973ec5fe601c1a5be3761519895cf29ca121cdff5c6197b4be260",
+      "duration": 3.86,
+      "hash": "c00102bd06ea5a1c25909aa21e12ba6c75b534aa5fd45cf7205fdca0c00cf73e",
       "provider": "azure",
       "model": "",
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
-      "bytes": 26181
+      "bytes": 35013
     },
     {
       "id": "vesely-kluk-desc-3",
       "kind": "word",
-      "text": "Je to kluk, který se raduje. Právě dostal dárek.",
+      "text": "Je to kluk, který se raduje. Právě dostal dárek a radostně výská.",
       "file": "audio/protiklady/vesely-kluk-desc-3.mp3",
-      "duration": 3.14,
-      "hash": "7bdd925ee65c4bc9c34b895461fd7d4c2ddb4eb29e22a3c2c64f66473d001a18",
+      "duration": 4.127,
+      "hash": "3a97b0940a9c4c186a36b83523bc7dc484c2c0ddfaac018a1666cc64d6ae09f6",
       "provider": "azure",
       "model": "",
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
-      "bytes": 29349
+      "bytes": 38565
     },
     {
       "id": "vesely-kluk-fact",
@@ -5157,41 +5157,41 @@
     {
       "id": "vysoky-dum-desc-1",
       "kind": "word",
-      "text": "Je to stavba s mnoha okny a střechou.",
+      "text": "Je to stavba s mnoha okny. Má pět pater a převyšuje strom vedle sebe.",
       "file": "audio/protiklady/vysoky-dum-desc-1.mp3",
-      "duration": 2.124,
-      "hash": "e139f1f0c5e2ef84699c6d2a28de0b9fb62162ab09d1089dda165b1a3accefeb",
+      "duration": 4.11,
+      "hash": "d6802224591d315dbec5c69f62ce45f7cfb60ad43eaaf452ea93f0c79683cbf6",
       "provider": "azure",
       "model": "",
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
-      "bytes": 20805
+      "bytes": 39981
     },
     {
       "id": "vysoky-dum-desc-2",
       "kind": "word",
-      "text": "Má několik pater. Lidé v něm bydlí.",
+      "text": "Má několik pater. Lidé v něm bydlí až v pátém patře.",
       "file": "audio/protiklady/vysoky-dum-desc-2.mp3",
-      "duration": 2.62,
-      "hash": "a14cd1f2b0c934695e13a085dab5c80fa2b536f71e44cc832537bd710ba6561b",
+      "duration": 3.584,
+      "hash": "4008a2628a02592fd165a7faab5f3a168287809091e052eb95d29d1dd2637521",
       "provider": "azure",
       "model": "",
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
-      "bytes": 22173
+      "bytes": 30189
     },
     {
       "id": "vysoky-dum-desc-3",
       "kind": "word",
-      "text": "Je to dům, který ční nad okolní stromy. Střecha je až na obloze.",
+      "text": "Je to dům, který ční nad okolní stromy. Jeho střecha je až na obloze.",
       "file": "audio/protiklady/vysoky-dum-desc-3.mp3",
-      "duration": 4.147,
-      "hash": "5455abf29b10ed203eab07f862ad8fde3a2b9c17c5ff56e8d4129d16db2e913a",
+      "duration": 4.271,
+      "hash": "67f0b1b5c51ea6d8d0518af1258b063003143d9ec2eb81c771218274222584ed",
       "provider": "azure",
       "model": "",
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
-      "bytes": 37773
+      "bytes": 38901
     },
     {
       "id": "vysoky-dum-fact",

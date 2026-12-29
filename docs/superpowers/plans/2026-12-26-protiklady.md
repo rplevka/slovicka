@@ -1,6 +1,6 @@
 # Protiklady (adjective topic) plan
 
-**Status:** implemented 2026-12-28. All 16 illustrations regenerated on 2026-12-29 in the approved clean-white, medium-ink botanical-lithograph style; `kratky-had` regenerated the same day so the short snake is clearly shorter on a long branch. **164 Protiklady audio clips** generated with Azure Vlasta as a temporary fallback, including four prompt phrasings per word and three description-mode instructions. **TODO:** regenerate all 164 Protiklady clips with ElevenLabs Kristýna via the ElevenLabs MCP after the free quota resets on 2026-12-30 21:28 UTC (needs ~6,100 characters); do not use the direct ElevenLabs API.
+**Status:** implemented 2026-12-28. All 16 illustrations regenerated on 2026-12-29 in the approved clean-white, medium-ink botanical-lithograph style; `kratky-had` regenerated the same day so the short snake is clearly shorter on a long branch. **164 Protiklady audio clips** generated with Azure Vlasta as a temporary fallback, including four prompt phrasings per word and three description-mode instructions. All 48 descriptions were rewritten on 2026-12-29 so every clue states the cue card's property instead of only naming the object, and 44 changed clips were regenerated. **TODO:** regenerate all 164 Protiklady clips with ElevenLabs Kristýna via the ElevenLabs MCP after the free quota resets on 2026-12-30 21:28 UTC (needs ~6,800 characters); do not use the direct ElevenLabs API.
 **Candidate source:** `docs/word-candidates/protiklady.json`
 **Review page:** `words.html` in the art-preview gallery (`http://nas.lan:8090/words.html`)
 
@@ -14,7 +14,7 @@ Add a 16-card **Protiklady** topic made from 8 opposite adjective pairs. Each ca
 - Store the bare adjective as `lemma` and the phrase as `label`.
 - Keep both existing modes, but the task is opposite-finding: the prompt names or describes the **cue** card; the child taps its **opposite**. Both cards stay on the board.
 - `Podle slova` prompts with the cue in the dative: “Najdi protiklad ke smutnému chlapci.” for target `veselý kluk`. Each word has three alternates (`promptVariants`) so the request cycles through four structures: `Najdi protiklad k…`, `Který obrázek je opakem…?`, `Ukaž mi opačný obrázek k…`, and `Co je protikladem…?`.
-- `Podle popisu` describes the cue card, preceded by one of three rotating instructions: `Najdi protiklad.`, `Najdi opak.`, or `Ukaž opačný obrázek.` The child taps the opposite card.
+- `Podle popisu` describes the cue card, preceded by one of three rotating instructions: `Najdi protiklad.`, `Najdi opak.`, or `Ukaž opačný obrázek.` The child taps the opposite card. Every clue must state the cue card's differentiating property, not just its noun, so a description cannot fit both cards in the pair.
 - Descriptions must not contain the phrase or the lemma.
 - Each pair shares a noun and a reference scale in the artwork so the contrast is visible on separate cards.
 - The topic is not added to `topics.json` until its words, artwork, and audio are approved and complete.
