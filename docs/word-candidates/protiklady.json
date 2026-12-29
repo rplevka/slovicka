@@ -14,6 +14,11 @@
       "wordType": "adjective",
       "lemma": "velký",
       "prompt": "Najdi protiklad k malému slonovi.",
+      "promptVariants": [
+        "Který obrázek je opakem malého slona?",
+        "Ukaž mi opačný obrázek k malému slonovi.",
+        "Co je protikladem malého slona?"
+      ],
       "descriptions": [
         "Je to šedé zvíře s dlouhým chobotem. Žije v Africe a v zoo.",
         "Má široké uši a silné nohy. Na hřbetě unese těžký náklad.",
@@ -32,6 +37,11 @@
       "wordType": "adjective",
       "lemma": "malý",
       "prompt": "Najdi protiklad k velkému slonovi.",
+      "promptVariants": [
+        "Který obrázek je opakem velkého slona?",
+        "Ukaž mi opačný obrázek k velkému slonovi.",
+        "Co je protikladem velkého slona?"
+      ],
       "descriptions": [
         "Je to šedé zvíře s chobotem. Ještě se učilo chodit.",
         "Má krátké nohy a velké uši. Ještě nedorostl do velikosti své mámy.",
@@ -50,6 +60,11 @@
       "wordType": "adjective",
       "lemma": "dlouhý",
       "prompt": "Najdi protiklad ke krátkému hadovi.",
+      "promptVariants": [
+        "Který obrázek je opakem krátkého hada?",
+        "Ukaž mi opačný obrázek ke krátkému hadovi.",
+        "Co je protikladem krátkého hada?"
+      ],
       "descriptions": [
         "Je to plaz bez nohou. Plazí se po větvi.",
         "Má šupinaté tělo a rozeklaný jazyk. Visí z větve až k zemi.",
@@ -68,12 +83,17 @@
       "wordType": "adjective",
       "lemma": "krátký",
       "prompt": "Najdi protiklad k dlouhému hadovi.",
-      "descriptions": [
-        "Je to plaz bez nohou. Sedí stočený na kameni.",
-        "Má šupinaté tělo a rozeklaný jazyk. Vejde se na dlaň.",
-        "Je to had, kterému stačí malý kamínek. Ocas mu sotva vyčnívá."
+      "promptVariants": [
+        "Který obrázek je opakem dlouhého hada?",
+        "Ukaž mi opačný obrázek k dlouhému hadovi.",
+        "Co je protikladem dlouhého hada?"
       ],
-      "fact": "Krátký had se vejde na kámen.",
+      "descriptions": [
+        "Je to plaz bez nohou. Leze po dlouhé větvi.",
+        "Má šupinaté tělo a rozeklaný jazyk. Vejde se na dlaň.",
+        "Je to had, který zabere jen malý kousek větve. Zbytek větve je prázdný."
+      ],
+      "fact": "Krátký had zabere jen kousek větve.",
       "correct": "To je krátký had.",
       "note": "Opak: dlouhý had. Stejná větev jako u dlouhého hada, ale had zabírá jen její malou část.",
       "imageIdea": "Stejná větev jako u dlouhého hada, ale had je krátký a zbytek větve je prázdný.",
@@ -86,6 +106,11 @@
       "wordType": "adjective",
       "lemma": "vysoký",
       "prompt": "Najdi protiklad k nízkému domu.",
+      "promptVariants": [
+        "Který obrázek je opakem nízkého domu?",
+        "Ukaž mi opačný obrázek k nízkému domu.",
+        "Co je protikladem nízkého domu?"
+      ],
       "descriptions": [
         "Je to stavba s mnoha okny a střechou.",
         "Má několik pater. Lidé v něm bydlí.",
@@ -104,6 +129,11 @@
       "wordType": "adjective",
       "lemma": "nízký",
       "prompt": "Najdi protiklad k vysokému domu.",
+      "promptVariants": [
+        "Který obrázek je opakem vysokého domu?",
+        "Ukaž mi opačný obrázek k vysokému domu.",
+        "Co je protikladem vysokého domu?"
+      ],
       "descriptions": [
         "Je to stavba s okny a střechou.",
         "Má jen jedno patro. Vejde se do něj jedna rodina.",
@@ -122,6 +152,11 @@
       "wordType": "adjective",
       "lemma": "rychlý",
       "prompt": "Najdi protiklad k pomalému šnekovi.",
+      "promptVariants": [
+        "Který obrázek je opakem pomalého šneka?",
+        "Ukaž mi opačný obrázek k pomalému šnekovi.",
+        "Co je protikladem pomalého šneka?"
+      ],
       "descriptions": [
         "Je to dopravní prostředek, který jezdí po kolejích.",
         "Má vagóny a lokomotivu. Veze lidi na dlouhé cesty.",
@@ -140,6 +175,11 @@
       "wordType": "adjective",
       "lemma": "pomalý",
       "prompt": "Najdi protiklad k rychlému vlaku.",
+      "promptVariants": [
+        "Který obrázek je opakem rychlého vlaku?",
+        "Ukaž mi opačný obrázek k rychlému vlaku.",
+        "Co je protikladem rychlého vlaku?"
+      ],
       "descriptions": [
         "Je to malé zvíře s ulitou na zádech.",
         "Má měkké tělo a tykadla. Žije na zahradě.",
@@ -158,6 +198,11 @@
       "wordType": "adjective",
       "lemma": "horký",
       "prompt": "Najdi protiklad ke studenému čaji.",
+      "promptVariants": [
+        "Který obrázek je opakem studeného čaje?",
+        "Ukaž mi opačný obrázek ke studenému čaji.",
+        "Co je protikladem studeného čaje?"
+      ],
       "descriptions": [
         "Je to nápoj v šálku. Dospělí ho pijí po obědě.",
         "Z šálku stoupá pára. Musí se nechat chvíli vychladnout.",
@@ -176,6 +221,11 @@
       "wordType": "adjective",
       "lemma": "studený",
       "prompt": "Najdi protiklad k horkému čaji.",
+      "promptVariants": [
+        "Který obrázek je opakem horkého čaje?",
+        "Ukaž mi opačný obrázek k horkému čaji.",
+        "Co je protikladem horkého čaje?"
+      ],
       "descriptions": [
         "Je to nápoj v šálku. Dá se pít hned.",
         "V šálku plave kostka ledu. Nikdo se o něj nespálí.",
@@ -194,6 +244,11 @@
       "wordType": "adjective",
       "lemma": "mokrý",
       "prompt": "Najdi protiklad k suchému psovi.",
+      "promptVariants": [
+        "Který obrázek je opakem suchého psa?",
+        "Ukaž mi opačný obrázek k suchému psovi.",
+        "Co je protikladem suchého psa?"
+      ],
       "descriptions": [
         "Je to zvíře, které má rád lidi. Má srst a ocas.",
         "Právě vylezl z vody. Z uší mu kapky stékají na zem.",
@@ -212,6 +267,11 @@
       "wordType": "adjective",
       "lemma": "suchý",
       "prompt": "Najdi protiklad k mokrému psovi.",
+      "promptVariants": [
+        "Který obrázek je opakem mokrého psa?",
+        "Ukaž mi opačný obrázek k mokrému psovi.",
+        "Co je protikladem mokrého psa?"
+      ],
       "descriptions": [
         "Je to zvíře, které má rád lidi. Má srst a ocas.",
         "Sedí na dece a jeho srst je hebká. Žádné kapky kolem něj nejsou.",
@@ -230,6 +290,11 @@
       "wordType": "adjective",
       "lemma": "čistý",
       "prompt": "Najdi protiklad ke špinavému talíři.",
+      "promptVariants": [
+        "Který obrázek je opakem špinavého talíře?",
+        "Ukaž mi opačný obrázek ke špinavému talíři.",
+        "Co je protikladem špinavého talíře?"
+      ],
       "descriptions": [
         "Je to nádoba, ze které se jí. Je kulatý a bílý.",
         "Po mytí je prázdný. Žádné drobky ani omáčka na něm nejsou.",
@@ -248,6 +313,11 @@
       "wordType": "adjective",
       "lemma": "špinavý",
       "prompt": "Najdi protiklad k čistému talíři.",
+      "promptVariants": [
+        "Který obrázek je opakem čistého talíře?",
+        "Ukaž mi opačný obrázek k čistému talíři.",
+        "Co je protikladem čistého talíře?"
+      ],
       "descriptions": [
         "Je to nádoba, ze které se jí. Je kulatý a bílý.",
         "Zůstaly na něm drobky a olejové skvrny. Někdo ho ještě neumyl.",
@@ -266,6 +336,11 @@
       "wordType": "adjective",
       "lemma": "veselý",
       "prompt": "Najdi protiklad ke smutnému chlapci.",
+      "promptVariants": [
+        "Který obrázek je opakem smutného chlapce?",
+        "Ukaž mi opačný obrázek ke smutnému chlapci.",
+        "Co je protikladem smutného chlapce?"
+      ],
       "descriptions": [
         "Je to dítě. Má hnědé vlasy a modré tričko.",
         "Má pusu od ucha k uchu. Oči se mu smějí.",
@@ -284,6 +359,11 @@
       "wordType": "adjective",
       "lemma": "smutný",
       "prompt": "Najdi protiklad k veselému chlapci.",
+      "promptVariants": [
+        "Který obrázek je opakem veselého chlapce?",
+        "Ukaž mi opačný obrázek k veselému chlapci.",
+        "Co je protikladem veselého chlapce?"
+      ],
       "descriptions": [
         "Je to dítě. Má hnědé vlasy a modré tričko.",
         "Má svěšené koutky úst. Oči má plné slz.",

@@ -68,7 +68,15 @@ export function App() {
     if (urls.length === 0) return;
     void audio.sequence(urls);
     return () => audio.stop();
-  }, [state.phase, state.activeId, state.mode, state.descriptionIndex, state.words, content]);
+  }, [
+    state.phase,
+    state.activeId,
+    state.mode,
+    state.descriptionIndex,
+    state.orderIndex,
+    state.words,
+    content,
+  ]);
 
   useEffect(() => {
     if (state.phase !== 'correct' || !content || !state.feedbackWordId) return;

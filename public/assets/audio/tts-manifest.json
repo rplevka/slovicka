@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T23:33:06.520Z",
+  "generatedAt": "2026-12-29T00:26:29.878Z",
   "category": "protiklady",
   "provider": "mixed",
   "voice": "mixed",
@@ -358,6 +358,45 @@
       "bytes": 20925
     },
     {
+      "id": "cisty-talir-prompt-2",
+      "kind": "word",
+      "text": "Který obrázek je opakem špinavého talíře?",
+      "file": "audio/protiklady/cisty-talir-prompt-2.mp3",
+      "duration": 2.545,
+      "hash": "986561966e549944eebe53a6087fc7f20b9f182d8520eba3296fa1977e84f46f",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 23997
+    },
+    {
+      "id": "cisty-talir-prompt-3",
+      "kind": "word",
+      "text": "Ukaž mi opačný obrázek ke špinavému talíři.",
+      "file": "audio/protiklady/cisty-talir-prompt-3.mp3",
+      "duration": 2.762,
+      "hash": "45825e1979ea90311791dd5ff255f2e87d9af28dd13f29ad2ed49356e6930321",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 26589
+    },
+    {
+      "id": "cisty-talir-prompt-4",
+      "kind": "word",
+      "text": "Co je protikladem špinavého talíře?",
+      "file": "audio/protiklady/cisty-talir-prompt-4.mp3",
+      "duration": 1.922,
+      "hash": "4500d559185194a7b0aa75568c27e66b0b7ef8cd0901b9b789b89d4e73d42975",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 19725
+    },
+    {
       "id": "cisty-talir-reveal",
       "kind": "word",
       "text": "To je ono. Tady je čistý talíř.",
@@ -447,6 +486,45 @@
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
       "bytes": 20829
+    },
+    {
+      "id": "dlouhy-had-prompt-2",
+      "kind": "word",
+      "text": "Který obrázek je opakem krátkého hada?",
+      "file": "audio/protiklady/dlouhy-had-prompt-2.mp3",
+      "duration": 2.328,
+      "hash": "2908aaa5e181d1ede322cfaee62f9c71e5a419ec3d9ee9a5b0dd2776bd3379d4",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 22581
+    },
+    {
+      "id": "dlouhy-had-prompt-3",
+      "kind": "word",
+      "text": "Ukaž mi opačný obrázek ke krátkému hadovi.",
+      "file": "audio/protiklady/dlouhy-had-prompt-3.mp3",
+      "duration": 2.763,
+      "hash": "805acf26014225d596ae01d1845ceb12d5712e852d04d4880859e40068b698b2",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 27573
+    },
+    {
+      "id": "dlouhy-had-prompt-4",
+      "kind": "word",
+      "text": "Co je protikladem krátkého hada?",
+      "file": "audio/protiklady/dlouhy-had-prompt-4.mp3",
+      "duration": 1.826,
+      "hash": "cc2de45d6a495729e4e1ea1cc219578b3e116879f72c515e1f694686fc667dcc",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 18525
     },
     {
       "id": "dlouhy-had-reveal",
@@ -642,6 +720,45 @@
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
       "bytes": 19773
+    },
+    {
+      "id": "horky-caj-prompt-2",
+      "kind": "word",
+      "text": "Který obrázek je opakem studeného čaje?",
+      "file": "audio/protiklady/horky-caj-prompt-2.mp3",
+      "duration": 2.502,
+      "hash": "249cf8361515427da439a852139d926ca4580a7e99ed1e7b282da9a3b68ddee0",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 23349
+    },
+    {
+      "id": "horky-caj-prompt-3",
+      "kind": "word",
+      "text": "Ukaž mi opačný obrázek ke studenému čaji.",
+      "file": "audio/protiklady/horky-caj-prompt-3.mp3",
+      "duration": 2.715,
+      "hash": "244c9f035f6a3787d1493299b0c34037149e90f509929c4aa78ae7fb4aa7260f",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 26037
+    },
+    {
+      "id": "horky-caj-prompt-4",
+      "kind": "word",
+      "text": "Co je protikladem studeného čaje?",
+      "file": "audio/protiklady/horky-caj-prompt-4.mp3",
+      "duration": 1.814,
+      "hash": "e7cf6d8009d29cc477dafe5a57f6e10c2797c9d8fd63a1e945d057c4e14d55fe",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 17877
     },
     {
       "id": "horky-caj-reveal",
@@ -945,15 +1062,15 @@
     {
       "id": "kratky-had-desc-1",
       "kind": "word",
-      "text": "Je to plaz bez nohou. Sedí stočený na kameni.",
+      "text": "Je to plaz bez nohou. Leze po dlouhé větvi.",
       "file": "audio/protiklady/kratky-had-desc-1.mp3",
-      "duration": 3.008,
-      "hash": "333417e9244ee947c2c0c518f2ae5c055d14459ecc92bd0954349371d205368a",
+      "duration": 2.673,
+      "hash": "967ac6fbc7afad084c4445f34b989f5e82eb7296269615442c50a78635617ece",
       "provider": "azure",
       "model": "",
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
-      "bytes": 27765
+      "bytes": 24789
     },
     {
       "id": "kratky-had-desc-2",
@@ -971,28 +1088,28 @@
     {
       "id": "kratky-had-desc-3",
       "kind": "word",
-      "text": "Je to had, kterému stačí malý kamínek. Ocas mu sotva vyčnívá.",
+      "text": "Je to had, který zabere jen malý kousek větve. Zbytek větve je prázdný.",
       "file": "audio/protiklady/kratky-had-desc-3.mp3",
-      "duration": 4.033,
-      "hash": "1aefe33f5a82b329fedd0bca0673cd71e63286dffccf545ecdb799147b64511a",
+      "duration": 4.587,
+      "hash": "3724cefe6670e504c41e9339075416f95e8de3685b7aaed10ca0155fb1debf6b",
       "provider": "azure",
       "model": "",
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
-      "bytes": 37845
+      "bytes": 43125
     },
     {
       "id": "kratky-had-fact",
       "kind": "word",
-      "text": "Krátký had se vejde na kámen.",
+      "text": "Krátký had zabere jen kousek větve.",
       "file": "audio/protiklady/kratky-had-fact.mp3",
-      "duration": 1.936,
-      "hash": "d6e01f4ff4d8635bde3a32409a7d637284b69f0224384caea844c93f6e42d5d7",
+      "duration": 2.233,
+      "hash": "cb18b94762134d19bf5856e20651ea63f6a595dc30da08722e70be4eed806c9a",
       "provider": "azure",
       "model": "",
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
-      "bytes": 17925
+      "bytes": 20709
     },
     {
       "id": "kratky-had-prompt",
@@ -1006,6 +1123,45 @@
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
       "bytes": 18429
+    },
+    {
+      "id": "kratky-had-prompt-2",
+      "kind": "word",
+      "text": "Který obrázek je opakem dlouhého hada?",
+      "file": "audio/protiklady/kratky-had-prompt-2.mp3",
+      "duration": 2.316,
+      "hash": "d3009eda3da544d84cf5b48de0d65874767da390c63586f9e771cd717df5e76d",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 22005
+    },
+    {
+      "id": "kratky-had-prompt-3",
+      "kind": "word",
+      "text": "Ukaž mi opačný obrázek k dlouhému hadovi.",
+      "file": "audio/protiklady/kratky-had-prompt-3.mp3",
+      "duration": 2.712,
+      "hash": "f3a424835aa71668cd681caeb4e75bed294cca64c3a6dc0f2bbda9e2a5c5d26e",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 26109
+    },
+    {
+      "id": "kratky-had-prompt-4",
+      "kind": "word",
+      "text": "Co je protikladem dlouhého hada?",
+      "file": "audio/protiklady/kratky-had-prompt-4.mp3",
+      "duration": 1.731,
+      "hash": "2552fbd28ccfc83eb52ac7f51a4a20e20b48a33a31943cfa21d1cf7945d26847",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 17421
     },
     {
       "id": "kratky-had-reveal",
@@ -1723,6 +1879,45 @@
       "bytes": 19197
     },
     {
+      "id": "maly-slon-prompt-2",
+      "kind": "word",
+      "text": "Který obrázek je opakem velkého slona?",
+      "file": "audio/protiklady/maly-slon-prompt-2.mp3",
+      "duration": 2.372,
+      "hash": "53ab96a7d2e09c768f2636ef9f605a1b9ef09069fc01c2a5c5fb698bbb01f3da",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 22077
+    },
+    {
+      "id": "maly-slon-prompt-3",
+      "kind": "word",
+      "text": "Ukaž mi opačný obrázek k velkému slonovi.",
+      "file": "audio/protiklady/maly-slon-prompt-3.mp3",
+      "duration": 2.714,
+      "hash": "0f1fa4c3c108429e0b3be83489b5f4afedec75478ab4e034815f3e4a5231582d",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 25557
+    },
+    {
+      "id": "maly-slon-prompt-4",
+      "kind": "word",
+      "text": "Co je protikladem velkého slona?",
+      "file": "audio/protiklady/maly-slon-prompt-4.mp3",
+      "duration": 1.831,
+      "hash": "2d371437889b0a1fbe06b1f9678704e2e56ce7922402448d6ee0081b44d7a15c",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 17805
+    },
+    {
       "id": "maly-slon-reveal",
       "kind": "word",
       "text": "To je ono. Tady je malý slon.",
@@ -1812,6 +2007,45 @@
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
       "bytes": 18213
+    },
+    {
+      "id": "mokry-pes-prompt-2",
+      "kind": "word",
+      "text": "Který obrázek je opakem suchého psa?",
+      "file": "audio/protiklady/mokry-pes-prompt-2.mp3",
+      "duration": 2.214,
+      "hash": "6271e645885fee902d40f44426942996cb936b843c9d42f86a63a40e15d13aba",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 21165
+    },
+    {
+      "id": "mokry-pes-prompt-3",
+      "kind": "word",
+      "text": "Ukaž mi opačný obrázek k suchému psovi.",
+      "file": "audio/protiklady/mokry-pes-prompt-3.mp3",
+      "duration": 2.566,
+      "hash": "02ca78e34951e93ff21ff7ae1106be76db31debd52e76497c4af7355102ff4cf",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 24837
+    },
+    {
+      "id": "mokry-pes-prompt-4",
+      "kind": "word",
+      "text": "Co je protikladem suchého psa?",
+      "file": "audio/protiklady/mokry-pes-prompt-4.mp3",
+      "duration": 1.67,
+      "hash": "112b447203c27ae2ff2e7b2e701e857d261fa62b2633822e1897c6a71865186a",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 16749
     },
     {
       "id": "mokry-pes-reveal",
@@ -2087,6 +2321,45 @@
       "bytes": 19437
     },
     {
+      "id": "nizky-dum-prompt-2",
+      "kind": "word",
+      "text": "Který obrázek je opakem vysokého domu?",
+      "file": "audio/protiklady/nizky-dum-prompt-2.mp3",
+      "duration": 2.343,
+      "hash": "d775cd790fcb404c8e2f93225c4f8ad3bd798910edf52014b8fe7f2d3e395605",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 22101
+    },
+    {
+      "id": "nizky-dum-prompt-3",
+      "kind": "word",
+      "text": "Ukaž mi opačný obrázek k vysokému domu.",
+      "file": "audio/protiklady/nizky-dum-prompt-3.mp3",
+      "duration": 2.658,
+      "hash": "3c7bcdfe57e5a15aa374aa88037eb1c3a7561d0bca43bcecd7bce1ba98a3028d",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 25125
+    },
+    {
+      "id": "nizky-dum-prompt-4",
+      "kind": "word",
+      "text": "Co je protikladem vysokého domu?",
+      "file": "audio/protiklady/nizky-dum-prompt-4.mp3",
+      "duration": 1.748,
+      "hash": "0eb0fbdc95695a44c7e2118a79ef35d8a67c48296f758e777d35ee62611bac28",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 17805
+    },
+    {
       "id": "nizky-dum-reveal",
       "kind": "word",
       "text": "To je ono. Tady je nízký dům.",
@@ -2358,6 +2631,45 @@
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
       "bytes": 18453
+    },
+    {
+      "id": "pomaly-snek-prompt-2",
+      "kind": "word",
+      "text": "Který obrázek je opakem rychlého vlaku?",
+      "file": "audio/protiklady/pomaly-snek-prompt-2.mp3",
+      "duration": 2.289,
+      "hash": "00eabefee3816e96874d3b8eabf7fd42064a2b6f109da80e25a0ff6a9ffc7f7d",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 21957
+    },
+    {
+      "id": "pomaly-snek-prompt-3",
+      "kind": "word",
+      "text": "Ukaž mi opačný obrázek k rychlému vlaku.",
+      "file": "audio/protiklady/pomaly-snek-prompt-3.mp3",
+      "duration": 2.569,
+      "hash": "283a86b00a78abc6e34087af92170672867d9c7151b7782842d2036a3a85f438",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 24501
+    },
+    {
+      "id": "pomaly-snek-prompt-4",
+      "kind": "word",
+      "text": "Co je protikladem rychlého vlaku?",
+      "file": "audio/protiklady/pomaly-snek-prompt-4.mp3",
+      "duration": 1.746,
+      "hash": "f003f6928628260784916d7bb6f0ee0a21db6a8a10a0f8d1e161a6bffc3991de",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 17109
     },
     {
       "id": "pomaly-snek-reveal",
@@ -2735,6 +3047,45 @@
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
       "bytes": 20133
+    },
+    {
+      "id": "rychly-vlak-prompt-2",
+      "kind": "word",
+      "text": "Který obrázek je opakem pomalého šneka?",
+      "file": "audio/protiklady/rychly-vlak-prompt-2.mp3",
+      "duration": 2.35,
+      "hash": "f3470e7b8d4d758c3966022c9ae91450ad57fe5557d86ea2e98a0c3263b110cc",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 23013
+    },
+    {
+      "id": "rychly-vlak-prompt-3",
+      "kind": "word",
+      "text": "Ukaž mi opačný obrázek k pomalému šnekovi.",
+      "file": "audio/protiklady/rychly-vlak-prompt-3.mp3",
+      "duration": 2.687,
+      "hash": "15dd0576e663fca152878cdf8f03447e17de935e9b19d74c932575bfd7e0d51d",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 26157
+    },
+    {
+      "id": "rychly-vlak-prompt-4",
+      "kind": "word",
+      "text": "Co je protikladem pomalého šneka?",
+      "file": "audio/protiklady/rychly-vlak-prompt-4.mp3",
+      "duration": 1.816,
+      "hash": "fc6453b8f8168bbb51857d9b48e6b9e465eb27e6ced4af754883dd0b47d66ccd",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 17589
     },
     {
       "id": "rychly-vlak-reveal",
@@ -3283,6 +3634,45 @@
       "bytes": 20325
     },
     {
+      "id": "smutny-kluk-prompt-2",
+      "kind": "word",
+      "text": "Který obrázek je opakem veselého chlapce?",
+      "file": "audio/protiklady/smutny-kluk-prompt-2.mp3",
+      "duration": 2.403,
+      "hash": "6ad982ffec26a6de12551fa1ea0d54dd2c9e57e21c8c95e04a44cafd6240cd37",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 23349
+    },
+    {
+      "id": "smutny-kluk-prompt-3",
+      "kind": "word",
+      "text": "Ukaž mi opačný obrázek k veselému chlapci.",
+      "file": "audio/protiklady/smutny-kluk-prompt-3.mp3",
+      "duration": 2.727,
+      "hash": "b5cc27a2f008411726576a4099defda429a7d4b83d11c0e2ec21f4f1e7ea41f3",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 26157
+    },
+    {
+      "id": "smutny-kluk-prompt-4",
+      "kind": "word",
+      "text": "Co je protikladem veselého chlapce?",
+      "file": "audio/protiklady/smutny-kluk-prompt-4.mp3",
+      "duration": 1.942,
+      "hash": "c3c7f27b9a98130e905c7e53efd7204f3717f781ff3b3359ea6f9473390e7b86",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 19029
+    },
+    {
       "id": "smutny-kluk-reveal",
       "kind": "word",
       "text": "To je ono. Tady je smutný kluk.",
@@ -3372,6 +3762,45 @@
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
       "bytes": 20493
+    },
+    {
+      "id": "spinavy-talir-prompt-2",
+      "kind": "word",
+      "text": "Který obrázek je opakem čistého talíře?",
+      "file": "audio/protiklady/spinavy-talir-prompt-2.mp3",
+      "duration": 2.408,
+      "hash": "c275c15e2f65c94964f4901ffa52e298667f3e903729fee12a2ca06b535115ae",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 23757
+    },
+    {
+      "id": "spinavy-talir-prompt-3",
+      "kind": "word",
+      "text": "Ukaž mi opačný obrázek k čistému talíři.",
+      "file": "audio/protiklady/spinavy-talir-prompt-3.mp3",
+      "duration": 2.812,
+      "hash": "b381984c85dadbc6f26e33b19f9f58b8d1369995dae39cb74febee45aecef47d",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 26733
+    },
+    {
+      "id": "spinavy-talir-prompt-4",
+      "kind": "word",
+      "text": "Co je protikladem čistého talíře?",
+      "file": "audio/protiklady/spinavy-talir-prompt-4.mp3",
+      "duration": 1.829,
+      "hash": "44e2584baf5e07ded7ef7db00eebb19b9fa609067cb5767262babe4460de5c2d",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 19197
     },
     {
       "id": "spinavy-talir-reveal",
@@ -3556,6 +3985,45 @@
       "bytes": 18741
     },
     {
+      "id": "studeny-caj-prompt-2",
+      "kind": "word",
+      "text": "Který obrázek je opakem horkého čaje?",
+      "file": "audio/protiklady/studeny-caj-prompt-2.mp3",
+      "duration": 2.329,
+      "hash": "5235f5576a43be42dae29fcb2a1c570227f25c21b2c38c192305433146c2ba6a",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 21645
+    },
+    {
+      "id": "studeny-caj-prompt-3",
+      "kind": "word",
+      "text": "Ukaž mi opačný obrázek k horkému čaji.",
+      "file": "audio/protiklady/studeny-caj-prompt-3.mp3",
+      "duration": 2.592,
+      "hash": "9b8acebe90ec59adaae533ddc8c9dd4f4c06f06eafed61f180355009611f43bc",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 24765
+    },
+    {
+      "id": "studeny-caj-prompt-4",
+      "kind": "word",
+      "text": "Co je protikladem horkého čaje?",
+      "file": "audio/protiklady/studeny-caj-prompt-4.mp3",
+      "duration": 1.698,
+      "hash": "d8765a61fe574fbf6f961ac69956f6da8fd1de75f721302da6810f4102e77959",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 17325
+    },
+    {
       "id": "studeny-caj-reveal",
       "kind": "word",
       "text": "To je ono. Tady je studený čaj.",
@@ -3645,6 +4113,45 @@
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
       "bytes": 18237
+    },
+    {
+      "id": "suchy-pes-prompt-2",
+      "kind": "word",
+      "text": "Který obrázek je opakem mokrého psa?",
+      "file": "audio/protiklady/suchy-pes-prompt-2.mp3",
+      "duration": 2.22,
+      "hash": "9939f6b923c1f08125ba1c88ec6fe5fb495b946186854ff51aa90a7ca8287c18",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 21069
+    },
+    {
+      "id": "suchy-pes-prompt-3",
+      "kind": "word",
+      "text": "Ukaž mi opačný obrázek k mokrému psovi.",
+      "file": "audio/protiklady/suchy-pes-prompt-3.mp3",
+      "duration": 2.635,
+      "hash": "969ce32d275394d763e78c204b19f5d45b45a4311e28bcc2ea88b3f14825bb4e",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 25101
+    },
+    {
+      "id": "suchy-pes-prompt-4",
+      "kind": "word",
+      "text": "Co je protikladem mokrého psa?",
+      "file": "audio/protiklady/suchy-pes-prompt-4.mp3",
+      "duration": 1.678,
+      "hash": "0be1abec5ed87fe90cccb991a7d28180b1bed99d2284c6e3d82c990083793eb1",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 16413
     },
     {
       "id": "suchy-pes-reveal",
@@ -3972,6 +4479,32 @@
       "bytes": 10893
     },
     {
+      "id": "ui-opposite-2",
+      "kind": "ui",
+      "text": "Najdi opak.",
+      "file": "audio/ui/opposite-2.mp3",
+      "duration": 1.008,
+      "hash": "6dda01bd8959a77f13c01f8a8896d1c916346ff5c3e93cd6981d84cc39304ed7",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 8829
+    },
+    {
+      "id": "ui-opposite-3",
+      "kind": "ui",
+      "text": "Ukaž opačný obrázek.",
+      "file": "audio/ui/opposite-3.mp3",
+      "duration": 1.631,
+      "hash": "bd45c8244b8bb4fcf5f55ca0a31f6a081244bddc2f787fb087e2b9d5b8bcff55",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 16197
+    },
+    {
       "id": "ui-play",
       "kind": "ui",
       "text": "Hrát",
@@ -4245,6 +4778,45 @@
       "bytes": 18885
     },
     {
+      "id": "velky-slon-prompt-2",
+      "kind": "word",
+      "text": "Který obrázek je opakem malého slona?",
+      "file": "audio/protiklady/velky-slon-prompt-2.mp3",
+      "duration": 2.243,
+      "hash": "9c3606de3653d9ed1d0e7d876416cd008a1d6a4d4a83364bcf4f6f42c969316c",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 21069
+    },
+    {
+      "id": "velky-slon-prompt-3",
+      "kind": "word",
+      "text": "Ukaž mi opačný obrázek k malému slonovi.",
+      "file": "audio/protiklady/velky-slon-prompt-3.mp3",
+      "duration": 2.549,
+      "hash": "b943f5faa479cf3d5c40e0b67bb7caa738499452c815763e62b196d802b4fb87",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 24813
+    },
+    {
+      "id": "velky-slon-prompt-4",
+      "kind": "word",
+      "text": "Co je protikladem malého slona?",
+      "file": "audio/protiklady/velky-slon-prompt-4.mp3",
+      "duration": 1.714,
+      "hash": "142fc7e10b02dd258c0672eb1c57253804bed4bb5cf1de3d248b47fd95a35cfc",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 16389
+    },
+    {
       "id": "velky-slon-reveal",
       "kind": "word",
       "text": "To je ono. Tady je velký slon.",
@@ -4334,6 +4906,45 @@
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
       "bytes": 20877
+    },
+    {
+      "id": "vesely-kluk-prompt-2",
+      "kind": "word",
+      "text": "Který obrázek je opakem smutného chlapce?",
+      "file": "audio/protiklady/vesely-kluk-prompt-2.mp3",
+      "duration": 2.566,
+      "hash": "d4683f4e07f44874c9acd897111f6f15fe4eaae8ce589daea2a401b5a6a3af7d",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 23949
+    },
+    {
+      "id": "vesely-kluk-prompt-3",
+      "kind": "word",
+      "text": "Ukaž mi opačný obrázek ke smutnému chlapci.",
+      "file": "audio/protiklady/vesely-kluk-prompt-3.mp3",
+      "duration": 2.853,
+      "hash": "05286f37254bc50e6c06719804bf265a5cada96e76720f6ee83a2733f2670ece",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 26901
+    },
+    {
+      "id": "vesely-kluk-prompt-4",
+      "kind": "word",
+      "text": "Co je protikladem smutného chlapce?",
+      "file": "audio/protiklady/vesely-kluk-prompt-4.mp3",
+      "duration": 1.882,
+      "hash": "07d0f80a39f833671ade12102eca8570e2a901996bcf21848c798884b8da2ba2",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 18645
     },
     {
       "id": "vesely-kluk-reveal",
@@ -4607,6 +5218,45 @@
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
       "bytes": 18237
+    },
+    {
+      "id": "vysoky-dum-prompt-2",
+      "kind": "word",
+      "text": "Který obrázek je opakem nízkého domu?",
+      "file": "audio/protiklady/vysoky-dum-prompt-2.mp3",
+      "duration": 2.35,
+      "hash": "c3d958585ee42895b0914e740e912e2d9f15ea6aeec16ef1c8beb7194830b240",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 21645
+    },
+    {
+      "id": "vysoky-dum-prompt-3",
+      "kind": "word",
+      "text": "Ukaž mi opačný obrázek k nízkému domu.",
+      "file": "audio/protiklady/vysoky-dum-prompt-3.mp3",
+      "duration": 2.633,
+      "hash": "ca44d1fb7a68ef83c2907029d41c70c09bbd91a17185ed773e350b4b97b4ecd1",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 24573
+    },
+    {
+      "id": "vysoky-dum-prompt-4",
+      "kind": "word",
+      "text": "Co je protikladem nízkého domu?",
+      "file": "audio/protiklady/vysoky-dum-prompt-4.mp3",
+      "duration": 1.758,
+      "hash": "6d819c12b437e180b8c6777340c14f8c0d9d28cdc79f0224735de3d23eb9d948",
+      "provider": "azure",
+      "model": "",
+      "voice": "cs-CZ-VlastaNeural",
+      "format": "mp3",
+      "bytes": 16845
     },
     {
       "id": "vysoky-dum-reveal",

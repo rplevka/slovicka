@@ -63,6 +63,18 @@ describe('assertSupportedContent', () => {
     expect(() => assertSupportedContent(content)).toThrow(/nemá slovní zadání/);
   });
 
+  it('validates optional word prompt variants', () => {
+    const content = makeContent();
+    content.words[0].promptVariants = ['Kde je traktor?'];
+    expect(() => assertSupportedContent(content)).toThrow(/duplicitní variantu/);
+    content.words[0].promptVariants = [''];
+    expect(() => assertSupportedContent(content)).toThrow(/prázdnou variantu/);
+    content.words[0].promptVariants = [];
+    expect(() => assertSupportedContent(content)).toThrow(/neplatné varianty/);
+    content.words[0].promptVariants = ['Který obrázek je traktor?', 'Ukaž traktor.'];
+    expect(() => assertSupportedContent(content)).not.toThrow();
+  });
+
   it('rejects a description that contains the lemma', () => {
     const content = makeContent();
     content.words[0].label = 'velký slon';

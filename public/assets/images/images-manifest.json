@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T01:05:00Z",
+  "generatedAt": "2026-12-29T01:25:00Z",
   "category": "mixed",
   "provider": "recraft",
   "model": "mixed",
@@ -469,11 +469,11 @@
       "label": "krátký had",
       "file": "images/protiklady/kratky-had.webp",
       "expectedFile": "images/protiklady/kratky-had.webp",
-      "hash": "410aa5e7c5b38ed2ea798d37751486475a5783cb76a2cd5b896a5ac4340ef651",
+      "hash": "469670e2c37c1b4c1447c820b9f5ed6e69dcdb6a2c44fe278f914a9a637e3cdc",
       "provider": "recraft",
       "model": "recraftv4_1_raster",
       "status": "generated",
-      "bytes": 82714,
+      "bytes": 58460,
       "width": 1024,
       "height": 1024
     },

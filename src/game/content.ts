@@ -22,6 +22,22 @@ export function assertSupportedContent(content: ContentFile): void {
     if (typeof word.prompt !== 'string' || !word.prompt.trim()) {
       throw new Error(`Slovo ${word.id} nemá slovní zadání.`);
     }
+    if (word.promptVariants !== undefined) {
+      if (!Array.isArray(word.promptVariants) || word.promptVariants.length === 0) {
+        throw new Error(`Slovo ${word.id} má neplatné varianty zadání.`);
+      }
+      const seen = new Set([word.prompt.trim()]);
+      for (const variant of word.promptVariants) {
+        if (typeof variant !== 'string' || !variant.trim()) {
+          throw new Error(`Slovo ${word.id} má prázdnou variantu zadání.`);
+        }
+        const normalized = variant.trim();
+        if (seen.has(normalized)) {
+          throw new Error(`Slovo ${word.id} má duplicitní variantu zadání.`);
+        }
+        seen.add(normalized);
+      }
+    }
     if (word.oppositeId !== undefined) {
       if (!wordIds.has(word.oppositeId) || word.oppositeId === word.id) {
         throw new Error(`Slovo ${word.id} má neplatný protiklad ${word.oppositeId}.`);

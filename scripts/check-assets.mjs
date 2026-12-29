@@ -90,6 +90,29 @@ for (const file of contentFiles) {
     } else {
       addExpectedAudio(`${word.id}-prompt`, word.prompt);
     }
+    if (word.promptVariants !== undefined) {
+      if (!Array.isArray(word.promptVariants) || word.promptVariants.length === 0) {
+        problems.push(`content:${word.id}:promptVariants`);
+      } else {
+        const seenVariants = new Set([
+          typeof word.prompt === 'string' ? word.prompt.trim() : '',
+        ]);
+        word.promptVariants.forEach((variant, index) => {
+          const id = `${word.id}-prompt-${index + 2}`;
+          if (typeof variant !== 'string' || !variant.trim()) {
+            problems.push(`content:${id}:empty`);
+            return;
+          }
+          const normalized = variant.trim();
+          if (seenVariants.has(normalized)) {
+            problems.push(`content:${id}:duplicate`);
+            return;
+          }
+          seenVariants.add(normalized);
+          addExpectedAudio(id, variant);
+        });
+      }
+    }
     expectedImages.add(word.id);
     if (!images.has(word.id) || !fileExists(images.get(word.id))) {
       problems.push(`image:${word.id}`);

@@ -4,6 +4,7 @@ import pytest
 import yaml
 from pydantic import ValidationError
 
+from assetgen.commands.common import build_tts_items
 from assetgen.manifest import load_manifest
 
 
@@ -40,6 +41,49 @@ def test_prompt_is_preserved(manifest_path, tmp_path):
     file.write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
     manifest = load_manifest(file)
     assert manifest.words[0].prompt == "Kde je traktor?"
+
+
+def test_prompt_variants_are_preserved_and_generate_tts_items(manifest_path, tmp_path):
+    data = json.loads(manifest_path.read_text(encoding="utf-8"))
+    word = data["words"][0]
+    word["prompt"] = "Kde je traktor?"
+    word["promptVariants"] = ["Který obrázek je traktor?", "Ukaž traktor."]
+    file = tmp_path / "with-prompt-variants.json"
+    file.write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
+    manifest = load_manifest(file)
+    assert manifest.words[0].prompt_variants == [
+        "Který obrázek je traktor?",
+        "Ukaž traktor.",
+    ]
+    items = build_tts_items(manifest, ["words"], None)
+    by_id = {item.id: item for item in items}
+    assert by_id[f"{word['id']}-prompt"].text == "Kde je traktor?"
+    assert by_id[f"{word['id']}-prompt-2"].text == "Který obrázek je traktor?"
+    assert by_id[f"{word['id']}-prompt-3"].text == "Ukaž traktor."
+
+
+def test_prompt_variants_must_be_unique_and_non_empty(manifest_path, tmp_path):
+    data = json.loads(manifest_path.read_text(encoding="utf-8"))
+    word = data["words"][0]
+    word["prompt"] = "Kde je traktor?"
+    word["promptVariants"] = ["Kde je traktor?"]
+    file = tmp_path / "duplicate-prompt-variant.json"
+    file.write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
+    with pytest.raises(ValidationError, match="duplicate prompt variant"):
+        load_manifest(file)
+
+    word["promptVariants"] = ["   "]
+    file = tmp_path / "empty-prompt-variant.json"
+    file.write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
+    with pytest.raises(ValidationError, match="empty text"):
+        load_manifest(file)
+
+    word["prompt"] = ""
+    word["promptVariants"] = ["Který obrázek je traktor?"]
+    file = tmp_path / "variant-without-prompt.json"
+    file.write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
+    with pytest.raises(ValidationError, match="requires a base prompt"):
+        load_manifest(file)
 
 
 def test_description_must_not_name_target(manifest_path, tmp_path):

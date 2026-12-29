@@ -194,6 +194,7 @@ Each word:
 
 - `id` must be an ASCII slug; it becomes the file name.
 - `prompt` is the spoken word-mode assignment, for example `Kde je traktor?`. It is optional in the generic manifest but required by the app's build check.
+- `promptVariants` is an optional list of extra word-mode assignments using the same word, e.g. alternate phrasings for Protiklady. Each one is unique, non-empty, and generates an extra clip at `<word>-prompt-2.mp3`, `<word>-prompt-3.mp3`, and so on.
 - `descriptions` are 2–3 Czech clues. The first is the description-mode assignment; each miss advances to the next. They must not contain the target word.
 - `label` is the word shown in word mode and revealed after a correct answer or reveal in description mode.
 - `fact` is Czech; it is spoken and written after the answer. The descriptions are spoken and written instead of the target word.

@@ -6,6 +6,7 @@ export interface Word {
   lemma?: string;
   oppositeId?: string;
   prompt?: string;
+  promptVariants?: string[];
   descriptions: string[];
   fact?: string;
   correct?: string;

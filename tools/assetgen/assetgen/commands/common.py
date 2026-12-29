@@ -65,6 +65,17 @@ def build_tts_items(
                         word_id=word.id,
                     ),
                 )
+                for variant_index, variant in enumerate(word.prompt_variants, start=2):
+                    items.append(
+                        AssetItem(
+                            id=f"{word.id}-prompt-{variant_index}",
+                            kind="word",
+                            text=variant,
+                            rel_dir=manifest.category.id,
+                            file_name=f"{word.id}-prompt-{variant_index}",
+                            word_id=word.id,
+                        ),
+                    )
             for description_index, description in enumerate(word.descriptions, start=1):
                 items.append(
                     AssetItem(

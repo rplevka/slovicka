@@ -39,6 +39,7 @@ class Word(BaseModel):
     id: str
     label: str
     prompt: str | None = None
+    prompt_variants: list[str] = Field(default_factory=list, alias="promptVariants")
     descriptions: list[str] = Field(min_length=2, max_length=3)
     fact: str | None = None
     correct: str | None = None
@@ -79,6 +80,22 @@ class Word(BaseModel):
         if value is not None and value not in allowed:
             raise ValueError(f"review must be one of {sorted(allowed)}")
         return value
+
+    @model_validator(mode="after")
+    def check_prompt_variants(self) -> Word:
+        if not self.prompt_variants:
+            return self
+        if not self.prompt or not self.prompt.strip():
+            raise ValueError("promptVariants requires a base prompt")
+        variants = [variant.strip() for variant in self.prompt_variants]
+        if any(not variant for variant in variants):
+            raise ValueError("promptVariants must not contain empty text")
+        seen = {self.prompt.strip()}
+        for variant in variants:
+            if variant in seen:
+                raise ValueError(f"duplicate prompt variant: {variant!r}")
+            seen.add(variant)
+        return self
 
     @model_validator(mode="after")
     def check_descriptions_do_not_name_target(self) -> Word:

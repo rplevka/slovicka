@@ -40,7 +40,7 @@ The Docker image is a multi-stage build: Node 24 builds the Vite app, nginx serv
 - Before each round, choose **Podle slova** or **Podle popisu** on the category intro.
 - **Podle slova** shows and speaks the target word (`Kde je traktor?`); the child taps the matching picture. The fact is played as a hint after the second miss.
 - **Podle popisu** hides the target word and plays a description instead. Every word has three descriptions; the first is the assignment and each miss plays the next one.
-- **Protiklady** uses the same two modes with one twist: the prompt names or describes one card, and the child must find its opposite. Example: “Najdi protiklad ke smutnému chlapci.” → tap `veselý kluk`. Both cards stay on the board.
+- **Protiklady** uses the same two modes with one twist: the prompt names or describes one card, and the child must find its opposite. Example: “Najdi protiklad ke smutnému chlapci.” → tap `veselý kluk`. Both cards stay on the board. Word mode rotates four ways to ask (`Najdi protiklad k…`, `Který obrázek je opakem…?`, `Ukaž mi opačný obrázek k…`, `Co je protikladem…?`); description mode rotates three instructions (`Najdi protiklad.`, `Najdi opak.`, `Ukaž opačný obrázek.`).
 - Three attempts per word, then reveal; no score, no timer. Every miss counts, including tapping the same card twice.
 - Feedback is varied: five praise phrases and four retry phrases, chosen at random. A miss never names the card the child tapped.
 - On a correct answer or reveal, the app shows the target word, speaks it, and plays its fact.
@@ -70,7 +70,7 @@ public/assets/audio/categories/*.mp3
 public/assets/audio/ui/*.mp3
 ```
 
-The combined set is **363 unique audio clips**: Farma contributes 136 (111 topic clips + intro + 24 shared UI lines), Doprava contributes 113 (112 topic clips + intro), and Protiklady contributes 114 (112 topic clips + intro + the `Najdi protiklad.` instruction). The 24 base UI lines are shared between topics; Protiklady adds one instruction line. The 48 word-mode `-prompt.mp3` clips are included. `fact` is optional in the content and asset manifests; when it is absent, the pipeline skips `-fact` and the app goes straight from the final description to the correct/reveal feedback. Topic content is version 4 and every word has a `prompt`.
+The combined set is **413 unique audio clips**: Farma contributes 136 (111 topic clips + intro + 24 shared UI lines), Doprava contributes 113 (112 topic clips + intro), and Protiklady contributes 164 (160 topic clips + intro + 3 instruction lines). The 24 base UI lines are shared between topics; Protiklady adds three instruction variants. The 96 word-mode `-prompt*.mp3` clips are included. `fact` is optional in the content and asset manifests; when it is absent, the pipeline skips `-fact` and the app goes straight from the final description to the correct/reveal feedback. Topic content is version 4 and every word has a `prompt`; Protiklady also has three `promptVariants` per word.
 
 For a throwaway mock set, point the toolkit at a temp directory:
 
@@ -97,7 +97,7 @@ ELEVENLABS_SIMILARITY_BOOST=0.75
 ELEVENLABS_USE_SPEAKER_BOOST=true
 ```
 
-`ELEVENLABS_STYLE` and `ELEVENLABS_SPEED` are optional; `eleven_v4` does not support speed. The provider sends plain text (no SSML) and does not trim silence. The direct ElevenLabs API on the **free plan** rejects library voices with HTTP 402, so the Farma/Doprava set was generated through the ElevenLabs MCP; regenerating it through the API needs a paid plan or the MCP route. The **Protiklady** clips currently use Azure Vlasta because the direct API returned 402 and the MCP free tier had only 729 characters left versus roughly 4,300 needed for this topic.
+`ELEVENLABS_STYLE` and `ELEVENLABS_SPEED` are optional; `eleven_v4` does not support speed. The provider sends plain text (no SSML) and does not trim silence. The direct ElevenLabs API on the **free plan** rejects library voices with HTTP 402, so the Farma/Doprava set was generated through the ElevenLabs MCP; regenerating it through the API needs a paid plan or the MCP route. The **Protiklady** clips currently use Azure Vlasta because the direct API returned 402 and the MCP free tier had too few characters left; the expanded Protiklady set now needs roughly 6,100 characters, so it waits for the MCP reset or a paid plan.
 
 Azure Vlasta remains the fallback voice:
 

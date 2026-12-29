@@ -1,5 +1,6 @@
 import type { GameContent, Word } from '../game/types';
 import type { GameState } from '../game/reducer';
+import { selectOppositeInstruction, selectWordPrompt } from '../game/prompt';
 import { MuteButton } from './MuteButton';
 
 interface GameScreenProps {
@@ -37,9 +38,10 @@ export function GameScreen({
       ]
     : '';
   const isWordMode = state.mode === 'word';
+  const wordPrompt = isOppositeMode ? selectWordPrompt(activeWord, state.orderIndex) : undefined;
   const promptText = isWordMode
     ? isOppositeMode
-      ? (activeWord?.prompt ?? activeWord?.label ?? '')
+      ? (wordPrompt?.text ?? activeWord?.prompt ?? activeWord?.label ?? '')
       : (activeWord?.label ?? '')
     : description;
   const promptClass = isWordMode
@@ -49,7 +51,9 @@ export function GameScreen({
     : '';
   const instruction =
     isOppositeMode && !isWordMode
-      ? (content.ui['opposite'] ?? 'Najdi protiklad.')
+      ? (selectOppositeInstruction(content, state.orderIndex)?.text ??
+        content.ui['opposite'] ??
+        'Najdi protiklad.')
       : '';
   const feedback = feedbackText(state, activeWord);
 
