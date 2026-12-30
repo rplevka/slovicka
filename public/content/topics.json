@@ -20,6 +20,13 @@
       "hint": "Přídavná jména a jejich opaky.",
       "icon": "↔️",
       "content": "content/protiklady.json"
+    },
+    {
+      "id": "priroda",
+      "name": "Příroda a počasí",
+      "hint": "Přírodní místa, počasí a rostliny.",
+      "icon": "🌿",
+      "content": "content/priroda.json"
     }
   ]
 }

@@ -1,0 +1,417 @@
+{
+  "id": "priroda",
+  "name": "Příroda a počasí",
+  "internalId": "priroda",
+  "intro": "Příroda! Podíváme se na louku, do lesa a na oblohu.",
+  "hint": "Přírodní místa, počasí a rostliny.",
+  "status": "words-approved",
+  "source": "docs/words.md — 10 témat, pracovní návrh; schváleno 26. 12. 2026",
+  "words": [
+    {
+      "id": "louka",
+      "label": "louka",
+      "kind": "podstatné jméno",
+      "lemma": "louka",
+      "prompt": "Kde je louka?",
+      "descriptions": [
+        "Je to široké zelené místo pod otevřenou oblohou. Nerostou tu vysoké stromy.",
+        "Je pokrytá krátkou zelenou bylinou. Lidé se po ní mohou procházet.",
+        "Často na ní létají motýli a včely. Není to les ani pole."
+      ],
+      "fact": "Na louce se pasou krávy a létají tam motýli.",
+      "correct": "To je louka.",
+      "note": "Zůstává z návrhu.",
+      "imageIdea": "Široká zelená louka s vyšlapanou pěšinou, nízký horizont a jemné nebe; žádné stromy, kopce ani voda.",
+      "subject": "a wide open green meadow with a winding dirt path, a low horizon and soft sky, a few tiny wildflowers, open grass, no trees, no forest, no hills, no water",
+      "composition": "the open meadow is the hero, fills about 70% of the frame, path leading gently into the distance, sky above",
+      "visualConflicts": [
+        "les",
+        "kopec",
+        "řeka",
+        "rybník",
+        "mokrá tráva",
+        "roste květina"
+      ],
+      "placeholderIcon": "🌼",
+      "placeholderColor": "#7FAE7A"
+    },
+    {
+      "id": "les",
+      "label": "les",
+      "kind": "podstatné jméno",
+      "lemma": "les",
+      "prompt": "Kde je les?",
+      "descriptions": [
+        "Je to velké místo plné vysokých stromů. Jejich koruny tvoří stín.",
+        "Pod nimi je měkká půda, mech a jehličí.",
+        "Žijí tu srnky, ptáci a houby. Je to místo, kde se dá schovat před sluncem."
+      ],
+      "fact": "V lese žijí srnky, ptáci a houby.",
+      "correct": "To je les.",
+      "note": "Zůstává z návrhu.",
+      "imageIdea": "Hustý les vysokých stromů, koruny a lesní půda; žádná samostatná větev ani kořen v detailu.",
+      "subject": "a dense forest of tall mature trees with layered green canopies and a soft forest floor, no single branch or root close-up, no meadow, no water",
+      "composition": "the forest depth is the hero, tall trunks frame the scene, fills about 70% of the frame",
+      "visualConflicts": [
+        "větev",
+        "kořen",
+        "louka",
+        "kopec"
+      ],
+      "placeholderIcon": "🌲",
+      "placeholderColor": "#5F8A57"
+    },
+    {
+      "id": "kopec",
+      "label": "kopec",
+      "kind": "podstatné jméno",
+      "lemma": "kopec",
+      "prompt": "Kde je kopec?",
+      "descriptions": [
+        "Je to vysoké místo, které se zvedá nad okolím. Není to rovina.",
+        "Vede na něj cesta do strmého stoupání.",
+        "Z jeho vrcholu je vidět daleko do kraje."
+      ],
+      "fact": "Z kopce je vidět daleko do kraje.",
+      "correct": "To je kopec.",
+      "note": "Zůstává z návrhu.",
+      "imageIdea": "Zelený kopec s klikatou cestou k vrcholu, bez stromů a vody.",
+      "subject": "a grassy hill rising above a flat landscape with a winding path to the top, no trees, no forest, no water, no wildflowers close-up",
+      "composition": "the hill is the hero, complete silhouette, fills about 70% of the frame, horizon low",
+      "visualConflicts": [
+        "louka",
+        "les",
+        "kámen"
+      ],
+      "placeholderIcon": "⛰️",
+      "placeholderColor": "#B08968"
+    },
+    {
+      "id": "reka",
+      "label": "řeka",
+      "kind": "podstatné jméno",
+      "lemma": "řeka",
+      "prompt": "Kde je řeka?",
+      "descriptions": [
+        "Je to dlouhý pruh vody, který teče krajinou. Má dva břehy.",
+        "Pořád plyne jedním směrem a nikdy nestojí.",
+        "Lidé se v ní mohou koupat a žijí v ní ryby."
+      ],
+      "fact": "Řeka teče krajinou až do moře.",
+      "correct": "To je řeka.",
+      "note": "Zůstává z návrhu.",
+      "imageIdea": "Modrá řeka tekoucí mezi hlinitými travnatými břehy; žádný rybník, déšť ani most.",
+      "subject": "a blue river flowing between earthy grassy banks, gentle current, no pond, no rain, no bridge, no loose stones",
+      "composition": "the river is the hero, winding from foreground to distance, fills about 70% of the frame",
+      "visualConflicts": [
+        "rybník",
+        "prší",
+        "kámen"
+      ],
+      "placeholderIcon": "🏞️",
+      "placeholderColor": "#6E9CC4"
+    },
+    {
+      "id": "rybnik",
+      "label": "rybník",
+      "kind": "podstatné jméno",
+      "lemma": "rybník",
+      "prompt": "Kde je rybník?",
+      "descriptions": [
+        "Je to klidná voda, která stojí na jednom místě. Je obklopená břehy.",
+        "Najdeš v něm rákosí a lekníny.",
+        "Plavou v něm ryby a lidé se u něj procházejí."
+      ],
+      "fact": "V rybníce žijí ryby a rostou lekníny.",
+      "correct": "To je rybník.",
+      "note": "Zůstává z návrhu.",
+      "imageIdea": "Klidný rybník s rákosím a lekníny, stojatá voda; žádná řeka ani most.",
+      "subject": "a calm pond with reeds and lily pads, still water, no river, no bridge, no rain",
+      "composition": "the still pond is the hero, fills about 70% of the frame, reeds framing the edges",
+      "visualConflicts": [
+        "řeka",
+        "prší"
+      ],
+      "placeholderIcon": "🪷",
+      "placeholderColor": "#6E9CC4"
+    },
+    {
+      "id": "kamen",
+      "label": "kámen",
+      "kind": "podstatné jméno",
+      "lemma": "kámen",
+      "prompt": "Kde je kámen?",
+      "descriptions": [
+        "Je to tvrdý kus země, který leží na povrchu.",
+        "Bývá šedý a hladký na dotek. Dá se s ním klepat.",
+        "Může být malý do dlaně i velký jako balvan."
+      ],
+      "fact": "Kámen je tvrdý a těžký.",
+      "correct": "To je kámen.",
+      "note": "Zůstává z návrhu.",
+      "imageIdea": "Jeden suchý šedý kámen na holé půdě; žádné kapky, mech ani jiné kameny.",
+      "subject": "a single dry gray stone resting on bare soil with a few green grass blades and a soft pale blue sky, plain simple background, no rainbow, no colorful halo, no multicolor glow, no water droplets, no moss, no other stones",
+      "composition": "the single stone is the hero, centered, fills about 60% of the frame, simple ground and sky only",
+      "visualConflicts": [
+        "řeka",
+        "rybník",
+        "kopec",
+        "mokrá tráva"
+      ],
+      "placeholderIcon": "🪨",
+      "placeholderColor": "#8A7F70"
+    },
+    {
+      "id": "vetev",
+      "label": "větev",
+      "kind": "podstatné jméno",
+      "lemma": "větev",
+      "prompt": "Kde je větev?",
+      "descriptions": [
+        "Je to část stromu, která ční do strany.",
+        "Visí na ní listy a někdy i plody. Dá se na ni pověsit krmítko pro ptáky.",
+        "Je tenčí než kmen a dá se ulomit."
+      ],
+      "fact": "Na větvi sedí ptáci a visí listy.",
+      "correct": "To je větev.",
+      "note": "Zůstává z návrhu.",
+      "imageIdea": "Jedna olistěná větev v detailu, bez celého stromu a kmene.",
+      "subject": "a single leafy tree branch extending across the frame in close-up, no whole tree, no trunk, no forest",
+      "composition": "the branch is the hero, diagonal across the frame, fills about 70% of the frame",
+      "visualConflicts": [
+        "les",
+        "kořen",
+        "padá list"
+      ],
+      "placeholderIcon": "🌿",
+      "placeholderColor": "#7FAE7A"
+    },
+    {
+      "id": "koren",
+      "label": "kořen",
+      "kind": "podstatné jméno",
+      "lemma": "kořen",
+      "prompt": "Kde je kořen?",
+      "descriptions": [
+        "Je to část rostliny, která je ukrytá pod zemí.",
+        "Drží rostlinu pevně v půdě a bere z ní vodu.",
+        "Některé jsou silné a vystupují nad povrch."
+      ],
+      "fact": "Kořen drží strom pevně v půdě.",
+      "correct": "To je kořen.",
+      "note": "Zůstává z návrhu.",
+      "imageIdea": "Řez stromem: kmen s korunou nad zemí a pod zemí půdní řez s kořeny hluboko a široce; kořeny jsou hlavní, kmen nad zemí dává kontext.",
+      "subject": "vertical cutaway of a living tree: a full tree trunk with rough bark and a small green leafy canopy rising above the ground line, and below the ground line a dark brown soil cross-section showing the tree root system spreading deep and wide, underground roots are the hero, trunk above ground provides context, no stump, no cut trunk, no labels, no arrows, no people",
+      "composition": "the tree trunk above ground and underground root system are centered, roots fill about 70% of the frame, ground line near the middle",
+      "visualConflicts": [
+        "les",
+        "větev"
+      ],
+      "placeholderIcon": "🪵",
+      "placeholderColor": "#B08968"
+    },
+    {
+      "id": "oblak",
+      "label": "oblak",
+      "kind": "podstatné jméno",
+      "lemma": "oblak",
+      "prompt": "Kde je oblak?",
+      "descriptions": [
+        "Je to bílá nebo šedá hmota vysoko na obloze.",
+        "Pluje po obloze a mění svůj tvar.",
+        "Někdy zakryje slunce."
+      ],
+      "fact": "Oblak pluje po obloze a mění tvar.",
+      "correct": "To je oblak.",
+      "note": "Zůstává z návrhu.",
+      "imageIdea": "Jeden bílý nadýchaný oblak na modré obloze; žádný déšť, duha, bouře ani slunce.",
+      "subject": "a single white fluffy cloud in a soft blue sky, no rain, no rainbow, no storm, no sun",
+      "composition": "the single cloud is the hero, centered, fills about 60% of the frame",
+      "visualConflicts": [
+        "prší",
+        "duha",
+        "studený sníh"
+      ],
+      "placeholderIcon": "☁️",
+      "placeholderColor": "#6E9CC4"
+    },
+    {
+      "id": "duha",
+      "label": "duha",
+      "kind": "podstatné jméno",
+      "lemma": "duha",
+      "prompt": "Kde je duha?",
+      "descriptions": [
+        "Je to barevný oblouk na obloze.",
+        "Objeví se po bouřce, když vysvitne slunce.",
+        "Má mnoho barev od červené po fialovou."
+      ],
+      "fact": "Duha se objeví po dešti.",
+      "correct": "To je duha.",
+      "note": "Zůstává z návrhu.",
+      "imageIdea": "Celý barevný duhový oblouk na jemně modré obloze po dešti; žádná krajina ani lidé.",
+      "subject": "a complete colorful rainbow arc in a pale blue sky after rain, soft natural sky, full arc visible, no landscape, no people",
+      "composition": "the rainbow arc is the hero, centered, fills about 70% of the frame",
+      "visualConflicts": [
+        "oblak",
+        "prší"
+      ],
+      "placeholderIcon": "🌈",
+      "placeholderColor": "#E6B85C"
+    },
+    {
+      "id": "prsi",
+      "label": "prší",
+      "kind": "sloveso",
+      "lemma": "pršet",
+      "prompt": "Kde prší?",
+      "descriptions": [
+        "Z nebe se snáší voda a na zemi jsou louže.",
+        "Lidé vytahují deštníky a obouvají si holínky.",
+        "Na cestách jsou velké louže a lidé pospíchají pod střechu."
+      ],
+      "fact": "Když prší, lidé si berou deštník.",
+      "correct": "Ano, prší.",
+      "reveal": "To je ono. Tady prší.",
+      "note": "Nově jako slovesná fráze, aby dávala smysl v režimu Podle slova.",
+      "imageIdea": "Dešťové proudy dopadající do louží a dělající kruhy na mokré zemi; žádný viditelný mrak.",
+      "subject": "rain streaks hitting puddles and making rings on wet ground, close-up, no visible cloud, no umbrella, no people",
+      "composition": "rain and puddle rings are the hero, fills about 70% of the frame",
+      "visualConflicts": [
+        "oblak",
+        "duha",
+        "mokrá tráva",
+        "studený sníh"
+      ],
+      "placeholderIcon": "🌧️",
+      "placeholderColor": "#6E9CC4"
+    },
+    {
+      "id": "fouka-vitr",
+      "label": "fouká vítr",
+      "kind": "sloveso",
+      "lemma": "foukat",
+      "prompt": "Kde fouká vítr?",
+      "descriptions": [
+        "Děti pouštějí draka a ten létá vysoko na obloze.",
+        "Stromy se ohýbají a vlasy jim létají kolem hlavy.",
+        "Vlajka na stožáru vlaje sem a tam."
+      ],
+      "fact": "Když fouká vítr, děti pouštějí draka.",
+      "correct": "Ano, fouká vítr.",
+      "reveal": "To je ono. Tady fouká vítr.",
+      "note": "Nově jako slovesná fráze, aby dávala smysl v režimu Podle slova.",
+      "imageIdea": "Dítě pouští draka, vlasy a šála mu vlají, ve vzduchu jsou víry větru; žádné stromy ani listí.",
+      "subject": "a child flying a kite on a windy day, scarf and hair blowing, wind swirls in the air, no trees, no leaves, no other objects",
+      "composition": "the child and kite are the hero, complete figures, fills about 70% of the frame",
+      "visualConflicts": [
+        "padá list",
+        "větev",
+        "les"
+      ],
+      "placeholderIcon": "🪁",
+      "placeholderColor": "#E6B85C"
+    },
+    {
+      "id": "roste-kvetina",
+      "label": "roste květina",
+      "kind": "sloveso",
+      "lemma": "růst",
+      "prompt": "Kde roste květina?",
+      "descriptions": [
+        "Na záhoně je malý zelený výhonek.",
+        "Každým dnem je větší a nakonec vykvete.",
+        "Potřebuje půdu, vodu a slunce, aby zesílil."
+      ],
+      "fact": "Květina roste ze semínka.",
+      "correct": "Ano, roste květina.",
+      "reveal": "To je ono. Tady roste květina.",
+      "note": "Nově jako slovesná fráze, aby dávala smysl v režimu Podle slova.",
+      "imageIdea": "Jedna malá květina rostoucí z tmavé půdy, detail s čerstvými zelenými listy; žádná louka ani les.",
+      "subject": "a single small flower sprouting from dark soil in close-up, fresh green leaves, no meadow, no forest, no garden tools",
+      "composition": "the single growing flower is the hero, centered, fills about 60% of the frame",
+      "visualConflicts": [
+        "louka",
+        "mokrá tráva"
+      ],
+      "placeholderIcon": "🌱",
+      "placeholderColor": "#7FAE7A"
+    },
+    {
+      "id": "pada-list",
+      "label": "padá list",
+      "kind": "sloveso",
+      "lemma": "padat",
+      "prompt": "Kde padá list?",
+      "descriptions": [
+        "Na podzim se žlutý lístek snáší k zemi.",
+        "Pomalu krouží vzduchem a pak přistane na zemi.",
+        "Na podzim jich na zemi leží celá hromada."
+      ],
+      "fact": "Na podzim padá list ze stromu.",
+      "correct": "Ano, padá list.",
+      "reveal": "To je ono. Tady padá list.",
+      "note": "Nově jako slovesná fráze, aby dávala smysl v režimu Podle slova.",
+      "imageIdea": "Jeden podzimní list padající vzduchem s jemnými čarami pohybu; žádný strom ani větev.",
+      "subject": "a single autumn leaf falling through the air with gentle motion lines, no tree, no branch, no other leaves",
+      "composition": "the falling leaf is the hero, centered, fills about 60% of the frame",
+      "visualConflicts": [
+        "větev",
+        "les",
+        "fouká vítr"
+      ],
+      "placeholderIcon": "🍂",
+      "placeholderColor": "#D95C4A"
+    },
+    {
+      "id": "mokra-trava",
+      "label": "mokrá tráva",
+      "kind": "přídavné jméno",
+      "lemma": "mokrý",
+      "prompt": "Kde je mokrá tráva?",
+      "descriptions": [
+        "Na stéblech jsou kapky vody a lesknou se na světle.",
+        "Po dešti se po ní špatně chodí a boty se boří.",
+        "Ráno bývá pokrytá rosou a září jako sklo."
+      ],
+      "fact": "Na mokré trávě se lesknou kapky.",
+      "correct": "To je mokrá tráva.",
+      "note": "Nahrazuje abstraktní přídavné jméno; konkrétní fráze je lépe zobrazitelná.",
+      "imageIdea": "Detail zelených stébel trávy pokrytých čirými kapkami vody; žádná široká louka ani květiny.",
+      "subject": "a close-up of green grass blades covered with clear water droplets, no wide meadow, no flowers, no rain cloud",
+      "composition": "the wet grass blades are the hero, macro close-up, fills about 70% of the frame",
+      "visualConflicts": [
+        "louka",
+        "prší",
+        "roste květina"
+      ],
+      "placeholderIcon": "💧",
+      "placeholderColor": "#7FAE7A"
+    },
+    {
+      "id": "studeny-snih",
+      "label": "studený sníh",
+      "kind": "přídavné jméno",
+      "lemma": "studený",
+      "prompt": "Kde je studený sníh?",
+      "descriptions": [
+        "Všechno je bílé a na obloze poletují bílé vločky.",
+        "Děti z něj staví sněhuláka a koulují se.",
+        "Když se ho dotkneš, pálí tě na prsty."
+      ],
+      "fact": "Studený sníh je bílý a studí.",
+      "correct": "To je studený sníh.",
+      "note": "Nahrazuje abstraktní přídavné jméno; konkrétní fráze je lépe zobrazitelná.",
+      "imageIdea": "Čerstvá bílá hromada sněhu s padajícími vločkami; žádný mrak, déšť, sněhulák ani stromy.",
+      "subject": "a fresh pile of white snow with falling snowflakes, no cloud, no rain, no snowman, no trees",
+      "composition": "the fresh snow pile is the hero, centered, fills about 70% of the frame",
+      "visualConflicts": [
+        "prší",
+        "oblak"
+      ],
+      "placeholderIcon": "❄️",
+      "placeholderColor": "#6E9CC4"
+    }
+  ],
+  "imageStyle": "Recraft nano_banana_3, realistic natural-history watercolor; mokrá tráva kept from the V4.1 color pass"
+}

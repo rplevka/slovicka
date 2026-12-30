@@ -39,7 +39,7 @@
     {
       "id": "priroda",
       "name": "Příroda a počasí",
-      "status": "waiting",
+      "status": "words-approved",
       "intro": "Příroda! Podíváme se na louku, do lesa a na oblohu.",
       "hint": "Přírodní místa, počasí a rostliny."
     },

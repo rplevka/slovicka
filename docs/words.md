@@ -67,6 +67,8 @@ Tento dokument zachycuje aktuální návrh kategorií a slov. Slova zatím nejso
 
 ## 4. Příroda a počasí
 
+**Stav:** slova odsouhlasena 26. 12. 2026; plné texty v `docs/word-candidates/priroda.json`.
+
 1. louka
 2. les
 3. kopec
@@ -77,12 +79,12 @@ Tento dokument zachycuje aktuální návrh kategorií a slov. Slova zatím nejso
 8. kořen
 9. oblak
 10. duha
-11. foukat
-12. pršet
-13. růst
-14. padat
-15. vlhký
-16. bouřlivý
+11. prší
+12. fouká vítr
+13. roste květina
+14. padá list
+15. mokrá tráva
+16. studený sníh
 
 ## 5. Na zahradě
 

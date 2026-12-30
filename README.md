@@ -1,8 +1,8 @@
 # Slovíčka
 
-Initial version of the Czech vocabulary game for a 5–6-year-old native speaker. The app has three topics: **Farma**, **Doprava a cestování**, and **Protiklady**, each 16 words on a 4×4 board.
+Initial version of the Czech vocabulary game for a 5–6-year-old native speaker. The app has four topics: **Farma**, **Doprava a cestování**, **Protiklady**, and **Příroda a počasí**, each 16 words on a 4×4 board.
 
-The app is a static React PWA. It ships generated Czech speech (MP3, ElevenLabs **Kristýna** on `eleven_v4`; **Protiklady** currently uses the Azure **Vlasta** fallback) and hand-inked, cross-hatched watercolor illustrations with modern 2020s subjects for all 48 words. **Protiklady** uses the approved clean-white botanical-lithograph technique with medium ink density; **Farma** and **Doprava a cestování** still use the earlier aged-paper set. Protiklady uses paired scenes with shared reference objects.
+The app is a static React PWA. It ships generated Czech speech (MP3, ElevenLabs **Kristýna** on `eleven_v4` for Farma, Doprava and Příroda; **Protiklady** currently uses the Azure **Vlasta** fallback) and hand-inked watercolor illustrations for all 64 words. **Protiklady** uses the approved clean-white botanical-lithograph technique; **Farma** and **Doprava** still use the earlier aged-paper set; **Příroda** uses a realistic natural-history watercolor set. Protiklady uses paired scenes with shared reference objects.
 
 ## Run
 
@@ -35,12 +35,13 @@ The Docker image is a multi-stage build: Node 24 builds the Vite app, nginx serv
 
 ## Current scope
 
-- Three topics: **Farma**, **Doprava a cestování**, and **Protiklady**, each 16 words, 4×4 board.
+- Four topics: **Farma**, **Doprava a cestování**, **Protiklady**, and **Příroda a počasí**, each 16 words, 4×4 board.
 - Development/test mode: add `?words=8` to the URL for the 8-word 4×2 slice.
 - Before each round, choose **Podle slova** or **Podle popisu** on the category intro.
 - **Podle slova** shows and speaks the target word (`Kde je traktor?`); the child taps the matching picture. The fact is played as a hint after the second miss.
 - **Podle popisu** hides the target word and plays a description instead. Every word has three descriptions; the first is the assignment and each miss plays the next one.
 - **Protiklady** uses the same two modes with one twist: the prompt names or describes one card, and the child must find its opposite. Example: “Najdi protiklad ke smutnému chlapci.” → tap `veselý kluk`. Both cards stay on the board. Word mode rotates four ways to ask (`Najdi protiklad k…`, `Který obrázek je opakem…?`, `Ukaž mi opačný obrázek k…`, `Co je protikladem…?`); description mode rotates three instructions (`Najdi protiklad.`, `Najdi opak.`, `Ukaž opačný obrázek.`). In description mode, every clue names the cue card's property (size, length, temperature, etc.) so it cannot be mistaken for its opposite.
+- **Příroda a počasí** mixes nouns, verb phrases, and adjective phrases. Verb phrases use a natural prompt and custom feedback: `prší` → “Kde prší?”, `fouká vítr` → “Kde fouká vítr?”, `roste květina`, `padá list`; adjective phrases are concrete: `mokrá tráva`, `studený sníh`.
 - Three attempts per word, then reveal; no score, no timer. Every miss counts, including tapping the same card twice.
 - Feedback is varied: five praise phrases and four retry phrases, chosen at random. A miss never names the card the child tapped.
 - On a correct answer or reveal, the app shows the target word, speaks it, and plays its fact.
@@ -58,19 +59,22 @@ public/content/topics.json
 public/content/zemedelske-stroje.json
 public/content/doprava.json
 public/content/protiklady.json
+public/content/priroda.json
 public/assets/images/images-manifest.json
 public/assets/audio/tts-manifest.json
 public/assets/images/zemedelske-stroje/*.webp
 public/assets/images/doprava/*.webp
 public/assets/images/protiklady/*.webp
+public/assets/images/priroda/*.webp
 public/assets/audio/zemedelske-stroje/*.mp3
 public/assets/audio/doprava/*.mp3
 public/assets/audio/protiklady/*.mp3
+public/assets/audio/priroda/*.mp3
 public/assets/audio/categories/*.mp3
 public/assets/audio/ui/*.mp3
 ```
 
-The combined set is **413 unique audio clips**: Farma contributes 136 (111 topic clips + intro + 24 shared UI lines), Doprava contributes 113 (112 topic clips + intro), and Protiklady contributes 164 (160 topic clips + intro + 3 instruction lines). The 24 base UI lines are shared between topics; Protiklady adds three instruction variants. The 96 word-mode `-prompt*.mp3` clips are included. `fact` is optional in the content and asset manifests; when it is absent, the pipeline skips `-fact` and the app goes straight from the final description to the correct/reveal feedback. Topic content is version 4 and every word has a `prompt`; Protiklady also has three `promptVariants` per word.
+The combined set is **526 unique audio clips**: Farma contributes 136 (111 topic clips + intro + 24 shared UI lines), Doprava contributes 113 (112 topic clips + intro), Protiklady contributes 164 (160 topic clips + intro + 3 instruction lines), and Příroda contributes 113 (112 topic clips + intro). The 24 base UI lines are shared between topics; Protiklady adds three instruction variants. The 112 word-mode `-prompt*.mp3` clips are included. `fact` is optional in the content and asset manifests; when it is absent, the pipeline skips `-fact` and the app goes straight from the final description to the correct/reveal feedback. Topic content is version 4 and every word has a `prompt`; Protiklady also has three `promptVariants` per word, and Příroda stores `kind` and `lemma` for its mixed word types.
 
 For a throwaway mock set, point the toolkit at a temp directory:
 
@@ -83,7 +87,7 @@ cd tools/assetgen
 
 Do not run the mock provider against `public/assets`: it replaces the committed speech and Recraft artwork with placeholder WAV/SVG files.
 
-Mock TTS writes short beep WAV placeholders. The shipped Farma and Doprava sets use **ElevenLabs Kristýna** on `eleven_v4`:
+Mock TTS writes short beep WAV placeholders. The shipped Farma, Doprava and Příroda sets use **ElevenLabs Kristýna** on `eleven_v4`:
 
 ```dotenv
 TTS_PROVIDER=elevenlabs
@@ -137,7 +141,7 @@ For the Azure fallback, use `--provider azure --voice cs-CZ-VlastaNeural` with t
 
 ## Docker and Portainer
 
-The card art is a Recraft v4.1 raster set in a hand-inked, cross-hatched, soft-watercolor botanical-lithograph style. The approved look has a clean bright white ground, medium ink density, restrained natural color, and modern 2020s subjects; the historical technique applies only to the drawing. Protiklady uses this style. Farma and Doprava still use the earlier aged-paper set and await regeneration. Images are square; a small ground or context patch is allowed, and a subtle modern manufacturer badge is allowed where appropriate. The style prompt, review checklist, and retired-style notes live in `tools/assetgen/style/`; the current recipe is recorded in `tools/assetgen/style/recraft-style.json`.
+The card art uses hand-inked watercolor illustration. Protiklady uses the approved clean-white botanical-lithograph style; Farma and Doprava use the earlier aged-paper encyclopedia set; Příroda uses a realistic natural-history watercolor set generated with Recraft `nano_banana_3`. Images are square; a small ground or context patch is allowed, and a subtle modern manufacturer badge is allowed where appropriate. The style prompt, review checklist, and retired-style notes live in `tools/assetgen/style/`; the current recipe is recorded in `tools/assetgen/style/recraft-style.json`.
 
 The app is a static PWA. The production container is nginx serving the Vite `dist`; there is no database and no volume.
 
