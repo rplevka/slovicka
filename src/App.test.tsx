@@ -206,6 +206,20 @@ describe('App', () => {
     expect(urls.some((url) => url.startsWith('ui-next-'))).toBe(true);
   });
 
+  it('reveals the solved word in caps on its card', async () => {
+    await startGame();
+    const index = targetIndex();
+    const card = cardFor(`word-${index}`);
+    expect(card.querySelector('.card-label')).toBeNull();
+
+    fireEvent.click(card);
+
+    await screen.findByText(`Výborně! To je word ${index}.`);
+    expect(card.classList.contains('is-solved')).toBe(true);
+    expect(card.querySelector('.card-label')?.textContent).toBe(`WORD ${index}`);
+    expect(card.getAttribute('aria-label')).toBe(`word ${index}`);
+  });
+
   it('advances the clue on a miss and never plays the wrong card name', async () => {
     await startGame();
     const index = targetIndex();

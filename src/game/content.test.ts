@@ -141,10 +141,47 @@ describe('loadGameContent', () => {
     });
 
     expect(loaded.images.traktor).toBe(
-      '/assets/images/zemedelske-stroje/traktor.svg?v=2026-11-29T20%3A00%3A00.000Z',
+      '/assets/images/zemedelske-stroje/traktor.svg?v=image-hash',
     );
     expect(loaded.audio['traktor-desc-1']).toBe(
       '/assets/audio/zemedelske-stroje/traktor-desc-1.mp3?v=2026-11-29T20%3A05%3A00.000Z',
     );
+  });
+
+  it('rejects duplicate image files and missing card images', async () => {
+    const content = makeContent();
+    const images: AssetManifest = {
+      items: [
+        { id: 'traktor', file: 'images/zemedelske-stroje/traktor.webp', hash: 'a' },
+        { id: 'kopec', file: 'images/zemedelske-stroje/traktor.webp', hash: 'a' },
+      ],
+    };
+    const audio: AssetManifest = { items: [] };
+    vi.stubGlobal(
+      'fetch',
+      vi
+        .fn()
+        .mockResolvedValueOnce(jsonResponse(content))
+        .mockResolvedValueOnce(jsonResponse(images))
+        .mockResolvedValueOnce(jsonResponse(audio)),
+    );
+    const topic = {
+      id: 'zemedelske-stroje',
+      name: 'Farma',
+      hint: 'Stroje, zvířata a místa na farmě.',
+      icon: '🚜',
+      content: 'content/zemedelske-stroje.json',
+    };
+    await expect(loadGameContent(topic)).rejects.toThrow(/Stejný obrázek/);
+
+    vi.stubGlobal(
+      'fetch',
+      vi
+        .fn()
+        .mockResolvedValueOnce(jsonResponse(content))
+        .mockResolvedValueOnce(jsonResponse({ items: [] }))
+        .mockResolvedValueOnce(jsonResponse(audio)),
+    );
+    await expect(loadGameContent(topic)).rejects.toThrow(/Chybí obrázek/);
   });
 });

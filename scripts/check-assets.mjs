@@ -1,3 +1,4 @@
+import crypto from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -32,8 +33,33 @@ const audio = new Map(audioManifest.items.map((item) => [item.id, item]));
 const problems = [];
 const expectedAudioText = new Map();
 const expectedImages = new Set();
+const imageFileOwners = new Map();
+const imageIds = new Set();
 const perTopic = [];
 let totalWords = 0;
+
+for (const item of imageManifest.items) {
+  if (imageIds.has(item.id)) {
+    problems.push(`image-duplicate-id:${item.id}`);
+  }
+  imageIds.add(item.id);
+  if (!item.file) continue;
+  const base = path.basename(item.file, path.extname(item.file));
+  if (base !== item.id) {
+    problems.push(`image-file-mismatch:${item.id}:${item.file}`);
+  }
+  if (imageFileOwners.has(item.file)) {
+    problems.push(`image-duplicate-file:${item.id}:${imageFileOwners.get(item.file)}`);
+  }
+  imageFileOwners.set(item.file, item.id);
+  const imageFile = path.join(assetsRoot, item.file);
+  if (item.hash && fs.existsSync(imageFile)) {
+    const hash = crypto.createHash('sha256').update(fs.readFileSync(imageFile)).digest('hex');
+    if (hash !== item.hash) {
+      problems.push(`image-hash-mismatch:${item.id}`);
+    }
+  }
+}
 
 function addExpectedAudio(id, text) {
   const existing = expectedAudioText.get(id);

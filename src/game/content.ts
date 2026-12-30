@@ -94,8 +94,21 @@ export async function loadGameContent(topic: TopicSummary): Promise<GameContent>
 
   const imageMap: Record<string, string> = {};
   const imageVersion = images.generatedAt ?? undefined;
+  const imageFileOwners = new Map<string, string>();
   for (const item of images.items) {
-    if (item.file) imageMap[item.id] = assetUrl(item.file, imageVersion ?? item.hash);
+    if (!item.file) continue;
+    if (imageFileOwners.has(item.file)) {
+      throw new Error(
+        `Stejný obrázek je přiřazen slovům ${imageFileOwners.get(item.file)} a ${item.id}.`,
+      );
+    }
+    imageFileOwners.set(item.file, item.id);
+    imageMap[item.id] = assetUrl(item.file, item.hash ?? imageVersion);
+  }
+  for (const word of content.words) {
+    if (!imageMap[word.id]) {
+      throw new Error(`Chybí obrázek pro slovo ${word.id}.`);
+    }
   }
 
   const audioMap: Record<string, string> = {};

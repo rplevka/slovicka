@@ -136,6 +136,11 @@ export function GameScreen({
                   {word.placeholderIcon ?? '?'}
                 </span>
               )}
+              {isRevealed && (
+                <span className="card-label" aria-hidden="true">
+                  {word.label.toLocaleUpperCase('cs')}
+                </span>
+              )}
             </button>
           );
         })}
