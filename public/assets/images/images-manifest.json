@@ -820,11 +820,11 @@
       "label": "studený sníh",
       "file": "images/priroda/studeny-snih.webp",
       "expectedFile": "images/priroda/studeny-snih.webp",
-      "hash": "27fa1620e03649dbe0cfd377058bdce8ba698af39b8afd6ef021fa5c953a1ab0",
+      "hash": "2daf97b91347cedb4c3919f5d54c755ab1f78616d6024bb3db2cba4011aba267",
       "provider": "elevenlabs",
       "model": "gemini-nano-banana-3",
       "status": "generated",
-      "bytes": 107796,
+      "bytes": 212870,
       "width": 1024,
       "height": 1024
     },
