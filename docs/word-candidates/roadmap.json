@@ -17,10 +17,10 @@
     },
     {
       "id": "doma",
-      "name": "Doma",
-      "status": "waiting",
+      "name": "Doma a domácnost",
+      "status": "words-approved",
       "intro": "Doma! Najdeme věci, které máme v pokoji a v kuchyni.",
-      "hint": "Věci, se kterými si hrajeme a které nám pomáhají."
+      "hint": "Nábytek, domácí spotřebiče a domácí práce."
     },
     {
       "id": "jidlo",

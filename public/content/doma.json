@@ -1,0 +1,517 @@
+{
+  "version": 4,
+  "category": {
+    "id": "doma",
+    "name": "Doma a domácnost",
+    "intro": "Doma! Najdeme věci, které máme v pokoji a v kuchyni.",
+    "icon": "home"
+  },
+  "revealTemplate": "To je ono. Tady je {{label}}.",
+  "correctTemplate": "To je {{label}}.",
+  "words": [
+    {
+      "id": "pohovka",
+      "label": "pohovka",
+      "kind": "podstatné jméno",
+      "lemma": "pohovka",
+      "prompt": "Kde je pohovka?",
+      "descriptions": [
+        "Je to měkké sedadlo pro dva nebo tři lidi. Opíráš se o jeho opěradlo.",
+        "Stojí v obývacím pokoji u stěny a je potažená barevnou látkou.",
+        "Večer se na ni posadí celá rodina a dívají se spolu na film."
+      ],
+      "fact": "Na pohovce se dá sedět i ležet.",
+      "correct": "To je pohovka.",
+      "note": "Zůstává z návrhu.",
+      "imageIdea": "Měkká čalouněná pohovka s barevnými švy a opěradly v rohu obývacího pokoje, bez lidí; žádné volné polštáře ani křeslo.",
+      "subject": "a soft upholstered three-seat sofa with colorful fabric upholstery and stitched back cushions in a living room corner, three-quarter view, complete uncropped, no people, no loose throw pillows, no armchair, no text",
+      "composition": "the sofa is the hero, fills about 70% of the frame, small floor and wall context patch",
+      "visualConflicts": [
+        "polštář",
+        "pohodlné křeslo",
+        "přikrývka"
+      ],
+      "placeholderIcon": "🛋️",
+      "placeholderColor": "#B7775E"
+    },
+    {
+      "id": "koberec",
+      "label": "koberec",
+      "kind": "podstatné jméno",
+      "lemma": "koberec",
+      "prompt": "Kde je koberec?",
+      "descriptions": [
+        "Je to plochý kus látky, který leží na podlaze.",
+        "Má barevné pruhy nebo vzory a chodí se po něm bosky.",
+        "Leží mezi nábytkem a zahřívá studenou podlahu."
+      ],
+      "fact": "Koberec leží na podlaze a tlumí kroky.",
+      "correct": "To je koberec.",
+      "note": "Zůstává z návrhu.",
+      "imageIdea": "Barevný vzorovaný koberec na dřevěné podlaze z mírného nadhledu, celé rohy vidět; žádná pohovka, stůl ani jiný nábytek.",
+      "subject": "a colorful patterned flat rug lying on a wooden floor, viewed slightly from above, complete rug corners visible, three-quarter angle, no furniture, no sofa, no table, no people, no text",
+      "composition": "the rug is the hero, fills about 70% of the frame, small wooden floor around",
+      "visualConflicts": [
+        "pohovka",
+        "skříň",
+        "záclona"
+      ],
+      "placeholderIcon": "🧶",
+      "placeholderColor": "#C77B4A"
+    },
+    {
+      "id": "polstar",
+      "label": "polštář",
+      "kind": "podstatné jméno",
+      "lemma": "polštář",
+      "prompt": "Kde je polštář?",
+      "descriptions": [
+        "Je to měkký vycpávaný předmět, na kterém se spí.",
+        "Leží na posteli pod hlavou a má povlak.",
+        "Je heboučký, měkký a dá se o něj opřít hlava."
+      ],
+      "fact": "Na polštáři se spí a odpočívá hlava.",
+      "correct": "To je polštář.",
+      "note": "Zůstává z návrhu.",
+      "imageIdea": "Jeden nadýchaný polštář v bílém povlaku na prosté ustlané posteli, bez peřiny a bez pohovky; světlá ložnice.",
+      "subject": "one plump white pillow in a soft pillowcase lying on a plain made bed, three-quarter view, complete uncropped, no blanket, no duvet, no sofa, no people, no text",
+      "composition": "the pillow is the hero, fills about 70% of the frame, plain bed underneath",
+      "visualConflicts": [
+        "přikrývka",
+        "pohovka",
+        "odpočívat"
+      ],
+      "placeholderIcon": "🛏️",
+      "placeholderColor": "#8FB3D9"
+    },
+    {
+      "id": "prikryvka",
+      "label": "přikrývka",
+      "kind": "podstatné jméno",
+      "lemma": "přikrývka",
+      "prompt": "Kde je přikrývka?",
+      "descriptions": [
+        "Je to teplý kus látky, který se dává na postel.",
+        "Večer se pod ni schováš a je ti teplo.",
+        "Bývá prošívaná a má barevný vzor. Skládá se do rohu postele."
+      ],
+      "fact": "Přikrývka zahřeje v posteli.",
+      "correct": "To je přikrývka.",
+      "note": "Zůstává z návrhu.",
+      "imageIdea": "Teplá prošívaná barevná deka složená a přehozená přes roh postele, bez polštáře a bez pohovky; jednoduchá ložnice.",
+      "subject": "a warm colorful quilted blanket folded and draped over the corner of a bed, soft fabric texture, three-quarter view, complete uncropped, no pillow, no sofa, no people, no text",
+      "composition": "the folded quilt is the hero, fills about 70% of the frame, plain bed corner underneath",
+      "visualConflicts": [
+        "polštář",
+        "pohovka",
+        "odpočívat"
+      ],
+      "placeholderIcon": "🛌",
+      "placeholderColor": "#C9A2C4"
+    },
+    {
+      "id": "skrin",
+      "label": "skříň",
+      "kind": "podstatné jméno",
+      "lemma": "skříň",
+      "prompt": "Kde je skříň?",
+      "descriptions": [
+        "Je to vysoký kus nábytku s dveřmi, do kterého se ukládá oblečení.",
+        "Stojí u stěny v pokoji a má nahoře polici na věci.",
+        "Uvnitř visí košile na ramínkách a na policích leží složené oblečení."
+      ],
+      "fact": "Ve skříni se skladuje oblečení.",
+      "correct": "To je skříň.",
+      "note": "Zůstává z návrhu.",
+      "imageIdea": "Vysoká světlá dřevěná skříň s dveřmi a jednoduchými úchytkami v rohu pokoje, bez lidí; žádná komoda se šuplíky ani detail kliky.",
+      "subject": "a tall contemporary light-wood wardrobe with two doors and simple handles standing in a room corner, three-quarter view, complete uncropped, no people, no dresser, no drawers, no close-up door handle, no text",
+      "composition": "the wardrobe is the hero, fills about 70% of the frame, small wall and floor context",
+      "visualConflicts": [
+        "zásuvka",
+        "klika",
+        "záclona"
+      ],
+      "placeholderIcon": "🗄️",
+      "placeholderColor": "#B98A5E"
+    },
+    {
+      "id": "zasuvka",
+      "label": "zásuvka",
+      "kind": "podstatné jméno",
+      "lemma": "zásuvka",
+      "prompt": "Kde je zásuvka?",
+      "descriptions": [
+        "Je to výsuvná část komody nebo stolku, která se dá vytáhnout.",
+        "Uvnitř se skladují ponožky, příbory nebo hračky.",
+        "Má na přední straně úchytku a jezdí po kolejničkách."
+      ],
+      "fact": "V zásuvce se skladují drobné věci.",
+      "correct": "To je zásuvka.",
+      "note": "Výslovně nábytková zásuvka, ne elektrická zásuvka ve zdi.",
+      "imageIdea": "Otevřená dřevěná výsuvná část komody vytažená ven, uvnitř prázdná nebo s ponožkami, tři čtvrtiny z boku; žádná elektrická zásuvka ve zdi, žádná zástrčka.",
+      "subject": "an open wooden furniture drawer pulled out from a dresser, showing its interior and front handle, three-quarter view, clearly a storage drawer, no electrical wall socket, no plug, no people, no text",
+      "composition": "the open drawer is the hero, fills about 70% of the frame, just the dresser front around it",
+      "visualConflicts": [
+        "skříň",
+        "klika",
+        "koberec"
+      ],
+      "placeholderIcon": "🗃️",
+      "placeholderColor": "#C58B5A"
+    },
+    {
+      "id": "klika",
+      "label": "klika",
+      "kind": "podstatné jméno",
+      "lemma": "klika",
+      "prompt": "Kde je klika?",
+      "descriptions": [
+        "Je to malá kovová páčka na dveřích.",
+        "Zmáčkneš ji dolů a dveře se otevřou.",
+        "Bývá kulatá nebo dlouhá a leskne se na ní světlo."
+      ],
+      "fact": "Klikou se otvírají dveře.",
+      "correct": "To je klika.",
+      "note": "Zůstává z návrhu.",
+      "imageIdea": "Detail mosazné kliky na zavřených dřevěných dveřích, celá klika vidět, jen část dveří; žádná skříň ani okno.",
+      "subject": "a close-up of a brass door handle on a closed wooden door, complete handle visible, three-quarter view, no hand, no people, no wardrobe, no window, no text",
+      "composition": "the door handle is the hero, fills about 70% of the frame, door surface around",
+      "visualConflicts": [
+        "skříň",
+        "zásuvka",
+        "záclona"
+      ],
+      "placeholderIcon": "🚪",
+      "placeholderColor": "#C8A24B"
+    },
+    {
+      "id": "zaclona",
+      "label": "záclona",
+      "kind": "podstatné jméno",
+      "lemma": "záclona",
+      "prompt": "Kde je záclona?",
+      "descriptions": [
+        "Je to tenká světlá látka pověšená přes okno.",
+        "Světlo přes ni prosvítá a lidé zvenku nevidí dovnitř.",
+        "Bývá bílá s jemnými vzory a sahá až k parapetu."
+      ],
+      "fact": "Záclona zakrývá okno a propouští světlo.",
+      "correct": "To je záclona.",
+      "note": "Zůstává z návrhu.",
+      "imageIdea": "Světlá bílá průsvitná krajková látka visící u jasného okna v pokoji, denní světlo prosvítá; žádný těžký závěs ani rolety, žádná skříň.",
+      "subject": "a light sheer white lace curtain hanging in front of a bright window in a home, soft daylight glowing through the fabric, complete window curtain visible, no heavy drapes, no blinds, no people, no text",
+      "composition": "the sheer curtain and window are the hero, fills about 70% of the frame, clean wall around",
+      "visualConflicts": [
+        "skříň",
+        "klika",
+        "koberec"
+      ],
+      "placeholderIcon": "🪟",
+      "placeholderColor": "#8FB8C9"
+    },
+    {
+      "id": "vysavac",
+      "label": "vysavač",
+      "kind": "podstatné jméno",
+      "lemma": "vysavač",
+      "prompt": "Kde je vysavač?",
+      "descriptions": [
+        "Je to stroj, který jezdí po podlaze a nasává prach.",
+        "Má hadici a dlouhou trubku s hubicí.",
+        "Když je zapnutý, dělá hlasitý zvuk a všechna špína zmizí."
+      ],
+      "fact": "Vysavač nasává prach z podlahy.",
+      "correct": "To je vysavač.",
+      "note": "Zůstává z návrhu.",
+      "imageIdea": "Moderní tyčový vysavač s hadicí a podlahovou hubicí stojící sám na podlaze obývacího pokoje, bez lidí; žádný nepořádek ani hračky.",
+      "subject": "a modern upright vacuum cleaner with hose and floor nozzle standing alone on a living-room floor, complete appliance visible, three-quarter view, no people, no mess, no toys, no text",
+      "composition": "the vacuum cleaner is the hero, fills about 70% of the frame, small floor and wall context",
+      "visualConflicts": [
+        "zametat",
+        "uklízet",
+        "koberec"
+      ],
+      "placeholderIcon": "💨",
+      "placeholderColor": "#7E9AA8"
+    },
+    {
+      "id": "pracka",
+      "label": "pračka",
+      "kind": "podstatné jméno",
+      "lemma": "pračka",
+      "prompt": "Kde je pračka?",
+      "descriptions": [
+        "Je to velký bílý spotřebič s kulatými dvířky.",
+        "Uvnitř se pere oblečení ve vodě a mýdlové pěně.",
+        "Stojí v koupelně nebo v kuchyni a vydává hučivý zvuk."
+      ],
+      "fact": "V pračce se pere oblečení.",
+      "correct": "To je pračka.",
+      "note": "Zůstává z návrhu.",
+      "imageIdea": "Bílá pračka s kulatými prosklenými dvířky v koupelnovém koutu, přední tři čtvrtiny, bez lidí; žádný koš s prádlem.",
+      "subject": "a white front-loading washing machine with a round glass door standing in a bathroom corner, front three-quarter view, complete uncropped, no people, no laundry basket, no clothes, no text",
+      "composition": "the washing machine is the hero, fills about 70% of the frame, small tiled wall and floor context",
+      "visualConflicts": [
+        "zásuvka",
+        "koberec",
+        "skříň"
+      ],
+      "placeholderIcon": "🧺",
+      "placeholderColor": "#9FB6C2"
+    },
+    {
+      "id": "zametat",
+      "label": "zametat",
+      "kind": "sloveso",
+      "lemma": "zametat",
+      "prompt": "Kde se zametá?",
+      "descriptions": [
+        "Jednou rukou drží koště a smetá drobky z podlahy na hromádku.",
+        "Druhou rukou přidržuje lopatku, do které pak nepořádek shrne.",
+        "Podlaha je po této práci čistá a bez drobků."
+      ],
+      "fact": "Při zametání se používá koště a lopatka.",
+      "correct": "Ano, tady se zametá.",
+      "reveal": "To je ono. Tady se zametá.",
+      "note": "Zůstává z návrhu; přirozená otázka a vlastní zpětná vazba.",
+      "imageIdea": "Dítě nebo dospělý v současném oblečení zametá koštětem drobky na hromádku a druhou rukou drží lopatku; akce je jasně vidět, bez krabice s hračkami a bez vysavače.",
+      "subject": "a person in contemporary clothes sweeping crumbs and dust with a broom into a dustpan on a kitchen floor, clear sweeping action with broom and dustpan, complete figure visible, no toy box, no vacuum cleaner, no text",
+      "composition": "the sweeping action with broom and dustpan is the hero, fills about 70% of the frame",
+      "visualConflicts": [
+        "uklízet",
+        "uklizený pokoj",
+        "vysavač"
+      ],
+      "placeholderIcon": "🧹",
+      "placeholderColor": "#B98D54"
+    },
+    {
+      "id": "uklizet",
+      "label": "uklízet",
+      "kind": "sloveso",
+      "lemma": "uklízet",
+      "prompt": "Kde se uklízí?",
+      "descriptions": [
+        "Někdo dává hračky zpátky do krabice a srovnává knihy do police.",
+        "Utírá prach z poličky hadříkem a věci vrací na své místo.",
+        "Pokoj je po této práci čistý a všechno je na svém místě."
+      ],
+      "fact": "Při uklízení se věci vracejí na svá místa.",
+      "correct": "Ano, tady se uklízí.",
+      "reveal": "To je ono. Tady se uklízí.",
+      "note": "Zůstává z návrhu; přirozená otázka a vlastní zpětná vazba.",
+      "imageIdea": "Dítě dává barevné hračky do otevřené krabice a srovnává knížky na polici; žádné koště, žádný vysavač.",
+      "subject": "a child putting colorful toys into an open storage box and tidying books on a shelf in a room, everyday contemporary clothes, clear tidying action, complete figure visible, no broom, no vacuum cleaner, no text",
+      "composition": "the child tidying toys into the box is the hero, fills about 70% of the frame",
+      "visualConflicts": [
+        "zametat",
+        "uklizený pokoj",
+        "vysavač"
+      ],
+      "placeholderIcon": "🧸",
+      "placeholderColor": "#D4A373"
+    },
+    {
+      "id": "odpocivat",
+      "label": "odpočívat",
+      "kind": "sloveso",
+      "lemma": "odpočívat",
+      "prompt": "Kde se odpočívá?",
+      "descriptions": [
+        "Někdo si lehne nebo sedne a zavře oči, aby nabral síly.",
+        "Tělo je uvolněné a nikdo nic nedělá.",
+        "Je mu příjemně a dýchá klidně."
+      ],
+      "fact": "Při odpočinku tělo nabírá nové síly.",
+      "correct": "Ano, tady se odpočívá.",
+      "reveal": "To je ono. Tady se odpočívá.",
+      "note": "Zůstává z návrhu; přirozená otázka a vlastní zpětná vazba.",
+      "imageIdea": "Dítě v pyžamu v klidu leží na prosté ustlané posteli se zavřenýma očima, klidná světlá ložnice; žádný polštář, žádná přikrývka, žádná pohovka.",
+      "subject": "a child in pajamas resting calmly on a plain made bed with eyes closed, relaxed pose, simple quiet room, soft afternoon light, complete figure visible, no pillow, no blanket, no sofa, no toys, no text",
+      "composition": "the resting child is the hero, fills about 70% of the frame, plain bed and calm room context",
+      "visualConflicts": [
+        "polštář",
+        "přikrývka",
+        "pohovka",
+        "pohodlné křeslo"
+      ],
+      "placeholderIcon": "😴",
+      "placeholderColor": "#9FA8D6"
+    },
+    {
+      "id": "pohodlny",
+      "label": "pohodlné křeslo",
+      "kind": "přídavné jméno",
+      "lemma": "pohodlný",
+      "prompt": "Kde je pohodlné křeslo?",
+      "descriptions": [
+        "Je to hluboké měkké sedadlo pro jednoho člověka.",
+        "Má vysoké opěradlo a široké polstrované sedáky, do kterých se dá zapadnout.",
+        "Stojí v obývacím pokoji a člověk se do něj rád schoulí s knížkou."
+      ],
+      "fact": "V hlubokém křesle se dobře sedí a odpočívá.",
+      "correct": "To je pohodlné křeslo.",
+      "note": "Fráze místo holého přídavného jména, aby byla vizuálně konkrétní.",
+      "imageIdea": "Hluboké plně polstrované křeslo s vysokým opěradlem a tlustými sedáky v obývacím pokoji, bez lidí a bez volných polštářů; žádná dvoumístná pohovka.",
+      "subject": "a deep plush upholstered armchair with a high back and thick soft cushions in a living room, inviting cozy shape, three-quarter view, complete uncropped, no people, no loose pillows, no sofa, no text",
+      "composition": "the plush armchair is the hero, fills about 70% of the frame, small floor and wall context",
+      "visualConflicts": [
+        "pohovka",
+        "polštář",
+        "přikrývka",
+        "odpočívat"
+      ],
+      "placeholderIcon": "💺",
+      "placeholderColor": "#B5838D"
+    },
+    {
+      "id": "uklizeny",
+      "label": "uklizený pokoj",
+      "kind": "přídavné jméno",
+      "lemma": "uklizený",
+      "prompt": "Kde je uklizený pokoj?",
+      "descriptions": [
+        "Je to dětský pokoj, kde všechny hračky leží v krabicích.",
+        "Postel je srovnaná, knížky stojí rovně v polici a na podlaze není nepořádek.",
+        "Všechno má své místo a v místnosti je příjemný klid."
+      ],
+      "fact": "V uklizeném pokoji má každá věc své místo.",
+      "correct": "To je uklizený pokoj.",
+      "note": "Fráze místo holého přídavného jména, aby byla vizuálně konkrétní.",
+      "imageIdea": "Světlý dětský pokoj srovnaný: hračky v krabicích na polici, ustlaná postel bez polštáře a peřiny, knížky rovně, čistá podlaha; žádné dítě při uklízení.",
+      "subject": "a bright tidy child's room with toys neatly stored in boxes on shelves, a plain made bed, books aligned on a shelf, clean floor, calm orderly space, no person, no action figures tidying, no messy clothes, no text",
+      "composition": "the tidy room is the hero, wide view fills about 70% of the frame, furniture arranged neatly",
+      "visualConflicts": [
+        "uklízet",
+        "zametat",
+        "polštář",
+        "přikrývka"
+      ],
+      "placeholderIcon": "✨",
+      "placeholderColor": "#A8C8A1"
+    },
+    {
+      "id": "rozbity",
+      "label": "rozbitý hrneček",
+      "kind": "přídavné jméno",
+      "lemma": "rozbitý",
+      "prompt": "Kde je rozbitý hrneček?",
+      "descriptions": [
+        "Na stole leží keramický šálek s prasklinou a ulomeným ouškem.",
+        "Vedle leží několik ostrých střepů.",
+        "Už se z něj nedá pít, protože je poškozený."
+      ],
+      "fact": "Rozbitý hrneček už netěsní a nedá se z něj pít.",
+      "correct": "To je rozbitý hrneček.",
+      "note": "Fráze místo holého přídavného jména, aby byla vizuálně konkrétní.",
+      "imageIdea": "Keramický hrneček s výraznou prasklinou a ulomeným ouškem a několik střepů na světlém stole, detail; žádná ruka.",
+      "subject": "a clearly broken ceramic mug with a visible crack, missing handle piece and a few sharp shards on a light tabletop, close-up, three-quarter view, complete broken pieces visible, no hand, no person, no text",
+      "composition": "the broken mug and shards are the hero, fills about 70% of the frame",
+      "visualConflicts": [
+        "koberec",
+        "pohovka",
+        "skříň"
+      ],
+      "placeholderIcon": "☕",
+      "placeholderColor": "#C96A5A"
+    }
+  ],
+  "ui": [
+    {
+      "id": "welcome",
+      "text": "Ahoj! Budeme hledat obrázky. Poslechni zadání a ťukni na obrázek."
+    },
+    {
+      "id": "praise-1",
+      "text": "Výborně!"
+    },
+    {
+      "id": "praise-2",
+      "text": "Přesně tak!"
+    },
+    {
+      "id": "praise-3",
+      "text": "Správně!"
+    },
+    {
+      "id": "praise-4",
+      "text": "Skvělé!"
+    },
+    {
+      "id": "praise-5",
+      "text": "Povedlo se!"
+    },
+    {
+      "id": "retry-1",
+      "text": "Zkus to znovu."
+    },
+    {
+      "id": "retry-2",
+      "text": "To není ono. Zkus to znovu."
+    },
+    {
+      "id": "retry-3",
+      "text": "Ještě jednou. Poslouchej."
+    },
+    {
+      "id": "retry-4",
+      "text": "Zkus jiný obrázek."
+    },
+    {
+      "id": "complete",
+      "text": "Hotovo! Našli jsme 16 slov."
+    },
+    {
+      "id": "quit",
+      "text": "Chceš skončit?"
+    },
+    {
+      "id": "quit-yes",
+      "text": "Ano"
+    },
+    {
+      "id": "quit-no",
+      "text": "Ne, hrát dál."
+    },
+    {
+      "id": "play",
+      "text": "Hrát"
+    },
+    {
+      "id": "again",
+      "text": "Znovu"
+    },
+    {
+      "id": "home",
+      "text": "Domů"
+    },
+    {
+      "id": "continue",
+      "text": "Pokračovat"
+    },
+    {
+      "id": "tap-for-sound",
+      "text": "Ťukni pro zvuk."
+    },
+    {
+      "id": "next-1",
+      "text": "Jdeme na další!"
+    },
+    {
+      "id": "next-2",
+      "text": "Zkusíme další."
+    },
+    {
+      "id": "next-3",
+      "text": "Tak co bude následovat?"
+    },
+    {
+      "id": "next-4",
+      "text": "Další hádanka!"
+    },
+    {
+      "id": "next-5",
+      "text": "A teď něco nového."
+    }
+  ]
+}
