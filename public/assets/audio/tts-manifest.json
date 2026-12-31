@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T22:11:37.540Z",
+  "generatedAt": "2026-12-31T16:10:42.217Z",
   "category": "protiklady",
   "provider": "mixed",
   "voice": "mixed",
@@ -1335,28 +1335,28 @@
     {
       "id": "kopec-desc-1",
       "kind": "word",
-      "text": "Je to vysoké místo, které se zvedá nad okolím. Není to rovina.",
+      "text": "Je to vysoké skalnaté místo, které se zvedá nad okolím. Není to rovina.",
       "file": "audio/priroda/kopec-desc-1.mp3",
-      "duration": 4.88,
-      "hash": "07317dce742580757f7bdbed2badfac5da9ba87cd9f832b537c1c269f0e34cf5",
+      "duration": 5.52,
+      "hash": "c0a92d4a14e0d2619f838dd4eacfab27c2ee016410c83a70032d1509cb54cc79",
       "provider": "elevenlabs",
       "model": "eleven_v4",
       "voice": "ddTFUOkzYhNsqPMyUMfA",
       "format": "mp3",
-      "bytes": 96163
+      "bytes": 106612
     },
     {
       "id": "kopec-desc-2",
       "kind": "word",
-      "text": "Vede na něj cesta do strmého stoupání.",
+      "text": "Vede na něj úzká cesta mezi velkými balvany do strmého stoupání.",
       "file": "audio/priroda/kopec-desc-2.mp3",
-      "duration": 3.2,
-      "hash": "5f0725e7e21935809efd9ea610ffb885b8b495dd5e4098887724565117c54481",
+      "duration": 5.2,
+      "hash": "32360aee1969eff63bc19a6f2ecd7a575a4403dc8cbcd6a2bc90ed3572396bac",
       "provider": "elevenlabs",
       "model": "eleven_v4",
       "voice": "ddTFUOkzYhNsqPMyUMfA",
       "format": "mp3",
-      "bytes": 69413
+      "bytes": 101596
     },
     {
       "id": "kopec-desc-3",
