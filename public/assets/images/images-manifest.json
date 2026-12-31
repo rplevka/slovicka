@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T22:11:38.463Z",
+  "generatedAt": "2026-12-31T16:00:33.428Z",
   "category": "mixed",
   "provider": "recraft",
   "model": "mixed",
@@ -677,11 +677,11 @@
       "label": "kopec",
       "file": "images/priroda/kopec.webp",
       "expectedFile": "images/priroda/kopec.webp",
-      "hash": "09df27bb7442a09b16113d567631b1079d7b98e6f064ffe490367c5df9f848ee",
-      "provider": "recraft",
-      "model": "mixed",
+      "hash": "e41f27169a2a896145112c0c3e6a28e67caef8d82839846676d971e0bfdbca3b",
+      "provider": "elevenlabs",
+      "model": "gemini-nano-banana-3",
       "status": "generated",
-      "bytes": 260186,
+      "bytes": 300212,
       "width": 1024,
       "height": 1024
     },
