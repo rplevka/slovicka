@@ -1,0 +1,1760 @@
+{
+  "version": 1,
+  "status": "draft",
+  "createdAt": "2027-01-01",
+  "note": "Návrh 16 nových karet pro každé ze 7 existujících témat. Zatím jen termíny, výzvy a popisy; obrázky a audio se generují až po schválení.",
+  "topics": [
+    {
+      "id": "zemedelske-stroje",
+      "name": "Farma",
+      "words": [
+        {
+          "id": "pole",
+          "label": "pole",
+          "kind": "podstatné jméno",
+          "lemma": "pole",
+          "prompt": "Kde je pole?",
+          "descriptions": [
+            "Je to velký kus země, který lidé obdělávají.",
+            "Roste na něm obilí, brambory nebo zelenina.",
+            "Bývá hnědé nebo zelené a táhne se až k obzoru."
+          ],
+          "fact": "Na poli rostou plodiny.",
+          "correct": "To je pole."
+        },
+        {
+          "id": "sad",
+          "label": "sad",
+          "kind": "podstatné jméno",
+          "lemma": "sad",
+          "prompt": "Kde je sad?",
+          "descriptions": [
+            "Je to místo, kde v řadách rostou ovocné stromy.",
+            "Na jaře je plný bílých květů a na podzim voní jablky.",
+            "Lidé sem chodí trhat ovoce."
+          ],
+          "fact": "V sadu rostou ovocné stromy.",
+          "correct": "To je sad."
+        },
+        {
+          "id": "staj",
+          "label": "stáj",
+          "kind": "podstatné jméno",
+          "lemma": "stáj",
+          "prompt": "Kde je stáj?",
+          "descriptions": [
+            "Je to budova, kde bydlí koně.",
+            "Uvnitř jsou dřevěné přepážky a seno.",
+            "Ve dne se z ní koně chodí pást na pastvu."
+          ],
+          "fact": "Ve stáji bydlí koně.",
+          "correct": "To je stáj."
+        },
+        {
+          "id": "ovcin",
+          "label": "ovčín",
+          "kind": "podstatné jméno",
+          "lemma": "ovčín",
+          "prompt": "Kde je ovčín?",
+          "descriptions": [
+            "Je to ohrazené místo, kde se schovávají ovce.",
+            "Má dřevěnou střechu a plot, za kterým je vidět stádo.",
+            "V noci v něm zvířata spí v bezpečí."
+          ],
+          "fact": "V ovčíně se schovávají ovce.",
+          "correct": "To je ovčín."
+        },
+        {
+          "id": "krava",
+          "label": "kráva",
+          "kind": "podstatné jméno",
+          "lemma": "kráva",
+          "prompt": "Kde je kráva?",
+          "descriptions": [
+            "Je to velké hospodářské zvíře s rohy a vemenem.",
+            "Pase se na louce a žvýká trávu.",
+            "Dává nám mléko a její mládě se jmenuje tele."
+          ],
+          "fact": "Kráva dává mléko.",
+          "correct": "To je kráva."
+        },
+        {
+          "id": "prase",
+          "label": "prase",
+          "kind": "podstatné jméno",
+          "lemma": "prase",
+          "prompt": "Kde je prase?",
+          "descriptions": [
+            "Je to růžové hospodářské zvíře s rypáčkem.",
+            "Má krátké nohy a zakroucený ocásek.",
+            "Miluje bláto a jeho mládě se jmenuje sele."
+          ],
+          "fact": "Prase má rypáček a rádo se válí v blátě.",
+          "correct": "To je prase."
+        },
+        {
+          "id": "ovce",
+          "label": "ovce",
+          "kind": "podstatné jméno",
+          "lemma": "ovce",
+          "prompt": "Kde je ovce?",
+          "descriptions": [
+            "Je to zvíře s hustou vlnou a kopýtky.",
+            "Pase se na louce a bečí.",
+            "Její vlna se stříhá na pletené svetry."
+          ],
+          "fact": "Ovce má vlnu, ze které se plete svetr.",
+          "correct": "To je ovce."
+        },
+        {
+          "id": "kun",
+          "label": "kůň",
+          "kind": "podstatné jméno",
+          "lemma": "kůň",
+          "prompt": "Kde je kůň?",
+          "descriptions": [
+            "Je to velké zvíře se čtyřmi nohami a dlouhým ocasem.",
+            "Má hřívu a lidé se na něm učí jezdit.",
+            "Jí seno i oves a v sedle vozí jezdce."
+          ],
+          "fact": "Kůň jezdí pod sedlem a jí seno.",
+          "correct": "To je kůň."
+        },
+        {
+          "id": "koza",
+          "label": "koza",
+          "kind": "podstatné jméno",
+          "lemma": "koza",
+          "prompt": "Kde je koza?",
+          "descriptions": [
+            "Je to zvíře s bradkou a rohy, které rádo skáče po kamenech.",
+            "Má krátkou srst a dává mléko.",
+            "Její mládě se jmenuje kůzle."
+          ],
+          "fact": "Koza dává mléko a ráda skáče.",
+          "correct": "To je koza."
+        },
+        {
+          "id": "slepice",
+          "label": "slepice",
+          "kind": "podstatné jméno",
+          "lemma": "slepice",
+          "prompt": "Kde je slepice?",
+          "descriptions": [
+            "Je to domácí pták, který snáší vejce.",
+            "Má červený hřebínek a zobáček.",
+            "Kvoká a její mládě je kuře."
+          ],
+          "fact": "Slepice snáší vejce.",
+          "correct": "To je slepice."
+        },
+        {
+          "id": "kachna",
+          "label": "kachna",
+          "kind": "podstatné jméno",
+          "lemma": "kachna",
+          "prompt": "Kde je kachna?",
+          "descriptions": [
+            "Je to vodní pták se širokým zobákem a plovacími blánami.",
+            "Plave po hladině a kejháká.",
+            "Její mládě se jmenuje káčátko."
+          ],
+          "fact": "Kachna plave a má široký zobák.",
+          "correct": "To je kachna."
+        },
+        {
+          "id": "jablon",
+          "label": "jabloň",
+          "kind": "podstatné jméno",
+          "lemma": "jabloň",
+          "prompt": "Kde je jabloň?",
+          "descriptions": [
+            "Je to ovocný strom s bílými květy na jaře.",
+            "Na podzim na něm visí červená jablka.",
+            "Roste na zahradě nebo v sadu a jeho dřevo je tvrdé."
+          ],
+          "fact": "Jabloň nese jablka.",
+          "correct": "To je jabloň."
+        },
+        {
+          "id": "slunecnice",
+          "label": "slunečnice",
+          "kind": "podstatné jméno",
+          "lemma": "slunečnice",
+          "prompt": "Kde je slunečnice?",
+          "descriptions": [
+            "Je to vysoká květina se žlutým kotoučem.",
+            "Otáčí se za sluncem a má velké zelené listy.",
+            "Na podzim z ní dozrávají semínka."
+          ],
+          "fact": "Slunečnice má žlutý květ a semínka.",
+          "correct": "To je slunečnice."
+        },
+        {
+          "id": "kukurice",
+          "label": "kukuřice",
+          "kind": "podstatné jméno",
+          "lemma": "kukuřice",
+          "prompt": "Kde je kukuřice?",
+          "descriptions": [
+            "Je to vysoká obilnina s dlouhými zelenými listy.",
+            "Na stéble visí žlutý klas ukrytý v zelených slupkách.",
+            "Z jejích zrnek se dělá popcorn nebo mouka."
+          ],
+          "fact": "Kukuřice má žlutá zrna v klasu.",
+          "correct": "To je kukuřice."
+        },
+        {
+          "id": "plot",
+          "label": "plot",
+          "kind": "podstatné jméno",
+          "lemma": "plot",
+          "prompt": "Kde je plot?",
+          "descriptions": [
+            "Je to ohrada z dřevěných latí nebo drátu kolem pozemku.",
+            "Drží zvířata uvnitř a návštěvníky venku.",
+            "Táhne se mezi sloupky a odděluje dvůr od cesty."
+          ],
+          "fact": "Plot odděluje pozemek od okolí.",
+          "correct": "To je plot."
+        },
+        {
+          "id": "brana",
+          "label": "brána",
+          "kind": "podstatné jméno",
+          "lemma": "brána",
+          "prompt": "Kde je brána?",
+          "descriptions": [
+            "Je to velký vchod do dvora nebo na pastvinu.",
+            "Bývá ze dřeva nebo kovu a dá se otevřít.",
+            "Branou projede velký stroj i stádo zvířat."
+          ],
+          "fact": "Brána se otvírá do dvora.",
+          "correct": "To je brána."
+        }
+      ]
+    },
+    {
+      "id": "doprava",
+      "name": "Doprava a cestování",
+      "words": [
+        {
+          "id": "zeleznicni-trat",
+          "label": "železniční trať",
+          "kind": "podstatné jméno",
+          "lemma": "trať",
+          "prompt": "Kde je železniční trať?",
+          "descriptions": [
+            "Je to dlouhá cesta se dvěma kovovými pásy položenými na pražcích.",
+            "Vede krajinou od nádraží k nádraží a jezdí po ní vlaky.",
+            "Někdy se stáčí do oblouku a někdy mizí v tunelu."
+          ],
+          "fact": "Po železniční trati jezdí vlaky.",
+          "correct": "To je železniční trať."
+        },
+        {
+          "id": "kolejnice",
+          "label": "kolejnice",
+          "kind": "podstatné jméno",
+          "lemma": "kolejnice",
+          "prompt": "Kde jsou kolejnice?",
+          "descriptions": [
+            "Jsou to dva lesklé kovové pásy, po kterých jedou vlaky.",
+            "Leží na dřevěných pražcích a drží kola ve stopě.",
+            "V zatáčce se stáčejí spolu s cestou."
+          ],
+          "fact": "Po kolejnicích jezdí vlak.",
+          "correct": "To jsou kolejnice.",
+          "reveal": "Ne, hledali jsme jiný obrázek. Tady jsou kolejnice."
+        },
+        {
+          "id": "troleje",
+          "label": "troleje",
+          "kind": "podstatné jméno",
+          "lemma": "trolej",
+          "prompt": "Kde jsou troleje?",
+          "descriptions": [
+            "Jsou to elektrické dráty natažené vysoko nad tramvajovou ulicí.",
+            "Visí mezi sloupky a přivádějí do vozidla proud.",
+            "Tramvaj se jich dotýká sběračem na střeše."
+          ],
+          "fact": "Troleje přivádějí proud tramvaji.",
+          "correct": "To jsou troleje.",
+          "reveal": "Ne, hledali jsme jiný obrázek. Tady jsou troleje."
+        },
+        {
+          "id": "krajnice",
+          "label": "krajnice",
+          "kind": "podstatné jméno",
+          "lemma": "krajnice",
+          "prompt": "Kde je krajnice?",
+          "descriptions": [
+            "Je to okraj silnice vedle jízdního pruhu.",
+            "Bývá hliněná nebo travnatá a auta na ní zastavují při poruše.",
+            "Odděluje asfalt od příkopu nebo pole."
+          ],
+          "fact": "Krajnice je okraj silnice.",
+          "correct": "To je krajnice."
+        },
+        {
+          "id": "svodidlo",
+          "label": "svodidlo",
+          "kind": "podstatné jméno",
+          "lemma": "svodidlo",
+          "prompt": "Kde je svodidlo?",
+          "descriptions": [
+            "Je to dlouhá kovová zábrana podél silnice.",
+            "Má vlnitý tvar a stojí na sloupcích.",
+            "Chrání auta před sjetím do příkopu."
+          ],
+          "fact": "Svodidlo chrání auta u silnice.",
+          "correct": "To je svodidlo."
+        },
+        {
+          "id": "viadukt",
+          "label": "viadukt",
+          "kind": "podstatné jméno",
+          "lemma": "viadukt",
+          "prompt": "Kde je viadukt?",
+          "descriptions": [
+            "Je to vysoký most na dlouhých pilířích.",
+            "Vede přes údolí nebo řeku a jezdí po něm vlaky či auta.",
+            "Jeho oblouky jsou vidět z velké dálky."
+          ],
+          "fact": "Viadukt vede vysoko přes údolí.",
+          "correct": "To je viadukt."
+        },
+        {
+          "id": "tunel",
+          "label": "tunel",
+          "kind": "podstatné jméno",
+          "lemma": "tunel",
+          "prompt": "Kde je tunel?",
+          "descriptions": [
+            "Je to podzemní chodba pro vlaky nebo auta.",
+            "Má na obou koncích velký vstup a uvnitř svítí lampy.",
+            "Prochází skálou nebo pod městem."
+          ],
+          "fact": "Tunelem projíždí vlak nebo auto.",
+          "correct": "To je tunel."
+        },
+        {
+          "id": "zeleznicni-prejezd",
+          "label": "železniční přejezd",
+          "kind": "podstatné jméno",
+          "lemma": "přejezd",
+          "prompt": "Kde je železniční přejezd?",
+          "descriptions": [
+            "Je to místo, kde se silnice kříží s kolejemi.",
+            "Stojí tam závory a blikající červená světla.",
+            "Auta musí zastavit, když se blíží vlak."
+          ],
+          "fact": "Na železničním přejezdu se kříží silnice s kolejemi.",
+          "correct": "To je železniční přejezd."
+        },
+        {
+          "id": "nastupiste",
+          "label": "nástupiště",
+          "kind": "podstatné jméno",
+          "lemma": "nástupiště",
+          "prompt": "Kde je nástupiště?",
+          "descriptions": [
+            "Je to vyvýšené místo u kolejí, kde lidé čekají na vlak.",
+            "Bývá zastřešené a jsou tam lavičky i tabule odjezdů.",
+            "Nastupuje se z něj do vagónů."
+          ],
+          "fact": "Na nástupišti lidé čekají na vlak.",
+          "correct": "To je nástupiště."
+        },
+        {
+          "id": "dalnice",
+          "label": "dálnice",
+          "kind": "podstatné jméno",
+          "lemma": "dálnice",
+          "prompt": "Kde je dálnice?",
+          "descriptions": [
+            "Je to široká silnice pro rychlou jízdu mezi městy.",
+            "Má více pruhů v každém směru a oddělené směry středovým pásem.",
+            "Vjíždí se na ni přes nájezd a nejsou na ní přechody pro chodce."
+          ],
+          "fact": "Po dálnici se jezdí rychle mezi městy.",
+          "correct": "To je dálnice."
+        },
+        {
+          "id": "cyklostezka",
+          "label": "cyklostezka",
+          "kind": "podstatné jméno",
+          "lemma": "cyklostezka",
+          "prompt": "Kde je cyklostezka?",
+          "descriptions": [
+            "Je to pruh určený pro jízdní kola.",
+            "Bývá oddělená od silnice a označuje se modrou tabulí s bílým kolem.",
+            "Jezdí se po ní bez aut a často vede parkem."
+          ],
+          "fact": "Cyklostezka je určená pro kola.",
+          "correct": "To je cyklostezka."
+        },
+        {
+          "id": "chodnik",
+          "label": "chodník",
+          "kind": "podstatné jméno",
+          "lemma": "chodník",
+          "prompt": "Kde je chodník?",
+          "descriptions": [
+            "Je to pruh pro pěší vedle silnice.",
+            "Bývá vydlážděný kostkami nebo asfaltový a oddělený obrubníkem.",
+            "Lidé po něm chodí do školy i na nákup."
+          ],
+          "fact": "Po chodníku chodí lidé pěšky.",
+          "correct": "To je chodník."
+        },
+        {
+          "id": "trajekt",
+          "label": "trajekt",
+          "kind": "podstatné jméno",
+          "lemma": "trajekt",
+          "prompt": "Kde je trajekt?",
+          "descriptions": [
+            "Je to velká loď, která převáží auta i lidi přes moře.",
+            "Má na palubě parkoviště a jezdí mezi přístavy.",
+            "Auta na něj najíždějí po rampě."
+          ],
+          "fact": "Trajekt převáží auta přes vodu.",
+          "correct": "To je trajekt."
+        },
+        {
+          "id": "lanovka",
+          "label": "lanovka",
+          "kind": "podstatné jméno",
+          "lemma": "lanovka",
+          "prompt": "Kde je lanovka?",
+          "descriptions": [
+            "Je to kabinka zavěšená na ocelovém laně.",
+            "Veze lidi nahoru na vrchol a zpátky dolů.",
+            "Jezdí mezi sloupy vysoko nad zemí."
+          ],
+          "fact": "Lanovka veze lidi nad horou.",
+          "correct": "To je lanovka."
+        },
+        {
+          "id": "motorka",
+          "label": "motorka",
+          "kind": "podstatné jméno",
+          "lemma": "motorka",
+          "prompt": "Kde je motorka?",
+          "descriptions": [
+            "Je to dvoukolové vozidlo s motorem.",
+            "Má řidítka, sedlo a výfuk; jezdí bez střechy.",
+            "Řidič nosí helmu a jezdí po silnici."
+          ],
+          "fact": "Motorka má motor a dvě kola.",
+          "correct": "To je motorka."
+        },
+        {
+          "id": "sanitka",
+          "label": "sanitka",
+          "kind": "podstatné jméno",
+          "lemma": "sanitka",
+          "prompt": "Kde je sanitka?",
+          "descriptions": [
+            "Je to bílé vozidlo s červenými pruhy a majáčkem.",
+            "Veze nemocné lidi do nemocnice.",
+            "Když spěchá, bliká a houká a ostatní jí uhýbají."
+          ],
+          "fact": "Sanitka veze lidi do nemocnice.",
+          "correct": "To je sanitka."
+        }
+      ]
+    },
+    {
+      "id": "priroda",
+      "name": "Příroda a počasí",
+      "words": [
+        {
+          "id": "potok",
+          "label": "potok",
+          "kind": "podstatné jméno",
+          "lemma": "potok",
+          "prompt": "Kde je potok?",
+          "descriptions": [
+            "Je to malý úzký proud vody, který teče mezi kameny.",
+            "Bývá mělčí než řeka a dá se přes něj snadno přeskočit.",
+            "Napájí ho pramen nebo déšť a teče do řeky."
+          ],
+          "fact": "Potok je malý proud vody.",
+          "correct": "To je potok."
+        },
+        {
+          "id": "jezero",
+          "label": "jezero",
+          "kind": "podstatné jméno",
+          "lemma": "jezero",
+          "prompt": "Kde je jezero?",
+          "descriptions": [
+            "Je to velká plocha stojaté vody obklopená břehy.",
+            "Může být hluboké a voda v něm je klidná.",
+            "Lidé se v něm koupou a jezdí po něm na lodičkách."
+          ],
+          "fact": "Jezero je velká plocha vody.",
+          "correct": "To je jezero."
+        },
+        {
+          "id": "vodopad",
+          "label": "vodopád",
+          "kind": "podstatné jméno",
+          "lemma": "vodopád",
+          "prompt": "Kde je vodopád?",
+          "descriptions": [
+            "Je to voda, která padá z výšky přes okraj skály.",
+            "Hlučně se tříští o kameny dole a tvoří mlhu.",
+            "Najdeš ho na horách, kde teče řeka přes sráz."
+          ],
+          "fact": "Vodopád padá z vysoké skály.",
+          "correct": "To je vodopád."
+        },
+        {
+          "id": "skala",
+          "label": "skála",
+          "kind": "podstatné jméno",
+          "lemma": "skála",
+          "prompt": "Kde je skála?",
+          "descriptions": [
+            "Je to vysoký pevný kamenitý útvar, který trčí nad okolím.",
+            "Může být hladká i rozpraskaná a roste na ní mech.",
+            "Horolezci po ní šplhají a sovy v ní hnízdí."
+          ],
+          "fact": "Skála je velký pevný kámen.",
+          "correct": "To je skála."
+        },
+        {
+          "id": "jeskyne",
+          "label": "jeskyně",
+          "kind": "podstatné jméno",
+          "lemma": "jeskyně",
+          "prompt": "Kde je jeskyně?",
+          "descriptions": [
+            "Je to dutý prostor uvnitř země nebo skály.",
+            "Je v ní tma, chladno a visí ze stropu kapky vody a krápníky.",
+            "Žijí v ní netopýři a dá se do ní vejít vchodem."
+          ],
+          "fact": "Jeskyně je dutý prostor v zemi.",
+          "correct": "To je jeskyně."
+        },
+        {
+          "id": "hora",
+          "label": "hora",
+          "kind": "podstatné jméno",
+          "lemma": "hora",
+          "prompt": "Kde je hora?",
+          "descriptions": [
+            "Je to vysoký vrchol, který se tyčí nad krajinou.",
+            "Na jejím vrcholu bývá zima a sníh i v létě.",
+            "Je vyšší a strmější než kopec."
+          ],
+          "fact": "Hora je vysoký vrchol se sněhem.",
+          "correct": "To je hora."
+        },
+        {
+          "id": "ostrov",
+          "label": "ostrov",
+          "kind": "podstatné jméno",
+          "lemma": "ostrov",
+          "prompt": "Kde je ostrov?",
+          "descriptions": [
+            "Je to kus země obklopený ze všech stran vodou.",
+            "Může na něm růst palma nebo stát maják.",
+            "Dá se na něj dostat lodí nebo letadlem."
+          ],
+          "fact": "Ostrov je země obklopená vodou.",
+          "correct": "To je ostrov."
+        },
+        {
+          "id": "more",
+          "label": "moře",
+          "kind": "podstatné jméno",
+          "lemma": "moře",
+          "prompt": "Kde je moře?",
+          "descriptions": [
+            "Je to velká slaná voda, která sahá až k obzoru.",
+            "Vlny se tříští o břeh a žijí v něm ryby i delfíni.",
+            "Lidé se v něm koupou a plavou v něm lodě."
+          ],
+          "fact": "Moře je velká slaná voda.",
+          "correct": "To je moře."
+        },
+        {
+          "id": "plaz",
+          "label": "pláž",
+          "kind": "podstatné jméno",
+          "lemma": "pláž",
+          "prompt": "Kde je pláž?",
+          "descriptions": [
+            "Je to písčitý nebo oblázkový břeh u vody.",
+            "Lidé se tam opalují, staví hrady z písku a koupou se.",
+            "Bývá plochá a omývá ji voda."
+          ],
+          "fact": "Pláž je písčitý břeh u vody.",
+          "correct": "To je pláž."
+        },
+        {
+          "id": "poust",
+          "label": "poušť",
+          "kind": "podstatné jméno",
+          "lemma": "poušť",
+          "prompt": "Kde je poušť?",
+          "descriptions": [
+            "Je to suché místo, kde skoro neprší.",
+            "Rostou tam kaktusy a přes den je velké horko.",
+            "Jsou tam písečné duny a žijí tam velbloudi."
+          ],
+          "fact": "V poušti je sucho a rostou tam kaktusy.",
+          "correct": "To je poušť."
+        },
+        {
+          "id": "strom",
+          "label": "strom",
+          "kind": "podstatné jméno",
+          "lemma": "strom",
+          "prompt": "Kde je strom?",
+          "descriptions": [
+            "Je to vysoká dřevina s kmenem a korunou z listí.",
+            "Na jaře může kvést a na podzim shazuje listy.",
+            "Ptáci na něm staví hnízda a lidé se v jeho stínu schovávají."
+          ],
+          "fact": "Strom má kmen, kořeny a korunu.",
+          "correct": "To je strom."
+        },
+        {
+          "id": "ker",
+          "label": "keř",
+          "kind": "podstatné jméno",
+          "lemma": "keř",
+          "prompt": "Kde je keř?",
+          "descriptions": [
+            "Je to nízká dřevina s mnoha větvemi od země.",
+            "Bývá hustý a na jaře má drobné květy nebo bobule.",
+            "Je nižší než strom a může v něm hnízdit pták."
+          ],
+          "fact": "Keř je nízká dřevina s větvemi.",
+          "correct": "To je keř."
+        },
+        {
+          "id": "motyl",
+          "label": "motýl",
+          "kind": "podstatné jméno",
+          "lemma": "motýl",
+          "prompt": "Kde je motýl?",
+          "descriptions": [
+            "Je to hmyz s velkými barevnými křídly.",
+            "Létá z květu na květ a hledá sladký nektar.",
+            "Housenka se zakuklí a pak se z kukly vylíhne."
+          ],
+          "fact": "Motýl má barevná křídla a saje nektar.",
+          "correct": "To je motýl."
+        },
+        {
+          "id": "vcela",
+          "label": "včela",
+          "kind": "podstatné jméno",
+          "lemma": "včela",
+          "prompt": "Kde je včela?",
+          "descriptions": [
+            "Je to malý létající hmyz s pruhovaným tělem.",
+            "Žije v úlu a sbírá nektar z květů.",
+            "Dělá med a umí píchnout žihadlem."
+          ],
+          "fact": "Včela sbírá nektar a dělá med.",
+          "correct": "To je včela."
+        },
+        {
+          "id": "mravenec",
+          "label": "mravenec",
+          "kind": "podstatné jméno",
+          "lemma": "mravenec",
+          "prompt": "Kde je mravenec?",
+          "descriptions": [
+            "Je to malý hmyz, který žije v mraveništi.",
+            "Má šest nohou a silná kusadla.",
+            "Nosí zrníčka a pracuje se svými kamarády."
+          ],
+          "fact": "Mravenec žije v mraveništi.",
+          "correct": "To je mravenec."
+        },
+        {
+          "id": "mlha",
+          "label": "mlha",
+          "kind": "podstatné jméno",
+          "lemma": "mlha",
+          "prompt": "Kde je mlha?",
+          "descriptions": [
+            "Je to hustý opar, který visí nízko nad zemí.",
+            "Když je venku, není vidět na krok.",
+            "Vzniká, když se vzduch ochladí a voda se srazí na drobné kapičky."
+          ],
+          "fact": "Mlha je hustý opar nízko nad zemí.",
+          "correct": "To je mlha."
+        }
+      ]
+    },
+    {
+      "id": "doma",
+      "name": "Doma a domácnost",
+      "words": [
+        {
+          "id": "postel",
+          "label": "postel",
+          "kind": "podstatné jméno",
+          "lemma": "postel",
+          "prompt": "Kde je postel?",
+          "descriptions": [
+            "Je to kus nábytku, na kterém se spí.",
+            "Má matraci a večer si na ni lehneš.",
+            "Stojí v ložnici a každou noc v ní spíš."
+          ],
+          "fact": "V posteli se spí.",
+          "correct": "To je postel."
+        },
+        {
+          "id": "stul",
+          "label": "stůl",
+          "kind": "podstatné jméno",
+          "lemma": "stůl",
+          "prompt": "Kde je stůl?",
+          "descriptions": [
+            "Je to kus nábytku s rovnou deskou a nohami.",
+            "Stojí v kuchyni nebo obývacím pokoji a dá se k němu posadit.",
+            "Klade se na něj jídlo, talíře nebo knížky."
+          ],
+          "fact": "Na stole se jí a pracuje.",
+          "correct": "To je stůl."
+        },
+        {
+          "id": "zidle",
+          "label": "židle",
+          "kind": "podstatné jméno",
+          "lemma": "židle",
+          "prompt": "Kde je židle?",
+          "descriptions": [
+            "Je to sedadlo pro jednoho člověka s opěradlem.",
+            "Má čtyři nohy a dá se k ní přisednout.",
+            "Stojí kolem stolu a používá se při jídle."
+          ],
+          "fact": "Na židli se sedí.",
+          "correct": "To je židle."
+        },
+        {
+          "id": "lampa",
+          "label": "lampa",
+          "kind": "podstatné jméno",
+          "lemma": "lampa",
+          "prompt": "Kde je lampa?",
+          "descriptions": [
+            "Je to svítidlo, které dává světlo do místnosti.",
+            "Bývá na stole nebo na stropě a rozsvítí se vypínačem.",
+            "Má žárovku a stínidlo, které mírní jas."
+          ],
+          "fact": "Lampa svítí v místnosti.",
+          "correct": "To je lampa."
+        },
+        {
+          "id": "zrcadlo",
+          "label": "zrcadlo",
+          "kind": "podstatné jméno",
+          "lemma": "zrcadlo",
+          "prompt": "Kde je zrcadlo?",
+          "descriptions": [
+            "Je to hladká skleněná plocha, která ukazuje odraz.",
+            "Visí na stěně nebo stojí na skříni.",
+            "Když se do něj podíváš, uvidíš v něm svůj obličej."
+          ],
+          "fact": "V zrcadle se vidíš.",
+          "correct": "To je zrcadlo."
+        },
+        {
+          "id": "police",
+          "label": "police",
+          "kind": "podstatné jméno",
+          "lemma": "police",
+          "prompt": "Kde je police?",
+          "descriptions": [
+            "Je to prkno připevněné ke zdi, na které se dávají věci.",
+            "Stojí na ní knížky, hračky nebo květináče.",
+            "Bývá jich několik nad sebou a udrží i těžké předměty."
+          ],
+          "fact": "Na polici se skladují věci.",
+          "correct": "To je police."
+        },
+        {
+          "id": "dvere",
+          "label": "dveře",
+          "kind": "podstatné jméno",
+          "lemma": "dveře",
+          "prompt": "Kde jsou dveře?",
+          "descriptions": [
+            "Jsou to velké desky v rámu, které zavírají vchod.",
+            "Mají kliku a otevírají se do místnosti nebo ven.",
+            "Když jsou otevřené, můžeš projít dál."
+          ],
+          "fact": "Dveřmi se vchází do místnosti.",
+          "correct": "To jsou dveře.",
+          "reveal": "Ne, hledali jsme jiný obrázek. Tady jsou dveře."
+        },
+        {
+          "id": "okno",
+          "label": "okno",
+          "kind": "podstatné jméno",
+          "lemma": "okno",
+          "prompt": "Kde je okno?",
+          "descriptions": [
+            "Je to otvor ve zdi vyplněný sklem.",
+            "Denní světlo jím proudí dovnitř a je vidět ven.",
+            "Bývá v rámu a dá se otevřít na větrání."
+          ],
+          "fact": "Oknem se díváme ven a svítí jím světlo.",
+          "correct": "To je okno."
+        },
+        {
+          "id": "lednice",
+          "label": "lednice",
+          "kind": "podstatné jméno",
+          "lemma": "lednice",
+          "prompt": "Kde je lednice?",
+          "descriptions": [
+            "Je to vysoká bílá skříň, která udržuje potraviny v chladu.",
+            "Uvnitř jsou police a zásuvky na zeleninu.",
+            "Má dvířka s magnety a na horní polici bývá máslo."
+          ],
+          "fact": "V lednici je zima a potraviny vydrží čerstvé.",
+          "correct": "To je lednice."
+        },
+        {
+          "id": "sporak",
+          "label": "sporák",
+          "kind": "podstatné jméno",
+          "lemma": "sporák",
+          "prompt": "Kde je sporák?",
+          "descriptions": [
+            "Je to kuchyňský spotřebič, na kterém se vaří.",
+            "Má hořáky nebo plotýnky a troubu pod nimi.",
+            "Bývá bílý nebo nerezový a ovládá se knoflíky."
+          ],
+          "fact": "Na sporáku se vaří a peče.",
+          "correct": "To je sporák."
+        },
+        {
+          "id": "drez",
+          "label": "dřez",
+          "kind": "podstatné jméno",
+          "lemma": "dřez",
+          "prompt": "Kde je dřez?",
+          "descriptions": [
+            "Je to velká nádoba s vodovodní baterií v kuchyni.",
+            "Myje se v něm nádobí a odtéká odtud voda do potrubí.",
+            "Bývá nerezový a stojí pod kuchyňskou deskou."
+          ],
+          "fact": "Ve dřezu se myje nádobí.",
+          "correct": "To je dřez."
+        },
+        {
+          "id": "konvice",
+          "label": "konvice",
+          "kind": "podstatné jméno",
+          "lemma": "konvice",
+          "prompt": "Kde je konvice?",
+          "descriptions": [
+            "Je to nádoba na vaření vody s uchem a hubičkou.",
+            "Bývá na sporáku nebo elektrická na lince.",
+            "Když se v ní voda vaří, píská a syčí."
+          ],
+          "fact": "V konvici se vaří voda.",
+          "correct": "To je konvice."
+        },
+        {
+          "id": "hodiny",
+          "label": "hodiny",
+          "kind": "podstatné jméno",
+          "lemma": "hodiny",
+          "prompt": "Kde jsou hodiny?",
+          "descriptions": [
+            "Jsou to zařízení, které ukazuje čas.",
+            "Mají ručičky nebo digitální čísla a visí na stěně.",
+            "Ráno zvoní budík a večer je vidíš na věži."
+          ],
+          "fact": "Hodiny ukazují čas.",
+          "correct": "To jsou hodiny.",
+          "reveal": "Ne, hledali jsme jiný obrázek. Tady jsou hodiny."
+        },
+        {
+          "id": "zehlicka",
+          "label": "žehlička",
+          "kind": "podstatné jméno",
+          "lemma": "žehlička",
+          "prompt": "Kde je žehlička?",
+          "descriptions": [
+            "Je to malý spotřebič s horkou plochou, který vyhladí prádlo.",
+            "Má rukojeť a páru, která vyhladí i hluboké záhyby.",
+            "V kabelu do ní teče proud a po použití se nechá vychladnout."
+          ],
+          "fact": "Žehlička vyhladí pomačkané prádlo.",
+          "correct": "To je žehlička."
+        },
+        {
+          "id": "vesak",
+          "label": "věšák",
+          "kind": "podstatné jméno",
+          "lemma": "věšák",
+          "prompt": "Kde je věšák?",
+          "descriptions": [
+            "Je to stojan s háčky, na který se zavěšuje oblečení.",
+            "Stojí u dveří a visí na něm kabáty a čepice.",
+            "Bývá dřevěný nebo kovový a má několik ramen."
+          ],
+          "fact": "Na věšák se věší kabáty.",
+          "correct": "To je věšák."
+        },
+        {
+          "id": "zehlici-prkno",
+          "label": "žehlicí prkno",
+          "kind": "podstatné jméno",
+          "lemma": "žehlicí prkno",
+          "prompt": "Kde je žehlicí prkno?",
+          "descriptions": [
+            "Je to úzká deska potažená látkou, na které se žehlí.",
+            "Dá se rozložit a má kovové nohy.",
+            "Stojí v koupelně nebo v komoře a po použití se dá složit."
+          ],
+          "fact": "Na žehlicím prkně se žehlí.",
+          "correct": "To je žehlicí prkno."
+        }
+      ]
+    },
+    {
+      "id": "jidlo",
+      "name": "Jídlo a vaření",
+      "words": [
+        {
+          "id": "jablko",
+          "label": "jablko",
+          "kind": "podstatné jméno",
+          "lemma": "jablko",
+          "prompt": "Kde je jablko?",
+          "descriptions": [
+            "Je to kulaté ovoce, které roste na stromě.",
+            "Bývá červené, zelené nebo žluté a uvnitř má jadřinec a semínka.",
+            "Dá se sníst syrové, upéct do koláče nebo vylisovat na džus."
+          ],
+          "fact": "Jablko roste na stromě a je to ovoce.",
+          "correct": "To je jablko."
+        },
+        {
+          "id": "banan",
+          "label": "banán",
+          "kind": "podstatné jméno",
+          "lemma": "banán",
+          "prompt": "Kde je banán?",
+          "descriptions": [
+            "Je to dlouhé žluté ovoce se slupkou.",
+            "Roste v teplých zemích ve velkých trsech.",
+            "Oloupe se a uvnitř je bílá sladká dužina."
+          ],
+          "fact": "Banán je žluté tropické ovoce.",
+          "correct": "To je banán."
+        },
+        {
+          "id": "hruska",
+          "label": "hruška",
+          "kind": "podstatné jméno",
+          "lemma": "hruška",
+          "prompt": "Kde je hruška?",
+          "descriptions": [
+            "Je to ovoce ve tvaru zvonku, které roste na stromě.",
+            "Bývá žlutá nebo zelená a má sladkou šťavnatou dužinu.",
+            "Často se z ní dělá kompot nebo čaj."
+          ],
+          "fact": "Hruška má tvar zvonku a sladkou dužinu.",
+          "correct": "To je hruška."
+        },
+        {
+          "id": "rajce",
+          "label": "rajče",
+          "kind": "podstatné jméno",
+          "lemma": "rajče",
+          "prompt": "Kde je rajče?",
+          "descriptions": [
+            "Je to kulatý červený plod, který roste na keříku.",
+            "Má uvnitř šťavnatou dužinu se semínky.",
+            "Používá se do salátu, na chléb nebo do omáčky."
+          ],
+          "fact": "Rajče je červený plod, který se přidává do salátu.",
+          "correct": "To je rajče."
+        },
+        {
+          "id": "okurka",
+          "label": "okurka",
+          "kind": "podstatné jméno",
+          "lemma": "okurka",
+          "prompt": "Kde je okurka?",
+          "descriptions": [
+            "Je to dlouhá zelená zelenina s vodnatou dužinou.",
+            "Má na povrchu hrubou slupku nebo drobné puchýřky.",
+            "Krájí se do salátu a nakládá se do sladkokyselého nálevu."
+          ],
+          "fact": "Okurka je dlouhá zelená zelenina.",
+          "correct": "To je okurka."
+        },
+        {
+          "id": "brambora",
+          "label": "brambora",
+          "kind": "podstatné jméno",
+          "lemma": "brambora",
+          "prompt": "Kde je brambora?",
+          "descriptions": [
+            "Je to hlíza, která roste v zemi a má hnědou slupku.",
+            "Uvnitř je bílá nebo žlutá a dá se vařit, péct i smažit.",
+            "Dělá se z ní kaše, hranolky nebo bramborový salát."
+          ],
+          "fact": "Brambora roste v zemi a dá se uvařit.",
+          "correct": "To je brambora."
+        },
+        {
+          "id": "vejce",
+          "label": "vejce",
+          "kind": "podstatné jméno",
+          "lemma": "vejce",
+          "prompt": "Kde je vejce?",
+          "descriptions": [
+            "Je to oválný předmět se skořápkou, který snáší slepice.",
+            "Uvnitř má žloutek a bílek.",
+            "Vaří se nebo se z něj dělá omeleta a míchaná vajíčka."
+          ],
+          "fact": "Vejce snáší slepice a uvnitř je žloutek.",
+          "correct": "To je vejce."
+        },
+        {
+          "id": "chleb",
+          "label": "chléb",
+          "kind": "podstatné jméno",
+          "lemma": "chléb",
+          "prompt": "Kde je chléb?",
+          "descriptions": [
+            "Je to pečivo z mouky, které se peče v peci.",
+            "Má křupavou kůrku a měkkou střídku.",
+            "Krájí se na plátky a maže se máslem."
+          ],
+          "fact": "Chléb se peče z mouky a krájí na plátky.",
+          "correct": "To je chléb."
+        },
+        {
+          "id": "maslo",
+          "label": "máslo",
+          "kind": "podstatné jméno",
+          "lemma": "máslo",
+          "prompt": "Kde je máslo?",
+          "descriptions": [
+            "Je to žlutý mléčný výrobek, který se maže na chléb.",
+            "Bývá v kostce nebo v kelímku a v chladu je tvrdý.",
+            "Při pokojové teplotě měkne a dá se mazat."
+          ],
+          "fact": "Máslo se vyrábí z mléka a maže se na chléb.",
+          "correct": "To je máslo."
+        },
+        {
+          "id": "mleko",
+          "label": "mléko",
+          "kind": "podstatné jméno",
+          "lemma": "mléko",
+          "prompt": "Kde je mléko?",
+          "descriptions": [
+            "Je to bílý nápoj, který dává kráva.",
+            "Bývá v krabici nebo v láhvi a v lednici vydrží.",
+            "Pije se ke snídani a dělají se z něj mléčné výrobky."
+          ],
+          "fact": "Mléko je bílý nápoj od krávy.",
+          "correct": "To je mléko."
+        },
+        {
+          "id": "ryze",
+          "label": "rýže",
+          "kind": "podstatné jméno",
+          "lemma": "rýže",
+          "prompt": "Kde je rýže?",
+          "descriptions": [
+            "Jsou to drobná bílá zrnka, která se vaří ve vodě.",
+            "Roste na polích zaplavených vodou v teplých zemích.",
+            "Podává se jako příloha k masu nebo v rizotu."
+          ],
+          "fact": "Rýže jsou bílá zrnka, která se vaří.",
+          "correct": "To je rýže."
+        },
+        {
+          "id": "testoviny",
+          "label": "těstoviny",
+          "kind": "podstatné jméno",
+          "lemma": "těstoviny",
+          "prompt": "Kde jsou těstoviny?",
+          "descriptions": [
+            "Jsou to kousky těsta ve tvaru nudlí, šroubků nebo mašliček.",
+            "Vaří se v osolené vodě a podávají se s omáčkou.",
+            "Bývají žluté a v krabici vydrží dlouho."
+          ],
+          "fact": "Těstoviny se vaří v osolené vodě.",
+          "correct": "To jsou těstoviny.",
+          "reveal": "Ne, hledali jsme jiný obrázek. Tady jsou těstoviny."
+        },
+        {
+          "id": "misa",
+          "label": "mísa",
+          "kind": "podstatné jméno",
+          "lemma": "mísa",
+          "prompt": "Kde je mísa?",
+          "descriptions": [
+            "Je to hluboká nádoba na polévku, salát nebo ovoce.",
+            "Má kulatý tvar a bývá keramická nebo skleněná.",
+            "Na stole se z ní nabírá jídlo lžící."
+          ],
+          "fact": "V míse se podává polévka nebo salát.",
+          "correct": "To je mísa."
+        },
+        {
+          "id": "nuz",
+          "label": "nůž",
+          "kind": "podstatné jméno",
+          "lemma": "nůž",
+          "prompt": "Kde je nůž?",
+          "descriptions": [
+            "Je to kuchyňský nástroj s ostrým ostřím a rukojetí.",
+            "Krájí se jim chléb, zelenina i maso.",
+            "Musí se držet za rukojeť a nikdy se s ním nemává."
+          ],
+          "fact": "Nožem se krájí jídlo.",
+          "correct": "To je nůž."
+        },
+        {
+          "id": "lzice",
+          "label": "lžíce",
+          "kind": "podstatné jméno",
+          "lemma": "lžíce",
+          "prompt": "Kde je lžíce?",
+          "descriptions": [
+            "Je to příbor s úzkou rukojetí a mělkým kulatým koncem.",
+            "Používá se k jídlu polévky nebo jogurtu.",
+            "Bývá kovová a leží vedle vidličky."
+          ],
+          "fact": "Lžící se jí polévka.",
+          "correct": "To je lžíce."
+        },
+        {
+          "id": "naberacka",
+          "label": "naběračka",
+          "kind": "podstatné jméno",
+          "lemma": "naběračka",
+          "prompt": "Kde je naběračka?",
+          "descriptions": [
+            "Je to velká hluboká lžíce s dlouhou rukojetí.",
+            "Používá se k nalévání polévky z hrnce do misek.",
+            "Bývá kovová nebo plastová a visí u sporáku."
+          ],
+          "fact": "Naběračkou se nalévá polévka.",
+          "correct": "To je naběračka."
+        }
+      ]
+    },
+    {
+      "id": "obleceni",
+      "name": "Oblečení a oblékání",
+      "words": [
+        {
+          "id": "svetr",
+          "label": "svetr",
+          "kind": "podstatné jméno",
+          "lemma": "svetr",
+          "prompt": "Kde je svetr?",
+          "descriptions": [
+            "Je to teplý kus oblečení s dlouhými rukávy, který se navléká přes hlavu.",
+            "Bývá pletený z vlny nebo bavlny a má žebrované okraje.",
+            "Hodí se na chladné dny a nosí se pod kabátem."
+          ],
+          "fact": "Svetr je teplý pletený kus oblečení.",
+          "correct": "To je svetr."
+        },
+        {
+          "id": "kabat",
+          "label": "kabát",
+          "kind": "podstatné jméno",
+          "lemma": "kabát",
+          "prompt": "Kde je kabát?",
+          "descriptions": [
+            "Je to svrchní kus oblečení s dlouhými rukávy a knoflíky.",
+            "Nosí se přes svetr nebo košili v chladném počasí.",
+            "Bývá delší než bunda a sahá pod zadek."
+          ],
+          "fact": "Kabát se obléká přes ostatní oblečení.",
+          "correct": "To je kabát."
+        },
+        {
+          "id": "kratasy",
+          "label": "kraťasy",
+          "kind": "podstatné jméno",
+          "lemma": "kraťasy",
+          "prompt": "Kde jsou kraťasy?",
+          "descriptions": [
+            "Jsou to krátké kalhoty, které končí nad koleny.",
+            "Nosí se v létě a mají dvě nohavice a kapsy.",
+            "Bývají z bavlny nebo plátna a chladí nohy."
+          ],
+          "fact": "Kraťasy jsou krátké kalhoty na léto.",
+          "correct": "To jsou kraťasy.",
+          "reveal": "Ne, hledali jsme jiný obrázek. Tady jsou kraťasy."
+        },
+        {
+          "id": "overal",
+          "label": "overal",
+          "kind": "podstatné jméno",
+          "lemma": "overal",
+          "prompt": "Kde je overal?",
+          "descriptions": [
+            "Je to jednodílný kus oblečení, který spojuje kalhoty s náprsenkou a ramínky.",
+            "Navléká se přes hlavu nebo se zapíná na ramínkách.",
+            "Často ho nosí děti na hraní nebo dělníci při práci."
+          ],
+          "fact": "Overal spojuje kalhoty a vršek dohromady.",
+          "correct": "To je overal."
+        },
+        {
+          "id": "pyzamo",
+          "label": "pyžamo",
+          "kind": "podstatné jméno",
+          "lemma": "pyžamo",
+          "prompt": "Kde je pyžamo?",
+          "descriptions": [
+            "Je to pohodlné oblečení na spaní.",
+            "Skládá se z trička a kalhot nebo z jednodílné kombinézy.",
+            "Obléká se večer před spaním a bývá měkké a teplé."
+          ],
+          "fact": "Pyžamo se nosí v posteli při spaní.",
+          "correct": "To je pyžamo."
+        },
+        {
+          "id": "plavky",
+          "label": "plavky",
+          "kind": "podstatné jméno",
+          "lemma": "plavky",
+          "prompt": "Kde jsou plavky?",
+          "descriptions": [
+            "Jsou to kusy oblečení určené do vody.",
+            "Nosí se v bazénu nebo na pláži a nevsakují vodu.",
+            "Bývají barevné, přesně obepínají tělo a v bazénu neplandají."
+          ],
+          "fact": "Plavky se nosí k vodě a do bazénu.",
+          "correct": "To jsou plavky.",
+          "reveal": "Ne, hledali jsme jiný obrázek. Tady jsou plavky."
+        },
+        {
+          "id": "boty",
+          "label": "boty",
+          "kind": "podstatné jméno",
+          "lemma": "boty",
+          "prompt": "Kde jsou boty?",
+          "descriptions": [
+            "Jsou to kusy oblečení na nohy, které chrání chodidla.",
+            "Mají podrážku a svršek a nazouvají se na nohy.",
+            "Nosí se venku na chůzi a bývají kožené nebo látkové."
+          ],
+          "fact": "Boty chrání nohy při chůzi.",
+          "correct": "To jsou boty.",
+          "reveal": "Ne, hledali jsme jiný obrázek. Tady jsou boty."
+        },
+        {
+          "id": "sandaly",
+          "label": "sandály",
+          "kind": "podstatné jméno",
+          "lemma": "sandály",
+          "prompt": "Kde jsou sandály?",
+          "descriptions": [
+            "Jsou to otevřené letní boty s pásky přes nárt.",
+            "V horku se v nich noha nepotí.",
+            "Nosí se k šatům i ke krátkým kalhotám."
+          ],
+          "fact": "Sandály jsou otevřené boty na léto.",
+          "correct": "To jsou sandály.",
+          "reveal": "Ne, hledali jsme jiný obrázek. Tady jsou sandály."
+        },
+        {
+          "id": "holinky",
+          "label": "holínky",
+          "kind": "podstatné jméno",
+          "lemma": "holínky",
+          "prompt": "Kde jsou holínky?",
+          "descriptions": [
+            "Jsou to vysoké gumové boty sahající pod kolena.",
+            "Nepromoknou, takže se v nich dá chodit bahnem a loužemi.",
+            "Navlékají se v dešti a snadno se z nich vyleje voda."
+          ],
+          "fact": "Holínky drží nohy v suchu v dešti.",
+          "correct": "To jsou holínky.",
+          "reveal": "Ne, hledali jsme jiný obrázek. Tady jsou holínky."
+        },
+        {
+          "id": "tenisky",
+          "label": "tenisky",
+          "kind": "podstatné jméno",
+          "lemma": "tenisky",
+          "prompt": "Kde jsou tenisky?",
+          "descriptions": [
+            "Jsou to pohodlné sportovní boty se šněrováním.",
+            "Mají měkkou podrážku a nosí se na hřiště i do školy.",
+            "Bývají bílé nebo barevné a dobře drží na noze."
+          ],
+          "fact": "Tenisky jsou sportovní boty se šněrováním.",
+          "correct": "To jsou tenisky.",
+          "reveal": "Ne, hledali jsme jiný obrázek. Tady jsou tenisky."
+        },
+        {
+          "id": "klobouk",
+          "label": "klobouk",
+          "kind": "podstatné jméno",
+          "lemma": "klobouk",
+          "prompt": "Kde je klobouk?",
+          "descriptions": [
+            "Je to pokrývka hlavy s kulatou korunou a širokou krempou.",
+            "Nosí se v létě proti slunci a bývá slaměný nebo plstěný.",
+            "Na rozdíl od čepice není pletený a má pevný okraj."
+          ],
+          "fact": "Klobouk je pokrývka hlavy se širokou krempou.",
+          "correct": "To je klobouk."
+        },
+        {
+          "id": "kravata",
+          "label": "kravata",
+          "kind": "podstatné jméno",
+          "lemma": "kravata",
+          "prompt": "Kde je kravata?",
+          "descriptions": [
+            "Je to úzký pruh látky, který se uváže kolem krku.",
+            "Visí dolů po košili a nosí se k obleku.",
+            "Bývá z hedvábí nebo polyesteru a má vzor či jednobarevnou barvu."
+          ],
+          "fact": "Kravata se uváže kolem krku ke košili.",
+          "correct": "To je kravata."
+        },
+        {
+          "id": "naramek",
+          "label": "náramek",
+          "kind": "podstatné jméno",
+          "lemma": "náramek",
+          "prompt": "Kde je náramek?",
+          "descriptions": [
+            "Je to šperk, který se nosí kolem zápěstí.",
+            "Bývá z korálků, kovu nebo kůže a může mít přívěsek.",
+            "Navléká se na ruku a často cinká."
+          ],
+          "fact": "Náramek se nosí na zápěstí.",
+          "correct": "To je náramek."
+        },
+        {
+          "id": "prsten",
+          "label": "prsten",
+          "kind": "podstatné jméno",
+          "lemma": "prsten",
+          "prompt": "Kde je prsten?",
+          "descriptions": [
+            "Je to malý kovový šperk, který se navléká na prst.",
+            "Bývá stříbrný nebo zlatý a často má kamínek.",
+            "Nosí se na ruce a symbolizuje slib nebo přátelství."
+          ],
+          "fact": "Prsten se nosí na prstu.",
+          "correct": "To je prsten."
+        },
+        {
+          "id": "bryle",
+          "label": "brýle",
+          "kind": "podstatné jméno",
+          "lemma": "brýle",
+          "prompt": "Kde jsou brýle?",
+          "descriptions": [
+            "Jsou to dvě skla v rámu, která se nasazují na nos.",
+            "Pomáhají lidem, kteří špatně vidí, vidět ostřeji.",
+            "Mají tenké obloučky, které se opřou o uši, a dají se otřít hadříkem."
+          ],
+          "fact": "Brýle pomáhají vidět a nosí se na nose.",
+          "correct": "To jsou brýle.",
+          "reveal": "Ne, hledali jsme jiný obrázek. Tady jsou brýle."
+        },
+        {
+          "id": "batoh",
+          "label": "batoh",
+          "kind": "podstatné jméno",
+          "lemma": "batoh",
+          "prompt": "Kde je batoh?",
+          "descriptions": [
+            "Je to taška na záda, která má dva popruhy.",
+            "Nosí se v něm knížky do školy nebo věci na výlet.",
+            "Bývá z látky a na zádech ho drží ramenní popruhy."
+          ],
+          "fact": "Batoh se nosí na zádech.",
+          "correct": "To je batoh."
+        }
+      ]
+    },
+    {
+      "id": "protiklady",
+      "name": "Protiklady",
+      "words": [
+        {
+          "id": "siroka-cesta",
+          "label": "široká cesta",
+          "kind": "přídavné jméno",
+          "wordType": "adjective",
+          "lemma": "široký",
+          "prompt": "Najdi protiklad k úzké cestě.",
+          "promptVariants": [
+            "Který obrázek je opakem úzké cesty?",
+            "Ukaž mi opačný obrázek k úzké cestě.",
+            "Co je protikladem úzké cesty?"
+          ],
+          "descriptions": [
+            "Je to silnice, po které se vedle sebe pohodlně vyhnou tři auta.",
+            "Má několik jízdních pruhů v každém směru a velký prostor pro chodce.",
+            "I velké náklaďáky se na ni vejdou vedle sebe a zbude ještě místo."
+          ],
+          "fact": "Široká cesta má dost místa pro několik aut vedle sebe.",
+          "correct": "To je široká cesta.",
+          "note": "Opačná šířka: široká cesta pojme několik aut vedle sebe, úzká sotva jedno.",
+          "oppositeId": "uzka-cesta"
+        },
+        {
+          "id": "uzka-cesta",
+          "label": "úzká cesta",
+          "kind": "přídavné jméno",
+          "wordType": "adjective",
+          "lemma": "úzký",
+          "prompt": "Najdi protiklad k široké cestě.",
+          "promptVariants": [
+            "Který obrázek je opakem široké cesty?",
+            "Ukaž mi opačný obrázek k široké cestě.",
+            "Co je protikladem široké cesty?"
+          ],
+          "descriptions": [
+            "Je to cesta, po které se vedle sebe nevejdou dvě auta.",
+            "Má jen jeden malý pruh a po stranách téměř žádné místo.",
+            "Chodec musí uskočit do trávy, když jede auto."
+          ],
+          "fact": "Úzká cesta má jen málo místa.",
+          "correct": "To je úzká cesta.",
+          "note": "Opačná šířka: široká cesta pojme několik aut vedle sebe, úzká sotva jedno.",
+          "oppositeId": "siroka-cesta"
+        },
+        {
+          "id": "plny-kos",
+          "label": "plný koš",
+          "kind": "přídavné jméno",
+          "wordType": "adjective",
+          "lemma": "plný",
+          "prompt": "Najdi protiklad k prázdnému koši.",
+          "promptVariants": [
+            "Který obrázek je opakem prázdného koše?",
+            "Ukaž mi opačný obrázek k prázdnému koši.",
+            "Co je protikladem prázdného koše?"
+          ],
+          "descriptions": [
+            "Je to košík, který je až po okraj naplněný jablky a hruškami.",
+            "Zelenina i ovoce z něj přetékají a nedá se nic přidat.",
+            "Je v něm tolik věcí, že se sotva vejdou."
+          ],
+          "fact": "Plný koš je naplněný až po okraj.",
+          "correct": "To je plný koš.",
+          "note": "Opačný obsah: plný koš přetéká, prázdný koš je zející a prázdný.",
+          "oppositeId": "prazdny-kos"
+        },
+        {
+          "id": "prazdny-kos",
+          "label": "prázdný koš",
+          "kind": "přídavné jméno",
+          "wordType": "adjective",
+          "lemma": "prázdný",
+          "prompt": "Najdi protiklad k plnému koši.",
+          "promptVariants": [
+            "Který obrázek je opakem plného koše?",
+            "Ukaž mi opačný obrázek k plnému koši.",
+            "Co je protikladem plného koše?"
+          ],
+          "descriptions": [
+            "Je to košík, ve kterém nic není a jeho dno je vidět.",
+            "Je celý volný a dá se do něj ještě všechno naložit.",
+            "Nic v něm neleží a je připravený k naplnění."
+          ],
+          "fact": "Prázdný koš je bez obsahu.",
+          "correct": "To je prázdný koš.",
+          "note": "Opačný obsah: plný koš přetéká, prázdný koš je zející a prázdný.",
+          "oppositeId": "plny-kos"
+        },
+        {
+          "id": "stary-dum",
+          "label": "starý dům",
+          "kind": "přídavné jméno",
+          "wordType": "adjective",
+          "lemma": "starý",
+          "prompt": "Najdi protiklad k novému domu.",
+          "promptVariants": [
+            "Který obrázek je opakem nového domu?",
+            "Ukaž mi opačný obrázek k novému domu.",
+            "Co je protikladem nového domu?"
+          ],
+          "descriptions": [
+            "Je to budova, která tu stojí už mnoho let.",
+            "Má oprýskanou fasádu, starobylá dřevěná okna a křivou střechu.",
+            "Kolem něj rostou velké stromy a v základech jsou vidět praskliny."
+          ],
+          "fact": "Starý dům pamatuje mnoho generací.",
+          "correct": "To je starý dům.",
+          "note": "Opačné stáří domu: starý dům je opotřebovaný, nový dům je čerstvě dostavěný.",
+          "oppositeId": "novy-dum"
+        },
+        {
+          "id": "novy-dum",
+          "label": "nový dům",
+          "kind": "přídavné jméno",
+          "wordType": "adjective",
+          "lemma": "nový",
+          "prompt": "Najdi protiklad k starému domu.",
+          "promptVariants": [
+            "Který obrázek je opakem starého domu?",
+            "Ukaž mi opačný obrázek k starému domu.",
+            "Co je protikladem starého domu?"
+          ],
+          "descriptions": [
+            "Je to budova, kterou právě postavili a ještě voní barvou.",
+            "Má hladkou fasádu, čistá lesklá okna a rovnou střechu.",
+            "Kolem něj ještě není vzrostlý trávník, jen čerstvá hlína."
+          ],
+          "fact": "Nový dům je čerstvě postavený.",
+          "correct": "To je nový dům.",
+          "note": "Opačné stáří domu: starý dům je opotřebovaný, nový dům je čerstvě dostavěný.",
+          "oppositeId": "stary-dum"
+        },
+        {
+          "id": "otevrene-dvere",
+          "label": "otevřené dveře",
+          "kind": "přídavné jméno",
+          "wordType": "adjective",
+          "lemma": "otevřený",
+          "prompt": "Najdi protiklad k zavřeným dveřím.",
+          "promptVariants": [
+            "Který obrázek je opakem zavřených dveří?",
+            "Ukaž mi opačný obrázek k zavřeným dveřím.",
+            "Co je protikladem zavřených dveří?"
+          ],
+          "descriptions": [
+            "Jsou to dveře, které jsou dokořán a je vidět do místnosti.",
+            "Projde jimi dovnitř každý, kdo přijde na návštěvu.",
+            "Křídlo je odklopené stranou a do pokoje proudí vzduch."
+          ],
+          "fact": "Otevřené dveře pustí do místnosti.",
+          "correct": "To jsou otevřené dveře.",
+          "note": "Opačný stav dveří: otevřené pouštějí dovnitř, zavřené tvoří pevnou bariéru.",
+          "oppositeId": "zavrene-dvere",
+          "reveal": "Ne, hledali jsme jiný obrázek. Tady jsou otevřené dveře."
+        },
+        {
+          "id": "zavrene-dvere",
+          "label": "zavřené dveře",
+          "kind": "přídavné jméno",
+          "wordType": "adjective",
+          "lemma": "zavřený",
+          "prompt": "Najdi protiklad k otevřeným dveřím.",
+          "promptVariants": [
+            "Který obrázek je opakem otevřených dveří?",
+            "Ukaž mi opačný obrázek k otevřeným dveřím.",
+            "Co je protikladem otevřených dveří?"
+          ],
+          "descriptions": [
+            "Jsou to dveře, které jsou pevně přitisknuté k rámu.",
+            "Nedostaneš se jimi dovnitř, dokud je neotevřeš.",
+            "Mezi rámem a křídlem není žádná mezera a do místnosti nefouká."
+          ],
+          "fact": "Zavřené dveře brání vstupu dovnitř.",
+          "correct": "To jsou zavřené dveře.",
+          "note": "Opačný stav dveří: otevřené pouštějí dovnitř, zavřené tvoří pevnou bariéru.",
+          "oppositeId": "otevrene-dvere",
+          "reveal": "Ne, hledali jsme jiný obrázek. Tady jsou zavřené dveře."
+        },
+        {
+          "id": "svetly-pokoj",
+          "label": "světlý pokoj",
+          "kind": "přídavné jméno",
+          "wordType": "adjective",
+          "lemma": "světlý",
+          "prompt": "Najdi protiklad k tmavému pokoji.",
+          "promptVariants": [
+            "Který obrázek je opakem tmavého pokoje?",
+            "Ukaž mi opačný obrázek k tmavému pokoji.",
+            "Co je protikladem tmavého pokoje?"
+          ],
+          "descriptions": [
+            "Je to místnost, do které svítí slunce velkým oknem.",
+            "Stěny má bílé a všude je vidět bez rozsvícení lampy.",
+            "Okna jsou bez závěsů a pokoj působí vzdušně a jasně."
+          ],
+          "fact": "Světlý pokoj je plný denního světla.",
+          "correct": "To je světlý pokoj.",
+          "note": "Opačné světlo v místnosti: světlý pokoj je prosluněný, tmavý pokoj je ponořený do šera.",
+          "oppositeId": "tmavy-pokoj"
+        },
+        {
+          "id": "tmavy-pokoj",
+          "label": "tmavý pokoj",
+          "kind": "přídavné jméno",
+          "wordType": "adjective",
+          "lemma": "tmavý",
+          "prompt": "Najdi protiklad k světlému pokoji.",
+          "promptVariants": [
+            "Který obrázek je opakem světlého pokoje?",
+            "Ukaž mi opačný obrázek k světlému pokoji.",
+            "Co je protikladem světlého pokoje?"
+          ],
+          "descriptions": [
+            "Je to místnost, kde je zataženo a skoro není vidět na krok.",
+            "Stěny má tmavé a světlo sem nepronikne ani ve dne.",
+            "Musíš rozsvítit lampu, abys našel cestu k posteli."
+          ],
+          "fact": "Tmavý pokoj je bez světla a šero.",
+          "correct": "To je tmavý pokoj.",
+          "note": "Opačné světlo v místnosti: světlý pokoj je prosluněný, tmavý pokoj je ponořený do šera.",
+          "oppositeId": "svetly-pokoj"
+        },
+        {
+          "id": "tlusta-kniha",
+          "label": "tlustá kniha",
+          "kind": "přídavné jméno",
+          "wordType": "adjective",
+          "lemma": "tlustý",
+          "prompt": "Najdi protiklad k tenké knize.",
+          "promptVariants": [
+            "Který obrázek je opakem tenké knihy?",
+            "Ukaž mi opačný obrázek k tenké knize.",
+            "Co je protikladem tenké knihy?"
+          ],
+          "descriptions": [
+            "Je to kniha, která má stovky stránek a hodně vysoký hřbet.",
+            "Dlouho se v ní čte a udrží v ní celý příběh.",
+            "Na polici zabere hodně místa a její hřbet je široký jako cihla."
+          ],
+          "fact": "Tlustá kniha má mnoho stránek.",
+          "correct": "To je tlustá kniha.",
+          "note": "Opačná tloušťka knihy: tlustá kniha má stovky stránek, tenká jen několik.",
+          "oppositeId": "tenka-kniha"
+        },
+        {
+          "id": "tenka-kniha",
+          "label": "tenká kniha",
+          "kind": "přídavné jméno",
+          "wordType": "adjective",
+          "lemma": "tenký",
+          "prompt": "Najdi protiklad k tlusté knize.",
+          "promptVariants": [
+            "Který obrázek je opakem tlusté knihy?",
+            "Ukaž mi opačný obrázek k tlusté knize.",
+            "Co je protikladem tlusté knihy?"
+          ],
+          "descriptions": [
+            "Je to knížka, která má jen několik stránek a úzký hřbet.",
+            "Přečteš ji za chvilku a vejde se i do kapsy.",
+            "Na polici nezabere skoro žádné místo a snadno se ohne."
+          ],
+          "fact": "Tenká kniha má jen málo stránek.",
+          "correct": "To je tenká kniha.",
+          "note": "Opačná tloušťka knihy: tlustá kniha má stovky stránek, tenká jen několik.",
+          "oppositeId": "tlusta-kniha"
+        },
+        {
+          "id": "mlady-strom",
+          "label": "mladý strom",
+          "kind": "přídavné jméno",
+          "wordType": "adjective",
+          "lemma": "mladý",
+          "prompt": "Najdi protiklad k starému stromu.",
+          "promptVariants": [
+            "Který obrázek je opakem starého stromu?",
+            "Ukaž mi opačný obrázek k starému stromu.",
+            "Co je protikladem starého stromu?"
+          ],
+          "descriptions": [
+            "Je to stromek, který teprve nedávno vyklíčil a je ještě tenký.",
+            "Má malou korunu, tenký kmínek a oporu, aby ho nepřevrátil vítr.",
+            "Teprve poroste a každým rokem bude vyšší a silnější."
+          ],
+          "fact": "Mladý strom teprve roste.",
+          "correct": "To je mladý strom.",
+          "note": "Opačné stáří stromu: mladý stromek teprve roste, starý strom je mohutný pamětník.",
+          "oppositeId": "stary-strom"
+        },
+        {
+          "id": "stary-strom",
+          "label": "starý strom",
+          "kind": "přídavné jméno",
+          "wordType": "adjective",
+          "lemma": "starý",
+          "prompt": "Najdi protiklad k mladému stromu.",
+          "promptVariants": [
+            "Který obrázek je opakem mladého stromu?",
+            "Ukaž mi opačný obrázek k mladému stromu.",
+            "Co je protikladem mladého stromu?"
+          ],
+          "descriptions": [
+            "Je to velký vzrostlý kmet s tlustým kmenem a mohutnou korunou.",
+            "Má popraskanou kůru, mech na větvích a mnoho letových kruhů.",
+            "Pamatuje spoustu jarních bouří a v jeho dutinách bydlí sovy."
+          ],
+          "fact": "Starý strom má silný kmen a mnoho let.",
+          "correct": "To je starý strom.",
+          "note": "Opačné stáří stromu: mladý stromek teprve roste, starý strom je mohutný pamětník.",
+          "oppositeId": "mlady-strom"
+        },
+        {
+          "id": "rovna-cara",
+          "label": "rovná čára",
+          "kind": "přídavné jméno",
+          "wordType": "adjective",
+          "lemma": "rovný",
+          "prompt": "Najdi protiklad ke křivé čáře.",
+          "promptVariants": [
+            "Který obrázek je opakem křivé čáry?",
+            "Ukaž mi opačný obrázek ke křivé čáře.",
+            "Co je protikladem křivé čáry?"
+          ],
+          "descriptions": [
+            "Je to čára, která jde stále jedním směrem bez ohybu.",
+            "Když ji nakreslíš pravítkem, je hladká a nikde se nevlní.",
+            "Vypadá jako napnutý provázek mezi dvěma body."
+          ],
+          "fact": "Rovná čára se nikde neohýbá.",
+          "correct": "To je rovná čára.",
+          "note": "Opačný průběh čáry: rovná čára je bez ohybu, křivá se vlní.",
+          "oppositeId": "kriva-cara"
+        },
+        {
+          "id": "kriva-cara",
+          "label": "křivá čára",
+          "kind": "přídavné jméno",
+          "wordType": "adjective",
+          "lemma": "křivý",
+          "prompt": "Najdi protiklad k rovné čáře.",
+          "promptVariants": [
+            "Který obrázek je opakem rovné čáry?",
+            "Ukaž mi opačný obrázek k rovné čáře.",
+            "Co je protikladem rovné čáry?"
+          ],
+          "descriptions": [
+            "Je to čára, která se vlní a zatáčí jako had.",
+            "Nakreslíš ji od ruky a nikdy není úplně stejná.",
+            "Podobá se vlnce na vodě nebo kopcům na obrázku."
+          ],
+          "fact": "Křivá čára se vlní a zatáčí.",
+          "correct": "To je křivá čára.",
+          "note": "Opačný průběh čáry: rovná čára je bez ohybu, křivá se vlní.",
+          "oppositeId": "rovna-cara"
+        }
+      ]
+    }
+  ]
+}
