@@ -135,7 +135,14 @@ jobs:
           curl -fsS http://127.0.0.1:18080/healthz | grep -qx 'ok'
           curl -fsS http://127.0.0.1:18080/ | grep -q 'Slovíčka'
           curl -fsS http://127.0.0.1:18080/content/topics.json | grep -q '"topics"'
-          docker inspect --format='{{.State.Health.Status}}' slovicka-ci | grep -qx 'healthy'
+          for attempt in $(seq 1 15); do
+            status=$(docker inspect --format='{{.State.Health.Status}}' slovicka-ci)
+            if [ "$status" = "healthy" ]; then
+              break
+            fi
+            sleep 1
+          done
+          [ "$status" = "healthy" ]
       - name: Scan runtime image for high/critical vulnerabilities
         uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25 # v0.36.0
         with:
