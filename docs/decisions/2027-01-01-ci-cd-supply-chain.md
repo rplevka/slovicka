@@ -43,8 +43,8 @@
 
 ### Automated updates and auto-merge
 
-- Dependabot is configured for npm, uv, github-actions, docker, and docker-compose with weekly schedules, 7-day cooldown, grouped minor/patch updates, separate major updates, and automatic rebasing (Dependabot default).
-- `dependabot-auto-merge.yml` runs on `workflow_run` completion of CI, never checks out PR code, verifies the PR author is `dependabot[bot]`, the PR is open against the default branch in this repository, the immutable head SHA matches, and all commits are authored solely by Dependabot. It then arms rebase auto-merge; branch protection required checks gate the actual merge.
+- Dependabot is configured for npm, uv, github-actions, docker, and docker-compose with weekly schedules, 7-day cooldown, grouped minor/patch updates, separate major updates, and automatic rebasing (Dependabot default). The runtime build stage stays on Node 24 LTS while `.nvmrc` is 24.24.0; major Docker updates require manual review.
+- `dependabot-auto-merge.yml` runs on `workflow_run` completion of CI, never checks out PR code, verifies the PR author is `dependabot[bot]`, the PR is open against the default branch in this repository, the immutable head SHA matches, and all commits are authored solely by Dependabot. It skips workflow-file changes and major-version group PRs, then arms rebase auto-merge for routine updates; branch protection required checks gate the actual merge.
 - Repository setting `allow_auto_merge` and `delete_branch_on_merge` enabled; `main` branch protection requires a PR and the CI status checks (`web`, `assetgen`, `dependency-age`, `container`, `security`).
 - Open PR check before opening this change: no open PRs on 2027-01-01.
 
