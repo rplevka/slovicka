@@ -6,7 +6,7 @@
     "intro": "Doprava! Pojedeme autobusem, vlakem nebo letadlem.",
     "icon": "bus"
   },
-  "revealTemplate": "To je ono. Tady je {{label}}.",
+  "revealTemplate": "Ne, hledali jsme jiný obrázek. Tady je {{label}}.",
   "correctTemplate": "To je {{label}}.",
   "words": [
     {

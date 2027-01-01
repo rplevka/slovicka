@@ -78,7 +78,7 @@
       "visualConflicts": [
         "přikrývka",
         "pohovka",
-        "odpočívat"
+        "odpočinek"
       ],
       "placeholderIcon": "🛏️",
       "placeholderColor": "#8FB3D9"
@@ -103,7 +103,7 @@
       "visualConflicts": [
         "polštář",
         "pohovka",
-        "odpočívat"
+        "odpočinek"
       ],
       "placeholderIcon": "🛌",
       "placeholderColor": "#C9A2C4"
@@ -226,7 +226,7 @@
       "subject": "a modern upright vacuum cleaner with hose and floor nozzle standing alone on a living-room floor, complete appliance visible, three-quarter view, no people, no mess, no toys, no text",
       "composition": "the vacuum cleaner is the hero, fills about 70% of the frame, small floor and wall context",
       "visualConflicts": [
-        "zametat",
+        "zametání",
         "uklízet",
         "koberec"
       ],
@@ -260,9 +260,9 @@
     },
     {
       "id": "zametat",
-      "label": "zametat",
-      "kind": "sloveso",
-      "lemma": "zametat",
+      "label": "zametání",
+      "kind": "podstatné jméno",
+      "lemma": "zametání",
       "prompt": "Kde se zametá?",
       "descriptions": [
         "Jednou rukou drží koště a smetá drobky z podlahy na hromádku.",
@@ -270,9 +270,8 @@
         "Podlaha je po této práci čistá a bez drobků."
       ],
       "fact": "Při zametání se používá koště a lopatka.",
-      "correct": "Ano, tady se zametá.",
-      "reveal": "To je ono. Tady se zametá.",
-      "note": "Zůstává z návrhu; přirozená otázka a vlastní zpětná vazba.",
+      "correct": "To je zametání.",
+      "note": "Podstatné jméno místo slovesa.",
       "imageIdea": "Dítě nebo dospělý v současném oblečení zametá koštětem drobky na hromádku a druhou rukou drží lopatku; akce je jasně vidět, bez krabice s hračkami a bez vysavače.",
       "subject": "a person in contemporary clothes sweeping crumbs and dust with a broom into a dustpan on a kitchen floor, clear sweeping action with broom and dustpan, complete figure visible, no toy box, no vacuum cleaner, no text",
       "composition": "the sweeping action with broom and dustpan is the hero, fills about 70% of the frame",
@@ -297,13 +296,13 @@
       ],
       "fact": "Při uklízení se věci vracejí na svá místa.",
       "correct": "Ano, tady se uklízí.",
-      "reveal": "To je ono. Tady se uklízí.",
+      "reveal": "Ne, hledali jsme jiný obrázek. Tady se uklízí.",
       "note": "Zůstává z návrhu; přirozená otázka a vlastní zpětná vazba.",
       "imageIdea": "Dítě dává barevné hračky do otevřené krabice a srovnává knížky na polici; žádné koště, žádný vysavač.",
       "subject": "a child putting colorful toys into an open storage box and tidying books on a shelf in a room, everyday contemporary clothes, clear tidying action, complete figure visible, no broom, no vacuum cleaner, no text",
       "composition": "the child tidying toys into the box is the hero, fills about 70% of the frame",
       "visualConflicts": [
-        "zametat",
+        "zametání",
         "uklizený pokoj",
         "vysavač"
       ],
@@ -312,19 +311,18 @@
     },
     {
       "id": "odpocivat",
-      "label": "odpočívat",
-      "kind": "sloveso",
-      "lemma": "odpočívat",
-      "prompt": "Kde se odpočívá?",
+      "label": "odpočinek",
+      "kind": "podstatné jméno",
+      "lemma": "odpočinek",
+      "prompt": "Kde si dáš odpočinek?",
       "descriptions": [
         "Někdo si lehne nebo sedne a zavře oči, aby nabral síly.",
         "Tělo je uvolněné a nikdo nic nedělá.",
         "Je mu příjemně a dýchá klidně."
       ],
       "fact": "Při odpočinku tělo nabírá nové síly.",
-      "correct": "Ano, tady se odpočívá.",
-      "reveal": "To je ono. Tady se odpočívá.",
-      "note": "Zůstává z návrhu; přirozená otázka a vlastní zpětná vazba.",
+      "correct": "To je odpočinek.",
+      "note": "Podstatné jméno místo slovesa, aby odpovídalo obrázku odpočinku.",
       "imageIdea": "Dítě v pyžamu v klidu leží na prosté ustlané posteli se zavřenýma očima, klidná světlá ložnice; žádný polštář, žádná přikrývka, žádná pohovka.",
       "subject": "a child in pajamas resting calmly on a plain made bed with eyes closed, relaxed pose, simple quiet room, soft afternoon light, complete figure visible, no pillow, no blanket, no sofa, no toys, no text",
       "composition": "the resting child is the hero, fills about 70% of the frame, plain bed and calm room context",
@@ -358,7 +356,7 @@
         "pohovka",
         "polštář",
         "přikrývka",
-        "odpočívat"
+        "odpočinek"
       ],
       "placeholderIcon": "💺",
       "placeholderColor": "#B5838D"
@@ -382,7 +380,7 @@
       "composition": "the tidy room is the hero, wide view fills about 70% of the frame, furniture arranged neatly",
       "visualConflicts": [
         "uklízet",
-        "zametat",
+        "zametání",
         "polštář",
         "přikrývka"
       ],

@@ -5,35 +5,40 @@
       "name": "Farma",
       "hint": "Stroje, zvířata a místa na farmě.",
       "icon": "🚜",
-      "content": "content/zemedelske-stroje.json"
+      "content": "content/zemedelske-stroje.json",
+      "sampleImage": "traktor"
     },
     {
       "id": "doprava",
       "name": "Doprava a cestování",
       "hint": "Jak se jezdí, létá a pluje.",
       "icon": "🚌",
-      "content": "content/doprava.json"
+      "content": "content/doprava.json",
+      "sampleImage": "autobus"
     },
     {
       "id": "protiklady",
       "name": "Protiklady",
       "hint": "Přídavná jména a jejich opaky.",
       "icon": "↔️",
-      "content": "content/protiklady.json"
+      "content": "content/protiklady.json",
+      "sampleImage": "velky-slon"
     },
     {
       "id": "priroda",
       "name": "Příroda a počasí",
       "hint": "Přírodní místa, počasí a rostliny.",
       "icon": "🌿",
-      "content": "content/priroda.json"
+      "content": "content/priroda.json",
+      "sampleImage": "louka"
     },
     {
       "id": "doma",
       "name": "Doma a domácnost",
       "hint": "Nábytek, domácí spotřebiče a domácí práce.",
       "icon": "🏠",
-      "content": "content/doma.json"
+      "content": "content/doma.json",
+      "sampleImage": "pohovka"
     }
   ]
 }

@@ -2,7 +2,7 @@
 
 import { afterEach, describe, expect, it, vi } from 'vitest';
 
-import { assertSupportedContent, loadGameContent } from './content';
+import { assertSupportedContent, loadGameContent, loadTopics } from './content';
 import type { AssetManifest, ContentFile } from './types';
 
 function makeContent(overrides: Partial<ContentFile> = {}): ContentFile {
@@ -99,6 +99,45 @@ describe('assertSupportedContent', () => {
 
     content.words[1].oppositeId = undefined;
     expect(() => assertSupportedContent(content)).toThrow(/není vzájemný/);
+  });
+});
+
+describe('loadTopics', () => {
+  it('resolves topic card sample images from the image manifest', async () => {
+    const topics = {
+      topics: [
+        {
+          id: 'zemedelske-stroje',
+          name: 'Farma',
+          hint: 'Stroje, zvířata a místa na farmě.',
+          icon: '🚜',
+          sampleImage: 'traktor',
+          content: 'content/zemedelske-stroje.json',
+        },
+      ],
+    };
+    const images: AssetManifest = {
+      items: [
+        {
+          id: 'traktor',
+          file: 'images/zemedelske-stroje/traktor.webp',
+          hash: 'traktor-hash',
+        },
+      ],
+    };
+    vi.stubGlobal(
+      'fetch',
+      vi
+        .fn()
+        .mockResolvedValueOnce(jsonResponse(topics))
+        .mockResolvedValueOnce(jsonResponse(images)),
+    );
+
+    const loaded = await loadTopics();
+
+    expect(loaded[0].image).toBe(
+      '/assets/images/zemedelske-stroje/traktor.webp?v=traktor-hash',
+    );
   });
 });
 

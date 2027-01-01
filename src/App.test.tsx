@@ -65,6 +65,8 @@ vi.mock('./game/content', () => {
         name: 'Zemědělské stroje',
         hint: 'Stroje, které pomáhají na poli.',
         icon: '🚜',
+        sampleImage: 'word-0',
+        image: '/assets/images/zemedelske-stroje/word-0.webp?v=sample',
         content: 'content/zemedelske-stroje.json',
       },
     ]),
@@ -74,6 +76,8 @@ vi.mock('./game/content', () => {
         name: 'Zemědělské stroje',
         intro: 'Najdeme stroje, které pomáhají na poli.',
       },
+      revealTemplate: 'Ne, hledali jsme jiný obrázek. Tady je {{label}}.',
+      correctTemplate: 'To je {{label}}.',
       words,
       ui: {},
       images: {},
@@ -151,6 +155,18 @@ describe('App', () => {
     expect(screen.queryByRole('button', { name: 'Hrát' })).toBeNull();
   });
 
+  it('renders topic cards with sample images instead of emojis', async () => {
+    render(<App />);
+
+    expect(await screen.findByText('Slovíčka')).toBeTruthy();
+    fireEvent.click(screen.getByRole('button', { name: 'Začít' }));
+
+    const card = screen.getByRole('button', { name: /Zemědělské stroje/ });
+    const image = card.querySelector('img');
+    expect(image?.getAttribute('src')).toBe('/assets/images/zemedelske-stroje/word-0.webp?v=sample');
+    expect(card.textContent).not.toContain('🚜');
+  });
+
   it('walks from welcome to the board with neutral card labels', async () => {
     await startGame();
 
@@ -218,6 +234,34 @@ describe('App', () => {
     expect(card.classList.contains('is-solved')).toBe(true);
     expect(card.querySelector('.card-label')?.textContent).toBe(`WORD ${index}`);
     expect(card.getAttribute('aria-label')).toBe(`word ${index}`);
+  });
+
+  it('shows a correction and marks the progress dot red after the third miss', async () => {
+    await startGame();
+    const index = targetIndex();
+    const wrongIds = ['word-0', 'word-1', 'word-2', 'word-3']
+      .map((id, wordIndex) => ({ id, wordIndex }))
+      .filter(({ wordIndex }) => wordIndex !== index)
+      .map(({ id }) => id);
+
+    for (const id of wrongIds.slice(0, 2)) {
+      fireEvent.click(cardFor(id));
+      await waitFor(() =>
+        expect(
+          (screen.getByRole('button', { name: 'Přehrát popis' }) as HTMLButtonElement).disabled,
+        ).toBe(false),
+      );
+    }
+
+    fireEvent.click(cardFor(wrongIds[2]));
+
+    expect(
+      await screen.findByText(`Ne, hledali jsme jiný obrázek. Tady je word ${index}.`),
+    ).toBeTruthy();
+    const dots = document.querySelectorAll('.dot');
+    expect(dots[0].classList.contains('is-missed')).toBe(true);
+    expect(dots[0].classList.contains('is-filled')).toBe(false);
+    await waitFor(() => expect(playedUrls()).toContain(`word-${index}-reveal.mp3`));
   });
 
   it('advances the clue on a miss and never plays the wrong card name', async () => {

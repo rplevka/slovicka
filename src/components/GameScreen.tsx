@@ -1,4 +1,5 @@
 import type { GameContent, Word } from '../game/types';
+
 import type { GameState } from '../game/reducer';
 import { selectOppositeInstruction, selectWordPrompt } from '../game/prompt';
 import { MuteButton } from './MuteButton';
@@ -55,7 +56,7 @@ export function GameScreen({
         content.ui['opposite'] ??
         'Najdi protiklad.')
       : '';
-  const feedback = feedbackText(state, activeWord);
+  const feedback = feedbackText(state, content, activeWord);
 
   return (
     <div className="game">
@@ -74,12 +75,15 @@ export function GameScreen({
             className="progress"
             aria-label={`${state.solved.length} z ${state.words.length} slov`}
           >
-            {state.words.map((word, index) => (
-              <span
-                key={word.id}
-                className={`dot ${index < state.solved.length ? 'is-filled' : ''}`}
-              />
-            ))}
+            {state.words.map((word, index) => {
+              const outcome = state.outcomes[index];
+              return (
+                <span
+                  key={word.id}
+                  className={`dot ${outcome === 'correct' ? 'is-filled' : outcome === 'reveal' ? 'is-missed' : ''}`}
+                />
+              );
+            })}
           </div>
           <MuteButton muted={muted} onToggle={onToggleMute} />
         </div>
@@ -153,7 +157,7 @@ export function GameScreen({
   );
 }
 
-function feedbackText(state: GameState, activeWord?: Word): string {
+function feedbackText(state: GameState, content: GameContent, activeWord?: Word): string {
   switch (state.phase) {
     case 'correct':
       return activeWord
@@ -162,9 +166,14 @@ function feedbackText(state: GameState, activeWord?: Word): string {
     case 'wrong':
       return 'Zkus to znovu.';
     case 'revealing':
-      return activeWord
-        ? (activeWord.reveal ?? `To je ono. Tady je ${activeWord.label}.`)
-        : 'To je ono.';
+      if (!activeWord) return '';
+      return (
+        activeWord.reveal ??
+        (content.revealTemplate ?? 'Ne, hledali jsme jiný obrázek. Tady je {{label}}.').replaceAll(
+          '{{label}}',
+          activeWord.label,
+        )
+      );
     default:
       return '';
   }

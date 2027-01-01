@@ -12,6 +12,7 @@ export type Phase =
   | 'complete';
 
 export type FeedbackReason = 'praise' | 'retry' | 'reveal';
+export type Outcome = 'correct' | 'reveal';
 export type GameMode = 'word' | 'description';
 
 export interface GameState {
@@ -23,6 +24,7 @@ export interface GameState {
   orderIndex: number;
   activeId: string | null;
   solved: string[];
+  outcomes: Outcome[];
   attempts: number;
   descriptionIndex: number;
   feedbackWordId: string | null;
@@ -52,6 +54,7 @@ export function createInitialState(words: Word[] = []): GameState {
     orderIndex: 0,
     activeId: null,
     solved: [],
+    outcomes: [],
     attempts: 0,
     descriptionIndex: 0,
     feedbackWordId: null,
@@ -92,6 +95,7 @@ export function gameReducer(state: GameState, action: GameAction): GameState {
         orderIndex: 0,
         activeId: null,
         solved: [],
+        outcomes: [],
         attempts: 0,
         descriptionIndex: 0,
         feedbackWordId: null,
@@ -116,6 +120,7 @@ function beginRound(state: GameState, mode: GameMode): GameState {
     orderIndex: 0,
     activeId: order[0],
     solved: [],
+    outcomes: [],
     attempts: 0,
     descriptionIndex: 0,
     feedbackWordId: null,
@@ -132,6 +137,7 @@ function selectWord(state: GameState, id: string): GameState {
       ...state,
       phase: 'correct',
       solved: [...state.solved, state.activeId],
+      outcomes: [...state.outcomes, 'correct'],
       feedbackWordId: state.activeId,
       feedbackReason: 'praise',
     };
@@ -150,6 +156,7 @@ function selectWord(state: GameState, id: string): GameState {
       ...state,
       phase: 'revealing',
       solved: [...state.solved, state.activeId],
+      outcomes: [...state.outcomes, 'reveal'],
       attempts,
       descriptionIndex,
       feedbackWordId: state.activeId,

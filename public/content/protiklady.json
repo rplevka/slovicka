@@ -6,7 +6,7 @@
     "intro": "Protiklady! Velký, malý, horký, studený. Najdeme, co k sobě patří.",
     "icon": "opposites"
   },
-  "revealTemplate": "To je ono. Tady je {{label}}.",
+  "revealTemplate": "Ne, hledali jsme jiný obrázek. Tady je {{label}}.",
   "correctTemplate": "To je {{label}}.",
   "words": [
     {

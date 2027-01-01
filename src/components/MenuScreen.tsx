@@ -24,15 +24,16 @@ export function MenuScreen({ topics, onOpen, muted, onToggleMute }: MenuScreenPr
             className="category-card"
             onClick={() => onOpen(topic)}
           >
-            <span className="category-icon" aria-hidden="true">
-              {topic.icon}
+            <span className="category-art" aria-hidden="true">
+              {topic.image ? (
+                <img src={topic.image} alt="" draggable={false} />
+              ) : (
+                <span className="category-icon">{topic.icon}</span>
+              )}
             </span>
             <span className="category-text">
               <span className="category-name">{topic.name}</span>
               <span className="category-hint">{topic.hint}</span>
-            </span>
-            <span className="category-arrow" aria-hidden="true">
-              ›
             </span>
           </button>
         ))}

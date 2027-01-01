@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T00:34:39.806Z",
+  "generatedAt": "2027-01-01T01:10:38.434Z",
   "category": "protiklady",
   "provider": "mixed",
   "voice": "mixed",
@@ -87,15 +87,15 @@
     {
       "id": "autobus-reveal",
       "kind": "word",
-      "text": "To je ono. Tady je autobus.",
+      "text": "Ne, hledali jsme jiný obrázek. Tady je autobus.",
       "file": "audio/doprava/autobus-reveal.mp3",
-      "duration": 2.24,
-      "hash": "5c527cab9a505a2946a3d9db2a656a1f8c7e910b59f237ed0d849ca0dcad778e",
+      "duration": 3.96,
+      "hash": "b9c20cb72748c367f89a1a0f0fc4427ceb7d3c94ab1ef0c2d594de29fb97e21e",
       "provider": "elevenlabs",
       "model": "eleven_v4",
       "voice": "ddTFUOkzYhNsqPMyUMfA",
       "format": "mp3",
-      "bytes": 53949
+      "bytes": 64409
     },
     {
       "id": "balikac-correct",
@@ -178,15 +178,15 @@
     {
       "id": "balikac-reveal",
       "kind": "word",
-      "text": "To je ono. Tady je balíkovač.",
+      "text": "Ne, hledali jsme jiný obrázek. Tady je balíkovač.",
       "file": "audio/zemedelske-stroje/balikac-reveal.mp3",
-      "duration": 2.32,
-      "hash": "bbc778e24b0616415b28ab05cedaecda87c4a9f3c11e86d03b1ea60caba478f1",
+      "duration": 4.05,
+      "hash": "e4337b2bc5c3793fc0fdf55fd5087b10a9ef1d95ee3bca166da72c8cbad21700",
       "provider": "elevenlabs",
       "model": "eleven_v4",
       "voice": "ddTFUOkzYhNsqPMyUMfA",
       "format": "mp3",
-      "bytes": 55203
+      "bytes": 66081
     },
     {
       "id": "cisterna-correct",
@@ -269,15 +269,15 @@
     {
       "id": "cisterna-reveal",
       "kind": "word",
-      "text": "To je ono. Tady je cisterna.",
+      "text": "Ne, hledali jsme jiný obrázek. Tady je cisterna.",
       "file": "audio/zemedelske-stroje/cisterna-reveal.mp3",
-      "duration": 2.24,
-      "hash": "972db2561eff3e81ef4bb89ad0bf51572639faeb9cf32936d9ee678a5c2ab3da",
+      "duration": 3.95,
+      "hash": "6c084d95338663a500e370cfedf806c91475889ef658d26b49f964eca6a6ac3f",
       "provider": "elevenlabs",
       "model": "eleven_v4",
       "voice": "ddTFUOkzYhNsqPMyUMfA",
       "format": "mp3",
-      "bytes": 53949
+      "bytes": 64409
     },
     {
       "id": "cisty-talir-correct",
@@ -399,15 +399,15 @@
     {
       "id": "cisty-talir-reveal",
       "kind": "word",
-      "text": "To je ono. Tady je čistý talíř.",
+      "text": "Ne, hledali jsme jiný obrázek. Tady je čistý talíř.",
       "file": "audio/protiklady/cisty-talir-reveal.mp3",
-      "duration": 2.455,
-      "hash": "b2041464e7ab9d231192452ec56d785ef868b5ab29f97f5dfcef7bf8e8762357",
+      "duration": 3.59,
+      "hash": "da0d1b39ee2d7a139934b81d7be2b3e2c4caa2fefb47e1cdcde1e46beda6d9cc",
       "provider": "azure",
       "model": "",
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
-      "bytes": 20445
+      "bytes": 29229
     },
     {
       "id": "dlouhy-had-correct",
@@ -529,15 +529,15 @@
     {
       "id": "dlouhy-had-reveal",
       "kind": "word",
-      "text": "To je ono. Tady je dlouhý had.",
+      "text": "Ne, hledali jsme jiný obrázek. Tady je dlouhý had.",
       "file": "audio/protiklady/dlouhy-had-reveal.mp3",
-      "duration": 2.261,
-      "hash": "e41733c09f5175e9a903eac39a87b686df38627b535f0105be8162b772ab7beb",
+      "duration": 3.41,
+      "hash": "27781e4a4f5dbf8493b077365ff215db4b7d6fc90ff8c29f53301fb897009847",
       "provider": "azure",
       "model": "",
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
-      "bytes": 18981
+      "bytes": 27885
     },
     {
       "id": "doma-intro",
@@ -646,15 +646,15 @@
     {
       "id": "duha-reveal",
       "kind": "word",
-      "text": "To je ono. Tady je duha.",
+      "text": "Ne, hledali jsme jiný obrázek. Tady je duha.",
       "file": "audio/priroda/duha-reveal.mp3",
-      "duration": 1.92,
-      "hash": "463addf77064c72a01fecf27a5d2acb7c792daa246fb7186d4ddd84326e5f4aa",
+      "duration": 3.62,
+      "hash": "4f6ad22ef8a434b2b1097539dc05f19e2f5e295221cf293a9c97d7b1503a5032",
       "provider": "elevenlabs",
       "model": "eleven_v4",
       "voice": "ddTFUOkzYhNsqPMyUMfA",
       "format": "mp3",
-      "bytes": 48933
+      "bytes": 58976
     },
     {
       "id": "fouka-vitr-correct",
@@ -737,15 +737,15 @@
     {
       "id": "fouka-vitr-reveal",
       "kind": "word",
-      "text": "To je ono. Tady fouká vítr.",
+      "text": "Ne, hledali jsme jiný obrázek. Tady fouká vítr.",
       "file": "audio/priroda/fouka-vitr-reveal.mp3",
-      "duration": 2.48,
-      "hash": "391a20704b533ff23dd8f1e8d2294751bfa7dfa43f4eee222f0a2fabf65cfcb1",
+      "duration": 4.11,
+      "hash": "e3c297a2a32cc8db6a0f3dad8e4f9523d05a0c67aaa6926e19b3820dcc9cc6d3",
       "provider": "elevenlabs",
       "model": "eleven_v4",
       "voice": "ddTFUOkzYhNsqPMyUMfA",
       "format": "mp3",
-      "bytes": 57711
+      "bytes": 66917
     },
     {
       "id": "helma-correct",
@@ -828,15 +828,15 @@
     {
       "id": "helma-reveal",
       "kind": "word",
-      "text": "To je ono. Tady je helma.",
+      "text": "Ne, hledali jsme jiný obrázek. Tady je helma.",
       "file": "audio/doprava/helma-reveal.mp3",
-      "duration": 2.0,
-      "hash": "3efc7311d4b9e436217d0d97bdbcd67dab24112f51ad3318243ee383dcc77daf",
+      "duration": 3.72,
+      "hash": "7fa0d779c55cf05466f5b1d2fd30597223441c9c14e42cc918a272fd745c6af2",
       "provider": "elevenlabs",
       "model": "eleven_v4",
       "voice": "ddTFUOkzYhNsqPMyUMfA",
       "format": "mp3",
-      "bytes": 50187
+      "bytes": 60648
     },
     {
       "id": "horky-caj-correct",
@@ -958,15 +958,15 @@
     {
       "id": "horky-caj-reveal",
       "kind": "word",
-      "text": "To je ono. Tady je horký čaj.",
+      "text": "Ne, hledali jsme jiný obrázek. Tady je horký čaj.",
       "file": "audio/protiklady/horky-caj-reveal.mp3",
-      "duration": 2.245,
-      "hash": "ca465441f31b315d2b3ed51d66193809ea16f29e1d61ed8acec515d320594c45",
+      "duration": 3.43,
+      "hash": "64e44c5ca4c048d990e5c3dd5274fb0330620917dbdbf0c3c627723aae8f7b4f",
       "provider": "azure",
       "model": "",
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
-      "bytes": 18741
+      "bytes": 27885
     },
     {
       "id": "jizdni-kolo-correct",
@@ -1049,15 +1049,15 @@
     {
       "id": "jizdni-kolo-reveal",
       "kind": "word",
-      "text": "To je ono. Tady je jízdní kolo.",
+      "text": "Ne, hledali jsme jiný obrázek. Tady je jízdní kolo.",
       "file": "audio/doprava/jizdni-kolo-reveal.mp3",
-      "duration": 2.48,
-      "hash": "b22116de6a1324abd688186c1c99ea62846dd41f50d67ce5387a9b4e8a120349",
+      "duration": 4.19,
+      "hash": "60548efc4b22f879ad395844d9bccc679771b727d155a2dc5e1b088e87e004f0",
       "provider": "elevenlabs",
       "model": "eleven_v4",
       "voice": "ddTFUOkzYhNsqPMyUMfA",
       "format": "mp3",
-      "bytes": 57711
+      "bytes": 68171
     },
     {
       "id": "kamen-correct",
@@ -1140,15 +1140,15 @@
     {
       "id": "kamen-reveal",
       "kind": "word",
-      "text": "To je ono. Tady je kámen.",
+      "text": "Ne, hledali jsme jiný obrázek. Tady je kámen.",
       "file": "audio/priroda/kamen-reveal.mp3",
-      "duration": 2.16,
-      "hash": "b4ad7202954933090b07319dab1dfadd237108b5f21be94fb8bd68bbc945cff5",
+      "duration": 3.83,
+      "hash": "a8397c0023bd8f8ad8544380394bbd428aabc6d74fe2323b60c83d36385456fa",
       "provider": "elevenlabs",
       "model": "eleven_v4",
       "voice": "ddTFUOkzYhNsqPMyUMfA",
       "format": "mp3",
-      "bytes": 52695
+      "bytes": 62319
     },
     {
       "id": "klika-correct",
@@ -1231,15 +1231,15 @@
     {
       "id": "klika-reveal",
       "kind": "word",
-      "text": "To je ono. Tady je klika.",
+      "text": "Ne, hledali jsme jiný obrázek. Tady je klika.",
       "file": "audio/doma/klika-reveal.mp3",
-      "duration": 2.0,
-      "hash": "3cc9676cce30bc267cc96aea7b8a10418390e7c61c9e06ee18890eb1fc9d1c73",
+      "duration": 3.73,
+      "hash": "fa8417bbaccdd5fe5b8804c1ff8511c36b8212ac4e851dd457f048c7e8a045a1",
       "provider": "elevenlabs",
       "model": "eleven_v4",
       "voice": "ddTFUOkzYhNsqPMyUMfA",
       "format": "mp3",
-      "bytes": 50187
+      "bytes": 60648
     },
     {
       "id": "koberec-correct",
@@ -1322,15 +1322,15 @@
     {
       "id": "koberec-reveal",
       "kind": "word",
-      "text": "To je ono. Tady je koberec.",
+      "text": "Ne, hledali jsme jiný obrázek. Tady je koberec.",
       "file": "audio/doma/koberec-reveal.mp3",
-      "duration": 2.16,
-      "hash": "f35bd00fe6a9be1dc4271694ef1ef1c5f4c34b172fb6bc2c300965e5dc8e1260",
+      "duration": 3.88,
+      "hash": "4592220e57f72281053d1795fb6ead60698c0a65283a19af08a3f9aea3faa3ad",
       "provider": "elevenlabs",
       "model": "eleven_v4",
       "voice": "ddTFUOkzYhNsqPMyUMfA",
       "format": "mp3",
-      "bytes": 52695
+      "bytes": 63155
     },
     {
       "id": "kolobezka-correct",
@@ -1413,15 +1413,15 @@
     {
       "id": "kolobezka-reveal",
       "kind": "word",
-      "text": "To je ono. Tady je koloběžka.",
+      "text": "Ne, hledali jsme jiný obrázek. Tady je koloběžka.",
       "file": "audio/doprava/kolobezka-reveal.mp3",
-      "duration": 2.32,
-      "hash": "e332b9d267d068d3a78d0577a5cdafe7a338d46c0b9c5849457d48b472ba86ea",
+      "duration": 4.04,
+      "hash": "fd7ac55e75f94beb4d2a3098fb64b21ed5779bcee948ccb42727657f4cfac58c",
       "provider": "elevenlabs",
       "model": "eleven_v4",
       "voice": "ddTFUOkzYhNsqPMyUMfA",
       "format": "mp3",
-      "bytes": 55203
+      "bytes": 65663
     },
     {
       "id": "kombajn-correct",
@@ -1504,15 +1504,15 @@
     {
       "id": "kombajn-reveal",
       "kind": "word",
-      "text": "To je ono. Tady je kombajn.",
+      "text": "Ne, hledali jsme jiný obrázek. Tady je kombajn.",
       "file": "audio/zemedelske-stroje/kombajn-reveal.mp3",
-      "duration": 2.24,
-      "hash": "65901833c9af00296271f9d320fa8f9e1074bbf2d286718961e6637d41074edd",
+      "duration": 3.95,
+      "hash": "5a6df9292da16548d44e71487413d41c1b7d9358ac8abe8be740758ab6e5805a",
       "provider": "elevenlabs",
       "model": "eleven_v4",
       "voice": "ddTFUOkzYhNsqPMyUMfA",
       "format": "mp3",
-      "bytes": 53949
+      "bytes": 64409
     },
     {
       "id": "kopec-correct",
@@ -1595,15 +1595,15 @@
     {
       "id": "kopec-reveal",
       "kind": "word",
-      "text": "To je ono. Tady je kopec.",
+      "text": "Ne, hledali jsme jiný obrázek. Tady je kopec.",
       "file": "audio/priroda/kopec-reveal.mp3",
-      "duration": 2.24,
-      "hash": "d6f5459d9af93ec85ce61aa4185694136da39eba543d5c94ab4157f6246bf68f",
+      "duration": 3.97,
+      "hash": "7e9b2d326fd77a740ec3f984799a8e51e3be0762ed436e18d9ebe32e3116e708",
       "provider": "elevenlabs",
       "model": "eleven_v4",
       "voice": "ddTFUOkzYhNsqPMyUMfA",
       "format": "mp3",
-      "bytes": 53949
+      "bytes": 64409
     },
     {
       "id": "koren-correct",
@@ -1686,15 +1686,15 @@
     {
       "id": "koren-reveal",
       "kind": "word",
-      "text": "To je ono. Tady je kořen.",
+      "text": "Ne, hledali jsme jiný obrázek. Tady je kořen.",
       "file": "audio/priroda/koren-reveal.mp3",
-      "duration": 2.0,
-      "hash": "53236030f8d7ae9e0588d3a81fc091430feaebe77b47ea7312ddcb02904401bf",
+      "duration": 3.72,
+      "hash": "a29d2b9be68624dd170906b166fd5fbc8296573f44f40e7f3db1d8415b82e3d2",
       "provider": "elevenlabs",
       "model": "eleven_v4",
       "voice": "ddTFUOkzYhNsqPMyUMfA",
       "format": "mp3",
-      "bytes": 50187
+      "bytes": 60648
     },
     {
       "id": "kratky-had-correct",
@@ -1816,15 +1816,15 @@
     {
       "id": "kratky-had-reveal",
       "kind": "word",
-      "text": "To je ono. Tady je krátký had.",
+      "text": "Ne, hledali jsme jiný obrázek. Tady je krátký had.",
       "file": "audio/protiklady/kratky-had-reveal.mp3",
-      "duration": 2.316,
-      "hash": "bbab9afafdafac3e62235bc74ebfc6cf5a17075e6d2c27944c1c7f1819e559cc",
+      "duration": 3.5,
+      "hash": "6a74351abf6c9a839d92c6cb259494f81f1a4136087d4b8a55bfdf2d0a68192a",
       "provider": "azure",
       "model": "",
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
-      "bytes": 19485
+      "bytes": 28653
     },
     {
       "id": "kravin-correct",
@@ -1894,15 +1894,15 @@
     {
       "id": "kravin-reveal",
       "kind": "word",
-      "text": "To je ono. Tady je kravín.",
+      "text": "Ne, hledali jsme jiný obrázek. Tady je kravín.",
       "file": "audio/zemedelske-stroje/kravin-reveal.mp3",
-      "duration": 2.08,
-      "hash": "dbc518e2a48ee065e794ad953b764f1795b608e1dd958cb2829c7afdaead0c98",
+      "duration": 3.8,
+      "hash": "36007c62f6029d60b6f46d591cc113c255e6ac7cf78c980753b00f3484e3526b",
       "provider": "elevenlabs",
       "model": "eleven_v4",
       "voice": "ddTFUOkzYhNsqPMyUMfA",
       "format": "mp3",
-      "bytes": 51441
+      "bytes": 61902
     },
     {
       "id": "kufr-correct",
@@ -1985,15 +1985,15 @@
     {
       "id": "kufr-reveal",
       "kind": "word",
-      "text": "To je ono. Tady je kufr.",
+      "text": "Ne, hledali jsme jiný obrázek. Tady je kufr.",
       "file": "audio/doprava/kufr-reveal.mp3",
-      "duration": 1.92,
-      "hash": "a94f834acad1cc9007ebd86128a070db4d56aaaa4c257478de0d5bce663068ac",
+      "duration": 3.65,
+      "hash": "4fbcec652f2021751cad67304267393a03fb1ec4deb3588080f9a576f5940f75",
       "provider": "elevenlabs",
       "model": "eleven_v4",
       "voice": "ddTFUOkzYhNsqPMyUMfA",
       "format": "mp3",
-      "bytes": 48933
+      "bytes": 59394
     },
     {
       "id": "kurnik-correct",
@@ -2076,15 +2076,15 @@
     {
       "id": "kurnik-reveal",
       "kind": "word",
-      "text": "To je ono. Tady je kurník.",
+      "text": "Ne, hledali jsme jiný obrázek. Tady je kurník.",
       "file": "audio/zemedelske-stroje/kurnik-reveal.mp3",
-      "duration": 2.16,
-      "hash": "d913868cc92f1df2d1de0bc27633541748196ae2bb278bb31f4d431a75340b55",
+      "duration": 3.88,
+      "hash": "7d4f638573d1a9ad7fafc38ef107636da485f783c15a274a2472c4037d5a99bd",
       "provider": "elevenlabs",
       "model": "eleven_v4",
       "voice": "ddTFUOkzYhNsqPMyUMfA",
       "format": "mp3",
-      "bytes": 52695
+      "bytes": 63155
     },
     {
       "id": "les-correct",
@@ -2167,15 +2167,15 @@
     {
       "id": "les-reveal",
       "kind": "word",
-      "text": "To je ono. Tady je les.",
+      "text": "Ne, hledali jsme jiný obrázek. Tady je les.",
       "file": "audio/priroda/les-reveal.mp3",
-      "duration": 2.0,
-      "hash": "45016c38436de0925d692c8b2d866008157a02ba61860e959e071a9173a2dd3a",
+      "duration": 3.71,
+      "hash": "2d76b4ab362ccf6adce87c8c0f54bcf7c42075c9f065e727fdf61597a8e7d262",
       "provider": "elevenlabs",
       "model": "eleven_v4",
       "voice": "ddTFUOkzYhNsqPMyUMfA",
       "format": "mp3",
-      "bytes": 50187
+      "bytes": 60648
     },
     {
       "id": "letadlo-correct",
@@ -2258,15 +2258,15 @@
     {
       "id": "letadlo-reveal",
       "kind": "word",
-      "text": "To je ono. Tady je letadlo.",
+      "text": "Ne, hledali jsme jiný obrázek. Tady je letadlo.",
       "file": "audio/doprava/letadlo-reveal.mp3",
-      "duration": 2.16,
-      "hash": "f9fd6df6890e6dd1081159584418f316fab4672d272d3e47454f051b84082151",
+      "duration": 3.86,
+      "hash": "59836bfff17241ac71618014f5f601592b37770214c0f2e4ebfc72a2dfebf0e1",
       "provider": "elevenlabs",
       "model": "eleven_v4",
       "voice": "ddTFUOkzYhNsqPMyUMfA",
       "format": "mp3",
-      "bytes": 52695
+      "bytes": 62737
     },
     {
       "id": "letiste-correct",
@@ -2349,15 +2349,15 @@
     {
       "id": "letiste-reveal",
       "kind": "word",
-      "text": "To je ono. Tady je letiště.",
+      "text": "Ne, hledali jsme jiný obrázek. Tady je letiště.",
       "file": "audio/doprava/letiste-reveal.mp3",
-      "duration": 2.16,
-      "hash": "1a72cb89bcbc77110a2b101b889d7ee36c619de704d5b3813fb3e52b439b77c2",
+      "duration": 3.87,
+      "hash": "736e9746a109578652573ae2b181adab7c37bd9e70ffa44e50b2e64eca8fc0e4",
       "provider": "elevenlabs",
       "model": "eleven_v4",
       "voice": "ddTFUOkzYhNsqPMyUMfA",
       "format": "mp3",
-      "bytes": 52695
+      "bytes": 63155
     },
     {
       "id": "lod-correct",
@@ -2440,15 +2440,15 @@
     {
       "id": "lod-reveal",
       "kind": "word",
-      "text": "To je ono. Tady je loď.",
+      "text": "Ne, hledali jsme jiný obrázek. Tady je loď.",
       "file": "audio/doprava/lod-reveal.mp3",
-      "duration": 1.92,
-      "hash": "5f3908f797afaf7e1ea396621e18e807b6609227741a7fcfeba8e2a6bc36918c",
+      "duration": 3.65,
+      "hash": "bb1b48ba08f2ed9292e1db13a6a9dd1ebc9d3aafc1c295cc2cd0cb0ece41743f",
       "provider": "elevenlabs",
       "model": "eleven_v4",
       "voice": "ddTFUOkzYhNsqPMyUMfA",
       "format": "mp3",
-      "bytes": 48933
+      "bytes": 59394
     },
     {
       "id": "lokomotiva-correct",
@@ -2531,15 +2531,15 @@
     {
       "id": "lokomotiva-reveal",
       "kind": "word",
-      "text": "To je ono. Tady je lokomotiva.",
+      "text": "Ne, hledali jsme jiný obrázek. Tady je lokomotiva.",
       "file": "audio/doprava/lokomotiva-reveal.mp3",
-      "duration": 2.32,
-      "hash": "af7c6921e6c3d64ecbe1530887a111ffb34fbfc4af68975c4b7300461a0a98be",
+      "duration": 4.02,
+      "hash": "664a31277bf08274eb60d79bc6d506596938d40b8fc74729f2462a69c5d4751d",
       "provider": "elevenlabs",
       "model": "eleven_v4",
       "voice": "ddTFUOkzYhNsqPMyUMfA",
       "format": "mp3",
-      "bytes": 55203
+      "bytes": 65663
     },
     {
       "id": "louka-correct",
@@ -2622,15 +2622,15 @@
     {
       "id": "louka-reveal",
       "kind": "word",
-      "text": "To je ono. Tady je louka.",
+      "text": "Ne, hledali jsme jiný obrázek. Tady je louka.",
       "file": "audio/priroda/louka-reveal.mp3",
-      "duration": 2.0,
-      "hash": "838dcc1b37395f4afadaacac77b4bc764b6afdef6f382a04b4aeee18cbe70540",
+      "duration": 3.7,
+      "hash": "8a616ccf05e721d12f6ca7387c18959a87adb574fe731cefee1a7e5ad94d457e",
       "provider": "elevenlabs",
       "model": "eleven_v4",
       "voice": "ddTFUOkzYhNsqPMyUMfA",
       "format": "mp3",
-      "bytes": 50187
+      "bytes": 60230
     },
     {
       "id": "maly-slon-correct",
@@ -2752,15 +2752,15 @@
     {
       "id": "maly-slon-reveal",
       "kind": "word",
-      "text": "To je ono. Tady je malý slon.",
+      "text": "Ne, hledali jsme jiný obrázek. Tady je malý slon.",
       "file": "audio/protiklady/maly-slon-reveal.mp3",
-      "duration": 2.213,
-      "hash": "f628d3753e51720465133435c252a02736e0870c7aa8a8c4a6ba50ada7c35d40",
+      "duration": 3.35,
+      "hash": "dba231264e290379d3ed9671eaa28d764bb907cdb64f8cd49986de41a603cd58",
       "provider": "azure",
       "model": "",
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
-      "bytes": 18429
+      "bytes": 27309
     },
     {
       "id": "mokra-trava-correct",
@@ -2843,15 +2843,15 @@
     {
       "id": "mokra-trava-reveal",
       "kind": "word",
-      "text": "To je ono. Tady je mokrá tráva.",
+      "text": "Ne, hledali jsme jiný obrázek. Tady je mokrá tráva.",
       "file": "audio/priroda/mokra-trava-reveal.mp3",
-      "duration": 2.4,
-      "hash": "ee72967dc10883841aa1270f5bce13690e570fc1b7de92df52a6bb0a0558e307",
+      "duration": 4.13,
+      "hash": "68aac03479299b01d8a1e90cce3596c970a35e5c864d81e0aff206937e2e0355",
       "provider": "elevenlabs",
       "model": "eleven_v4",
       "voice": "ddTFUOkzYhNsqPMyUMfA",
       "format": "mp3",
-      "bytes": 56457
+      "bytes": 66917
     },
     {
       "id": "mokry-pes-correct",
@@ -2973,15 +2973,15 @@
     {
       "id": "mokry-pes-reveal",
       "kind": "word",
-      "text": "To je ono. Tady je mokrý pes.",
+      "text": "Ne, hledali jsme jiný obrázek. Tady je mokrý pes.",
       "file": "audio/protiklady/mokry-pes-reveal.mp3",
-      "duration": 2.207,
-      "hash": "e4dc1e9d2a48187b840a0fd51c319bf9edb3d0f633a84ce0707fc6562e8526c8",
+      "duration": 3.35,
+      "hash": "834972d20ac7c1c6d4fe065e3c923d2d88be60f900729b418390cf0064e5ac9f",
       "provider": "azure",
       "model": "",
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
-      "bytes": 18117
+      "bytes": 27309
     },
     {
       "id": "nadrazi-correct",
@@ -3064,15 +3064,15 @@
     {
       "id": "nadrazi-reveal",
       "kind": "word",
-      "text": "To je ono. Tady je nádraží.",
+      "text": "Ne, hledali jsme jiný obrázek. Tady je nádraží.",
       "file": "audio/doprava/nadrazi-reveal.mp3",
-      "duration": 2.16,
-      "hash": "686323582f4801761e1bcec3633fa25f3e2287931ce4df7f77c6ce5ad101930e",
+      "duration": 3.89,
+      "hash": "1ada232b4b24395f1b8f88baea018d2161a88c85296defc941e0a705aa67192b",
       "provider": "elevenlabs",
       "model": "eleven_v4",
       "voice": "ddTFUOkzYhNsqPMyUMfA",
       "format": "mp3",
-      "bytes": 52695
+      "bytes": 63155
     },
     {
       "id": "nakladac-correct",
@@ -3155,15 +3155,15 @@
     {
       "id": "nakladac-reveal",
       "kind": "word",
-      "text": "To je ono. Tady je nakladač.",
+      "text": "Ne, hledali jsme jiný obrázek. Tady je nakladač.",
       "file": "audio/zemedelske-stroje/nakladac-reveal.mp3",
-      "duration": 2.24,
-      "hash": "f585537924a30b430ca09d3e8f62a75e793064d4c487e19985b3957abb263732",
+      "duration": 3.95,
+      "hash": "13a0268379cdafddc21ba657e53bac2d430dc522e82c5bfdfa0021d0e2fa529f",
       "provider": "elevenlabs",
       "model": "eleven_v4",
       "voice": "ddTFUOkzYhNsqPMyUMfA",
       "format": "mp3",
-      "bytes": 53949
+      "bytes": 64409
     },
     {
       "id": "nizky-dum-correct",
@@ -3285,15 +3285,15 @@
     {
       "id": "nizky-dum-reveal",
       "kind": "word",
-      "text": "To je ono. Tady je nízký dům.",
+      "text": "Ne, hledali jsme jiný obrázek. Tady je nízký dům.",
       "file": "audio/protiklady/nizky-dum-reveal.mp3",
-      "duration": 2.315,
-      "hash": "90eb67a3a9c4aae005aa67702b7ec5a6f141826fd9ff570ea1d6999e780f3011",
+      "duration": 3.44,
+      "hash": "33d3e4af102f987645107cc51f83829596cfd708a216f1446311c7f65edcd84e",
       "provider": "azure",
       "model": "",
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
-      "bytes": 18693
+      "bytes": 28077
     },
     {
       "id": "obili-correct",
@@ -3376,15 +3376,15 @@
     {
       "id": "obili-reveal",
       "kind": "word",
-      "text": "To je ono. Tady je obilí.",
+      "text": "Ne, hledali jsme jiný obrázek. Tady je obilí.",
       "file": "audio/zemedelske-stroje/obili-reveal.mp3",
-      "duration": 2.0,
-      "hash": "492ad3e450a9001c0f0da5f52613f1c382f1107971f72a3fa95fcb69dda3442f",
+      "duration": 3.72,
+      "hash": "9dcbd0ab59ab4894229dcaf7b8fb2e9e6bcbb802958c4384e8b52e65a019e1bc",
       "provider": "elevenlabs",
       "model": "eleven_v4",
       "voice": "ddTFUOkzYhNsqPMyUMfA",
       "format": "mp3",
-      "bytes": 50187
+      "bytes": 60648
     },
     {
       "id": "oblak-correct",
@@ -3467,28 +3467,28 @@
     {
       "id": "oblak-reveal",
       "kind": "word",
-      "text": "To je ono. Tady je oblak.",
+      "text": "Ne, hledali jsme jiný obrázek. Tady je oblak.",
       "file": "audio/priroda/oblak-reveal.mp3",
-      "duration": 2.08,
-      "hash": "c8b60e96a6d5c8f59e5fa36bd5fbdd6f6511e924c9754b3a9b39951309123953",
+      "duration": 3.78,
+      "hash": "dd059454cb03daa868faac92ce5e6a6f12f4b909f68de1383a4fdabe9b0e92b3",
       "provider": "elevenlabs",
       "model": "eleven_v4",
       "voice": "ddTFUOkzYhNsqPMyUMfA",
       "format": "mp3",
-      "bytes": 51441
+      "bytes": 61484
     },
     {
       "id": "odpocivat-correct",
       "kind": "word",
-      "text": "Ano, tady se odpočívá.",
+      "text": "To je odpočinek.",
       "file": "audio/doma/odpocivat-correct.mp3",
-      "duration": 2.16,
-      "hash": "edcae07de04548c90d43dbc1457b9599b749113f9dde1d153441ac4c75847550",
+      "duration": 1.84,
+      "hash": "02e5068ec2da2eb11d6f767d8e2d849ba09baf4868f536a7b61998116fc8b8fb",
       "provider": "elevenlabs",
       "model": "eleven_v4",
       "voice": "ddTFUOkzYhNsqPMyUMfA",
       "format": "mp3",
-      "bytes": 52695
+      "bytes": 47680
     },
     {
       "id": "odpocivat-desc-1",
@@ -3545,28 +3545,28 @@
     {
       "id": "odpocivat-prompt",
       "kind": "word",
-      "text": "Kde se odpočívá?",
+      "text": "Kde si dáš odpočinek?",
       "file": "audio/doma/odpocivat-prompt.mp3",
-      "duration": 1.6,
-      "hash": "cafd98da65308592b05a758ce935e60ff01dcb280ea791df2af290ed41bb48e3",
+      "duration": 1.84,
+      "hash": "48e3c67eb034cf400c1e5cacedf03d3c0b471da80596d516496c4e600980233a",
       "provider": "elevenlabs",
       "model": "eleven_v4",
       "voice": "ddTFUOkzYhNsqPMyUMfA",
       "format": "mp3",
-      "bytes": 43918
+      "bytes": 47680
     },
     {
       "id": "odpocivat-reveal",
       "kind": "word",
-      "text": "To je ono. Tady se odpočívá.",
+      "text": "Ne, hledali jsme jiný obrázek. Tady je odpočinek.",
       "file": "audio/doma/odpocivat-reveal.mp3",
-      "duration": 2.64,
-      "hash": "aac0cb1fc1689a4be43150d37089afd7408986d1d017e4648df25e16ec4c0711",
+      "duration": 4.24,
+      "hash": "5166e8d21cab6ef4e47541cb89e88defd363008978eb09f135c983f3b879a7b7",
       "provider": "elevenlabs",
       "model": "eleven_v4",
       "voice": "ddTFUOkzYhNsqPMyUMfA",
       "format": "mp3",
-      "bytes": 60636
+      "bytes": 86132
     },
     {
       "id": "pada-list-correct",
@@ -3649,15 +3649,15 @@
     {
       "id": "pada-list-reveal",
       "kind": "word",
-      "text": "To je ono. Tady padá list.",
+      "text": "Ne, hledali jsme jiný obrázek. Tady padá list.",
       "file": "audio/priroda/pada-list-reveal.mp3",
-      "duration": 2.32,
-      "hash": "69cd1a0b685e424e7fe22c37eb5695b45b918f2de7370e61972c6a44be5d3e48",
+      "duration": 3.9,
+      "hash": "93a993a75d965bf597ab47b563a5d1a3eb2f7c390c45fcee987f14aea2001f4a",
       "provider": "elevenlabs",
       "model": "eleven_v4",
       "voice": "ddTFUOkzYhNsqPMyUMfA",
       "format": "mp3",
-      "bytes": 55203
+      "bytes": 63573
     },
     {
       "id": "pluh-correct",
@@ -3740,15 +3740,15 @@
     {
       "id": "pluh-reveal",
       "kind": "word",
-      "text": "To je ono. Tady je pluh.",
+      "text": "Ne, hledali jsme jiný obrázek. Tady je pluh.",
       "file": "audio/zemedelske-stroje/pluh-reveal.mp3",
-      "duration": 2.0,
-      "hash": "09073544acf186f473ae42a8fcc0bbeac931e138a698fc73131ce8a702db0993",
+      "duration": 3.71,
+      "hash": "468590a987076c9a3834d1cb79006b05106bffb6e1d314688b57e7f4df053104",
       "provider": "elevenlabs",
       "model": "eleven_v4",
       "voice": "ddTFUOkzYhNsqPMyUMfA",
       "format": "mp3",
-      "bytes": 50187
+      "bytes": 60648
     },
     {
       "id": "pohodlny-correct",
@@ -3831,15 +3831,15 @@
     {
       "id": "pohodlny-reveal",
       "kind": "word",
-      "text": "To je ono. Tady je pohodlné křeslo.",
+      "text": "Ne, hledali jsme jiný obrázek. Tady je pohodlné křeslo.",
       "file": "audio/doma/pohodlny-reveal.mp3",
-      "duration": 2.88,
-      "hash": "84c929264628573f85a0ab7a9532c668d08eef4a31bbf3730e4840b5889fa93b",
+      "duration": 4.47,
+      "hash": "36e154e419033b77688e4606a9b6b236adc1f59fbb98175458c754cda1a8d41a",
       "provider": "elevenlabs",
       "model": "eleven_v4",
       "voice": "ddTFUOkzYhNsqPMyUMfA",
       "format": "mp3",
-      "bytes": 64398
+      "bytes": 72768
     },
     {
       "id": "pohovka-correct",
@@ -3922,15 +3922,15 @@
     {
       "id": "pohovka-reveal",
       "kind": "word",
-      "text": "To je ono. Tady je pohovka.",
+      "text": "Ne, hledali jsme jiný obrázek. Tady je pohovka.",
       "file": "audio/doma/pohovka-reveal.mp3",
-      "duration": 2.16,
-      "hash": "9ed59f3748dd35012dda86d7310263007964e0764c3fc432f4eca8b65b01e00f",
+      "duration": 3.87,
+      "hash": "ffabe1eab7caa57c829b633b1e31b05247aa0ae072ed2c3ae173c61300993b59",
       "provider": "elevenlabs",
       "model": "eleven_v4",
       "voice": "ddTFUOkzYhNsqPMyUMfA",
       "format": "mp3",
-      "bytes": 52695
+      "bytes": 63155
     },
     {
       "id": "polstar-correct",
@@ -4013,15 +4013,15 @@
     {
       "id": "polstar-reveal",
       "kind": "word",
-      "text": "To je ono. Tady je polštář.",
+      "text": "Ne, hledali jsme jiný obrázek. Tady je polštář.",
       "file": "audio/doma/polstar-reveal.mp3",
-      "duration": 2.32,
-      "hash": "b9de0be5bb2a3b158a45335b31c0f0e6c3cea7526b335fdb32c4d6bc88faae23",
+      "duration": 4.04,
+      "hash": "045efdbb65df6cae8dbb26b125804500f7b3b5e5dadb6bbd4be55cfcbdc6c501",
       "provider": "elevenlabs",
       "model": "eleven_v4",
       "voice": "ddTFUOkzYhNsqPMyUMfA",
       "format": "mp3",
-      "bytes": 55203
+      "bytes": 65663
     },
     {
       "id": "pomaly-snek-correct",
@@ -4143,15 +4143,15 @@
     {
       "id": "pomaly-snek-reveal",
       "kind": "word",
-      "text": "To je ono. Tady je pomalý šnek.",
+      "text": "Ne, hledali jsme jiný obrázek. Tady je pomalý šnek.",
       "file": "audio/protiklady/pomaly-snek-reveal.mp3",
-      "duration": 2.333,
-      "hash": "9f07f2b83823373f6be34ac8109cbde37af500b16252f60a000a9390dd03aeb1",
+      "duration": 3.46,
+      "hash": "fd16b15a350e387a41351c07e616825cd31b4d93930abbc0e57bf9ca612edcc8",
       "provider": "azure",
       "model": "",
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
-      "bytes": 19149
+      "bytes": 28269
     },
     {
       "id": "postrikovac-correct",
@@ -4234,15 +4234,15 @@
     {
       "id": "postrikovac-reveal",
       "kind": "word",
-      "text": "To je ono. Tady je postřikovač.",
+      "text": "Ne, hledali jsme jiný obrázek. Tady je postřikovač.",
       "file": "audio/zemedelske-stroje/postrikovac-reveal.mp3",
-      "duration": 2.4,
-      "hash": "521f72ba83efd48856013e505f19f82911720f738037ddb1c2943ca8e2ffb1e2",
+      "duration": 4.12,
+      "hash": "144197c81404d9895fbb0d99a1e5ade3745a5f188f36fe108657546faef7f538",
       "provider": "elevenlabs",
       "model": "eleven_v4",
       "voice": "ddTFUOkzYhNsqPMyUMfA",
       "format": "mp3",
-      "bytes": 56457
+      "bytes": 66917
     },
     {
       "id": "pracka-correct",
@@ -4325,15 +4325,15 @@
     {
       "id": "pracka-reveal",
       "kind": "word",
-      "text": "To je ono. Tady je pračka.",
+      "text": "Ne, hledali jsme jiný obrázek. Tady je pračka.",
       "file": "audio/doma/pracka-reveal.mp3",
-      "duration": 2.16,
-      "hash": "92f4e672700df36446d69576fc40b9716b13274b9180b9d96922fecefaf3aad8",
+      "duration": 3.8,
+      "hash": "f6d584d0a87b4f520bc8489640a98f5e0eb165ca50cb05aebc5cac87f9307f95",
       "provider": "elevenlabs",
       "model": "eleven_v4",
       "voice": "ddTFUOkzYhNsqPMyUMfA",
       "format": "mp3",
-      "bytes": 52695
+      "bytes": 61902
     },
     {
       "id": "prechod-correct",
@@ -4416,15 +4416,15 @@
     {
       "id": "prechod-reveal",
       "kind": "word",
-      "text": "To je ono. Tady je přechod.",
+      "text": "Ne, hledali jsme jiný obrázek. Tady je přechod.",
       "file": "audio/doprava/prechod-reveal.mp3",
-      "duration": 2.08,
-      "hash": "d38d468e09108aa36b821243e3bf17b7c291b4efdf735e669163d91a39cfb247",
+      "duration": 3.79,
+      "hash": "60653e5f611d063517682ae9dda1264bf2990b67e79bcffbff576c7902ee4684",
       "provider": "elevenlabs",
       "model": "eleven_v4",
       "voice": "ddTFUOkzYhNsqPMyUMfA",
       "format": "mp3",
-      "bytes": 51441
+      "bytes": 61902
     },
     {
       "id": "prikryvka-correct",
@@ -4507,15 +4507,15 @@
     {
       "id": "prikryvka-reveal",
       "kind": "word",
-      "text": "To je ono. Tady je přikrývka.",
+      "text": "Ne, hledali jsme jiný obrázek. Tady je přikrývka.",
       "file": "audio/doma/prikryvka-reveal.mp3",
-      "duration": 2.4,
-      "hash": "276987b30b74ba333da20e0c7d7e1408193bedd110c7a03b31564ada2803d127",
+      "duration": 4.03,
+      "hash": "7f4659ac0502f99412652ba7e8b12b28623bb1c7466a027896ca7964559445ad",
       "provider": "elevenlabs",
       "model": "eleven_v4",
       "voice": "ddTFUOkzYhNsqPMyUMfA",
       "format": "mp3",
-      "bytes": 56457
+      "bytes": 65663
     },
     {
       "id": "priroda-intro",
@@ -4611,15 +4611,15 @@
     {
       "id": "prives-reveal",
       "kind": "word",
-      "text": "To je ono. Tady je přívěs.",
+      "text": "Ne, hledali jsme jiný obrázek. Tady je přívěs.",
       "file": "audio/zemedelske-stroje/prives-reveal.mp3",
-      "duration": 2.16,
-      "hash": "e89ede9516d93567ba5825ba2c8fe2b94ac04c73e2fe6cdd36078c8fa0c34d49",
+      "duration": 3.89,
+      "hash": "40ce4902ee2382c834c1099f1764f9be182d07038e746d8a6deca8935471a495",
       "provider": "elevenlabs",
       "model": "eleven_v4",
       "voice": "ddTFUOkzYhNsqPMyUMfA",
       "format": "mp3",
-      "bytes": 52695
+      "bytes": 63155
     },
     {
       "id": "protiklady-intro",
@@ -4715,15 +4715,15 @@
     {
       "id": "prsi-reveal",
       "kind": "word",
-      "text": "To je ono. Tady prší.",
+      "text": "Ne, hledali jsme jiný obrázek. Tady prší.",
       "file": "audio/priroda/prsi-reveal.mp3",
-      "duration": 2.0,
-      "hash": "cff8c46a6d1e250b5130627bb4e5b639802f49c5e4f4ccb997fda843f56680ba",
+      "duration": 3.78,
+      "hash": "7a022b90839684bba56e072271068f4a727f7d0ac2fb5ee534e7b0d509bd3215",
       "provider": "elevenlabs",
       "model": "eleven_v4",
       "voice": "ddTFUOkzYhNsqPMyUMfA",
       "format": "mp3",
-      "bytes": 50187
+      "bytes": 61484
     },
     {
       "id": "reka-correct",
@@ -4806,15 +4806,15 @@
     {
       "id": "reka-reveal",
       "kind": "word",
-      "text": "To je ono. Tady je řeka.",
+      "text": "Ne, hledali jsme jiný obrázek. Tady je řeka.",
       "file": "audio/priroda/reka-reveal.mp3",
-      "duration": 2.0,
-      "hash": "f82c6087f891a875668c8811bfc7702b1fd9db9e52297f4224ec9077c5f797f4",
+      "duration": 3.71,
+      "hash": "e8e66cb89fd12988846bd01a19619ad3f0a7c082985263ff4dacde9f457fcdca",
       "provider": "elevenlabs",
       "model": "eleven_v4",
       "voice": "ddTFUOkzYhNsqPMyUMfA",
       "format": "mp3",
-      "bytes": 50187
+      "bytes": 60648
     },
     {
       "id": "roste-kvetina-correct",
@@ -4897,15 +4897,15 @@
     {
       "id": "roste-kvetina-reveal",
       "kind": "word",
-      "text": "To je ono. Tady roste květina.",
+      "text": "Ne, hledali jsme jiný obrázek. Tady roste květina.",
       "file": "audio/priroda/roste-kvetina-reveal.mp3",
-      "duration": 2.48,
-      "hash": "a2b04b733306a07baf54ba429db9c43c2a35f12f83cea186a8bb5aea2975f55d",
+      "duration": 4.18,
+      "hash": "df9bd6e0d0ab07b62d593bb6892a753dc393b3da7527bf92f8bf6b7a7d96f511",
       "provider": "elevenlabs",
       "model": "eleven_v4",
       "voice": "ddTFUOkzYhNsqPMyUMfA",
       "format": "mp3",
-      "bytes": 57711
+      "bytes": 68171
     },
     {
       "id": "rozbity-correct",
@@ -4988,15 +4988,15 @@
     {
       "id": "rozbity-reveal",
       "kind": "word",
-      "text": "To je ono. Tady je rozbitý hrneček.",
+      "text": "Ne, hledali jsme jiný obrázek. Tady je rozbitý hrneček.",
       "file": "audio/doma/rozbity-reveal.mp3",
-      "duration": 3.12,
-      "hash": "f5070fd95b4c303005ba4d3e23f9b310b61cde020202baae6367d50c3dabe61f",
+      "duration": 4.75,
+      "hash": "f20d2f37ff5ee3618cb09dba3b7f95724ada6fd46cc69622b353a6733b08dfde",
       "provider": "elevenlabs",
       "model": "eleven_v4",
       "voice": "ddTFUOkzYhNsqPMyUMfA",
       "format": "mp3",
-      "bytes": 68160
+      "bytes": 76948
     },
     {
       "id": "rybnik-correct",
@@ -5079,15 +5079,15 @@
     {
       "id": "rybnik-reveal",
       "kind": "word",
-      "text": "To je ono. Tady je rybník.",
+      "text": "Ne, hledali jsme jiný obrázek. Tady je rybník.",
       "file": "audio/priroda/rybnik-reveal.mp3",
-      "duration": 2.16,
-      "hash": "ab313ba9ee8e69d4991975e71872bcc63306aab20a602c9cfb26fe378ae76d47",
+      "duration": 3.87,
+      "hash": "eb68845d47b846c20dd660059882a96f67e3c879df17f373ed7304435464b6e1",
       "provider": "elevenlabs",
       "model": "eleven_v4",
       "voice": "ddTFUOkzYhNsqPMyUMfA",
       "format": "mp3",
-      "bytes": 52695
+      "bytes": 63155
     },
     {
       "id": "rychly-vlak-correct",
@@ -5209,15 +5209,15 @@
     {
       "id": "rychly-vlak-reveal",
       "kind": "word",
-      "text": "To je ono. Tady je rychlý vlak.",
+      "text": "Ne, hledali jsme jiný obrázek. Tady je rychlý vlak.",
       "file": "audio/protiklady/rychly-vlak-reveal.mp3",
-      "duration": 2.162,
-      "hash": "971a28823bc175ef0c51eb77010370604037ef65b7a588a4f82e1f4853e99190",
+      "duration": 3.41,
+      "hash": "eeedd5c983f8d32bf36748f7ece232f8d4a94647bfb8654f022c335fdc070326",
       "provider": "azure",
       "model": "",
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
-      "bytes": 18093
+      "bytes": 27885
     },
     {
       "id": "seci-stroj-correct",
@@ -5300,15 +5300,15 @@
     {
       "id": "seci-stroj-reveal",
       "kind": "word",
-      "text": "To je ono. Tady je secí stroj.",
+      "text": "Ne, hledali jsme jiný obrázek. Tady je secí stroj.",
       "file": "audio/zemedelske-stroje/seci-stroj-reveal.mp3",
-      "duration": 2.4,
-      "hash": "85fb5fa6d700780f1b73f31362825638c4db76274748881ff896766515d99db6",
+      "duration": 4.12,
+      "hash": "c264cc7b7f4f7fbcf81a1d48ad849bbe60a02136f5d323c3ca07b78e6c6abec9",
       "provider": "elevenlabs",
       "model": "eleven_v4",
       "voice": "ddTFUOkzYhNsqPMyUMfA",
       "format": "mp3",
-      "bytes": 56457
+      "bytes": 66917
     },
     {
       "id": "sekacka-correct",
@@ -5391,15 +5391,15 @@
     {
       "id": "sekacka-reveal",
       "kind": "word",
-      "text": "To je ono. Tady je sekačka.",
+      "text": "Ne, hledali jsme jiný obrázek. Tady je sekačka.",
       "file": "audio/zemedelske-stroje/sekacka-reveal.mp3",
-      "duration": 2.24,
-      "hash": "9f342c844113263dfe24e0493ea1b251f323db8ef21a039be34abb043a11c6cf",
+      "duration": 3.95,
+      "hash": "e1eba3b68880400b32fa5aff497afd76f10a4f19667b032936523bb80b09adb1",
       "provider": "elevenlabs",
       "model": "eleven_v4",
       "voice": "ddTFUOkzYhNsqPMyUMfA",
       "format": "mp3",
-      "bytes": 53949
+      "bytes": 64409
     },
     {
       "id": "semafor-correct",
@@ -5482,15 +5482,15 @@
     {
       "id": "semafor-reveal",
       "kind": "word",
-      "text": "To je ono. Tady je semafor.",
+      "text": "Ne, hledali jsme jiný obrázek. Tady je semafor.",
       "file": "audio/doprava/semafor-reveal.mp3",
-      "duration": 2.24,
-      "hash": "a9d130d94844c61612f7752b8c1c716003efea59827576968ce292e184c1d258",
+      "duration": 3.95,
+      "hash": "176226735988f142a1cf0085f211f3778e27fcd9909e732273cb63e38963551c",
       "provider": "elevenlabs",
       "model": "eleven_v4",
       "voice": "ddTFUOkzYhNsqPMyUMfA",
       "format": "mp3",
-      "bytes": 53949
+      "bytes": 64409
     },
     {
       "id": "seminko-correct",
@@ -5573,15 +5573,15 @@
     {
       "id": "seminko-reveal",
       "kind": "word",
-      "text": "To je ono. Tady je semínko.",
+      "text": "Ne, hledali jsme jiný obrázek. Tady je semínko.",
       "file": "audio/zemedelske-stroje/seminko-reveal.mp3",
-      "duration": 2.16,
-      "hash": "d2203c06bc603add9e2780f0400724e8cfa7c8af01b44d9817fa9e0f96e4b38c",
+      "duration": 3.87,
+      "hash": "6af36d4368c9ab6185fe3b633eba34e64a9aa305810de8a1551e1a411d946beb",
       "provider": "elevenlabs",
       "model": "eleven_v4",
       "voice": "ddTFUOkzYhNsqPMyUMfA",
       "format": "mp3",
-      "bytes": 52695
+      "bytes": 63155
     },
     {
       "id": "silo-correct",
@@ -5664,15 +5664,15 @@
     {
       "id": "silo-reveal",
       "kind": "word",
-      "text": "To je ono. Tady je silo.",
+      "text": "Ne, hledali jsme jiný obrázek. Tady je silo.",
       "file": "audio/zemedelske-stroje/silo-reveal.mp3",
-      "duration": 2.0,
-      "hash": "ab231a9899017b8c3c0e3c7c3438956d44f91985bd41d44030ec308ba6e3339b",
+      "duration": 3.71,
+      "hash": "bbbb0041dabdf28549c7580e42249199cf0af99fd830b5cca00d5fb84b77e2bb",
       "provider": "elevenlabs",
       "model": "eleven_v4",
       "voice": "ddTFUOkzYhNsqPMyUMfA",
       "format": "mp3",
-      "bytes": 50187
+      "bytes": 60648
     },
     {
       "id": "skrin-correct",
@@ -5755,15 +5755,15 @@
     {
       "id": "skrin-reveal",
       "kind": "word",
-      "text": "To je ono. Tady je skříň.",
+      "text": "Ne, hledali jsme jiný obrázek. Tady je skříň.",
       "file": "audio/doma/skrin-reveal.mp3",
-      "duration": 2.08,
-      "hash": "047b041eabe528a64ce2ac08c5859f3cd2234720e79ec6b44bce8ec8523210f2",
+      "duration": 3.78,
+      "hash": "73e52086e9c5f16d7d160058bbdadd8ca82d902e9404592924f7b12e905132f9",
       "provider": "elevenlabs",
       "model": "eleven_v4",
       "voice": "ddTFUOkzYhNsqPMyUMfA",
       "format": "mp3",
-      "bytes": 51441
+      "bytes": 61484
     },
     {
       "id": "smutny-kluk-correct",
@@ -5885,15 +5885,15 @@
     {
       "id": "smutny-kluk-reveal",
       "kind": "word",
-      "text": "To je ono. Tady je smutný kluk.",
+      "text": "Ne, hledali jsme jiný obrázek. Tady je smutný kluk.",
       "file": "audio/protiklady/smutny-kluk-reveal.mp3",
-      "duration": 2.323,
-      "hash": "0ccf811570da2380d76b5cd93ba01799968c28ce27afbbd7055ea6875ceb3c4a",
+      "duration": 3.45,
+      "hash": "ff4b34cf60ad73942f839464b5ccdde4329d65a8867a29868254da014ef20faa",
       "provider": "azure",
       "model": "",
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
-      "bytes": 19389
+      "bytes": 28077
     },
     {
       "id": "spinavy-talir-correct",
@@ -6015,15 +6015,15 @@
     {
       "id": "spinavy-talir-reveal",
       "kind": "word",
-      "text": "To je ono. Tady je špinavý talíř.",
+      "text": "Ne, hledali jsme jiný obrázek. Tady je špinavý talíř.",
       "file": "audio/protiklady/spinavy-talir-reveal.mp3",
-      "duration": 2.481,
-      "hash": "ea98e1b19ed4c5cf2dfd956fcfc7e5d468007a3c6e98611552338c87febb2c4e",
+      "duration": 3.65,
+      "hash": "457ab5fdee7ec6ba15dbf4efbcbc09adcc7e67a6b1376ce33abf921e3b0b1592",
       "provider": "azure",
       "model": "",
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
-      "bytes": 20517
+      "bytes": 29805
     },
     {
       "id": "stodola-correct",
@@ -6106,15 +6106,15 @@
     {
       "id": "stodola-reveal",
       "kind": "word",
-      "text": "To je ono. Tady je stodola.",
+      "text": "Ne, hledali jsme jiný obrázek. Tady je stodola.",
       "file": "audio/zemedelske-stroje/stodola-reveal.mp3",
-      "duration": 2.16,
-      "hash": "cebbf847cc0f59a325042afca17bf609c0bbb765b34e1feb9d6d2a61cfcac3f5",
+      "duration": 3.86,
+      "hash": "522f78fbd0d302096946d1e25556bf485594db7f72c809c0a1409de7fd4ff053",
       "provider": "elevenlabs",
       "model": "eleven_v4",
       "voice": "ddTFUOkzYhNsqPMyUMfA",
       "format": "mp3",
-      "bytes": 52695
+      "bytes": 62737
     },
     {
       "id": "studeny-caj-correct",
@@ -6236,15 +6236,15 @@
     {
       "id": "studeny-caj-reveal",
       "kind": "word",
-      "text": "To je ono. Tady je studený čaj.",
+      "text": "Ne, hledali jsme jiný obrázek. Tady je studený čaj.",
       "file": "audio/protiklady/studeny-caj-reveal.mp3",
-      "duration": 2.305,
-      "hash": "c1a2f6c4dae8935eb3167646cb778bf1035b540e0c0179e6c45ca6ca68332a1a",
+      "duration": 3.47,
+      "hash": "4e6fe1065824d3d37d212dcbe853350a3cdd9c716570a3ac7ea66acccee11687",
       "provider": "azure",
       "model": "",
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
-      "bytes": 19437
+      "bytes": 28269
     },
     {
       "id": "studeny-snih-correct",
@@ -6327,15 +6327,15 @@
     {
       "id": "studeny-snih-reveal",
       "kind": "word",
-      "text": "To je ono. Tady je studený sníh.",
+      "text": "Ne, hledali jsme jiný obrázek. Tady je studený sníh.",
       "file": "audio/priroda/studeny-snih-reveal.mp3",
-      "duration": 3.04,
-      "hash": "a19f0010fbc985c32db6a33e7035d2c512f9cecf9cdad2bff6728aaf5abcea05",
+      "duration": 4.67,
+      "hash": "0eda08a73efcb6f2908288a5ea95f7018521c7fe60e83a4eda4b4aa83a3b05c3",
       "provider": "elevenlabs",
       "model": "eleven_v4",
       "voice": "ddTFUOkzYhNsqPMyUMfA",
       "format": "mp3",
-      "bytes": 66906
+      "bytes": 75694
     },
     {
       "id": "suchy-pes-correct",
@@ -6457,15 +6457,15 @@
     {
       "id": "suchy-pes-reveal",
       "kind": "word",
-      "text": "To je ono. Tady je suchý pes.",
+      "text": "Ne, hledali jsme jiný obrázek. Tady je suchý pes.",
       "file": "audio/protiklady/suchy-pes-reveal.mp3",
-      "duration": 2.232,
-      "hash": "246db8bee1b37e9eb1c54ac36bd43ac538c40b256f565db2a96ba8cea3cf5d13",
+      "duration": 3.37,
+      "hash": "93a0ab024a5dd2bc76f32eece70cdc5339a903ee574d718c0a13c5e03e5a58de",
       "provider": "azure",
       "model": "",
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
-      "bytes": 18069
+      "bytes": 27501
     },
     {
       "id": "traktor-correct",
@@ -6548,15 +6548,15 @@
     {
       "id": "traktor-reveal",
       "kind": "word",
-      "text": "To je ono. Tady je traktor.",
+      "text": "Ne, hledali jsme jiný obrázek. Tady je traktor.",
       "file": "audio/zemedelske-stroje/traktor-reveal.mp3",
-      "duration": 2.16,
-      "hash": "90294c85f123da15804bf615822fcf752f2fde74861733ee0c0891423a9cb245",
+      "duration": 3.87,
+      "hash": "f579da3e92d68c30a57f070a5d4835908dd0420dcfbcf6f0ec71b49cfcb2e984",
       "provider": "elevenlabs",
       "model": "eleven_v4",
       "voice": "ddTFUOkzYhNsqPMyUMfA",
       "format": "mp3",
-      "bytes": 52695
+      "bytes": 63155
     },
     {
       "id": "tramvaj-correct",
@@ -6639,15 +6639,15 @@
     {
       "id": "tramvaj-reveal",
       "kind": "word",
-      "text": "To je ono. Tady je tramvaj.",
+      "text": "Ne, hledali jsme jiný obrázek. Tady je tramvaj.",
       "file": "audio/doprava/tramvaj-reveal.mp3",
-      "duration": 2.16,
-      "hash": "de3a7fdca40a1e61ce74e46c1eab3503acb685fc0a4c48195c3c06003b316abd",
+      "duration": 3.87,
+      "hash": "a189e784ccf6ad4e2582e2a022527ea59ff61fa68516b53b32ea46ee4bf48d98",
       "provider": "elevenlabs",
       "model": "eleven_v4",
       "voice": "ddTFUOkzYhNsqPMyUMfA",
       "format": "mp3",
-      "bytes": 52695
+      "bytes": 62737
     },
     {
       "id": "ui-again",
@@ -7081,15 +7081,15 @@
     {
       "id": "uklizeny-reveal",
       "kind": "word",
-      "text": "To je ono. Tady je uklizený pokoj.",
+      "text": "Ne, hledali jsme jiný obrázek. Tady je uklizený pokoj.",
       "file": "audio/doma/uklizeny-reveal.mp3",
-      "duration": 2.96,
-      "hash": "a7606bcb288f3fa3862e4e73ae21aa664a63b6a28731d1a520147a6a881f99c7",
+      "duration": 4.62,
+      "hash": "d1b0e5670ce18c958d9a26144b9708e844e2801f3f5b8c4412808b302e590589",
       "provider": "elevenlabs",
       "model": "eleven_v4",
       "voice": "ddTFUOkzYhNsqPMyUMfA",
       "format": "mp3",
-      "bytes": 65652
+      "bytes": 74858
     },
     {
       "id": "uklizet-correct",
@@ -7172,15 +7172,15 @@
     {
       "id": "uklizet-reveal",
       "kind": "word",
-      "text": "To je ono. Tady se uklízí.",
+      "text": "Ne, hledali jsme jiný obrázek. Tady se uklízí.",
       "file": "audio/doma/uklizet-reveal.mp3",
-      "duration": 2.24,
-      "hash": "57e0686baa5e80685e1eb482773e988296508a4e1b28102750188fd78608acc8",
+      "duration": 3.96,
+      "hash": "07014f2ba07e62370fe232c958947f4463a34d99b1e8c71801336c30c299b905",
       "provider": "elevenlabs",
       "model": "eleven_v4",
       "voice": "ddTFUOkzYhNsqPMyUMfA",
       "format": "mp3",
-      "bytes": 53949
+      "bytes": 64409
     },
     {
       "id": "velky-slon-correct",
@@ -7302,15 +7302,15 @@
     {
       "id": "velky-slon-reveal",
       "kind": "word",
-      "text": "To je ono. Tady je velký slon.",
+      "text": "Ne, hledali jsme jiný obrázek. Tady je velký slon.",
       "file": "audio/protiklady/velky-slon-reveal.mp3",
-      "duration": 2.267,
-      "hash": "b629606f93c19399dcb33ba1aa0a6326259098826d5f9f22875b13b7473f376f",
+      "duration": 3.45,
+      "hash": "804033ad1255d2477f218e265f1522cc503af51959788317973ef6d85c5aa7cf",
       "provider": "azure",
       "model": "",
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
-      "bytes": 19029
+      "bytes": 28077
     },
     {
       "id": "vesely-kluk-correct",
@@ -7432,15 +7432,15 @@
     {
       "id": "vesely-kluk-reveal",
       "kind": "word",
-      "text": "To je ono. Tady je veselý kluk.",
+      "text": "Ne, hledali jsme jiný obrázek. Tady je veselý kluk.",
       "file": "audio/protiklady/vesely-kluk-reveal.mp3",
-      "duration": 2.306,
-      "hash": "6b26aa0e8e927497d2a91f09bcda8245c7a5881be1c1aa5deb9bfa61feffef87",
+      "duration": 3.46,
+      "hash": "564d7affabd2d50bb009edf42c139c3baf9ee0265c7ef570d716bff491d5351c",
       "provider": "azure",
       "model": "",
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
-      "bytes": 19245
+      "bytes": 28269
     },
     {
       "id": "vetev-correct",
@@ -7523,15 +7523,15 @@
     {
       "id": "vetev-reveal",
       "kind": "word",
-      "text": "To je ono. Tady je větev.",
+      "text": "Ne, hledali jsme jiný obrázek. Tady je větev.",
       "file": "audio/priroda/vetev-reveal.mp3",
-      "duration": 2.08,
-      "hash": "450f6f80a7e0c2c2d45448d4ddde522d01bcea527e071e0990aefc395dba43e6",
+      "duration": 3.79,
+      "hash": "6c77e1bc85f36b5dae5deb4265d3d8dd9d0c892176e243af4c94c53b2dac3966",
       "provider": "elevenlabs",
       "model": "eleven_v4",
       "voice": "ddTFUOkzYhNsqPMyUMfA",
       "format": "mp3",
-      "bytes": 51441
+      "bytes": 61902
     },
     {
       "id": "volant-correct",
@@ -7614,15 +7614,15 @@
     {
       "id": "volant-reveal",
       "kind": "word",
-      "text": "To je ono. Tady je volant.",
+      "text": "Ne, hledali jsme jiný obrázek. Tady je volant.",
       "file": "audio/doprava/volant-reveal.mp3",
-      "duration": 2.0,
-      "hash": "f4c5a388c39147eda887e4567032a688c4f451dd2e73935fbf9ed5adc9cbce40",
+      "duration": 3.71,
+      "hash": "6d54e3b9697619e4d222906630fe6af7e9d8a2f891c39a167cd9f36cf29194a7",
       "provider": "elevenlabs",
       "model": "eleven_v4",
       "voice": "ddTFUOkzYhNsqPMyUMfA",
       "format": "mp3",
-      "bytes": 50187
+      "bytes": 60648
     },
     {
       "id": "vrtulnik-correct",
@@ -7705,15 +7705,15 @@
     {
       "id": "vrtulnik-reveal",
       "kind": "word",
-      "text": "To je ono. Tady je vrtulník.",
+      "text": "Ne, hledali jsme jiný obrázek. Tady je vrtulník.",
       "file": "audio/doprava/vrtulnik-reveal.mp3",
-      "duration": 2.24,
-      "hash": "aff78716a645551230559a69429b7469e92afd3f5245ad807bc4b4951fcd28df",
+      "duration": 3.97,
+      "hash": "e92ab29b6094c9885bf8d181f6e82d6c3662a50b559751aff3750342fa16ca7b",
       "provider": "elevenlabs",
       "model": "eleven_v4",
       "voice": "ddTFUOkzYhNsqPMyUMfA",
       "format": "mp3",
-      "bytes": 53949
+      "bytes": 64409
     },
     {
       "id": "vysavac-correct",
@@ -7796,15 +7796,15 @@
     {
       "id": "vysavac-reveal",
       "kind": "word",
-      "text": "To je ono. Tady je vysavač.",
+      "text": "Ne, hledali jsme jiný obrázek. Tady je vysavač.",
       "file": "audio/doma/vysavac-reveal.mp3",
-      "duration": 2.24,
-      "hash": "b8f29c12e429abc298db0185bf62b467f1054fdb3bf1ab90a624a61c2841c1b6",
+      "duration": 3.97,
+      "hash": "5397e6b2d84261b94ac21f23eb4ecdfa6c0d08451a43e75bc5daa5fd27baca0c",
       "provider": "elevenlabs",
       "model": "eleven_v4",
       "voice": "ddTFUOkzYhNsqPMyUMfA",
       "format": "mp3",
-      "bytes": 53949
+      "bytes": 64827
     },
     {
       "id": "vysoky-dum-correct",
@@ -7926,15 +7926,15 @@
     {
       "id": "vysoky-dum-reveal",
       "kind": "word",
-      "text": "To je ono. Tady je vysoký dům.",
+      "text": "Ne, hledali jsme jiný obrázek. Tady je vysoký dům.",
       "file": "audio/protiklady/vysoky-dum-reveal.mp3",
-      "duration": 2.319,
-      "hash": "d94e25ed0dbfc9b2206260d06ced43ada7720682f7c7cd349fd878ec8ca32607",
+      "duration": 3.46,
+      "hash": "a1195a39f711a940903e1897200c591cb5c0f9f5c7f4c5fb3accc606c236de09",
       "provider": "azure",
       "model": "",
       "voice": "cs-CZ-VlastaNeural",
       "format": "mp3",
-      "bytes": 19557
+      "bytes": 28269
     },
     {
       "id": "zaclona-correct",
@@ -8017,28 +8017,28 @@
     {
       "id": "zaclona-reveal",
       "kind": "word",
-      "text": "To je ono. Tady je záclona.",
+      "text": "Ne, hledali jsme jiný obrázek. Tady je záclona.",
       "file": "audio/doma/zaclona-reveal.mp3",
-      "duration": 2.24,
-      "hash": "31abeac0a172c9ee4ce7be733025bd70f9d4ee1ddac59b2669756ae7e9c88670",
+      "duration": 3.95,
+      "hash": "efb5a7997db2b0f5e6c9ee58043bdf1f9d76508b75b116f40ed9d74b6518340b",
       "provider": "elevenlabs",
       "model": "eleven_v4",
       "voice": "ddTFUOkzYhNsqPMyUMfA",
       "format": "mp3",
-      "bytes": 53949
+      "bytes": 64409
     },
     {
       "id": "zametat-correct",
       "kind": "word",
-      "text": "Ano, tady se zametá.",
+      "text": "To je zametání.",
       "file": "audio/doma/zametat-correct.mp3",
-      "duration": 2.0,
-      "hash": "79ed15ddb9552fc5545bab0b11c87c698fc993e4e25480272d923cba9d54ef0c",
+      "duration": 1.6,
+      "hash": "9e19cee4756977945d8a7b94682deb51c9671fcebee36365ce5dae9bf9dfb22c",
       "provider": "elevenlabs",
       "model": "eleven_v4",
       "voice": "ddTFUOkzYhNsqPMyUMfA",
       "format": "mp3",
-      "bytes": 50187
+      "bytes": 43918
     },
     {
       "id": "zametat-desc-1",
@@ -8108,15 +8108,15 @@
     {
       "id": "zametat-reveal",
       "kind": "word",
-      "text": "To je ono. Tady se zametá.",
+      "text": "Ne, hledali jsme jiný obrázek. Tady je zametání.",
       "file": "audio/doma/zametat-reveal.mp3",
-      "duration": 2.16,
-      "hash": "06bb05fe368fc0158bf94cec4efb33973c18c575b4bb53ef0d3e6e93cb7ab9bb",
+      "duration": 4.24,
+      "hash": "2ed49f439f1fc832e8243bc2cf3061c2cd0fda01a17df3c08602c6806b6ef6b9",
       "provider": "elevenlabs",
       "model": "eleven_v4",
       "voice": "ddTFUOkzYhNsqPMyUMfA",
       "format": "mp3",
-      "bytes": 52695
+      "bytes": 86132
     },
     {
       "id": "zastavka-correct",
@@ -8199,15 +8199,15 @@
     {
       "id": "zastavka-reveal",
       "kind": "word",
-      "text": "To je ono. Tady je zastávka.",
+      "text": "Ne, hledali jsme jiný obrázek. Tady je zastávka.",
       "file": "audio/doprava/zastavka-reveal.mp3",
-      "duration": 2.24,
-      "hash": "c127a12c49a9f130a83b12c6f2780eb5bb6f0f8c683cef0ab46ade4f090fbcc6",
+      "duration": 3.97,
+      "hash": "ae5cc08b6057038be92f100c1343adb95c9fd9812523091ff01b3a47d6326abf",
       "provider": "elevenlabs",
       "model": "eleven_v4",
       "voice": "ddTFUOkzYhNsqPMyUMfA",
       "format": "mp3",
-      "bytes": 53949
+      "bytes": 64827
     },
     {
       "id": "zasuvka-correct",
@@ -8290,15 +8290,15 @@
     {
       "id": "zasuvka-reveal",
       "kind": "word",
-      "text": "To je ono. Tady je zásuvka.",
+      "text": "Ne, hledali jsme jiný obrázek. Tady je zásuvka.",
       "file": "audio/doma/zasuvka-reveal.mp3",
-      "duration": 2.24,
-      "hash": "0019f1344afe0a446fc6b77462560b2c90060f0e6da3d88fb950e26655bf34dd",
+      "duration": 3.97,
+      "hash": "3dc79e66a9590be9a9083dfef0595d425f8719d314bc9749a84de70d010647a3",
       "provider": "elevenlabs",
       "model": "eleven_v4",
       "voice": "ddTFUOkzYhNsqPMyUMfA",
       "format": "mp3",
-      "bytes": 53949
+      "bytes": 64409
     },
     {
       "id": "zemedelske-stroje-intro",

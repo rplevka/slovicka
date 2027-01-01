@@ -76,11 +76,25 @@ async function fetchJson<T>(url: string): Promise<T> {
 }
 
 export async function loadTopics(): Promise<TopicSummary[]> {
-  const data = await fetchJson<{ topics: TopicSummary[] }>(TOPICS_URL);
+  const [data, images] = await Promise.all([
+    fetchJson<{ topics: TopicSummary[] }>(TOPICS_URL),
+    fetchJson<AssetManifest>(IMAGE_MANIFEST_URL),
+  ]);
   if (!Array.isArray(data.topics) || data.topics.length === 0) {
     throw new Error('Seznam témat je prázdný.');
   }
-  return data.topics;
+  const imageById = new Map(
+    images.items.filter((item) => item.file).map((item) => [item.id, item]),
+  );
+  const imageVersion = images.generatedAt ?? undefined;
+  return data.topics.map((topic) => {
+    if (!topic.sampleImage) return topic;
+    const item = imageById.get(topic.sampleImage);
+    if (!item?.file) {
+      throw new Error(`Chybí ukázkový obrázek pro téma ${topic.id}.`);
+    }
+    return { ...topic, image: assetUrl(item.file, item.hash ?? imageVersion) };
+  });
 }
 
 export async function loadGameContent(topic: TopicSummary): Promise<GameContent> {
@@ -122,6 +136,8 @@ export async function loadGameContent(topic: TopicSummary): Promise<GameContent>
 
   return {
     category: { ...content.category, hint: topic.hint, icon: topic.icon },
+    revealTemplate: content.revealTemplate,
+    correctTemplate: content.correctTemplate ?? 'To je {{label}}.',
     words,
     ui: Object.fromEntries(content.ui.map((line) => [line.id, line.text])),
     images: imageMap,

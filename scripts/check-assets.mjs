@@ -38,6 +38,14 @@ const imageIds = new Set();
 const perTopic = [];
 let totalWords = 0;
 
+for (const topic of topics) {
+  if (!topic.sampleImage) {
+    problems.push(`topic-sample-image:${topic.id}`);
+  } else if (!images.has(topic.sampleImage)) {
+    problems.push(`topic-sample-image-missing:${topic.id}:${topic.sampleImage}`);
+  }
+}
+
 for (const item of imageManifest.items) {
   if (imageIds.has(item.id)) {
     problems.push(`image-duplicate-id:${item.id}`);

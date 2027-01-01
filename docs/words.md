@@ -22,9 +22,9 @@ Tento dokument zachycuje aktuální návrh kategorií a slov. Slova zatím nejso
 8. záclona
 9. vysavač
 10. pračka
-11. zametat
+11. zametání
 12. uklízet
-13. odpočívat
+13. odpočinek
 14. pohodlné křeslo
 15. uklizený pokoj
 16. rozbitý hrneček

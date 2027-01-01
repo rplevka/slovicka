@@ -466,7 +466,7 @@
     },
     {
       "id": "odpocivat",
-      "label": "odpočívat",
+      "label": "odpočinek",
       "file": "images/doma/odpocivat.webp",
       "expectedFile": "images/doma/odpocivat.webp",
       "hash": "e3edf85d185fe42b554bae7da853ece4d09b7d80e1cae10943f2df952674e301",
@@ -1012,7 +1012,7 @@
     },
     {
       "id": "zametat",
-      "label": "zametat",
+      "label": "zametání",
       "file": "images/doma/zametat.webp",
       "expectedFile": "images/doma/zametat.webp",
       "hash": "d78040de94e562bebbd5e1742e5e29e709b1367178b39e776c5dd532bb0498b9",

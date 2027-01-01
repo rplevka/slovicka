@@ -37,6 +37,8 @@ export interface TopicSummary {
   name: string;
   hint: string;
   icon: string;
+  sampleImage?: string;
+  image?: string;
   content: string;
 }
 
@@ -44,6 +46,7 @@ export interface ContentFile {
   version: number;
   category: Category;
   revealTemplate: string;
+  correctTemplate?: string;
   words: Word[];
   ui: UiLine[];
 }
@@ -65,6 +68,8 @@ export interface AssetManifest {
 
 export interface GameContent {
   category: Category;
+  revealTemplate?: string;
+  correctTemplate?: string;
   words: Word[];
   ui: Record<string, string>;
   audio: Record<string, string>;

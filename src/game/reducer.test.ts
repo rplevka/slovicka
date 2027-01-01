@@ -41,6 +41,7 @@ describe('gameReducer', () => {
     expect(state.order).toHaveLength(4);
     expect(state.activeId).toBe(state.order[0]);
     expect(state.solved).toEqual([]);
+    expect(state.outcomes).toEqual([]);
   });
 
   it('stores the chosen mode and resets it when leaving the intro', () => {
@@ -67,6 +68,7 @@ describe('gameReducer', () => {
     const correct = gameReducer(state, { type: 'SELECT_WORD', id: active! });
     expect(correct.phase).toBe('correct');
     expect(correct.solved).toContain(active);
+    expect(correct.outcomes).toEqual(['correct']);
     expect(correct.feedbackWordId).toBe(active);
     expect(correct.feedbackReason).toBe('praise');
 
@@ -87,6 +89,7 @@ describe('gameReducer', () => {
     expect(current.attempts).toBe(1);
     expect(current.descriptionIndex).toBe(1);
     expect(current.feedbackReason).toBe('retry');
+    expect(current.outcomes).toEqual([]);
 
     current = gameReducer(current, { type: 'RETRY' });
     expect(current.phase).toBe('playing');
@@ -102,6 +105,7 @@ describe('gameReducer', () => {
     expect(current.phase).toBe('revealing');
     expect(current.attempts).toBe(MAX_ATTEMPTS);
     expect(current.solved).toContain(active);
+    expect(current.outcomes).toEqual(['reveal']);
     expect(current.feedbackWordId).toBe(active);
     expect(current.feedbackReason).toBe('reveal');
 
@@ -109,6 +113,7 @@ describe('gameReducer', () => {
     expect(next.phase).toBe('playing');
     expect(next.activeId).toBe(state.order[1]);
     expect(next.descriptionIndex).toBe(0);
+    expect(next.outcomes).toEqual(['reveal']);
   });
 
   it('does not advance the clue in word mode', () => {
@@ -178,6 +183,7 @@ describe('gameReducer', () => {
     const restarted = gameReducer(state, { type: 'RESTART' });
     expect(restarted.phase).toBe('playing');
     expect(restarted.solved).toEqual([]);
+    expect(restarted.outcomes).toEqual([]);
     expect(restarted.order).toHaveLength(4);
     expect(restarted.orderIndex).toBe(0);
 
@@ -185,5 +191,6 @@ describe('gameReducer', () => {
     expect(menu.phase).toBe('menu');
     expect(menu.activeId).toBeNull();
     expect(menu.solved).toEqual([]);
+    expect(menu.outcomes).toEqual([]);
   });
 });
