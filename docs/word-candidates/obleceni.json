@@ -408,6 +408,413 @@
       ],
       "placeholderIcon": "🧥",
       "placeholderColor": "#D9B64E"
+    },
+    {
+      "id": "svetr",
+      "label": "svetr",
+      "kind": "podstatné jméno",
+      "lemma": "svetr",
+      "prompt": "Kde je svetr?",
+      "descriptions": [
+        "Je to teplý kus oblečení s dlouhými rukávy, který se navléká přes hlavu.",
+        "Bývá pletený z vlny nebo bavlny a má žebrované okraje.",
+        "Hodí se na chladné dny a nosí se pod kabátem."
+      ],
+      "fact": "Svetr je teplý pletený kus oblečení.",
+      "correct": "To je svetr.",
+      "subject": "a modern warm mustard-yellow knitted wool sweater with a crew neck, long sleeves and ribbed cuffs and hem, cable-knit texture, single garment on an invisible mannequin, front three-quarter view, complete and uncropped, no person, no coat, no shirt underneath, no text or logo",
+      "composition": "the sweater is the hero, fills about 70% of the frame, clean white background with soft ground shadow",
+      "visualConflicts": [
+        "mikina",
+        "kabát",
+        "košile"
+      ],
+      "imageIdea": "Moderní pletený svetr s dlouhými rukávy a žebrovanými okraji, bez člověka.",
+      "placeholderIcon": "🧶",
+      "placeholderColor": "#C79A45",
+      "note": "Rozšíření schváleno 1. 1. 2027."
+    },
+    {
+      "id": "kabat",
+      "label": "kabát",
+      "kind": "podstatné jméno",
+      "lemma": "kabát",
+      "prompt": "Kde je kabát?",
+      "descriptions": [
+        "Je to svrchní kus oblečení s dlouhými rukávy a knoflíky.",
+        "Nosí se přes svetr nebo košili v chladném počasí.",
+        "Bývá delší než bunda a sahá pod zadek."
+      ],
+      "fact": "Kabát se obléká přes ostatní oblečení.",
+      "correct": "To je kabát.",
+      "subject": "a modern knee-length navy-blue winter coat with a collar, button front and long sleeves, wool fabric texture, single garment on an invisible mannequin, front three-quarter view, complete and uncropped, no person, no sweater underneath, no scarf, no text or logo",
+      "composition": "the coat is the hero, fills about 70% of the frame, clean white background with soft ground shadow",
+      "visualConflicts": [
+        "svetr",
+        "mokrá bunda",
+        "šála"
+      ],
+      "imageIdea": "Moderní tmavomodrý kabát s límečkem a knoflíky, delší než bunda, bez člověka.",
+      "placeholderIcon": "🧥",
+      "placeholderColor": "#4F6682",
+      "note": "Rozšíření schváleno 1. 1. 2027."
+    },
+    {
+      "id": "kratasy",
+      "label": "kraťasy",
+      "kind": "podstatné jméno",
+      "lemma": "kraťasy",
+      "prompt": "Kde jsou kraťasy?",
+      "descriptions": [
+        "Jsou to krátké kalhoty, které končí nad koleny.",
+        "Nosí se v létě a mají dvě nohavice a kapsy.",
+        "Bývají z bavlny nebo plátna a chladí nohy."
+      ],
+      "fact": "Kraťasy jsou krátké kalhoty na léto.",
+      "correct": "To jsou kraťasy.",
+      "reveal": "Ne, hledali jsme jiný obrázek. Tady jsou kraťasy.",
+      "subject": "a pair of modern knee-length casual shorts in sage green cotton with two legs, side pockets and a drawstring waist, single garment on an invisible mannequin, front three-quarter view, complete and uncropped, no person, no legs, no trousers, no text or logo",
+      "composition": "the shorts are the hero, fills about 70% of the frame, clean white background with soft ground shadow",
+      "visualConflicts": [
+        "kalhoty",
+        "sukně",
+        "plavky"
+      ],
+      "imageIdea": "Moderní zelené kraťasy po kolena se dvěma nohavicemi a kapsami, bez člověka.",
+      "placeholderIcon": "🩳",
+      "placeholderColor": "#7D9B7A",
+      "note": "Rozšíření schváleno 1. 1. 2027."
+    },
+    {
+      "id": "overal",
+      "label": "overal",
+      "kind": "podstatné jméno",
+      "lemma": "overal",
+      "prompt": "Kde je overal?",
+      "descriptions": [
+        "Je to jednodílný kus oblečení, který spojuje kalhoty s náprsenkou a ramínky.",
+        "Navléká se přes hlavu nebo se zapíná na ramínkách.",
+        "Často ho nosí děti na hraní nebo dělníci při práci."
+      ],
+      "fact": "Overal spojuje kalhoty a vršek dohromady.",
+      "correct": "To je overal.",
+      "subject": "a modern one-piece blue denim overall with a bib front, two shoulder straps with buckles and long trouser legs, single garment on an invisible mannequin, front three-quarter view, complete and uncropped, no person, no shirt underneath, no other clothes, no text or logo",
+      "composition": "the overall is the hero, fills about 70% of the frame, clean white background with soft ground shadow",
+      "visualConflicts": [
+        "kalhoty",
+        "košile",
+        "pyžamo"
+      ],
+      "imageIdea": "Jednodílný modrý overal s náprsenkou, ramínky a dlouhými nohavicemi.",
+      "placeholderIcon": "👖",
+      "placeholderColor": "#5B7FA6",
+      "note": "Rozšíření schváleno 1. 1. 2027."
+    },
+    {
+      "id": "pyzamo",
+      "label": "pyžamo",
+      "kind": "podstatné jméno",
+      "lemma": "pyžamo",
+      "prompt": "Kde je pyžamo?",
+      "descriptions": [
+        "Je to pohodlné oblečení na spaní.",
+        "Skládá se z trička a kalhot nebo z jednodílné kombinézy.",
+        "Obléká se večer před spaním a bývá měkké a teplé."
+      ],
+      "fact": "Pyžamo se nosí v posteli při spaní.",
+      "correct": "To je pyžamo.",
+      "subject": "a cozy matching pajama set laid out together: a soft blue long-sleeve button-up pajama top with white piping and matching long pajama pants, neatly arranged side by side, complete set, front view, clean white background with soft shadow, no person, no bed, no text or logo",
+      "composition": "the pajama set is the hero, both pieces and their matching pattern clearly visible, fill about 70% of the frame",
+      "visualConflicts": [
+        "košile",
+        "kalhoty",
+        "overal"
+      ],
+      "imageIdea": "Pohodlné pyžamo jako souprava: modrá halenka s bílou lemovkou a kalhoty.",
+      "placeholderIcon": "🌙",
+      "placeholderColor": "#7B94B5",
+      "note": "Rozšíření schváleno 1. 1. 2027."
+    },
+    {
+      "id": "plavky",
+      "label": "plavky",
+      "kind": "podstatné jméno",
+      "lemma": "plavky",
+      "prompt": "Kde jsou plavky?",
+      "descriptions": [
+        "Jsou to kusy oblečení určené do vody.",
+        "Nosí se v bazénu nebo na pláži a nevsakují vodu.",
+        "Bývají barevné, přesně obepínají tělo a v bazénu neplandají."
+      ],
+      "fact": "Plavky se nosí k vodě a do bazénu.",
+      "correct": "To jsou plavky.",
+      "reveal": "Ne, hledali jsme jiný obrázek. Tady jsou plavky.",
+      "subject": "a pair of modern blue swim trunks with a white drawstring waist, quick-dry fabric and a small side pocket, single garment on an invisible mannequin, front three-quarter view, complete and uncropped, no person, no water, no towel, no text or logo",
+      "composition": "the swim trunks are the hero, fill about 70% of the frame, clean white background with soft ground shadow",
+      "visualConflicts": [
+        "kraťasy",
+        "pyžamo",
+        "sandály"
+      ],
+      "imageIdea": "Barevné plavecké šortky s bílou šňůrkou a kapsou, bez člověka a vody.",
+      "placeholderIcon": "🩱",
+      "placeholderColor": "#4E93B0",
+      "note": "Rozšíření schváleno 1. 1. 2027."
+    },
+    {
+      "id": "boty",
+      "label": "boty",
+      "kind": "podstatné jméno",
+      "lemma": "boty",
+      "prompt": "Kde jsou boty?",
+      "descriptions": [
+        "Jsou to kusy oblečení na nohy, které chrání chodidla.",
+        "Mají podrážku a svršek a nazouvají se na nohy.",
+        "Nosí se venku na chůzi a bývají kožené nebo látkové."
+      ],
+      "fact": "Boty chrání nohy při chůzi.",
+      "correct": "To jsou boty.",
+      "reveal": "Ne, hledali jsme jiný obrázek. Tady jsou boty.",
+      "subject": "a pair of modern brown leather everyday shoes with low heels, laces and stitched soles, both shoes shown together, three-quarter front view, complete pair, clean white background with soft ground shadow, no person, no feet, no socks, no text or logo",
+      "composition": "the pair of shoes is the hero, both shoes clearly visible, fills about 70% of the frame",
+      "visualConflicts": [
+        "sandály",
+        "holínky",
+        "tenisky"
+      ],
+      "imageIdea": "Pár hnědých kožených bot se šněrováním a podrážkou, bez nohou.",
+      "placeholderIcon": "👞",
+      "placeholderColor": "#9C724A",
+      "note": "Rozšíření schváleno 1. 1. 2027."
+    },
+    {
+      "id": "sandaly",
+      "label": "sandály",
+      "kind": "podstatné jméno",
+      "lemma": "sandály",
+      "prompt": "Kde jsou sandály?",
+      "descriptions": [
+        "Jsou to otevřené letní boty s pásky přes nárt.",
+        "V horku se v nich noha nepotí.",
+        "Nosí se k šatům i ke krátkým kalhotám."
+      ],
+      "fact": "Sandály jsou otevřené boty na léto.",
+      "correct": "To jsou sandály.",
+      "reveal": "Ne, hledali jsme jiný obrázek. Tady jsou sandály.",
+      "subject": "a pair of modern brown leather summer sandals with several straps across the instep and an ankle strap, open toes, both sandals shown together, three-quarter front view, complete pair, clean white background with soft ground shadow, no person, no feet, no socks, no text or logo",
+      "composition": "the pair of sandals is the hero, both sandals clearly visible, fills about 70% of the frame",
+      "visualConflicts": [
+        "boty",
+        "holínky",
+        "tenisky"
+      ],
+      "imageIdea": "Pár otevřených kožených sandálů s pásky přes nárt a kotník.",
+      "placeholderIcon": "🩴",
+      "placeholderColor": "#B9885B",
+      "note": "Rozšíření schváleno 1. 1. 2027."
+    },
+    {
+      "id": "holinky",
+      "label": "holínky",
+      "kind": "podstatné jméno",
+      "lemma": "holínky",
+      "prompt": "Kde jsou holínky?",
+      "descriptions": [
+        "Jsou to vysoké gumové boty sahající pod kolena.",
+        "Nepromoknou, takže se v nich dá chodit bahnem a loužemi.",
+        "Navlékají se v dešti a snadno se z nich vyleje voda."
+      ],
+      "fact": "Holínky drží nohy v suchu v dešti.",
+      "correct": "To jsou holínky.",
+      "reveal": "Ne, hledali jsme jiný obrázek. Tady jsou holínky.",
+      "subject": "a pair of tall glossy red rubber rain boots reaching below the knee, complete pair standing upright side by side, three-quarter front view, a few clean water droplets on the surface, clean white background with soft ground shadow, no person, no legs, no puddle, no text or logo",
+      "composition": "the pair of rain boots is the hero, both boots clearly visible, fills about 70% of the frame",
+      "visualConflicts": [
+        "boty",
+        "sandály",
+        "tenisky"
+      ],
+      "imageIdea": "Pár vysokých lesklých gumových holínek, stojících vedle sebe.",
+      "placeholderIcon": "🥾",
+      "placeholderColor": "#C85B4E",
+      "note": "Rozšíření schváleno 1. 1. 2027."
+    },
+    {
+      "id": "tenisky",
+      "label": "tenisky",
+      "kind": "podstatné jméno",
+      "lemma": "tenisky",
+      "prompt": "Kde jsou tenisky?",
+      "descriptions": [
+        "Jsou to pohodlné sportovní boty se šněrováním.",
+        "Mají měkkou podrážku a nosí se na hřiště i do školy.",
+        "Bývají bílé nebo barevné a dobře drží na noze."
+      ],
+      "fact": "Tenisky jsou sportovní boty se šněrováním.",
+      "correct": "To jsou tenisky.",
+      "reveal": "Ne, hledali jsme jiný obrázek. Tady jsou tenisky.",
+      "subject": "a pair of modern white and coral lace-up athletic sneakers with thick rubber soles and mesh side panels, both sneakers shown together, three-quarter front view, complete pair, clean white background with soft ground shadow, no person, no feet, no socks, no text or logo",
+      "composition": "the pair of sneakers is the hero, both shoes clearly visible, fills about 70% of the frame",
+      "visualConflicts": [
+        "boty",
+        "sandály",
+        "holínky"
+      ],
+      "imageIdea": "Pár sportovních tenisek se šněrováním a měkkou podrážkou.",
+      "placeholderIcon": "👟",
+      "placeholderColor": "#D67A68",
+      "note": "Rozšíření schváleno 1. 1. 2027."
+    },
+    {
+      "id": "klobouk",
+      "label": "klobouk",
+      "kind": "podstatné jméno",
+      "lemma": "klobouk",
+      "prompt": "Kde je klobouk?",
+      "descriptions": [
+        "Je to pokrývka hlavy s kulatou korunou a širokou krempou.",
+        "Nosí se v létě proti slunci a bývá slaměný nebo plstěný.",
+        "Na rozdíl od čepice není pletený a má pevný okraj."
+      ],
+      "fact": "Klobouk je pokrývka hlavy se širokou krempou.",
+      "correct": "To je klobouk.",
+      "subject": "a modern straw sun hat with a round crown and a wide brim, a simple blue ribbon around the base of the crown, single hat viewed slightly from above and three-quarter front, complete and uncropped, clean white background with soft ground shadow, no person, no head, no text or logo",
+      "composition": "the sun hat is the hero, whole hat visible, fills about 70% of the frame",
+      "visualConflicts": [
+        "čepice",
+        "šála",
+        "kravata"
+      ],
+      "imageIdea": "Slaměný klobouk s kulatou korunou, širokou krempou a modrou stuhou.",
+      "placeholderIcon": "👒",
+      "placeholderColor": "#D8BA75",
+      "note": "Rozšíření schváleno 1. 1. 2027."
+    },
+    {
+      "id": "kravata",
+      "label": "kravata",
+      "kind": "podstatné jméno",
+      "lemma": "kravata",
+      "prompt": "Kde je kravata?",
+      "descriptions": [
+        "Je to úzký pruh látky, který se uváže kolem krku.",
+        "Visí dolů po košili a nosí se k obleku.",
+        "Bývá z hedvábí nebo polyesteru a má vzor či jednobarevnou barvu."
+      ],
+      "fact": "Kravata se uváže kolem krku ke košili.",
+      "correct": "To je kravata.",
+      "subject": "a modern solid burgundy necktie neatly tied with a clear knot and loop, hanging straight down, subtle woven silk texture, single garment, front view, complete and uncropped, clean white background with soft shadow, no shirt, no person, no collar, no text or logo",
+      "composition": "the necktie is the hero, whole tie from knot to tip visible, fills about 70% of the frame",
+      "visualConflicts": [
+        "šála",
+        "pásek",
+        "košile"
+      ],
+      "imageIdea": "Vázaná vínová kravata s uzlem a smyčkou kolem krku, bez košile.",
+      "placeholderIcon": "👔",
+      "placeholderColor": "#8E4454",
+      "note": "Rozšíření schváleno 1. 1. 2027."
+    },
+    {
+      "id": "naramek",
+      "label": "náramek",
+      "kind": "podstatné jméno",
+      "lemma": "náramek",
+      "prompt": "Kde je náramek?",
+      "descriptions": [
+        "Je to šperk, který se nosí kolem zápěstí.",
+        "Bývá z korálků, kovu nebo kůže a může mít přívěsek.",
+        "Navléká se na ruku a často cinká."
+      ],
+      "fact": "Náramek se nosí na zápěstí.",
+      "correct": "To je náramek.",
+      "subject": "a modern beaded bracelet made of warm colorful polished stones with a small silver charm, arranged as a neat circular loop, single piece of jewelry, three-quarter slightly elevated view, complete and uncropped, clean white background with soft ground shadow, no hand, no wrist, no text or logo",
+      "composition": "the bracelet is the hero, whole loop visible, fills about 70% of the frame",
+      "visualConflicts": [
+        "prsten",
+        "hodinky",
+        "řetízek"
+      ],
+      "imageIdea": "Korálkový náramek s kovovým přívěskem do kruhu, bez ruky.",
+      "placeholderIcon": "📿",
+      "placeholderColor": "#B8815C",
+      "note": "Rozšíření schváleno 1. 1. 2027."
+    },
+    {
+      "id": "prsten",
+      "label": "prsten",
+      "kind": "podstatné jméno",
+      "lemma": "prsten",
+      "prompt": "Kde je prsten?",
+      "descriptions": [
+        "Je to malý kovový šperk, který se navléká na prst.",
+        "Bývá stříbrný nebo zlatý a často má kamínek.",
+        "Nosí se na ruce a symbolizuje slib nebo přátelství."
+      ],
+      "fact": "Prsten se nosí na prstu.",
+      "correct": "To je prsten.",
+      "subject": "a modern silver ring with a small round blue gemstone in a simple setting, standing upright on a tiny reflective surface, single ring, close three-quarter view, complete and uncropped, clean white background with soft shadow, no hand, no finger, no text or logo",
+      "composition": "the ring is the hero, whole ring and gemstone visible, fills about 70% of the frame",
+      "visualConflicts": [
+        "náramek",
+        "náušnice",
+        "řetízek"
+      ],
+      "imageIdea": "Stříbrný prsten s malým modrým kamínkem, detail bez ruky.",
+      "placeholderIcon": "💍",
+      "placeholderColor": "#9EA7B2",
+      "note": "Rozšíření schváleno 1. 1. 2027."
+    },
+    {
+      "id": "bryle",
+      "label": "brýle",
+      "kind": "podstatné jméno",
+      "lemma": "brýle",
+      "prompt": "Kde jsou brýle?",
+      "descriptions": [
+        "Jsou to dvě skla v rámu, která se nasazují na nos.",
+        "Pomáhají lidem, kteří špatně vidí, vidět ostřeji.",
+        "Mají tenké obloučky, které se opřou o uši, a dají se otřít hadříkem."
+      ],
+      "fact": "Brýle pomáhají vidět a nosí se na nose.",
+      "correct": "To jsou brýle.",
+      "reveal": "Ne, hledali jsme jiný obrázek. Tady jsou brýle.",
+      "subject": "a pair of modern eyeglasses with thin dark frames, clear lenses and two temples folded slightly open, front three-quarter view, complete glasses, clean white background with soft ground shadow, no person, no face, no text or logo",
+      "composition": "the glasses are the hero, both lenses and temples clearly visible, fill about 70% of the frame",
+      "visualConflicts": [
+        "sluneční brýle",
+        "lupa",
+        "okno"
+      ],
+      "imageIdea": "Moderní brýle s tenkým rámem a průhlednými skly, bez člověka.",
+      "placeholderIcon": "👓",
+      "placeholderColor": "#6F7E8C",
+      "note": "Rozšíření schváleno 1. 1. 2027."
+    },
+    {
+      "id": "batoh",
+      "label": "batoh",
+      "kind": "podstatné jméno",
+      "lemma": "batoh",
+      "prompt": "Kde je batoh?",
+      "descriptions": [
+        "Je to taška na záda, která má dva popruhy.",
+        "Nosí se v něm knížky do školy nebo věci na výlet.",
+        "Bývá z látky a na zádech ho drží ramenní popruhy."
+      ],
+      "fact": "Batoh se nosí na zádech.",
+      "correct": "To je batoh.",
+      "subject": "a modern everyday backpack in olive green canvas with a rounded top, front zipper pocket, two padded shoulder straps and a top handle, single bag on an invisible form, front three-quarter view, complete and uncropped, clean white background with soft ground shadow, no books, no person, no text or logo",
+      "composition": "the backpack is the hero, whole bag and straps visible, fills about 70% of the frame",
+      "visualConflicts": [
+        "kufr",
+        "taška",
+        "aktovka"
+      ],
+      "imageIdea": "Látkový batoh s přední kapsou, zipem a dvěma popruhy, bez věcí.",
+      "placeholderIcon": "🎒",
+      "placeholderColor": "#7B8F5E",
+      "note": "Rozšíření schváleno 1. 1. 2027."
     }
   ]
 }

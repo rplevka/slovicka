@@ -1,0 +1,21 @@
+{
+  "name": "Slovicka nature natural-history watercolor expansion",
+  "provider": "recraft",
+  "model": "nano_banana_3",
+  "created_at": "2027-01-01",
+  "status": "approved",
+  "approved_settings": {
+    "image_size": "1:1",
+    "n": 1,
+    "technique": "realistic natural-history watercolor with fine ink detail on warm cream paper",
+    "composition": "one centered complete subject or landscape scene, about 70% of the frame"
+  },
+  "style_prompt": "Realistic natural-history watercolor illustration on warm cream paper, fine ink detail and soft transparent washes, natural earthy greens, blues and browns, gentle paper texture, field-guide naturalist style, one clear centered subject or scene filling about 70% of square frame, simple natural habitat context allowed, child-friendly, no border, no frame, no text, no letters, no numbers, no logos, no watermarks.",
+  "negative_rules": [
+    "no text, letters, numbers, logos, watermarks, or icons",
+    "no border, frame, or decorative panel",
+    "no unrelated vocabulary objects",
+    "no scary natural disaster imagery"
+  ],
+  "usage": "Expansion cards match the existing Příroda natural-history watercolor set. Prepend style_prompt to each subject and composition; generate with Recraft nano_banana_3, image_size 1:1, n 1."
+}

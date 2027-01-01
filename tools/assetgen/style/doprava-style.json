@@ -1,0 +1,21 @@
+{
+  "name": "Slovicka transport aged-paper encyclopedia expansion",
+  "provider": "recraft",
+  "model": "recraftv4_1_raster",
+  "created_at": "2027-01-01",
+  "status": "approved",
+  "approved_settings": {
+    "image_size": "1:1",
+    "n": 1,
+    "technique": "hand-inked crosshatched encyclopedia illustration with soft watercolor tint on warm aged cream paper",
+    "composition": "one centered complete subject, about 70% of the frame, small road or landscape context patch allowed"
+  },
+  "style_prompt": "Hand-inked, cross-hatched illustration with soft watercolor tint on aged paper, old encyclopedia hand illustration style, realistic. Muted natural palette, fine ink linework, visible crosshatching, subtle watercolor washes, warm aged-paper texture. Clearly drawn, not photographic. Depict modern 2020s vehicles, roads and infrastructure with contemporary design; never make them vintage or antique. Square composition, no border, no frame, no text, no letters, no numbers, no logos, no watermarks.",
+  "negative_rules": [
+    "no text, letters, numbers, logos, watermarks, or icons",
+    "no border, frame, or decorative panel",
+    "no unrelated vocabulary objects",
+    "no vintage or antique vehicle designs"
+  ],
+  "usage": "Expansion cards match the legacy Doprava aged-paper encyclopedia set. Prepend style_prompt to each subject and composition; generate with Recraft recraftv4_1_raster, image_size 1:1, n 1."
+}

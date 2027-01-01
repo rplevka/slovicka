@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "status": "draft",
+  "status": "approved",
   "createdAt": "2027-01-01",
-  "note": "Návrh 16 nových karet pro každé ze 7 existujících témat. Zatím jen termíny, výzvy a popisy; obrázky a audio se generují až po schválení.",
+  "note": "Schváleno 1. 1. 2027. 16 nových karet pro každé ze 7 existujících témat; obrázky a audio se doplňují do produkčních souborů.",
   "topics": [
     {
       "id": "zemedelske-stroje",
@@ -20,7 +20,20 @@
             "Bývá hnědé nebo zelené a táhne se až k obzoru."
           ],
           "fact": "Na poli rostou plodiny.",
-          "correct": "To je pole."
+          "correct": "To je pole.",
+          "subject": "a wide freshly plowed farm field with neat rows of dark brown soil and young green crops, a few golden wheat stalks along the edge, low rolling horizon and soft blue sky, no tractor, no barn, no close-up trees, no people",
+          "composition": "the open field is the hero, rows lead gently to the horizon, fills about 70% of the frame, small sky above",
+          "visualConflicts": [
+            "traktor",
+            "kombajn",
+            "sad",
+            "kukuřice",
+            "slunečnice"
+          ],
+          "imageIdea": "Široké zorané pole s řádky mladých plodin a nízkým horizontem; žádný traktor ani stavení.",
+          "placeholderIcon": "🌾",
+          "placeholderColor": "#A9824F",
+          "note": "Rozšíření schváleno 1. 1. 2027."
         },
         {
           "id": "sad",
@@ -34,7 +47,19 @@
             "Lidé sem chodí trhat ovoce."
           ],
           "fact": "V sadu rostou ovocné stromy.",
-          "correct": "To je sad."
+          "correct": "To je sad.",
+          "subject": "a small sunny orchard with rows of apple trees, some covered in white spring blossoms and some bearing red apples, green grass and a narrow path between the rows, no single fruit close-up, no people, no tractor",
+          "composition": "the orchard rows are the hero, path leads between the trees, fills about 70% of the frame, soft sky above",
+          "visualConflicts": [
+            "jabloň",
+            "pole",
+            "slunečnice",
+            "traktor"
+          ],
+          "imageIdea": "Sad s řadami jabloní v bílém květu i s červenými jablky, cestička mezi řadami.",
+          "placeholderIcon": "🍎",
+          "placeholderColor": "#C95A4A",
+          "note": "Rozšíření schváleno 1. 1. 2027."
         },
         {
           "id": "staj",
@@ -48,7 +73,19 @@
             "Ve dne se z ní koně chodí pást na pastvu."
           ],
           "fact": "Ve stáji bydlí koně.",
-          "correct": "To je stáj."
+          "correct": "To je stáj.",
+          "subject": "a sturdy wooden horse stable with wide open double doors showing a box stall with hay and one chestnut horse standing inside, complete stable building, three-quarter view, farmyard patch, no cattle, no sheep, no pigs, no people, no text",
+          "composition": "the stable is the hero, whole building visible, fills about 70% of the frame",
+          "visualConflicts": [
+            "ovčín",
+            "stodola",
+            "kravín",
+            "kurník"
+          ],
+          "imageIdea": "Dřevěná stáj s otevřenými vraty, uvnitř box s koněm a senem; žádný ovčín.",
+          "placeholderIcon": "🏇",
+          "placeholderColor": "#9B6A47",
+          "note": "Rozšíření schváleno 1. 1. 2027."
         },
         {
           "id": "ovcin",
@@ -62,7 +99,19 @@
             "V noci v něm zvířata spí v bezpečí."
           ],
           "fact": "V ovčíně se schovávají ovce.",
-          "correct": "To je ovčín."
+          "correct": "To je ovčín.",
+          "subject": "a low wooden sheepfold with a small fenced pen, a few woolly white sheep inside, simple sloping roof and timber fence, complete building, three-quarter view, grassy farmyard patch, no horses, no cows, no pigs, no people, no text",
+          "composition": "the sheepfold is the hero, whole building and pen visible, fills about 70% of the frame",
+          "visualConflicts": [
+            "stáj",
+            "plot",
+            "jehně",
+            "brána"
+          ],
+          "imageIdea": "Nízký dřevěný ovčín s ohradou a několika vlnatými ovcemi; žádná stáj.",
+          "placeholderIcon": "🐑",
+          "placeholderColor": "#8E9A86",
+          "note": "Rozšíření schváleno 1. 1. 2027."
         },
         {
           "id": "tele",
@@ -76,7 +125,19 @@
             "Když vyroste, má už velké rohy a je z něj dospělé zvíře."
           ],
           "fact": "Tele je mládě krávy.",
-          "correct": "To je tele."
+          "correct": "To je tele.",
+          "subject": "a young brown-and-white calf standing on a green pasture, complete body, big dark eyes, soft short fur, a few wildflowers in the grass, soft sky, no adult cow, no horses, no sheep, no people, no text",
+          "composition": "the calf is the hero, whole animal visible, fills about 70% of the frame",
+          "visualConflicts": [
+            "kráva",
+            "kůzle",
+            "jehně",
+            "sele"
+          ],
+          "imageIdea": "Hnědobílé mládě krávy stojící na pastvě, celé tělo, velké oči.",
+          "placeholderIcon": "🐄",
+          "placeholderColor": "#B98A63",
+          "note": "Rozšíření schváleno 1. 1. 2027."
         },
         {
           "id": "sele",
@@ -90,7 +151,19 @@
             "Je mnohem menší než dospělé zvíře a rychle běhá za sourozenci."
           ],
           "fact": "Sele je mládě prasete.",
-          "correct": "To je sele."
+          "correct": "To je sele.",
+          "subject": "a small pink piglet with a round snout and curly tail standing on straw beside a little patch of mud, complete body, happy gentle expression, farmyard patch, no adult pig, no cows, no sheep, no people, no text",
+          "composition": "the piglet is the hero, whole animal visible, fills about 70% of the frame",
+          "visualConflicts": [
+            "tele",
+            "jehně",
+            "kůzle",
+            "kuře"
+          ],
+          "imageIdea": "Růžové sele s rypáčkem a zakrouceným ocáskem na slámě vedle blátivého kolečka.",
+          "placeholderIcon": "🐖",
+          "placeholderColor": "#D99A9A",
+          "note": "Rozšíření schváleno 1. 1. 2027."
         },
         {
           "id": "jehne",
@@ -104,7 +177,19 @@
             "Když vyroste, stane se z něj ovce s hustou vlnou."
           ],
           "fact": "Jehně je mládě ovce.",
-          "correct": "To je jehně."
+          "correct": "To je jehně.",
+          "subject": "a fluffy white lamb with soft wool standing on a green pasture, complete body, small ears and gentle face, spring grass, soft sky, no adult sheep, no goats, no cows, no people, no text",
+          "composition": "the lamb is the hero, whole animal visible, fills about 70% of the frame",
+          "visualConflicts": [
+            "ovčín",
+            "kůzle",
+            "hříbě",
+            "tele"
+          ],
+          "imageIdea": "Bílé vlnaté jehně na zelené pastvě, celé tělo, jemné rysy.",
+          "placeholderIcon": "🐑",
+          "placeholderColor": "#B7B7A7",
+          "note": "Rozšíření schváleno 1. 1. 2027."
         },
         {
           "id": "hribe",
@@ -118,7 +203,19 @@
             "Je to hravé mládě, které se rodí skoro velké jako malý poník."
           ],
           "fact": "Hříbě je mládě koně.",
-          "correct": "To je hříbě."
+          "correct": "To je hříbě.",
+          "subject": "a young chestnut foal with long slender legs, short dark mane and a full tail standing on a grassy paddock, complete body, three-quarter view, wooden fence post far behind, no adult horse, no stable building, no people, no text",
+          "composition": "the foal is the hero, whole animal visible, fills about 70% of the frame",
+          "visualConflicts": [
+            "stáj",
+            "tele",
+            "kůzle",
+            "jabloň"
+          ],
+          "imageIdea": "Hravé hříbě s dlouhými nohami a krátkou hřívou na pastvě.",
+          "placeholderIcon": "🐎",
+          "placeholderColor": "#9D6B44",
+          "note": "Rozšíření schváleno 1. 1. 2027."
         },
         {
           "id": "kuzle",
@@ -132,7 +229,19 @@
             "Je to hravé zvíře a brzy bude umět vylézt i na vysokou skálu."
           ],
           "fact": "Kůzle je mládě kozy.",
-          "correct": "To je kůzle."
+          "correct": "To je kůzle.",
+          "subject": "a small goat kid with short fur, tiny horns and floppy ears standing on a grassy rocky patch, complete body, playful pose, no adult goat, no sheep, no cows, no people, no text",
+          "composition": "the kid is the hero, whole animal visible, fills about 70% of the frame",
+          "visualConflicts": [
+            "jehně",
+            "tele",
+            "hříbě",
+            "skála"
+          ],
+          "imageIdea": "Malé kůzle s růžky, jak poskakuje po kamenech a trávě.",
+          "placeholderIcon": "🐐",
+          "placeholderColor": "#A8967C",
+          "note": "Rozšíření schváleno 1. 1. 2027."
         },
         {
           "id": "kure",
@@ -146,7 +255,19 @@
             "Drží se blízko slepice a pípá."
           ],
           "fact": "Kuře se vylíhne z vejce.",
-          "correct": "To je kuře."
+          "correct": "To je kuře.",
+          "subject": "a tiny fluffy yellow chick with a small orange beak and thin legs standing on straw near a few scattered grains, complete body, soft down feathers, no adult hen, no egg, no other animals, no people, no text",
+          "composition": "the chick is the hero, whole animal visible, fills about 70% of the frame",
+          "visualConflicts": [
+            "kurník",
+            "káčátko",
+            "kachna",
+            "vejce"
+          ],
+          "imageIdea": "Žluté kuře s jemným prachovým peřím na slámě se zrníčky.",
+          "placeholderIcon": "🐤",
+          "placeholderColor": "#E4C65A",
+          "note": "Rozšíření schváleno 1. 1. 2027."
         },
         {
           "id": "kacatko",
@@ -160,7 +281,19 @@
             "Má krátké nohy s plovacími blánami a pípá."
           ],
           "fact": "Káčátko je mládě kachny.",
-          "correct": "To je káčátko."
+          "correct": "To je káčátko.",
+          "subject": "a small fluffy yellow duckling with a wide orange bill standing at the grassy edge of a little pond, complete body, tiny webbed feet, gentle water ripples behind, no adult duck, no chicks, no other animals, no people, no text",
+          "composition": "the duckling is the hero, whole animal visible, fills about 70% of the frame",
+          "visualConflicts": [
+            "rybník",
+            "kachna",
+            "kuře",
+            "jezero"
+          ],
+          "imageIdea": "Žluté káčátko se širokým zobáčkem u rybníka, celé tělo.",
+          "placeholderIcon": "🐥",
+          "placeholderColor": "#E6C84F",
+          "note": "Rozšíření schváleno 1. 1. 2027."
         },
         {
           "id": "jablon",
@@ -174,7 +307,19 @@
             "Roste na zahradě nebo v sadu a jeho dřevo je tvrdé."
           ],
           "fact": "Jabloň nese jablka.",
-          "correct": "To je jabloň."
+          "correct": "To je jabloň.",
+          "subject": "a single apple tree with a rounded leafy crown, white blossoms and ripe red apples on its branches, strong trunk and roots in a grassy patch, complete tree, three-quarter view, no orchard rows, no basket, no ladder, no people, no text",
+          "composition": "the apple tree is the hero, whole tree visible, fills about 70% of the frame",
+          "visualConflicts": [
+            "sad",
+            "strom",
+            "kukuřice",
+            "slunečnice"
+          ],
+          "imageIdea": "Jedna jabloň s bílými květy i červenými jablky, celý strom, bez košíku a sadu.",
+          "placeholderIcon": "🍏",
+          "placeholderColor": "#6E9C57",
+          "note": "Rozšíření schváleno 1. 1. 2027."
         },
         {
           "id": "slunecnice",
@@ -188,7 +333,18 @@
             "Na podzim z ní dozrávají semínka."
           ],
           "fact": "Slunečnice má žlutý květ a semínka.",
-          "correct": "To je slunečnice."
+          "correct": "To je slunečnice.",
+          "subject": "one tall sunflower with bright yellow petals around a dark brown centre, broad green leaves and a sturdy stem, complete plant, three-quarter view, small grassy patch below, no other flowers, no field rows, no people, no text",
+          "composition": "the sunflower is the hero, whole plant visible, fills about 70% of the frame",
+          "visualConflicts": [
+            "kukuřice",
+            "jabloň",
+            "louka"
+          ],
+          "imageIdea": "Jedna vysoká slunečnice se žlutým kotoučem a velkými zelenými listy.",
+          "placeholderIcon": "🌻",
+          "placeholderColor": "#E0B43A",
+          "note": "Rozšíření schváleno 1. 1. 2027."
         },
         {
           "id": "kukurice",
@@ -202,7 +358,19 @@
             "Z jejích zrnek se dělá popcorn nebo mouka."
           ],
           "fact": "Kukuřice má žlutá zrna v klasu.",
-          "correct": "To je kukuřice."
+          "correct": "To je kukuřice.",
+          "subject": "one tall maize plant with long green leaves, a yellow ear of corn partly wrapped in green husks and a tassel on top, complete plant, three-quarter view, grassy patch below, no cornfield rows, no popcorn, no other plants, no people, no text",
+          "composition": "the maize plant is the hero, whole plant visible, fills about 70% of the frame",
+          "visualConflicts": [
+            "slunečnice",
+            "obilí",
+            "pole",
+            "tráva"
+          ],
+          "imageIdea": "Vysoká kukuřice se žlutým klasem v zelených slupkách, jedna rostlina.",
+          "placeholderIcon": "🌽",
+          "placeholderColor": "#D9B642",
+          "note": "Rozšíření schváleno 1. 1. 2027."
         },
         {
           "id": "plot",
@@ -216,7 +384,18 @@
             "Táhne se mezi sloupky a odděluje dvůr od cesty."
           ],
           "fact": "Plot odděluje pozemek od okolí.",
-          "correct": "To je plot."
+          "correct": "To je plot.",
+          "subject": "a rustic wooden fence with sturdy posts and horizontal rails running across a green meadow, complete stretch of fence, three-quarter view, no gate, no animals, no buildings, no people, no text",
+          "composition": "the fence is the hero, whole fence line visible, fills about 70% of the frame",
+          "visualConflicts": [
+            "brána",
+            "stáj",
+            "ovčín"
+          ],
+          "imageIdea": "Dřevěný plot z latí a sloupků mezi pastvinami; žádná brána.",
+          "placeholderIcon": "🪵",
+          "placeholderColor": "#9B7A55",
+          "note": "Rozšíření schváleno 1. 1. 2027."
         },
         {
           "id": "brana",
@@ -230,7 +409,18 @@
             "Branou projede velký stroj i stádo zvířat."
           ],
           "fact": "Brána se otvírá do dvora.",
-          "correct": "To je brána."
+          "correct": "To je brána.",
+          "subject": "an open wooden farm gate with two sturdy gateposts and hinges, a short stretch of fence on either side, inviting entrance to a grassy farmyard, complete gate, three-quarter view, no animals, no people, no text",
+          "composition": "the gate is the hero, whole gate and posts visible, fills about 70% of the frame",
+          "visualConflicts": [
+            "plot",
+            "stáj",
+            "ovčín"
+          ],
+          "imageIdea": "Otevřená dřevěná farmová brána mezi sloupky, za ní dvůr.",
+          "placeholderIcon": "🚪",
+          "placeholderColor": "#A57D52",
+          "note": "Rozšíření schváleno 1. 1. 2027."
         }
       ]
     },
@@ -250,7 +440,19 @@
             "Někdy se stáčí do oblouku a někdy mizí v tunelu."
           ],
           "fact": "Po železniční trati jezdí vlaky.",
-          "correct": "To je železniční trať."
+          "correct": "To je železniční trať.",
+          "subject": "a stretch of railway track with two shiny steel rails fixed to wooden sleepers on grey ballast, curving gently through green countryside toward low hills, complete track section, three-quarter view, no train, no station, no people, no text",
+          "composition": "the railway track is the hero, rails lead from foreground to bend, fills about 70% of the frame",
+          "visualConflicts": [
+            "lokomotiva",
+            "nádraží",
+            "tunel",
+            "viadukt"
+          ],
+          "imageIdea": "Koleje na dřevěných pražcích a štěrku, obloukem krajinou; žádný vlak.",
+          "placeholderIcon": "🛤️",
+          "placeholderColor": "#8C8377",
+          "note": "Rozšíření schváleno 1. 1. 2027."
         },
         {
           "id": "kamion",
@@ -264,7 +466,18 @@
             "Má velkou kabinu pro řidiče a mnoho kol."
           ],
           "fact": "Kamion veze těžký náklad po silnici.",
-          "correct": "To je kamion."
+          "correct": "To je kamion.",
+          "subject": "a modern large semi-truck with a white cab and a long box trailer, many wheels, driving on a highway, three-quarter front-left view, complete vehicle, no other vehicles, no bus, no text or company logos",
+          "composition": "the truck is the hero, whole vehicle visible, fills about 70% of the frame, road context",
+          "visualConflicts": [
+            "autobus",
+            "sanitka",
+            "tramvaj"
+          ],
+          "imageIdea": "Velký nákladní kamion s dlouhým návěsem na silnici, celý vůz.",
+          "placeholderIcon": "🚚",
+          "placeholderColor": "#5B7C9D",
+          "note": "Rozšíření schváleno 1. 1. 2027."
         },
         {
           "id": "troleje",
@@ -279,7 +492,18 @@
           ],
           "fact": "Troleje přivádějí proud tramvaji.",
           "correct": "To jsou troleje.",
-          "reveal": "Ne, hledali jsme jiný obrázek. Tady jsou troleje."
+          "reveal": "Ne, hledali jsme jiný obrázek. Tady jsou troleje.",
+          "subject": "overhead electric tram wires stretched between tall metal poles above an empty city street, criss-crossing wires, insulators and support arms against a soft sky, no tram, no cars, no people, no readable signs, no text",
+          "composition": "the overhead wires and poles are the hero, central knot of wires visible, fills about 70% of the frame, street and sky context",
+          "visualConflicts": [
+            "tramvaj",
+            "železniční trať",
+            "lampy"
+          ],
+          "imageIdea": "Trolejové dráty nad ulicí mezi sloupky, bez tramvaje.",
+          "placeholderIcon": "⚡",
+          "placeholderColor": "#D2A84A",
+          "note": "Rozšíření schváleno 1. 1. 2027."
         },
         {
           "id": "krajnice",
@@ -293,7 +517,18 @@
             "Odděluje asfalt od příkopu nebo pole."
           ],
           "fact": "Krajnice je okraj silnice.",
-          "correct": "To je krajnice."
+          "correct": "To je krajnice.",
+          "subject": "the unpaved grassy and gravel shoulder at the edge of an asphalt road beside a shallow ditch, a small white roadside marker post, complete road edge running into the distance, three-quarter view, no cars, no people, no text",
+          "composition": "the road shoulder is the hero, diagonal edge from foreground to distance, fills about 70% of the frame",
+          "visualConflicts": [
+            "dálnice",
+            "chodník",
+            "svodidlo"
+          ],
+          "imageIdea": "Hliněná a travnatá krajnice vedle asfaltu s příkopem; žádné auto.",
+          "placeholderIcon": "🛣️",
+          "placeholderColor": "#A79679",
+          "note": "Rozšíření schváleno 1. 1. 2027."
         },
         {
           "id": "svodidlo",
@@ -307,7 +542,18 @@
             "Chrání auta před sjetím do příkopu."
           ],
           "fact": "Svodidlo chrání auta u silnice.",
-          "correct": "To je svodidlo."
+          "correct": "To je svodidlo.",
+          "subject": "a long galvanized steel highway guardrail with a wavy profile mounted on upright posts along a gentle road bend, reflections on the metal, grassy embankment behind, complete guardrail section, three-quarter view, no cars, no people, no text",
+          "composition": "the guardrail is the hero, sweeping from foreground toward bend, fills about 70% of the frame",
+          "visualConflicts": [
+            "krajnice",
+            "dálnice",
+            "plot"
+          ],
+          "imageIdea": "Kovové svodidlo s vlnitým profilem na sloupcích podél silnice.",
+          "placeholderIcon": "🛡️",
+          "placeholderColor": "#9AA3A8",
+          "note": "Rozšíření schváleno 1. 1. 2027."
         },
         {
           "id": "viadukt",
@@ -321,7 +567,18 @@
             "Jeho oblouky jsou vidět z velké dálky."
           ],
           "fact": "Viadukt vede vysoko přes údolí.",
-          "correct": "To je viadukt."
+          "correct": "To je viadukt.",
+          "subject": "a tall stone railway viaduct with a row of high arches on slender pillars spanning a green valley, a small river below, blue sky, complete viaduct structure, three-quarter view, no train, no people, no text",
+          "composition": "the viaduct is the hero, whole span and arches visible, fills about 70% of the frame, valley context",
+          "visualConflicts": [
+            "tunel",
+            "železniční trať",
+            "most"
+          ],
+          "imageIdea": "Vysoký kamenný viadukt s oblouky a pilíři nad údolím.",
+          "placeholderIcon": "🌉",
+          "placeholderColor": "#A39178",
+          "note": "Rozšíření schváleno 1. 1. 2027."
         },
         {
           "id": "tunel",
@@ -335,7 +592,18 @@
             "Prochází skálou nebo pod městem."
           ],
           "fact": "Tunelem projíždí vlak nebo auto.",
-          "correct": "To je tunel."
+          "correct": "To je tunel.",
+          "subject": "an arched tunnel portal set into a rocky hillside, dark opening with a few warm lights receding inside, a short stretch of road or track leading into the entrance, complete tunnel portal, three-quarter view, no vehicle, no people, no text",
+          "composition": "the tunnel entrance is the hero, arch and dark opening clearly visible, fills about 70% of the frame, hillside context",
+          "visualConflicts": [
+            "viadukt",
+            "železniční trať",
+            "jeskyně"
+          ],
+          "imageIdea": "Tmavý vstup do tunelu ve skále s několika světly uvnitř; žádné auto.",
+          "placeholderIcon": "🚇",
+          "placeholderColor": "#6E706A",
+          "note": "Rozšíření schváleno 1. 1. 2027."
         },
         {
           "id": "zeleznicni-prejezd",
@@ -349,7 +617,19 @@
             "Auta musí zastavit, když se blíží vlak."
           ],
           "fact": "Na železničním přejezdu se kříží silnice s kolejemi.",
-          "correct": "To je železniční přejezd."
+          "correct": "To je železniční přejezd.",
+          "subject": "a railway level crossing where a country road crosses two railway tracks, red-and-white striped boom gates lowered, two flashing red warning lights, wooden crossing panels and gravel, complete crossing scene, three-quarter view, no train, no cars, no people, no letters or numbers on signs",
+          "composition": "the crossing and lowered gates are the hero, tracks crossing road clearly visible, fills about 70% of the frame",
+          "visualConflicts": [
+            "železniční trať",
+            "tunel",
+            "semafor",
+            "přechod"
+          ],
+          "imageIdea": "Přejezd silnice přes koleje se závorami a blikajícími červenými světly; bez vlaku.",
+          "placeholderIcon": "🚧",
+          "placeholderColor": "#C85A4B",
+          "note": "Rozšíření schváleno 1. 1. 2027."
         },
         {
           "id": "nastupiste",
@@ -363,7 +643,18 @@
             "Nastupuje se z něj do vagónů."
           ],
           "fact": "Na nástupišti lidé čekají na vlak.",
-          "correct": "To je nástupiště."
+          "correct": "To je nástupiště.",
+          "subject": "a covered railway platform with a long metal canopy on slender pillars, wooden benches, a blank departure board with no readable writing, a yellow safety line beside the tracks, railway tracks and soft sky, complete platform area, three-quarter view, no people, no train, no text or numbers",
+          "composition": "the covered platform is the hero, canopy, benches and tracks visible, fills about 70% of the frame",
+          "visualConflicts": [
+            "nádraží",
+            "zastávka",
+            "železniční trať"
+          ],
+          "imageIdea": "Zastřešené nástupiště s lavičkami a kolejemi, bez čitelných nápisů a lidí.",
+          "placeholderIcon": "🪑",
+          "placeholderColor": "#B68C5D",
+          "note": "Rozšíření schváleno 1. 1. 2027."
         },
         {
           "id": "dalnice",
@@ -377,7 +668,19 @@
             "Vjíždí se na ni přes nájezd a nejsou na ní přechody pro chodce."
           ],
           "fact": "Po dálnici se jezdí rychle mezi městy.",
-          "correct": "To je dálnice."
+          "correct": "To je dálnice.",
+          "subject": "a wide modern multi-lane motorway with several lanes in each direction separated by a metal median barrier, dashed white lane markings, a few tiny distant cars, overpass in the far distance, sweeping curve through open countryside, three-quarter aerial view, complete highway scene, no pedestrians, no crossing, no text",
+          "composition": "the motorway is the hero, lanes and median sweep into the distance, fills about 70% of the frame",
+          "visualConflicts": [
+            "krajnice",
+            "svodidlo",
+            "cyklostezka",
+            "chodník"
+          ],
+          "imageIdea": "Široká dálnice s více pruhy, středovým pásem a pár auty v dálce.",
+          "placeholderIcon": "🛣️",
+          "placeholderColor": "#6A8CA6",
+          "note": "Rozšíření schváleno 1. 1. 2027."
         },
         {
           "id": "cyklostezka",
@@ -391,7 +694,18 @@
             "Jezdí se po ní bez aut a často vede parkem."
           ],
           "fact": "Cyklostezka je určená pro kola.",
-          "correct": "To je cyklostezka."
+          "correct": "To je cyklostezka.",
+          "subject": "a dedicated red asphalt bicycle path winding through a green park, separated from a normal road by a grass strip, a round blue traffic sign with a white bicycle pictogram beside the path, complete path scene, eye-level three-quarter view, no cars, no people, no text or numbers",
+          "composition": "the bicycle path is the hero, path curves from foreground into the park, fills about 70% of the frame",
+          "visualConflicts": [
+            "chodník",
+            "dálnice",
+            "jízdní kolo"
+          ],
+          "imageIdea": "Samostatná cyklostezka v parku s modrou značkou s bílým kolem; žádné auto.",
+          "placeholderIcon": "🚲",
+          "placeholderColor": "#B25C4C",
+          "note": "Rozšíření schváleno 1. 1. 2027."
         },
         {
           "id": "chodnik",
@@ -405,7 +719,18 @@
             "Lidé po něm chodí do školy i na nákup."
           ],
           "fact": "Po chodníku chodí lidé pěšky.",
-          "correct": "To je chodník."
+          "correct": "To je chodník.",
+          "subject": "a paved sidewalk made of light rectangular slabs with a raised curb, running beside an asphalt road and past a few small houses and trees, complete sidewalk section, eye-level three-quarter view, no cars close, no people, no text",
+          "composition": "the sidewalk is the hero, slabs and curb lead into the distance, fills about 70% of the frame",
+          "visualConflicts": [
+            "cyklostezka",
+            "přechod",
+            "dálnice"
+          ],
+          "imageIdea": "Dlážděný chodník s obrubníkem vedle silnice a domů; žádný přechod.",
+          "placeholderIcon": "🚶",
+          "placeholderColor": "#B5A38B",
+          "note": "Rozšíření schváleno 1. 1. 2027."
         },
         {
           "id": "trajekt",
@@ -419,7 +744,18 @@
             "Auta na něj najíždějí po rampě."
           ],
           "fact": "Trajekt převáží auta přes vodu.",
-          "correct": "To je trajekt."
+          "correct": "To je trajekt.",
+          "subject": "a large modern car ferry ship with a white superstructure and open vehicle deck carrying a few cars, sailing on calm blue sea with gentle bow wake, complete ship, three-quarter front view, seagulls in soft sky, no other boats, no people, no text",
+          "composition": "the ferry is the hero, whole ship visible, fills about 70% of the frame, sea and sky context",
+          "visualConflicts": [
+            "loď",
+            "moře",
+            "přístav"
+          ],
+          "imageIdea": "Velký trajekt s palubou pro auta pluje po moři; žádná malá loď.",
+          "placeholderIcon": "⛴️",
+          "placeholderColor": "#5C89A8",
+          "note": "Rozšíření schváleno 1. 1. 2027."
         },
         {
           "id": "lanovka",
@@ -433,7 +769,18 @@
             "Jezdí mezi sloupy vysoko nad zemí."
           ],
           "fact": "Lanovka veze lidi nad horou.",
-          "correct": "To je lanovka."
+          "correct": "To je lanovka.",
+          "subject": "a modern enclosed cable car gondola suspended from a thick steel cable high above a green mountain slope, tall metal support tower behind, second small gondola far away, complete gondola cabin, three-quarter view, no people, no text",
+          "composition": "the cable car cabin and cable are the hero, fills about 70% of the frame, mountain valley context",
+          "visualConflicts": [
+            "vrtulník",
+            "trajekt",
+            "železniční trať"
+          ],
+          "imageIdea": "Kabinková lanovka zavěšená na ocelovém laně vysoko nad horským svahem.",
+          "placeholderIcon": "🚡",
+          "placeholderColor": "#6D8F9E",
+          "note": "Rozšíření schváleno 1. 1. 2027."
         },
         {
           "id": "motorka",
@@ -447,7 +794,19 @@
             "Řidič nosí helmu a jezdí po silnici."
           ],
           "fact": "Motorka má motor a dvě kola.",
-          "correct": "To je motorka."
+          "correct": "To je motorka.",
+          "subject": "a modern motorcycle with two wheels, fuel tank, engine, handlebars, headlight and exhaust, parked on a quiet road, complete vehicle, three-quarter front-left view, no rider, no bicycle, no helmet lying around, no text or logos",
+          "composition": "the motorcycle is the hero, whole vehicle visible, fills about 70% of the frame, road context",
+          "visualConflicts": [
+            "jízdní kolo",
+            "autobus",
+            "kamion",
+            "helma"
+          ],
+          "imageIdea": "Moderní motorka se dvěma koly a motorem na silnici; bez jezdce a helmy.",
+          "placeholderIcon": "🏍️",
+          "placeholderColor": "#B05045",
+          "note": "Rozšíření schváleno 1. 1. 2027."
         },
         {
           "id": "sanitka",
@@ -461,7 +820,18 @@
             "Když spěchá, bliká a houká a ostatní jí uhýbají."
           ],
           "fact": "Sanitka veze lidi do nemocnice.",
-          "correct": "To je sanitka."
+          "correct": "To je sanitka.",
+          "subject": "a modern white ambulance van with bright red side stripes and a blue flashing light bar on the roof, complete vehicle, three-quarter front-left view, calm city street, no people, no other emergency vehicles, no letters, numbers, crosses or logos on the body",
+          "composition": "the ambulance is the hero, whole vehicle visible, fills about 70% of the frame, street context",
+          "visualConflicts": [
+            "autobus",
+            "kamion",
+            "tramvaj"
+          ],
+          "imageIdea": "Bílá sanitka s červenými pruhy a modrým majáčkem na ulici; bez nápisů.",
+          "placeholderIcon": "🚑",
+          "placeholderColor": "#D45B4E",
+          "note": "Rozšíření schváleno 1. 1. 2027."
         }
       ]
     },
@@ -481,7 +851,19 @@
             "Napájí ho pramen nebo déšť a teče do řeky."
           ],
           "fact": "Potok je malý proud vody.",
-          "correct": "To je potok."
+          "correct": "To je potok.",
+          "subject": "a small narrow stream of clear blue water flowing over rounded pebbles and mossy stones through a green meadow, little ripples and tiny plants on the banks, complete stream scene, gentle low viewpoint, no broad river, no waterfall, no people, no text",
+          "composition": "the little stream is the hero, winding from foreground into the meadow, fills about 70% of the frame",
+          "visualConflicts": [
+            "řeka",
+            "jezero",
+            "vodopád",
+            "rybník"
+          ],
+          "imageIdea": "Úzký potok s průzračnou vodou tekoucí mezi kamínky a mechem.",
+          "placeholderIcon": "🏞️",
+          "placeholderColor": "#7FA9B0",
+          "note": "Rozšíření schváleno 1. 1. 2027."
         },
         {
           "id": "jezero",
@@ -495,7 +877,19 @@
             "Lidé se v něm koupou a jezdí po něm na lodičkách."
           ],
           "fact": "Jezero je velká plocha vody.",
-          "correct": "To je jezero."
+          "correct": "To je jezero.",
+          "subject": "a large calm lake of still blue water surrounded by forested shores and gentle hills, soft reflection of clouds on the surface, complete lake view, wide low viewpoint, no river current, no waterfall, no boats, no people, no text",
+          "composition": "the still lake is the hero, water and reflective surface fill about 70% of the frame, shore and sky border it",
+          "visualConflicts": [
+            "rybník",
+            "potok",
+            "moře",
+            "řeka"
+          ],
+          "imageIdea": "Velké klidné jezero obklopené břehy a kopci, odraz mraků na hladině.",
+          "placeholderIcon": "🏞️",
+          "placeholderColor": "#6E9BB0",
+          "note": "Rozšíření schváleno 1. 1. 2027."
         },
         {
           "id": "vodopad",
@@ -509,7 +903,19 @@
             "Najdeš ho na horách, kde teče řeka přes sráz."
           ],
           "fact": "Vodopád padá z vysoké skály.",
-          "correct": "To je vodopád."
+          "correct": "To je vodopád.",
+          "subject": "a tall waterfall falling over a high grey rock ledge into a misty plunge pool, white foaming water and fine spray, mossy cliffs and green ferns around, complete waterfall scene, three-quarter view, child-friendly, no people, no text",
+          "composition": "the waterfall is the hero, falling water from top to pool fills about 70% of the frame",
+          "visualConflicts": [
+            "řeka",
+            "potok",
+            "jezero",
+            "skála"
+          ],
+          "imageIdea": "Vysoký vodopád padající přes skalní okraj do mlžného jezírka.",
+          "placeholderIcon": "💧",
+          "placeholderColor": "#7DA8B5",
+          "note": "Rozšíření schváleno 1. 1. 2027."
         },
         {
           "id": "skala",
@@ -523,7 +929,19 @@
             "Horolezci po ní šplhají a sovy v ní hnízdí."
           ],
           "fact": "Skála je velký pevný kámen.",
-          "correct": "To je skála."
+          "correct": "To je skála.",
+          "subject": "a tall rugged rock crag jutting high above a grassy patch, cracked and layered grey stone with a little green moss, complete rock formation, low three-quarter view, no small pebble close-up, no climber, no owl, no people, no text",
+          "composition": "the rock crag is the hero, whole formation visible, fills about 70% of the frame",
+          "visualConflicts": [
+            "kámen",
+            "kopec",
+            "jeskyně",
+            "sopka"
+          ],
+          "imageIdea": "Vysoký pevný skalní útvar s prasklinami a mechem, ne malý kamínek.",
+          "placeholderIcon": "🪨",
+          "placeholderColor": "#918E86",
+          "note": "Rozšíření schváleno 1. 1. 2027."
         },
         {
           "id": "jeskyne",
@@ -537,7 +955,18 @@
             "Žijí v ní netopýři a dá se do ní vejít vchodem."
           ],
           "fact": "Jeskyně je dutý prostor v zemi.",
-          "correct": "To je jeskyně."
+          "correct": "To je jeskyně.",
+          "subject": "a wide natural cave entrance in a rocky hillside opening into a cool dark chamber with hanging stalactites and a few stalagmites, soft blue shadows and a hint of light near the mouth, complete entrance and interior view, three-quarter view, child-friendly, no bat close-up, no person, no text",
+          "composition": "the cave entrance is the hero, rocky mouth and interior formations fill about 70% of the frame",
+          "visualConflicts": [
+            "skála",
+            "tunel",
+            "krápník"
+          ],
+          "imageIdea": "Jeskynní vchod ve skále s krápníky a chladným modrým stínem uvnitř.",
+          "placeholderIcon": "🕳️",
+          "placeholderColor": "#7A7E86",
+          "note": "Rozšíření schváleno 1. 1. 2027."
         },
         {
           "id": "sopka",
@@ -551,7 +980,19 @@
             "Když se probudí, z kráteru stoupá pára a po svahu teče láva."
           ],
           "fact": "Sopka je hora s kráterem, ze kterého může téct láva.",
-          "correct": "To je sopka."
+          "correct": "To je sopka.",
+          "subject": "a conical volcano with a clear crater at the summit, a plume of grey smoke and steam rising and a glowing orange lava flow running down one green slope, complete volcano, three-quarter view, soft sky, child-friendly not scary, no people, no houses, no text",
+          "composition": "the volcano is the hero, whole cone, smoke and lava visible, fills about 70% of the frame",
+          "visualConflicts": [
+            "kopec",
+            "hora",
+            "vodopád",
+            "skála"
+          ],
+          "imageIdea": "Kuželovitá sopka s kráterem, stoupajícím dýmem a oranžovou lávou na svahu.",
+          "placeholderIcon": "🌋",
+          "placeholderColor": "#B8664B",
+          "note": "Rozšíření schváleno 1. 1. 2027."
         },
         {
           "id": "ostrov",
@@ -565,7 +1006,19 @@
             "Dá se na něj dostat lodí nebo letadlem."
           ],
           "fact": "Ostrov je země obklopená vodou.",
-          "correct": "To je ostrov."
+          "correct": "To je ostrov.",
+          "subject": "a small green tropical island completely surrounded by blue sea, sandy shore, one palm tree and a small white lighthouse, complete island, elevated three-quarter view, gentle waves around, no boat, no people, no text",
+          "composition": "the island is the hero, whole island and surrounding water visible, fills about 70% of the frame",
+          "visualConflicts": [
+            "pobřeží",
+            "moře",
+            "pláž",
+            "trajekt"
+          ],
+          "imageIdea": "Malý zelený ostrov obklopený ze všech stran mořem, palma a maják.",
+          "placeholderIcon": "🏝️",
+          "placeholderColor": "#6FA58B",
+          "note": "Rozšíření schváleno 1. 1. 2027."
         },
         {
           "id": "more",
@@ -579,7 +1032,19 @@
             "Lidé se v něm koupou a plavou v něm lodě."
           ],
           "fact": "Moře je velká slaná voda.",
-          "correct": "To je moře."
+          "correct": "To je moře.",
+          "subject": "a vast expanse of deep blue sea water stretching to the horizon with gentle rolling waves and white crests, soft blue sky and a few seagulls, complete seascape, wide low viewpoint, no beach in the foreground, no island, no boats, no people, no text",
+          "composition": "the open sea is the hero, water fills about 70% of the frame to the horizon, sky above",
+          "visualConflicts": [
+            "jezero",
+            "rybník",
+            "řeka",
+            "pláž"
+          ],
+          "imageIdea": "Širá slaná vodní plocha s vlnami až k obzoru a pár racky; bez pláže.",
+          "placeholderIcon": "🌊",
+          "placeholderColor": "#5C8FAA",
+          "note": "Rozšíření schváleno 1. 1. 2027."
         },
         {
           "id": "plaz",
@@ -593,7 +1058,18 @@
             "Bývá plochá a omývá ji voda."
           ],
           "fact": "Pláž je písčitý břeh u vody.",
-          "correct": "To je pláž."
+          "correct": "To je pláž.",
+          "subject": "a sandy and pebbly beach at the edge of gentle blue sea water, a small sandcastle with a tiny flag in the foreground, scattered seashells, soft waves washing the shore, complete beach scene, low three-quarter view, no people, no text",
+          "composition": "the beach and sandcastle are the hero, sand and shoreline fill about 70% of the frame",
+          "visualConflicts": [
+            "moře",
+            "poušť",
+            "ostrov"
+          ],
+          "imageIdea": "Písčitá a oblázková pláž s hradem z písku, mušlemi a vlnkami.",
+          "placeholderIcon": "🏖️",
+          "placeholderColor": "#D4B37A",
+          "note": "Rozšíření schváleno 1. 1. 2027."
         },
         {
           "id": "poust",
@@ -607,7 +1083,18 @@
             "Jsou tam písečné duny a žijí tam velbloudi."
           ],
           "fact": "V poušti je sucho a rostou tam kaktusy.",
-          "correct": "To je poušť."
+          "correct": "To je poušť.",
+          "subject": "a hot sunny desert with rolling golden sand dunes, one green cactus, a small camel walking in the distance, bright warm sky, complete desert landscape, wide three-quarter view, child-friendly, no people, no text",
+          "composition": "the desert dunes are the hero, rippled sand fills about 70% of the frame, sky above",
+          "visualConflicts": [
+            "pláž",
+            "ostrov",
+            "skála"
+          ],
+          "imageIdea": "Písečné duny, kaktus a velbloud v dálce pod horkým sluncem.",
+          "placeholderIcon": "🏜️",
+          "placeholderColor": "#D6AC62",
+          "note": "Rozšíření schváleno 1. 1. 2027."
         },
         {
           "id": "strom",
@@ -621,7 +1108,19 @@
             "Ptáci na něm staví hnízda a lidé se v jeho stínu schovávají."
           ],
           "fact": "Strom má kmen, kořeny a korunu.",
-          "correct": "To je strom."
+          "correct": "To je strom.",
+          "subject": "a single tall mature deciduous tree with a sturdy brown trunk, visible roots at the grassy base and a full rounded crown of green leaves, complete tree, three-quarter view, small grassy patch, no fruit, no other trees close, no people, no text",
+          "composition": "the tree is the hero, whole tree visible from roots to crown, fills about 70% of the frame",
+          "visualConflicts": [
+            "les",
+            "keř",
+            "jabloň",
+            "mladý-strom"
+          ],
+          "imageIdea": "Jeden vysoký listnatý strom s kmenem, kořeny a plnou zelenou korunou.",
+          "placeholderIcon": "🌳",
+          "placeholderColor": "#5F9153",
+          "note": "Rozšíření schváleno 1. 1. 2027."
         },
         {
           "id": "ker",
@@ -635,7 +1134,18 @@
             "Je nižší než strom a může v něm hnízdit pták."
           ],
           "fact": "Keř je nízká dřevina s větvemi.",
-          "correct": "To je keř."
+          "correct": "To je keř.",
+          "subject": "a single low dense shrub with many thin branches growing from the ground, small green leaves, tiny white blossoms and a few red berries, complete bush, three-quarter view, small grassy patch, no tall tree, no people, no text",
+          "composition": "the shrub is the hero, whole bush visible, fills about 70% of the frame",
+          "visualConflicts": [
+            "strom",
+            "les",
+            "květina"
+          ],
+          "imageIdea": "Nízký hustý keř s mnoha větvemi, drobnými květy a červenými plody.",
+          "placeholderIcon": "🌿",
+          "placeholderColor": "#6E9A58",
+          "note": "Rozšíření schváleno 1. 1. 2027."
         },
         {
           "id": "motyl",
@@ -649,7 +1159,17 @@
             "Housenka se zakuklí a pak se z kukly vylíhne."
           ],
           "fact": "Motýl má barevná křídla a saje nektar.",
-          "correct": "To je motýl."
+          "correct": "To je motýl.",
+          "subject": "one large colorful butterfly with wide open orange, blue and black patterned wings perched on a single pink flower, clearly visible antennae and legs, complete butterfly, close three-quarter view, soft green background, no other insects, no people, no text",
+          "composition": "the butterfly and flower are the hero, fills about 70% of the frame, clear wing pattern",
+          "visualConflicts": [
+            "včela",
+            "mravenec"
+          ],
+          "imageIdea": "Barevný motýl s velkými křídly usedlý na růžovém květu, detail.",
+          "placeholderIcon": "🦋",
+          "placeholderColor": "#C98A5B",
+          "note": "Rozšíření schváleno 1. 1. 2027."
         },
         {
           "id": "vcela",
@@ -663,7 +1183,18 @@
             "Dělá med a umí píchnout žihadlem."
           ],
           "fact": "Včela sbírá nektar a dělá med.",
-          "correct": "To je včela."
+          "correct": "To je včela.",
+          "subject": "one honeybee with a striped yellow-and-black body, translucent wings and pollen on its legs hovering over a bright yellow flower, small beehive on a meadow post far in the softened background, complete bee, close three-quarter view, no butterfly, no people, no text",
+          "composition": "the bee and flower are the hero, fills about 70% of the frame, hive small behind",
+          "visualConflicts": [
+            "motýl",
+            "mravenec",
+            "med"
+          ],
+          "imageIdea": "Včela s pruhovaným tělem a křídly nad žlutým květem, v dálce úl.",
+          "placeholderIcon": "🐝",
+          "placeholderColor": "#D9AE43",
+          "note": "Rozšíření schváleno 1. 1. 2027."
         },
         {
           "id": "mravenec",
@@ -677,7 +1208,18 @@
             "Nosí zrníčka a pracuje se svými kamarády."
           ],
           "fact": "Mravenec žije v mraveništi.",
-          "correct": "To je mravenec."
+          "correct": "To je mravenec.",
+          "subject": "one large black-brown ant with six legs, antennae and strong mandibles carrying a golden crumb along a forest path toward a small anthill mound in the background, complete ant, close three-quarter view, moss and fallen leaves around, no other insects, no people, no text",
+          "composition": "the ant is the hero, whole insect clearly visible, fills about 70% of the frame, anthill small behind",
+          "visualConflicts": [
+            "včela",
+            "motýl",
+            "mraveniště"
+          ],
+          "imageIdea": "Mravenec s šesti nohami a kusadly nese drobek k mraveništi.",
+          "placeholderIcon": "🐜",
+          "placeholderColor": "#7B5B43",
+          "note": "Rozšíření schváleno 1. 1. 2027."
         },
         {
           "id": "mlha",
@@ -691,7 +1233,19 @@
             "Vzniká, když se vzduch ochladí a voda se srazí na drobné kapičky."
           ],
           "fact": "Mlha je hustý opar nízko nad zemí.",
-          "correct": "To je mlha."
+          "correct": "To je mlha.",
+          "subject": "a low thick white mist hanging over a green meadow and a line of trees, tree silhouettes fading softly into pale fog, dewy grass in the foreground, complete foggy landscape, wide three-quarter view, no heavy rain, no people, no text",
+          "composition": "the layers of low mist are the hero, fog and fading trees fill about 70% of the frame",
+          "visualConflicts": [
+            "oblak",
+            "déšť",
+            "kouř",
+            "duha"
+          ],
+          "imageIdea": "Hustý nízký opar nad loukou, stromy se ztrácejí v bílé mlze.",
+          "placeholderIcon": "🌫️",
+          "placeholderColor": "#A7B0AC",
+          "note": "Rozšíření schváleno 1. 1. 2027."
         }
       ]
     },
@@ -711,7 +1265,19 @@
             "V zimě je teplý na dotyk a suší se na něm mokré prádlo."
           ],
           "fact": "Radiátor hřeje místnost v zimě.",
-          "correct": "To je radiátor."
+          "correct": "To je radiátor.",
+          "subject": "a white ribbed cast-iron room radiator mounted low on a light wall under a window sill, round valve at the bottom, complete radiator, three-quarter view, small clean wall and floor context, no people, no laundry, no text",
+          "composition": "the radiator is the hero, fills about 70% of the frame, clean bright white background with small wall patch",
+          "visualConflicts": [
+            "sporák",
+            "konvice",
+            "okno",
+            "lampa"
+          ],
+          "imageIdea": "Bílý žebrový radiátor nízko na zdi pod parapetem, celý a bez prádla.",
+          "placeholderIcon": "♨️",
+          "placeholderColor": "#C9C4B8",
+          "note": "Rozšíření schváleno 1. 1. 2027."
         },
         {
           "id": "stul",
@@ -725,7 +1291,18 @@
             "Klade se na něj jídlo, talíře nebo knížky."
           ],
           "fact": "Na stole se jí a pracuje.",
-          "correct": "To je stůl."
+          "correct": "To je stůl.",
+          "subject": "a sturdy contemporary light-wood dining table with a smooth rectangular top and four sturdy legs, empty tabletop, complete table, three-quarter view, small wooden floor patch, no chairs, no objects, no people, no text",
+          "composition": "the table is the hero, whole table visible, fills about 70% of the frame, clean bright white background with soft shadow",
+          "visualConflicts": [
+            "židle",
+            "skříň",
+            "police"
+          ],
+          "imageIdea": "Jednoduchý dřevěný stůl s rovnou deskou a čtyřmi nohami, bez židlí a věcí.",
+          "placeholderIcon": "🪑",
+          "placeholderColor": "#B0865C",
+          "note": "Rozšíření schváleno 1. 1. 2027."
         },
         {
           "id": "zidle",
@@ -739,7 +1316,18 @@
             "Stojí kolem stolu a používá se při jídle."
           ],
           "fact": "Na židli se sedí.",
-          "correct": "To je židle."
+          "correct": "To je židle.",
+          "subject": "a contemporary wooden dining chair with a curved backrest, four legs and a plain seat, complete chair, three-quarter front view, small floor patch and soft shadow, no table, no person, no text",
+          "composition": "the chair is the hero, whole chair visible, fills about 70% of the frame, clean bright white background",
+          "visualConflicts": [
+            "stůl",
+            "pohovka",
+            "skříň"
+          ],
+          "imageIdea": "Dřevěná židle s opěradlem a čtyřmi nohami, bez stolu a člověka.",
+          "placeholderIcon": "🪑",
+          "placeholderColor": "#B58A5F",
+          "note": "Rozšíření schváleno 1. 1. 2027."
         },
         {
           "id": "lampa",
@@ -753,7 +1341,18 @@
             "Má žárovku a stínidlo, které mírní jas."
           ],
           "fact": "Lampa svítí v místnosti.",
-          "correct": "To je lampa."
+          "correct": "To je lampa.",
+          "subject": "a modern table lamp with a fabric drum shade and glowing warm bulb on a slim metal base, standing on a small side table, complete lamp, three-quarter view, soft warm light patch, no person, no text",
+          "composition": "the lamp is the hero, fills about 70% of the frame, clean bright white background with subtle warm glow",
+          "visualConflicts": [
+            "radiátor",
+            "okno",
+            "zrcadlo"
+          ],
+          "imageIdea": "Stolní lampa se stínidlem a rozsvícenou žárovkou na malém stolku.",
+          "placeholderIcon": "💡",
+          "placeholderColor": "#D9A64A",
+          "note": "Rozšíření schváleno 1. 1. 2027."
         },
         {
           "id": "zrcadlo",
@@ -767,7 +1366,18 @@
             "Když se do něj podíváš, uvidíš v něm svůj obličej."
           ],
           "fact": "V zrcadle se vidíš.",
-          "correct": "To je zrcadlo."
+          "correct": "To je zrcadlo.",
+          "subject": "a round wall mirror in a light wooden frame hanging on a pale wall, reflecting a bright window and a small green plant, complete mirror, straight-on three-quarter view, no person, no face, no text",
+          "composition": "the mirror is the hero, whole mirror visible, fills about 70% of the frame, small wall context",
+          "visualConflicts": [
+            "okno",
+            "skříň",
+            "police"
+          ],
+          "imageIdea": "Kulaté zrcadlo v dřevěném rámu na zdi, v odrazu okno a rostlina.",
+          "placeholderIcon": "🪞",
+          "placeholderColor": "#A7B8B5",
+          "note": "Rozšíření schváleno 1. 1. 2027."
         },
         {
           "id": "police",
@@ -781,7 +1391,19 @@
             "Bývá jich několik nad sebou a udrží i těžké předměty."
           ],
           "fact": "Na polici se skladují věci.",
-          "correct": "To je police."
+          "correct": "To je police.",
+          "subject": "a modern wall-mounted wooden shelf with simple brackets, holding a few books, a small potted plant and a wooden toy block, complete shelf, three-quarter view, no cabinet, no drawers, no text on book spines, no people",
+          "composition": "the shelf and its objects are the hero, fills about 70% of the frame, clean bright white wall patch",
+          "visualConflicts": [
+            "skříň",
+            "zrcadlo",
+            "stůl",
+            "zásuvka"
+          ],
+          "imageIdea": "Prkenná police na zdi s knihami, malou rostlinou a hračkou; bez skříně.",
+          "placeholderIcon": "🗄️",
+          "placeholderColor": "#B98D62",
+          "note": "Rozšíření schváleno 1. 1. 2027."
         },
         {
           "id": "dvere",
@@ -796,7 +1418,18 @@
           ],
           "fact": "Dveřmi se vchází do místnosti.",
           "correct": "To jsou dveře.",
-          "reveal": "Ne, hledali jsme jiný obrázek. Tady jsou dveře."
+          "reveal": "Ne, hledali jsme jiný obrázek. Tady jsou dveře.",
+          "subject": "a complete contemporary interior wooden door in a painted frame, closed but with clear handle and hinges, full door visible from top to bottom, three-quarter view, small wall and floor patch, no key close-up, no window, no people, no text",
+          "composition": "the door is the hero, whole door and frame visible, fills about 70% of the frame, clean bright white background",
+          "visualConflicts": [
+            "klika",
+            "okno",
+            "zásuvka"
+          ],
+          "imageIdea": "Celé dřevěné interiérové dveře v rámu s klikou; bez detailu kliky.",
+          "placeholderIcon": "🚪",
+          "placeholderColor": "#A97E55",
+          "note": "Rozšíření schváleno 1. 1. 2027."
         },
         {
           "id": "okno",
@@ -810,7 +1443,18 @@
             "Bývá v rámu a dá se otevřít na větrání."
           ],
           "fact": "Oknem se díváme ven a svítí jím světlo.",
-          "correct": "To je okno."
+          "correct": "To je okno.",
+          "subject": "a complete white-framed window set in a pale wall, multiple glass panes showing a bright blue sky and green tree outside, small windowsill, full window visible, straight-on three-quarter view, no curtains, no people, no text",
+          "composition": "the window is the hero, whole frame and view visible, fills about 70% of the frame, clean bright white wall patch",
+          "visualConflicts": [
+            "dveře",
+            "zrcadlo",
+            "záclona"
+          ],
+          "imageIdea": "Bílé okno v rámu s výhledem na oblohu a strom, bez záclon.",
+          "placeholderIcon": "🪟",
+          "placeholderColor": "#8CB4C8",
+          "note": "Rozšíření schváleno 1. 1. 2027."
         },
         {
           "id": "lednice",
@@ -824,7 +1468,18 @@
             "Má dvířka s magnety a na horní polici bývá máslo."
           ],
           "fact": "V lednici je zima a potraviny vydrží čerstvé.",
-          "correct": "To je lednice."
+          "correct": "To je lednice.",
+          "subject": "a modern tall white refrigerator with a slightly open upper door showing shelves with a bottle of milk and a block of butter, a few colorful magnets on the closed lower door, complete appliance, three-quarter view, small kitchen floor patch, no people, no text or logos",
+          "composition": "the refrigerator is the hero, whole appliance visible, fills about 70% of the frame",
+          "visualConflicts": [
+            "sporák",
+            "dřez",
+            "skříň"
+          ],
+          "imageIdea": "Bílá lednice s pootevřenými dvířky a poličkami, magnety na dveřích.",
+          "placeholderIcon": "🧊",
+          "placeholderColor": "#B7C7CE",
+          "note": "Rozšíření schváleno 1. 1. 2027."
         },
         {
           "id": "sporak",
@@ -838,7 +1493,19 @@
             "Bývá bílý nebo nerezový a ovládá se knoflíky."
           ],
           "fact": "Na sporáku se vaří a peče.",
-          "correct": "To je sporák."
+          "correct": "To je sporák.",
+          "subject": "a modern white freestanding kitchen stove with four gas burners and an oven below, control knobs on the front, clean cooktop, complete appliance, three-quarter view, small kitchen floor patch, no pot, no people, no text or logos",
+          "composition": "the stove is the hero, whole appliance visible, fills about 70% of the frame",
+          "visualConflicts": [
+            "dřez",
+            "lednice",
+            "konvice",
+            "poklička"
+          ],
+          "imageIdea": "Bílý kuchyňský sporák se čtyřmi hořáky a troubou pod nimi.",
+          "placeholderIcon": "🔥",
+          "placeholderColor": "#C7C3BC",
+          "note": "Rozšíření schváleno 1. 1. 2027."
         },
         {
           "id": "drez",
@@ -852,7 +1519,18 @@
             "Bývá nerezový a stojí pod kuchyňskou deskou."
           ],
           "fact": "Ve dřezu se myje nádobí.",
-          "correct": "To je dřez."
+          "correct": "To je dřez.",
+          "subject": "a stainless steel kitchen sink set into a light countertop with a chrome faucet and two taps, clean empty basin with drain, a folded yellow cloth on the rim, complete sink, three-quarter view, no dishes piled up, no people, no text",
+          "composition": "the sink and faucet are the hero, fills about 70% of the frame, small countertop and cabinet patch",
+          "visualConflicts": [
+            "sporák",
+            "lednice",
+            "konvice"
+          ],
+          "imageIdea": "Nerezový kuchyňský dřez s vodovodní baterií a prázdnou vanou.",
+          "placeholderIcon": "🚰",
+          "placeholderColor": "#9CA8AA",
+          "note": "Rozšíření schváleno 1. 1. 2027."
         },
         {
           "id": "konvice",
@@ -866,7 +1544,19 @@
             "Když se v ní voda vaří, píská a syčí."
           ],
           "fact": "V konvici se vaří voda.",
-          "correct": "To je konvice."
+          "correct": "To je konvice.",
+          "subject": "a classic stove-top kettle with a curved spout, arched handle and lid, warm red enamel body, a gentle puff of white steam rising from the spout, sitting on a small trivet, complete kettle, three-quarter view, no stove, no cup, no people, no text",
+          "composition": "the kettle is the hero, whole kettle visible, fills about 70% of the frame, clean bright white background",
+          "visualConflicts": [
+            "dřez",
+            "sporák",
+            "hrnek",
+            "poklička"
+          ],
+          "imageIdea": "Červená konvice s uchem a hubičkou, z níž stoupá pára; bez sporáku.",
+          "placeholderIcon": "🫖",
+          "placeholderColor": "#C55D4B",
+          "note": "Rozšíření schváleno 1. 1. 2027."
         },
         {
           "id": "hodiny",
@@ -881,7 +1571,18 @@
           ],
           "fact": "Hodiny ukazují čas.",
           "correct": "To jsou hodiny.",
-          "reveal": "Ne, hledali jsme jiný obrázek. Tady jsou hodiny."
+          "reveal": "Ne, hledali jsme jiný obrázek. Tady jsou hodiny.",
+          "subject": "a round wall clock with a light wooden rim, white face with simple tick marks and no numerals, two clear dark hands showing a clear time, complete clock, straight-on three-quarter view, small wall patch, no person, no text or numbers",
+          "composition": "the clock is the hero, whole clock visible, fills about 70% of the frame, clean bright white background",
+          "visualConflicts": [
+            "budík",
+            "kalendář",
+            "lampa"
+          ],
+          "imageIdea": "Kulaté nástěnné hodiny s ručičkami a značkami místo číslic.",
+          "placeholderIcon": "🕐",
+          "placeholderColor": "#B9995D",
+          "note": "Rozšíření schváleno 1. 1. 2027."
         },
         {
           "id": "zehlicka",
@@ -895,7 +1596,18 @@
             "V kabelu do ní teče proud a po použití se nechá vychladnout."
           ],
           "fact": "Žehlička vyhladí pomačkané prádlo.",
-          "correct": "To je žehlička."
+          "correct": "To je žehlička.",
+          "subject": "a modern electric clothes iron with a smooth metal soleplate, curved handle and control dial, a small puff of white steam, standing upright on a small folded cloth, complete iron, three-quarter view, no ironing board, no people, no text",
+          "composition": "the iron is the hero, whole iron visible, fills about 70% of the frame, clean bright white background with small cloth patch",
+          "visualConflicts": [
+            "žehlicí prkno",
+            "konvice",
+            "sporák"
+          ],
+          "imageIdea": "Moderní žehlička s párou a rukojetí na malé složené látce; bez prkna.",
+          "placeholderIcon": "♨️",
+          "placeholderColor": "#8FA7B3",
+          "note": "Rozšíření schváleno 1. 1. 2027."
         },
         {
           "id": "vesak",
@@ -909,7 +1621,18 @@
             "Bývá dřevěný nebo kovový a má několik ramen."
           ],
           "fact": "Na věšák se věší kabáty.",
-          "correct": "To je věšák."
+          "correct": "To je věšák.",
+          "subject": "a tall freestanding wooden coat rack with several hooks and a stable round base, a cozy scarf and a knit cap hanging from two hooks, complete rack, three-quarter view, small wooden floor patch, no wardrobe, no person, no text",
+          "composition": "the coat rack is the hero, whole stand visible, fills about 70% of the frame",
+          "visualConflicts": [
+            "skříň",
+            "police",
+            "rama"
+          ],
+          "imageIdea": "Dřevěný stojanový věšák s háčky, na něm šála a čepice.",
+          "placeholderIcon": "🧥",
+          "placeholderColor": "#A87850",
+          "note": "Rozšíření schváleno 1. 1. 2027."
         },
         {
           "id": "zehlici-prkno",
@@ -923,7 +1646,18 @@
             "Stojí v koupelně nebo v komoře a po použití se dá složit."
           ],
           "fact": "Na žehlicím prkně se žehlí.",
-          "correct": "To je žehlicí prkno."
+          "correct": "To je žehlicí prkno.",
+          "subject": "an unfolded ironing board with a padded cloth cover, metal folding legs and a small side rest, standing on a tiled floor, complete board, three-quarter view, small laundry room context, no iron on top, no person, no text",
+          "composition": "the ironing board is the hero, whole board visible, fills about 70% of the frame",
+          "visualConflicts": [
+            "žehlička",
+            "stůl",
+            "police"
+          ],
+          "imageIdea": "Rozložené žehlicí prkno s polstrováním a kovovými nohami; bez žehličky.",
+          "placeholderIcon": "🧺",
+          "placeholderColor": "#CCB89C",
+          "note": "Rozšíření schváleno 1. 1. 2027."
         }
       ]
     },
@@ -943,7 +1677,18 @@
             "Bývá kovová nebo plastová a šetří práci při loupání."
           ],
           "fact": "Škrabkou na zeleninu se loupe slupka.",
-          "correct": "To je škrabka na zeleninu."
+          "correct": "To je škrabka na zeleninu.",
+          "subject": "a metal Y-shaped vegetable peeler with a sharp swivel blade and a green handle, resting beside a partly peeled potato with thin curling peels on a light wooden board, complete peeler and peels, three-quarter view, no knife, no grater, no people, no text",
+          "composition": "the peeler and curled peels are the hero, fill about 70% of the frame, small wooden board context",
+          "visualConflicts": [
+            "struhadlo",
+            "nůž",
+            "mrkev"
+          ],
+          "imageIdea": "Kovová škrabka na zeleninu s rukojetí a tenkými slupkami z brambory.",
+          "placeholderIcon": "🥔",
+          "placeholderColor": "#7E9B5E",
+          "note": "Rozšíření schváleno 1. 1. 2027."
         },
         {
           "id": "solnicka",
@@ -957,7 +1702,18 @@
             "Stojí na stole vedle pepře a sype se z ní sůl."
           ],
           "fact": "Ze solničky se sype sůl.",
-          "correct": "To je solnička."
+          "correct": "To je solnička.",
+          "subject": "a small clear glass salt shaker with a metal cap with tiny holes, filled with white salt, a few salt grains on a light tabletop, complete shaker, three-quarter view, no pepper mill, no bowl, no people, no text",
+          "composition": "the salt shaker is the hero, whole shaker visible, fills about 70% of the frame, clean bright white background",
+          "visualConflicts": [
+            "koření",
+            "mísa",
+            "hrneček"
+          ],
+          "imageIdea": "Malá skleněná solnička s dírkovaným víčkem, kolem několik zrnek soli.",
+          "placeholderIcon": "🧂",
+          "placeholderColor": "#D7D3C8",
+          "note": "Rozšíření schváleno 1. 1. 2027."
         },
         {
           "id": "koreni",
@@ -971,7 +1727,18 @@
             "Patří mezi ně pepř, kmín nebo skořice."
           ],
           "fact": "Koření dodává jídlu chuť a vůni.",
-          "correct": "To je koření."
+          "correct": "To je koření.",
+          "subject": "a group of small clear glass spice jars with no labels, filled with colorful ground spices, plus small piles of peppercorns, cinnamon sticks and bay leaves on a light wooden board, complete spice arrangement, three-quarter view, no text on jars, no salt shaker, no people",
+          "composition": "the spice jars and spice piles are the hero, fill about 70% of the frame, small wooden board context",
+          "visualConflicts": [
+            "solnička",
+            "omáčka",
+            "těsto"
+          ],
+          "imageIdea": "Skleničky s různým kořením bez etiket, pepř, skořice a bobkové listy.",
+          "placeholderIcon": "🫙",
+          "placeholderColor": "#B97C4A",
+          "note": "Rozšíření schváleno 1. 1. 2027."
         },
         {
           "id": "cednik",
@@ -985,7 +1752,18 @@
             "Bývá kovový nebo plastový a má tvar hluboké mísy."
           ],
           "fact": "Cedníkem se scezuje voda z těstovin.",
-          "correct": "To je cedník."
+          "correct": "To je cedník.",
+          "subject": "a shiny stainless steel colander with round perforated holes and two side handles, standing on a light kitchen counter, complete colander, three-quarter view, no bowl of soup, no sink, no people, no text",
+          "composition": "the colander is the hero, whole colander visible, fills about 70% of the frame, clean bright white background",
+          "visualConflicts": [
+            "mísa",
+            "dřez",
+            "struhadlo"
+          ],
+          "imageIdea": "Nerezový cedník s dírkovaným dnem a dvěma uchy.",
+          "placeholderIcon": "🥣",
+          "placeholderColor": "#9DA7AA",
+          "note": "Rozšíření schváleno 1. 1. 2027."
         },
         {
           "id": "prkenko",
@@ -999,7 +1777,18 @@
             "Položí se na stůl a krájí se na něm zelenina i chléb."
           ],
           "fact": "Na prkénku se krájí jídlo.",
-          "correct": "To je prkénko."
+          "correct": "To je prkénko.",
+          "subject": "a rectangular wooden cutting board with rounded corners, a handle hole and a juice groove, a few thin carrot slices and parsley leaves on one corner, complete board, three-quarter slightly elevated view, no knife, no meat, no people, no text",
+          "composition": "the cutting board is the hero, whole board visible, fills about 70% of the frame, clean bright white background",
+          "visualConflicts": [
+            "stůl",
+            "nůž",
+            "těsto"
+          ],
+          "imageIdea": "Dřevěné prkénko s rukojetí a pár plátky mrkve; bez nože.",
+          "placeholderIcon": "🪵",
+          "placeholderColor": "#B58B59",
+          "note": "Rozšíření schváleno 1. 1. 2027."
         },
         {
           "id": "odmerka",
@@ -1013,7 +1802,18 @@
             "Bývá plastová nebo kovová a na boku má značky pro různé objemy."
           ],
           "fact": "Odměrkou se odměřuje množství tekutiny.",
-          "correct": "To je odměrka."
+          "correct": "To je odměrka.",
+          "subject": "a clear plastic measuring jug with a handle, pouring spout and molded measurement tick marks without numbers, partly filled with water, complete jug, three-quarter view, no cup, no blender, no people, no text or numbers",
+          "composition": "the measuring jug is the hero, whole jug visible, fills about 70% of the frame, clean bright white background",
+          "visualConflicts": [
+            "hrneček",
+            "mixér",
+            "konvice"
+          ],
+          "imageIdea": "Průhledná odměrka s uchem a ryskami, uvnitř trochu vody.",
+          "placeholderIcon": "🥛",
+          "placeholderColor": "#9EBEC6",
+          "note": "Rozšíření schváleno 1. 1. 2027."
         },
         {
           "id": "struhadlo",
@@ -1027,7 +1827,18 @@
             "Má rukojeť a stojí na čtyřech nožičkách nebo se drží v ruce."
           ],
           "fact": "Na struhadle se strouhá sýr.",
-          "correct": "To je struhadlo."
+          "correct": "To je struhadlo.",
+          "subject": "a four-sided stainless steel box grater with different sized sharp holes and a sturdy handle, standing on a wooden board with a small piece of cheese and a little pile of grated cheese beside it, complete grater, three-quarter view, no people, no text",
+          "composition": "the grater and grated cheese are the hero, fill about 70% of the frame, clean bright white background",
+          "visualConflicts": [
+            "škrabka na zeleninu",
+            "cedník",
+            "mixér"
+          ],
+          "imageIdea": "Kovové čtyřboké struhadlo s rukojetí, kousek sýra a nastrouhané nudličky.",
+          "placeholderIcon": "🧀",
+          "placeholderColor": "#C7A65D",
+          "note": "Rozšíření schváleno 1. 1. 2027."
         },
         {
           "id": "mixer",
@@ -1041,7 +1852,18 @@
             "Stojí na lince a ovládá se knoflíkem."
           ],
           "fact": "Mixér rozmixuje ovoce i těsto.",
-          "correct": "To je mixér."
+          "correct": "To je mixér.",
+          "subject": "a modern countertop blender with a clear glass jug, black lid, stainless steel blades and a base with a simple control knob, a few pieces of fruit inside the jug, complete blender, three-quarter view, no text or numbers, no people",
+          "composition": "the blender is the hero, whole appliance visible, fills about 70% of the frame, clean bright white background",
+          "visualConflicts": [
+            "šlehač",
+            "odměrka",
+            "těsto"
+          ],
+          "imageIdea": "Stolní mixér s průhlednou nádobou, nožem a ovocem uvnitř.",
+          "placeholderIcon": "🥤",
+          "placeholderColor": "#8E9E8C",
+          "note": "Rozšíření schváleno 1. 1. 2027."
         },
         {
           "id": "valecek",
@@ -1055,7 +1877,18 @@
             "Koulí se s ním po stole a těsto se pod ním zploští."
           ],
           "fact": "Válečkem se rozvaluje těsto.",
-          "correct": "To je váleček."
+          "correct": "To je váleček.",
+          "subject": "a wooden rolling pin with two smooth handles lying diagonally on a lightly floured wooden tabletop, a thin dusting of flour around it, complete rolling pin, three-quarter elevated view, no dough ball, no people, no text",
+          "composition": "the rolling pin is the hero, whole pin visible, fills about 70% of the frame, small floured table context",
+          "visualConflicts": [
+            "těsto",
+            "struhadlo",
+            "prkénko"
+          ],
+          "imageIdea": "Dřevěný váleček s dvěma rukojetmi na stole s trochou mouky; bez těsta.",
+          "placeholderIcon": "🥖",
+          "placeholderColor": "#C09A66",
+          "note": "Rozšíření schváleno 1. 1. 2027."
         },
         {
           "id": "poklicka",
@@ -1069,7 +1902,18 @@
             "Přiklopí se jím hrnec, aby jídlo rychleji uvařilo."
           ],
           "fact": "Pokličkou se přikrývá hrnec.",
-          "correct": "To je poklička."
+          "correct": "To je poklička.",
+          "subject": "a round stainless steel pot lid with a black knob and a small steam vent hole, lifted slightly above a matching pot with a wisp of steam rising, complete lid and pot rim, three-quarter view, no stove, no people, no text",
+          "composition": "the pot lid is the hero, lid and steam fill about 70% of the frame, small pot context",
+          "visualConflicts": [
+            "hrnec",
+            "pánev",
+            "sporák"
+          ],
+          "imageIdea": "Kulatá poklička s úchytkou a dirkou na páru, nad hrncem stoupá pára.",
+          "placeholderIcon": "🍲",
+          "placeholderColor": "#9AA4A7",
+          "note": "Rozšíření schváleno 1. 1. 2027."
         },
         {
           "id": "naberacka",
@@ -1083,7 +1927,18 @@
             "Bývá kovová nebo plastová a visí u sporáku."
           ],
           "fact": "Naběračkou se nalévá polévka.",
-          "correct": "To je naběračka."
+          "correct": "To je naběračka.",
+          "subject": "a large stainless steel soup ladle with a deep round bowl and a long handle, resting on a small white plate on a clean countertop, a single golden drop in the bowl, complete ladle, three-quarter view, no pot, no bowl of soup, no people, no text",
+          "composition": "the ladle is the hero, whole ladle visible, fills about 70% of the frame, clean bright white background",
+          "visualConflicts": [
+            "lžíce",
+            "polévka",
+            "vařečka"
+          ],
+          "imageIdea": "Velká kovová naběračka s dlouhou rukojetí na talířku; bez hrnce.",
+          "placeholderIcon": "🥄",
+          "placeholderColor": "#A8ADAE",
+          "note": "Rozšíření schváleno 1. 1. 2027."
         },
         {
           "id": "testo",
@@ -1097,7 +1952,18 @@
             "Bývá pružné a lepkavé, dokud se nepeče v troubě."
           ],
           "fact": "Těsto se peče na chléb a koláče.",
-          "correct": "To je těsto."
+          "correct": "To je těsto.",
+          "subject": "a smooth round ball of raw yeasted dough with a soft elastic surface resting on a floured wooden board, one small piece pinched off beside it, a light dusting of flour, complete dough ball, three-quarter view, no rolling pin, no bread, no people, no text",
+          "composition": "the dough ball is the hero, fills about 70% of the frame, small floured board context",
+          "visualConflicts": [
+            "droždí",
+            "váleček",
+            "chléb"
+          ],
+          "imageIdea": "Hladké pružné těsto jako koule na pomoučeném prkně, kousek vedle.",
+          "placeholderIcon": "🥟",
+          "placeholderColor": "#DCC79D",
+          "note": "Rozšíření schváleno 1. 1. 2027."
         },
         {
           "id": "drozdi",
@@ -1111,7 +1977,18 @@
             "Bývá v malé kostce v lednici nebo v sáčku."
           ],
           "fact": "Droždí pomáhá těstu vykynout.",
-          "correct": "To je droždí."
+          "correct": "To je droždí.",
+          "subject": "two small beige-brown blocks of fresh yeast cake resting on a small white plate with a few crumbled yeast crumbs, one corner broken, complete yeast blocks, three-quarter view, no packaging or text, no dough, no people",
+          "composition": "the yeast blocks are the hero, whole blocks visible, fills about 70% of the frame, clean bright white background",
+          "visualConflicts": [
+            "těsto",
+            "chléb",
+            "mouka"
+          ],
+          "imageIdea": "Dvě hnědé kostky droždí na talířku, jedna nalomená, bez obalu a nápisů.",
+          "placeholderIcon": "🧱",
+          "placeholderColor": "#C6A77D",
+          "note": "Rozšíření schváleno 1. 1. 2027."
         },
         {
           "id": "omacka",
@@ -1125,7 +2002,18 @@
             "Podává se v malé misce nebo se jí poleje hlavní chod."
           ],
           "fact": "Omáčka se podává k masu i těstovinám.",
-          "correct": "To je omáčka."
+          "correct": "To je omáčka.",
+          "subject": "a small white ceramic bowl filled with rich red tomato sauce, a few fresh basil leaves on top and a spoon resting on the rim, complete bowl of sauce, three-quarter slightly elevated view, no pasta, no meat, no people, no text",
+          "composition": "the bowl of sauce is the hero, fills about 70% of the frame, clean bright white background with soft shadow",
+          "visualConflicts": [
+            "polévka",
+            "těstoviny",
+            "mísa"
+          ],
+          "imageIdea": "Malá miska husté rajčatové omáčky s bazalkou a lžící.",
+          "placeholderIcon": "🍅",
+          "placeholderColor": "#C85E43",
+          "note": "Rozšíření schváleno 1. 1. 2027."
         },
         {
           "id": "hnist",
@@ -1140,7 +2028,18 @@
           ],
           "fact": "Při hnětení se těsto mačká a přehýbá.",
           "correct": "Ano, tady se hněte.",
-          "reveal": "Ne, hledali jsme jiný obrázek. Tady se hněte."
+          "reveal": "Ne, hledali jsme jiný obrázek. Tady se hněte.",
+          "subject": "a close-up of two hands kneading and folding a soft ball of dough on a floured wooden tabletop, flour dusted around, only hands and forearms visible, no face, no rolling pin, no other tools, no text",
+          "composition": "the hands and dough are the hero, the action of pressing and folding is clear, fills about 70% of the frame, clean bright white background",
+          "visualConflicts": [
+            "váleček",
+            "těsto",
+            "krájet"
+          ],
+          "imageIdea": "Dvě ruce hnětou a přehýbají těsto na pomoučeném válci; bez tváře a nástrojů.",
+          "placeholderIcon": "🤲",
+          "placeholderColor": "#D6BE94",
+          "note": "Rozšíření schváleno 1. 1. 2027."
         },
         {
           "id": "strouhat",
@@ -1155,7 +2054,18 @@
           ],
           "fact": "Při strouhání vznikají malé nudličky.",
           "correct": "Ano, tady se strouhá.",
-          "reveal": "Ne, hledali jsme jiný obrázek. Tady se strouhá."
+          "reveal": "Ne, hledali jsme jiný obrázek. Tady se strouhá.",
+          "subject": "a close-up of two hands grating a piece of orange carrot against a four-sided metal box grater over a wooden board, fine carrot shreds falling onto the board, only hands and forearms visible, no face, no knife, no text",
+          "composition": "the hands, grater and falling shreds are the hero, action clearly visible, fills about 70% of the frame, clean bright white background",
+          "visualConflicts": [
+            "struhadlo",
+            "škrabka na zeleninu",
+            "krájet"
+          ],
+          "imageIdea": "Dvě ruce strouhají mrkev o kovové struhadlo, nudličky padají na prkénko.",
+          "placeholderIcon": "🥕",
+          "placeholderColor": "#D98A45",
+          "note": "Rozšíření schváleno 1. 1. 2027."
         }
       ]
     },
@@ -1175,7 +2085,18 @@
             "Hodí se na chladné dny a nosí se pod kabátem."
           ],
           "fact": "Svetr je teplý pletený kus oblečení.",
-          "correct": "To je svetr."
+          "correct": "To je svetr.",
+          "subject": "a modern warm mustard-yellow knitted wool sweater with a crew neck, long sleeves and ribbed cuffs and hem, cable-knit texture, single garment on an invisible mannequin, front three-quarter view, complete and uncropped, no person, no coat, no shirt underneath, no text or logo",
+          "composition": "the sweater is the hero, fills about 70% of the frame, clean white background with soft ground shadow",
+          "visualConflicts": [
+            "mikina",
+            "kabát",
+            "košile"
+          ],
+          "imageIdea": "Moderní pletený svetr s dlouhými rukávy a žebrovanými okraji, bez člověka.",
+          "placeholderIcon": "🧶",
+          "placeholderColor": "#C79A45",
+          "note": "Rozšíření schváleno 1. 1. 2027."
         },
         {
           "id": "kabat",
@@ -1189,7 +2110,18 @@
             "Bývá delší než bunda a sahá pod zadek."
           ],
           "fact": "Kabát se obléká přes ostatní oblečení.",
-          "correct": "To je kabát."
+          "correct": "To je kabát.",
+          "subject": "a modern knee-length navy-blue winter coat with a collar, button front and long sleeves, wool fabric texture, single garment on an invisible mannequin, front three-quarter view, complete and uncropped, no person, no sweater underneath, no scarf, no text or logo",
+          "composition": "the coat is the hero, fills about 70% of the frame, clean white background with soft ground shadow",
+          "visualConflicts": [
+            "svetr",
+            "mokrá bunda",
+            "šála"
+          ],
+          "imageIdea": "Moderní tmavomodrý kabát s límečkem a knoflíky, delší než bunda, bez člověka.",
+          "placeholderIcon": "🧥",
+          "placeholderColor": "#4F6682",
+          "note": "Rozšíření schváleno 1. 1. 2027."
         },
         {
           "id": "kratasy",
@@ -1204,7 +2136,18 @@
           ],
           "fact": "Kraťasy jsou krátké kalhoty na léto.",
           "correct": "To jsou kraťasy.",
-          "reveal": "Ne, hledali jsme jiný obrázek. Tady jsou kraťasy."
+          "reveal": "Ne, hledali jsme jiný obrázek. Tady jsou kraťasy.",
+          "subject": "a pair of modern knee-length casual shorts in sage green cotton with two legs, side pockets and a drawstring waist, single garment on an invisible mannequin, front three-quarter view, complete and uncropped, no person, no legs, no trousers, no text or logo",
+          "composition": "the shorts are the hero, fills about 70% of the frame, clean white background with soft ground shadow",
+          "visualConflicts": [
+            "kalhoty",
+            "sukně",
+            "plavky"
+          ],
+          "imageIdea": "Moderní zelené kraťasy po kolena se dvěma nohavicemi a kapsami, bez člověka.",
+          "placeholderIcon": "🩳",
+          "placeholderColor": "#7D9B7A",
+          "note": "Rozšíření schváleno 1. 1. 2027."
         },
         {
           "id": "overal",
@@ -1218,7 +2161,18 @@
             "Často ho nosí děti na hraní nebo dělníci při práci."
           ],
           "fact": "Overal spojuje kalhoty a vršek dohromady.",
-          "correct": "To je overal."
+          "correct": "To je overal.",
+          "subject": "a modern one-piece blue denim overall with a bib front, two shoulder straps with buckles and long trouser legs, single garment on an invisible mannequin, front three-quarter view, complete and uncropped, no person, no shirt underneath, no other clothes, no text or logo",
+          "composition": "the overall is the hero, fills about 70% of the frame, clean white background with soft ground shadow",
+          "visualConflicts": [
+            "kalhoty",
+            "košile",
+            "pyžamo"
+          ],
+          "imageIdea": "Jednodílný modrý overal s náprsenkou, ramínky a dlouhými nohavicemi.",
+          "placeholderIcon": "👖",
+          "placeholderColor": "#5B7FA6",
+          "note": "Rozšíření schváleno 1. 1. 2027."
         },
         {
           "id": "pyzamo",
@@ -1232,7 +2186,18 @@
             "Obléká se večer před spaním a bývá měkké a teplé."
           ],
           "fact": "Pyžamo se nosí v posteli při spaní.",
-          "correct": "To je pyžamo."
+          "correct": "To je pyžamo.",
+          "subject": "a cozy matching pajama set laid out together: a soft blue long-sleeve button-up pajama top with white piping and matching long pajama pants, neatly arranged side by side, complete set, front view, clean white background with soft shadow, no person, no bed, no text or logo",
+          "composition": "the pajama set is the hero, both pieces and their matching pattern clearly visible, fill about 70% of the frame",
+          "visualConflicts": [
+            "košile",
+            "kalhoty",
+            "overal"
+          ],
+          "imageIdea": "Pohodlné pyžamo jako souprava: modrá halenka s bílou lemovkou a kalhoty.",
+          "placeholderIcon": "🌙",
+          "placeholderColor": "#7B94B5",
+          "note": "Rozšíření schváleno 1. 1. 2027."
         },
         {
           "id": "plavky",
@@ -1247,7 +2212,18 @@
           ],
           "fact": "Plavky se nosí k vodě a do bazénu.",
           "correct": "To jsou plavky.",
-          "reveal": "Ne, hledali jsme jiný obrázek. Tady jsou plavky."
+          "reveal": "Ne, hledali jsme jiný obrázek. Tady jsou plavky.",
+          "subject": "a pair of modern blue swim trunks with a white drawstring waist, quick-dry fabric and a small side pocket, single garment on an invisible mannequin, front three-quarter view, complete and uncropped, no person, no water, no towel, no text or logo",
+          "composition": "the swim trunks are the hero, fill about 70% of the frame, clean white background with soft ground shadow",
+          "visualConflicts": [
+            "kraťasy",
+            "pyžamo",
+            "sandály"
+          ],
+          "imageIdea": "Barevné plavecké šortky s bílou šňůrkou a kapsou, bez člověka a vody.",
+          "placeholderIcon": "🩱",
+          "placeholderColor": "#4E93B0",
+          "note": "Rozšíření schváleno 1. 1. 2027."
         },
         {
           "id": "boty",
@@ -1262,7 +2238,18 @@
           ],
           "fact": "Boty chrání nohy při chůzi.",
           "correct": "To jsou boty.",
-          "reveal": "Ne, hledali jsme jiný obrázek. Tady jsou boty."
+          "reveal": "Ne, hledali jsme jiný obrázek. Tady jsou boty.",
+          "subject": "a pair of modern brown leather everyday shoes with low heels, laces and stitched soles, both shoes shown together, three-quarter front view, complete pair, clean white background with soft ground shadow, no person, no feet, no socks, no text or logo",
+          "composition": "the pair of shoes is the hero, both shoes clearly visible, fills about 70% of the frame",
+          "visualConflicts": [
+            "sandály",
+            "holínky",
+            "tenisky"
+          ],
+          "imageIdea": "Pár hnědých kožených bot se šněrováním a podrážkou, bez nohou.",
+          "placeholderIcon": "👞",
+          "placeholderColor": "#9C724A",
+          "note": "Rozšíření schváleno 1. 1. 2027."
         },
         {
           "id": "sandaly",
@@ -1277,7 +2264,18 @@
           ],
           "fact": "Sandály jsou otevřené boty na léto.",
           "correct": "To jsou sandály.",
-          "reveal": "Ne, hledali jsme jiný obrázek. Tady jsou sandály."
+          "reveal": "Ne, hledali jsme jiný obrázek. Tady jsou sandály.",
+          "subject": "a pair of modern brown leather summer sandals with several straps across the instep and an ankle strap, open toes, both sandals shown together, three-quarter front view, complete pair, clean white background with soft ground shadow, no person, no feet, no socks, no text or logo",
+          "composition": "the pair of sandals is the hero, both sandals clearly visible, fills about 70% of the frame",
+          "visualConflicts": [
+            "boty",
+            "holínky",
+            "tenisky"
+          ],
+          "imageIdea": "Pár otevřených kožených sandálů s pásky přes nárt a kotník.",
+          "placeholderIcon": "🩴",
+          "placeholderColor": "#B9885B",
+          "note": "Rozšíření schváleno 1. 1. 2027."
         },
         {
           "id": "holinky",
@@ -1292,7 +2290,18 @@
           ],
           "fact": "Holínky drží nohy v suchu v dešti.",
           "correct": "To jsou holínky.",
-          "reveal": "Ne, hledali jsme jiný obrázek. Tady jsou holínky."
+          "reveal": "Ne, hledali jsme jiný obrázek. Tady jsou holínky.",
+          "subject": "a pair of tall glossy red rubber rain boots reaching below the knee, complete pair standing upright side by side, three-quarter front view, a few clean water droplets on the surface, clean white background with soft ground shadow, no person, no legs, no puddle, no text or logo",
+          "composition": "the pair of rain boots is the hero, both boots clearly visible, fills about 70% of the frame",
+          "visualConflicts": [
+            "boty",
+            "sandály",
+            "tenisky"
+          ],
+          "imageIdea": "Pár vysokých lesklých gumových holínek, stojících vedle sebe.",
+          "placeholderIcon": "🥾",
+          "placeholderColor": "#C85B4E",
+          "note": "Rozšíření schváleno 1. 1. 2027."
         },
         {
           "id": "tenisky",
@@ -1307,7 +2316,18 @@
           ],
           "fact": "Tenisky jsou sportovní boty se šněrováním.",
           "correct": "To jsou tenisky.",
-          "reveal": "Ne, hledali jsme jiný obrázek. Tady jsou tenisky."
+          "reveal": "Ne, hledali jsme jiný obrázek. Tady jsou tenisky.",
+          "subject": "a pair of modern white and coral lace-up athletic sneakers with thick rubber soles and mesh side panels, both sneakers shown together, three-quarter front view, complete pair, clean white background with soft ground shadow, no person, no feet, no socks, no text or logo",
+          "composition": "the pair of sneakers is the hero, both shoes clearly visible, fills about 70% of the frame",
+          "visualConflicts": [
+            "boty",
+            "sandály",
+            "holínky"
+          ],
+          "imageIdea": "Pár sportovních tenisek se šněrováním a měkkou podrážkou.",
+          "placeholderIcon": "👟",
+          "placeholderColor": "#D67A68",
+          "note": "Rozšíření schváleno 1. 1. 2027."
         },
         {
           "id": "klobouk",
@@ -1321,7 +2341,18 @@
             "Na rozdíl od čepice není pletený a má pevný okraj."
           ],
           "fact": "Klobouk je pokrývka hlavy se širokou krempou.",
-          "correct": "To je klobouk."
+          "correct": "To je klobouk.",
+          "subject": "a modern straw sun hat with a round crown and a wide brim, a simple blue ribbon around the base of the crown, single hat viewed slightly from above and three-quarter front, complete and uncropped, clean white background with soft ground shadow, no person, no head, no text or logo",
+          "composition": "the sun hat is the hero, whole hat visible, fills about 70% of the frame",
+          "visualConflicts": [
+            "čepice",
+            "šála",
+            "kravata"
+          ],
+          "imageIdea": "Slaměný klobouk s kulatou korunou, širokou krempou a modrou stuhou.",
+          "placeholderIcon": "👒",
+          "placeholderColor": "#D8BA75",
+          "note": "Rozšíření schváleno 1. 1. 2027."
         },
         {
           "id": "kravata",
@@ -1335,7 +2366,18 @@
             "Bývá z hedvábí nebo polyesteru a má vzor či jednobarevnou barvu."
           ],
           "fact": "Kravata se uváže kolem krku ke košili.",
-          "correct": "To je kravata."
+          "correct": "To je kravata.",
+          "subject": "a modern solid burgundy necktie neatly tied with a clear knot and loop, hanging straight down, subtle woven silk texture, single garment, front view, complete and uncropped, clean white background with soft shadow, no shirt, no person, no collar, no text or logo",
+          "composition": "the necktie is the hero, whole tie from knot to tip visible, fills about 70% of the frame",
+          "visualConflicts": [
+            "šála",
+            "pásek",
+            "košile"
+          ],
+          "imageIdea": "Vázaná vínová kravata s uzlem a smyčkou kolem krku, bez košile.",
+          "placeholderIcon": "👔",
+          "placeholderColor": "#8E4454",
+          "note": "Rozšíření schváleno 1. 1. 2027."
         },
         {
           "id": "naramek",
@@ -1349,7 +2391,18 @@
             "Navléká se na ruku a často cinká."
           ],
           "fact": "Náramek se nosí na zápěstí.",
-          "correct": "To je náramek."
+          "correct": "To je náramek.",
+          "subject": "a modern beaded bracelet made of warm colorful polished stones with a small silver charm, arranged as a neat circular loop, single piece of jewelry, three-quarter slightly elevated view, complete and uncropped, clean white background with soft ground shadow, no hand, no wrist, no text or logo",
+          "composition": "the bracelet is the hero, whole loop visible, fills about 70% of the frame",
+          "visualConflicts": [
+            "prsten",
+            "hodinky",
+            "řetízek"
+          ],
+          "imageIdea": "Korálkový náramek s kovovým přívěskem do kruhu, bez ruky.",
+          "placeholderIcon": "📿",
+          "placeholderColor": "#B8815C",
+          "note": "Rozšíření schváleno 1. 1. 2027."
         },
         {
           "id": "prsten",
@@ -1363,7 +2416,18 @@
             "Nosí se na ruce a symbolizuje slib nebo přátelství."
           ],
           "fact": "Prsten se nosí na prstu.",
-          "correct": "To je prsten."
+          "correct": "To je prsten.",
+          "subject": "a modern silver ring with a small round blue gemstone in a simple setting, standing upright on a tiny reflective surface, single ring, close three-quarter view, complete and uncropped, clean white background with soft shadow, no hand, no finger, no text or logo",
+          "composition": "the ring is the hero, whole ring and gemstone visible, fills about 70% of the frame",
+          "visualConflicts": [
+            "náramek",
+            "náušnice",
+            "řetízek"
+          ],
+          "imageIdea": "Stříbrný prsten s malým modrým kamínkem, detail bez ruky.",
+          "placeholderIcon": "💍",
+          "placeholderColor": "#9EA7B2",
+          "note": "Rozšíření schváleno 1. 1. 2027."
         },
         {
           "id": "bryle",
@@ -1378,7 +2442,18 @@
           ],
           "fact": "Brýle pomáhají vidět a nosí se na nose.",
           "correct": "To jsou brýle.",
-          "reveal": "Ne, hledali jsme jiný obrázek. Tady jsou brýle."
+          "reveal": "Ne, hledali jsme jiný obrázek. Tady jsou brýle.",
+          "subject": "a pair of modern eyeglasses with thin dark frames, clear lenses and two temples folded slightly open, front three-quarter view, complete glasses, clean white background with soft ground shadow, no person, no face, no text or logo",
+          "composition": "the glasses are the hero, both lenses and temples clearly visible, fill about 70% of the frame",
+          "visualConflicts": [
+            "sluneční brýle",
+            "lupa",
+            "okno"
+          ],
+          "imageIdea": "Moderní brýle s tenkým rámem a průhlednými skly, bez člověka.",
+          "placeholderIcon": "👓",
+          "placeholderColor": "#6F7E8C",
+          "note": "Rozšíření schváleno 1. 1. 2027."
         },
         {
           "id": "batoh",
@@ -1392,7 +2467,18 @@
             "Bývá z látky a na zádech ho drží ramenní popruhy."
           ],
           "fact": "Batoh se nosí na zádech.",
-          "correct": "To je batoh."
+          "correct": "To je batoh.",
+          "subject": "a modern everyday backpack in olive green canvas with a rounded top, front zipper pocket, two padded shoulder straps and a top handle, single bag on an invisible form, front three-quarter view, complete and uncropped, clean white background with soft ground shadow, no books, no person, no text or logo",
+          "composition": "the backpack is the hero, whole bag and straps visible, fills about 70% of the frame",
+          "visualConflicts": [
+            "kufr",
+            "taška",
+            "aktovka"
+          ],
+          "imageIdea": "Látkový batoh s přední kapsou, zipem a dvěma popruhy, bez věcí.",
+          "placeholderIcon": "🎒",
+          "placeholderColor": "#7B8F5E",
+          "note": "Rozšíření schváleno 1. 1. 2027."
         }
       ]
     },
@@ -1420,7 +2506,17 @@
           "fact": "Široká cesta má dost místa pro několik aut vedle sebe.",
           "correct": "To je široká cesta.",
           "note": "Opačná šířka: široká cesta pojme několik aut vedle sebe, úzká sotva jedno.",
-          "oppositeId": "uzka-cesta"
+          "oppositeId": "uzka-cesta",
+          "subject": "a very wide paved country road with several marked lanes and room for three cars side by side, three small colorful cars driving abreast with plenty of space between them, same soft hills and single tree on the horizon as the narrow road card, complete road scene, three-quarter elevated view, no pedestrians, no buildings, no text or numbers",
+          "composition": "paired-card framing: the wide road runs from foreground to the horizon, all three cars clearly visible side by side, fills about 70% of the frame, same background as the opposite card",
+          "visualConflicts": [
+            "uzka-cesta",
+            "dálnice",
+            "krajnice"
+          ],
+          "imageIdea": "Široká silnice s více pruhy, vedle sebe se vejdou tři auta; stejný krajinný rám jako úzká cesta.",
+          "placeholderIcon": "🛣️",
+          "placeholderColor": "#7F8D96"
         },
         {
           "id": "uzka-cesta",
@@ -1442,7 +2538,17 @@
           "fact": "Úzká cesta má jen málo místa.",
           "correct": "To je úzká cesta.",
           "note": "Opačná šířka: široká cesta pojme několik aut vedle sebe, úzká sotva jedno.",
-          "oppositeId": "siroka-cesta"
+          "oppositeId": "siroka-cesta",
+          "subject": "a very narrow single-lane paved country road with grass crowding both edges, one small car filling almost the whole lane and barely fitting, same soft hills and single tree on the horizon as the wide road card, complete road scene, three-quarter elevated view, no pedestrians, no buildings, no text or numbers",
+          "composition": "paired-card framing: the narrow road runs from foreground to the horizon, the single car nearly spans the lane, fills about 70% of the frame, same background as the opposite card",
+          "visualConflicts": [
+            "siroka-cesta",
+            "dálnice",
+            "krajnice"
+          ],
+          "imageIdea": "Úzká jednopruhová cesta, jedno auto ji téměř vyplní; stejný rám jako široká cesta.",
+          "placeholderIcon": "🛤️",
+          "placeholderColor": "#929786"
         },
         {
           "id": "plny-kos",
@@ -1464,7 +2570,15 @@
           "fact": "Plný koš je naplněný až po okraj.",
           "correct": "To je plný koš.",
           "note": "Opačný obsah: plný koš přetéká, prázdný koš je zející a prázdný.",
-          "oppositeId": "prazdny-kos"
+          "oppositeId": "prazdny-kos",
+          "subject": "a round woven wicker basket filled heaped above the rim with red apples and yellow pears, fruit overflowing, same basket size, weave and angle as the empty basket card, clean white background with soft shadow, three-quarter view, no other objects, no people, no text",
+          "composition": "paired-card framing: the full basket is centered, whole basket and overflowing fruit visible, fills about 70% of the frame, same position and scale as the empty basket",
+          "visualConflicts": [
+            "prazdny-kos"
+          ],
+          "imageIdea": "Plný proutěný koš s vrchovatě naloženými jablky a hruškami; stejný koš jako prázdný.",
+          "placeholderIcon": "🧺",
+          "placeholderColor": "#B98B57"
         },
         {
           "id": "prazdny-kos",
@@ -1486,7 +2600,15 @@
           "fact": "Prázdný koš je bez obsahu.",
           "correct": "To je prázdný koš.",
           "note": "Opačný obsah: plný koš přetéká, prázdný koš je zející a prázdný.",
-          "oppositeId": "plny-kos"
+          "oppositeId": "plny-kos",
+          "subject": "exactly the same round woven wicker basket completely empty, bare woven bottom clearly visible, same basket size, weave and angle as the full basket card, clean white background with soft shadow, three-quarter view, no fruit, no objects inside, no people, no text",
+          "composition": "paired-card framing: the empty basket is centered, whole basket and visible bottom, fills about 70% of the frame, same position and scale as the full basket",
+          "visualConflicts": [
+            "plny-kos"
+          ],
+          "imageIdea": "Úplně prázdný proutěný koš s viditelným dnem; stejný koš jako plný.",
+          "placeholderIcon": "🧺",
+          "placeholderColor": "#C3A279"
         },
         {
           "id": "stary-dum",
@@ -1508,7 +2630,17 @@
           "fact": "Starý dům pamatuje mnoho generací.",
           "correct": "To je starý dům.",
           "note": "Opačné stáří domu: starý dům je opotřebovaný, nový dům je čerstvě dostavěný.",
-          "oppositeId": "novy-dum"
+          "oppositeId": "novy-dum",
+          "subject": "an old two-story village house with cracked and peeling faded plaster, weathered brown roof, crooked chimney, aged wooden windows and a few weeds growing by the foundations, same house shape, viewpoint and tree position as the new house card, soft sky, complete house and small yard, no people, no text",
+          "composition": "paired-card framing: the whole house is centered, fills about 70% of the frame, same angle, yard and sky as the new house card",
+          "visualConflicts": [
+            "novy-dum",
+            "vysoky-dum",
+            "nizky-dum"
+          ],
+          "imageIdea": "Starý dům s oprýskanou fasádou, křivou střechou a prasklinami; stejný rám jako nový dům.",
+          "placeholderIcon": "🏚️",
+          "placeholderColor": "#A28C74"
         },
         {
           "id": "novy-dum",
@@ -1530,7 +2662,17 @@
           "fact": "Nový dům je čerstvě postavený.",
           "correct": "To je nový dům.",
           "note": "Opačné stáří domu: starý dům je opotřebovaný, nový dům je čerstvě dostavěný.",
-          "oppositeId": "stary-dum"
+          "oppositeId": "stary-dum",
+          "subject": "the same two-story house freshly built, smooth clean cream facade, straight new red roof, sparkling clean windows, neat path and fresh green lawn with a small sapling, same house shape, viewpoint and tree position as the old house card, soft sky, complete house and small yard, no people, no text",
+          "composition": "paired-card framing: the whole house is centered, fills about 70% of the frame, same angle, yard and sky as the old house card",
+          "visualConflicts": [
+            "stary-dum",
+            "vysoky-dum",
+            "nizky-dum"
+          ],
+          "imageIdea": "Nový dům s hladkou fasádou, čistými okny a rovnou střechou; stejný rám jako starý dům.",
+          "placeholderIcon": "🏡",
+          "placeholderColor": "#D5B88D"
         },
         {
           "id": "otevrene-dvere",
@@ -1553,7 +2695,17 @@
           "correct": "To jsou otevřené dveře.",
           "note": "Opačný stav dveří: otevřené pouštějí dovnitř, zavřené tvoří pevnou bariéru.",
           "oppositeId": "zavrene-dvere",
-          "reveal": "Ne, hledali jsme jiný obrázek. Tady jsou otevřené dveře."
+          "reveal": "Ne, hledali jsme jiný obrázek. Tady jsou otevřené dveře.",
+          "subject": "the same wooden interior door as the closed door card, standing wide open in its frame and showing a bright sunlit room with a window and pale walls beyond, handle visible, complete door and frame, straight-on three-quarter view, no person, no text",
+          "composition": "paired-card framing: the whole door and frame centered, open doorway clearly showing the bright room, fills about 70% of the frame, same angle and wall color as the closed door card",
+          "visualConflicts": [
+            "zavrene-dvere",
+            "dvere",
+            "klika"
+          ],
+          "imageIdea": "Dokořán otevřené dřevěné dveře v rámu, za nimi světlý pokoj; stejný rám jako zavřené.",
+          "placeholderIcon": "🚪",
+          "placeholderColor": "#B28358"
         },
         {
           "id": "zavrene-dvere",
@@ -1576,7 +2728,17 @@
           "correct": "To jsou zavřené dveře.",
           "note": "Opačný stav dveří: otevřené pouštějí dovnitř, zavřené tvoří pevnou bariéru.",
           "oppositeId": "otevrene-dvere",
-          "reveal": "Ne, hledali jsme jiný obrázek. Tady jsou zavřené dveře."
+          "reveal": "Ne, hledali jsme jiný obrázek. Tady jsou zavřené dveře.",
+          "subject": "the same wooden interior door as the open door card, tightly closed in its frame with no gap, handle and hinges visible, same pale wall around, complete door and frame, straight-on three-quarter view, no light gap, no person, no text",
+          "composition": "paired-card framing: the whole door and frame centered, closed door filling the opening, fills about 70% of the frame, same angle and wall color as the open door card",
+          "visualConflicts": [
+            "otevrene-dvere",
+            "dvere",
+            "klika"
+          ],
+          "imageIdea": "Pevně zavřené dřevěné dveře v rámu, bez mezery; stejný rám jako otevřené.",
+          "placeholderIcon": "🚪",
+          "placeholderColor": "#9D744F"
         },
         {
           "id": "svetly-pokoj",
@@ -1598,7 +2760,17 @@
           "fact": "Světlý pokoj je plný denního světla.",
           "correct": "To je světlý pokoj.",
           "note": "Opačné světlo v místnosti: světlý pokoj je prosluněný, tmavý pokoj je ponořený do šera.",
-          "oppositeId": "tmavy-pokoj"
+          "oppositeId": "tmavy-pokoj",
+          "subject": "a bright living room seen from the same angle as the dark room card: large window with open curtains letting in strong warm sunlight, white walls, light floor, same armchair, small table and bookshelf, sunbeams across the floor, complete room corner, no lamp glare, no people, no text",
+          "composition": "paired-card framing: the sunlit room corner fills about 70% of the frame, window, armchair and shelf in the same places as the dark room card",
+          "visualConflicts": [
+            "tmavy-pokoj",
+            "lampa",
+            "okno"
+          ],
+          "imageIdea": "Světlý pokoj s otevřenými záclonami, sluncem a bílými stěnami; stejný rám jako tmavý.",
+          "placeholderIcon": "☀️",
+          "placeholderColor": "#D9C58E"
         },
         {
           "id": "tmavy-pokoj",
@@ -1620,7 +2792,17 @@
           "fact": "Tmavý pokoj je bez světla a šero.",
           "correct": "To je tmavý pokoj.",
           "note": "Opačné světlo v místnosti: světlý pokoj je prosluněný, tmavý pokoj je ponořený do šera.",
-          "oppositeId": "svetly-pokoj"
+          "oppositeId": "svetly-pokoj",
+          "subject": "the same living room from the same angle as the bright room card: curtains tightly drawn over the window, dark blue-grey walls in shadow, same armchair, small table and bookshelf barely visible, a single small dim lamp on the table, deep evening shadows, complete room corner, friendly not scary, no people, no text",
+          "composition": "paired-card framing: the dim room corner fills about 70% of the frame, window, armchair and shelf in the same places as the bright room card",
+          "visualConflicts": [
+            "svetly-pokoj",
+            "lampa",
+            "okno"
+          ],
+          "imageIdea": "Tmavý pokoj se zataženými záclonami a jedinou tlumenou lampou; stejný rám jako světlý.",
+          "placeholderIcon": "🌙",
+          "placeholderColor": "#4E5A6B"
         },
         {
           "id": "tlusta-kniha",
@@ -1642,7 +2824,15 @@
           "fact": "Tlustá kniha má mnoho stránek.",
           "correct": "To je tlustá kniha.",
           "note": "Opačná tloušťka knihy: tlustá kniha má stovky stránek, tenká jen několik.",
-          "oppositeId": "tenka-kniha"
+          "oppositeId": "tenka-kniha",
+          "subject": "a single closed hardcover book with a plain teal cover lying on a light wooden table, very thick page block and wide spine clearly visible, no writing or title on the cover, same angle and cover color as the thin book card, clean white background with soft shadow, three-quarter slightly elevated view, no other objects, no text",
+          "composition": "paired-card framing: the thick book is centered, whole cover and thick page block visible, fills about 70% of the frame, same angle and scale as the thin book",
+          "visualConflicts": [
+            "tenka-kniha"
+          ],
+          "imageIdea": "Tlustá kniha s velmi širokým hřbetem a stovkami stránek; stejná jako tenká verze.",
+          "placeholderIcon": "📚",
+          "placeholderColor": "#4F7F82"
         },
         {
           "id": "tenka-kniha",
@@ -1664,7 +2854,15 @@
           "fact": "Tenká kniha má jen málo stránek.",
           "correct": "To je tenká kniha.",
           "note": "Opačná tloušťka knihy: tlustá kniha má stovky stránek, tenká jen několik.",
-          "oppositeId": "tlusta-kniha"
+          "oppositeId": "tlusta-kniha",
+          "subject": "a single closed hardcover book with the same plain teal cover lying on the same light wooden table, very thin page block and slim spine clearly visible, no writing or title on the cover, same angle and cover color as the thick book card, clean white background with soft shadow, three-quarter slightly elevated view, no other objects, no text",
+          "composition": "paired-card framing: the thin book is centered, whole cover and slim page block visible, fills about 70% of the frame, same angle and scale as the thick book",
+          "visualConflicts": [
+            "tlusta-kniha"
+          ],
+          "imageIdea": "Tenká kniha s úzkým hřbetem a jen několika stránkami; stejná jako tlustá verze.",
+          "placeholderIcon": "📖",
+          "placeholderColor": "#4F7F82"
         },
         {
           "id": "mlady-strom",
@@ -1686,7 +2884,17 @@
           "fact": "Mladý strom teprve roste.",
           "correct": "To je mladý strom.",
           "note": "Opačné stáří stromu: mladý stromek teprve roste, starý strom je mohutný pamětník.",
-          "oppositeId": "stary-strom"
+          "oppositeId": "stary-strom",
+          "subject": "a young slender sapling tree with a thin trunk, a small sparse crown of fresh green leaves and a wooden support stake tied with soft tree ties, planted in a small grassy patch, same field and horizon as the old tree card, complete sapling and stake, three-quarter view, no adult tree, no people, no text",
+          "composition": "paired-card framing: the sapling is centered, whole tree and support stake visible, fills about 70% of the frame, same horizon and framing as the old tree card",
+          "visualConflicts": [
+            "stary-strom",
+            "strom",
+            "les"
+          ],
+          "imageIdea": "Mladý tenký stromek s malou korunou a dřevěnou oporou; stejný rám jako starý strom.",
+          "placeholderIcon": "🌱",
+          "placeholderColor": "#7FA35A"
         },
         {
           "id": "stary-strom",
@@ -1708,7 +2916,17 @@
           "fact": "Starý strom má silný kmen a mnoho let.",
           "correct": "To je starý strom.",
           "note": "Opačné stáří stromu: mladý stromek teprve roste, starý strom je mohutný pamětník.",
-          "oppositeId": "mlady-strom"
+          "oppositeId": "mlady-strom",
+          "subject": "a giant old deciduous tree with a thick gnarled trunk, rough cracked bark, patches of green moss, a broad heavy crown and a dark hollow in the trunk, growing from a grassy patch, same field and horizon as the sapling card, complete tree, three-quarter view, no small sapling, no people, no text",
+          "composition": "paired-card framing: the old tree is centered, whole massive trunk and crown visible, fills about 70% of the frame, same horizon and framing as the sapling card",
+          "visualConflicts": [
+            "mlady-strom",
+            "strom",
+            "les"
+          ],
+          "imageIdea": "Starý mohutný strom s tlustým popraskaným kmenem, mechem a dutinou; stejný rám jako mladý.",
+          "placeholderIcon": "🌳",
+          "placeholderColor": "#6D7F54"
         },
         {
           "id": "rovna-cara",
@@ -1730,7 +2948,15 @@
           "fact": "Rovná čára se nikde neohýbá.",
           "correct": "To je rovná čára.",
           "note": "Opačný průběh čáry: rovná čára je bez ohybu, křivá se vlní.",
-          "oppositeId": "kriva-cara"
+          "oppositeId": "kriva-cara",
+          "subject": "a single clean straight dark ink line drawn evenly across a slightly angled sheet of white paper, perfectly straight with no bends, a simple wooden ruler resting along one side of the line, same paper, angle and background as the curved line card, clean white background with soft shadow, no letters, no numbers, no other marks",
+          "composition": "paired-card framing: the paper sheet and straight line are centered, line spans about 70% of the frame, same angle and background as the curved line card",
+          "visualConflicts": [
+            "kriva-cara"
+          ],
+          "imageIdea": "Přímá tmavá čára nakreslená pravítkem na bílém papíře; stejný rám jako křivá.",
+          "placeholderIcon": "📏",
+          "placeholderColor": "#7C8186"
         },
         {
           "id": "kriva-cara",
@@ -1752,9 +2978,18 @@
           "fact": "Křivá čára se vlní a zatáčí.",
           "correct": "To je křivá čára.",
           "note": "Opačný průběh čáry: rovná čára je bez ohybu, křivá se vlní.",
-          "oppositeId": "rovna-cara"
+          "oppositeId": "rovna-cara",
+          "subject": "a single clean wavy curved dark ink line drawn freehand across a slightly angled sheet of white paper, gently winding and bending like a loose wave, a simple pencil resting beside the sheet, same paper, angle and background as the straight line card, clean white background with soft shadow, no letters, no numbers, no other marks",
+          "composition": "paired-card framing: the paper sheet and wavy line are centered, line spans about 70% of the frame, same angle and background as the straight line card",
+          "visualConflicts": [
+            "rovna-cara"
+          ],
+          "imageIdea": "Vlnitá křivá čára nakreslená od ruky na bílém papíře; stejný rám jako rovná.",
+          "placeholderIcon": "〰️",
+          "placeholderColor": "#7C8186"
         }
       ]
     }
-  ]
+  ],
+  "approvedAt": "2027-01-01"
 }

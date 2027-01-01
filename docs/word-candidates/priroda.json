@@ -411,6 +411,414 @@
       ],
       "placeholderIcon": "❄️",
       "placeholderColor": "#6E9CC4"
+    },
+    {
+      "id": "potok",
+      "label": "potok",
+      "kind": "podstatné jméno",
+      "lemma": "potok",
+      "prompt": "Kde je potok?",
+      "descriptions": [
+        "Je to malý úzký proud vody, který teče mezi kameny.",
+        "Bývá mělčí než řeka a dá se přes něj snadno přeskočit.",
+        "Napájí ho pramen nebo déšť a teče do řeky."
+      ],
+      "fact": "Potok je malý proud vody.",
+      "correct": "To je potok.",
+      "subject": "a small narrow stream of clear blue water flowing over rounded pebbles and mossy stones through a green meadow, little ripples and tiny plants on the banks, complete stream scene, gentle low viewpoint, no broad river, no waterfall, no people, no text",
+      "composition": "the little stream is the hero, winding from foreground into the meadow, fills about 70% of the frame",
+      "visualConflicts": [
+        "řeka",
+        "jezero",
+        "vodopád",
+        "rybník"
+      ],
+      "imageIdea": "Úzký potok s průzračnou vodou tekoucí mezi kamínky a mechem.",
+      "placeholderIcon": "🏞️",
+      "placeholderColor": "#7FA9B0",
+      "note": "Rozšíření schváleno 1. 1. 2027."
+    },
+    {
+      "id": "jezero",
+      "label": "jezero",
+      "kind": "podstatné jméno",
+      "lemma": "jezero",
+      "prompt": "Kde je jezero?",
+      "descriptions": [
+        "Je to velká plocha stojaté vody obklopená břehy.",
+        "Může být hluboké a voda v něm je klidná.",
+        "Lidé se v něm koupou a jezdí po něm na lodičkách."
+      ],
+      "fact": "Jezero je velká plocha vody.",
+      "correct": "To je jezero.",
+      "subject": "a large calm lake of still blue water surrounded by forested shores and gentle hills, soft reflection of clouds on the surface, complete lake view, wide low viewpoint, no river current, no waterfall, no boats, no people, no text",
+      "composition": "the still lake is the hero, water and reflective surface fill about 70% of the frame, shore and sky border it",
+      "visualConflicts": [
+        "rybník",
+        "potok",
+        "moře",
+        "řeka"
+      ],
+      "imageIdea": "Velké klidné jezero obklopené břehy a kopci, odraz mraků na hladině.",
+      "placeholderIcon": "🏞️",
+      "placeholderColor": "#6E9BB0",
+      "note": "Rozšíření schváleno 1. 1. 2027."
+    },
+    {
+      "id": "vodopad",
+      "label": "vodopád",
+      "kind": "podstatné jméno",
+      "lemma": "vodopád",
+      "prompt": "Kde je vodopád?",
+      "descriptions": [
+        "Je to voda, která padá z výšky přes okraj skály.",
+        "Hlučně se tříští o kameny dole a tvoří mlhu.",
+        "Najdeš ho na horách, kde teče řeka přes sráz."
+      ],
+      "fact": "Vodopád padá z vysoké skály.",
+      "correct": "To je vodopád.",
+      "subject": "a tall waterfall falling over a high grey rock ledge into a misty plunge pool, white foaming water and fine spray, mossy cliffs and green ferns around, complete waterfall scene, three-quarter view, child-friendly, no people, no text",
+      "composition": "the waterfall is the hero, falling water from top to pool fills about 70% of the frame",
+      "visualConflicts": [
+        "řeka",
+        "potok",
+        "jezero",
+        "skála"
+      ],
+      "imageIdea": "Vysoký vodopád padající přes skalní okraj do mlžného jezírka.",
+      "placeholderIcon": "💧",
+      "placeholderColor": "#7DA8B5",
+      "note": "Rozšíření schváleno 1. 1. 2027."
+    },
+    {
+      "id": "skala",
+      "label": "skála",
+      "kind": "podstatné jméno",
+      "lemma": "skála",
+      "prompt": "Kde je skála?",
+      "descriptions": [
+        "Je to vysoký pevný kamenitý útvar, který trčí nad okolím.",
+        "Může být hladká i rozpraskaná a roste na ní mech.",
+        "Horolezci po ní šplhají a sovy v ní hnízdí."
+      ],
+      "fact": "Skála je velký pevný kámen.",
+      "correct": "To je skála.",
+      "subject": "a tall rugged rock crag jutting high above a grassy patch, cracked and layered grey stone with a little green moss, complete rock formation, low three-quarter view, no small pebble close-up, no climber, no owl, no people, no text",
+      "composition": "the rock crag is the hero, whole formation visible, fills about 70% of the frame",
+      "visualConflicts": [
+        "kámen",
+        "kopec",
+        "jeskyně",
+        "sopka"
+      ],
+      "imageIdea": "Vysoký pevný skalní útvar s prasklinami a mechem, ne malý kamínek.",
+      "placeholderIcon": "🪨",
+      "placeholderColor": "#918E86",
+      "note": "Rozšíření schváleno 1. 1. 2027."
+    },
+    {
+      "id": "jeskyne",
+      "label": "jeskyně",
+      "kind": "podstatné jméno",
+      "lemma": "jeskyně",
+      "prompt": "Kde je jeskyně?",
+      "descriptions": [
+        "Je to dutý prostor uvnitř země nebo skály.",
+        "Je v ní tma, chladno a visí ze stropu kapky vody a krápníky.",
+        "Žijí v ní netopýři a dá se do ní vejít vchodem."
+      ],
+      "fact": "Jeskyně je dutý prostor v zemi.",
+      "correct": "To je jeskyně.",
+      "subject": "a wide natural cave entrance in a rocky hillside opening into a cool dark chamber with hanging stalactites and a few stalagmites, soft blue shadows and a hint of light near the mouth, complete entrance and interior view, three-quarter view, child-friendly, no bat close-up, no person, no text",
+      "composition": "the cave entrance is the hero, rocky mouth and interior formations fill about 70% of the frame",
+      "visualConflicts": [
+        "skála",
+        "tunel",
+        "krápník"
+      ],
+      "imageIdea": "Jeskynní vchod ve skále s krápníky a chladným modrým stínem uvnitř.",
+      "placeholderIcon": "🕳️",
+      "placeholderColor": "#7A7E86",
+      "note": "Rozšíření schváleno 1. 1. 2027."
+    },
+    {
+      "id": "sopka",
+      "label": "sopka",
+      "kind": "podstatné jméno",
+      "lemma": "sopka",
+      "prompt": "Kde je sopka?",
+      "descriptions": [
+        "Je to kuželovitá vyvýšenina, z jejíhož vrcholu stoupá dým a někdy teče žhavá láva.",
+        "Uvnitř má komín, kterým se z podzemí dere horká pára a popel.",
+        "Když se probudí, z kráteru stoupá pára a po svahu teče láva."
+      ],
+      "fact": "Sopka je hora s kráterem, ze kterého může téct láva.",
+      "correct": "To je sopka.",
+      "subject": "a conical volcano with a clear crater at the summit, a plume of grey smoke and steam rising and a glowing orange lava flow running down one green slope, complete volcano, three-quarter view, soft sky, child-friendly not scary, no people, no houses, no text",
+      "composition": "the volcano is the hero, whole cone, smoke and lava visible, fills about 70% of the frame",
+      "visualConflicts": [
+        "kopec",
+        "hora",
+        "vodopád",
+        "skála"
+      ],
+      "imageIdea": "Kuželovitá sopka s kráterem, stoupajícím dýmem a oranžovou lávou na svahu.",
+      "placeholderIcon": "🌋",
+      "placeholderColor": "#B8664B",
+      "note": "Rozšíření schváleno 1. 1. 2027."
+    },
+    {
+      "id": "ostrov",
+      "label": "ostrov",
+      "kind": "podstatné jméno",
+      "lemma": "ostrov",
+      "prompt": "Kde je ostrov?",
+      "descriptions": [
+        "Je to kus země obklopený ze všech stran vodou.",
+        "Může na něm růst palma nebo stát maják.",
+        "Dá se na něj dostat lodí nebo letadlem."
+      ],
+      "fact": "Ostrov je země obklopená vodou.",
+      "correct": "To je ostrov.",
+      "subject": "a small green tropical island completely surrounded by blue sea, sandy shore, one palm tree and a small white lighthouse, complete island, elevated three-quarter view, gentle waves around, no boat, no people, no text",
+      "composition": "the island is the hero, whole island and surrounding water visible, fills about 70% of the frame",
+      "visualConflicts": [
+        "pobřeží",
+        "moře",
+        "pláž",
+        "trajekt"
+      ],
+      "imageIdea": "Malý zelený ostrov obklopený ze všech stran mořem, palma a maják.",
+      "placeholderIcon": "🏝️",
+      "placeholderColor": "#6FA58B",
+      "note": "Rozšíření schváleno 1. 1. 2027."
+    },
+    {
+      "id": "more",
+      "label": "moře",
+      "kind": "podstatné jméno",
+      "lemma": "moře",
+      "prompt": "Kde je moře?",
+      "descriptions": [
+        "Je to velká slaná voda, která sahá až k obzoru.",
+        "Vlny se tříští o břeh a žijí v něm ryby i delfíni.",
+        "Lidé se v něm koupou a plavou v něm lodě."
+      ],
+      "fact": "Moře je velká slaná voda.",
+      "correct": "To je moře.",
+      "subject": "a vast expanse of deep blue sea water stretching to the horizon with gentle rolling waves and white crests, soft blue sky and a few seagulls, complete seascape, wide low viewpoint, no beach in the foreground, no island, no boats, no people, no text",
+      "composition": "the open sea is the hero, water fills about 70% of the frame to the horizon, sky above",
+      "visualConflicts": [
+        "jezero",
+        "rybník",
+        "řeka",
+        "pláž"
+      ],
+      "imageIdea": "Širá slaná vodní plocha s vlnami až k obzoru a pár racky; bez pláže.",
+      "placeholderIcon": "🌊",
+      "placeholderColor": "#5C8FAA",
+      "note": "Rozšíření schváleno 1. 1. 2027."
+    },
+    {
+      "id": "plaz",
+      "label": "pláž",
+      "kind": "podstatné jméno",
+      "lemma": "pláž",
+      "prompt": "Kde je pláž?",
+      "descriptions": [
+        "Je to písčitý nebo oblázkový břeh u vody.",
+        "Lidé se tam opalují, staví hrady z písku a koupou se.",
+        "Bývá plochá a omývá ji voda."
+      ],
+      "fact": "Pláž je písčitý břeh u vody.",
+      "correct": "To je pláž.",
+      "subject": "a sandy and pebbly beach at the edge of gentle blue sea water, a small sandcastle with a tiny flag in the foreground, scattered seashells, soft waves washing the shore, complete beach scene, low three-quarter view, no people, no text",
+      "composition": "the beach and sandcastle are the hero, sand and shoreline fill about 70% of the frame",
+      "visualConflicts": [
+        "moře",
+        "poušť",
+        "ostrov"
+      ],
+      "imageIdea": "Písčitá a oblázková pláž s hradem z písku, mušlemi a vlnkami.",
+      "placeholderIcon": "🏖️",
+      "placeholderColor": "#D4B37A",
+      "note": "Rozšíření schváleno 1. 1. 2027."
+    },
+    {
+      "id": "poust",
+      "label": "poušť",
+      "kind": "podstatné jméno",
+      "lemma": "poušť",
+      "prompt": "Kde je poušť?",
+      "descriptions": [
+        "Je to suché místo, kde skoro neprší.",
+        "Rostou tam kaktusy a přes den je velké horko.",
+        "Jsou tam písečné duny a žijí tam velbloudi."
+      ],
+      "fact": "V poušti je sucho a rostou tam kaktusy.",
+      "correct": "To je poušť.",
+      "subject": "a hot sunny desert with rolling golden sand dunes, one green cactus, a small camel walking in the distance, bright warm sky, complete desert landscape, wide three-quarter view, child-friendly, no people, no text",
+      "composition": "the desert dunes are the hero, rippled sand fills about 70% of the frame, sky above",
+      "visualConflicts": [
+        "pláž",
+        "ostrov",
+        "skála"
+      ],
+      "imageIdea": "Písečné duny, kaktus a velbloud v dálce pod horkým sluncem.",
+      "placeholderIcon": "🏜️",
+      "placeholderColor": "#D6AC62",
+      "note": "Rozšíření schváleno 1. 1. 2027."
+    },
+    {
+      "id": "strom",
+      "label": "strom",
+      "kind": "podstatné jméno",
+      "lemma": "strom",
+      "prompt": "Kde je strom?",
+      "descriptions": [
+        "Je to vysoká dřevina s kmenem a korunou z listí.",
+        "Na jaře může kvést a na podzim shazuje listy.",
+        "Ptáci na něm staví hnízda a lidé se v jeho stínu schovávají."
+      ],
+      "fact": "Strom má kmen, kořeny a korunu.",
+      "correct": "To je strom.",
+      "subject": "a single tall mature deciduous tree with a sturdy brown trunk, visible roots at the grassy base and a full rounded crown of green leaves, complete tree, three-quarter view, small grassy patch, no fruit, no other trees close, no people, no text",
+      "composition": "the tree is the hero, whole tree visible from roots to crown, fills about 70% of the frame",
+      "visualConflicts": [
+        "les",
+        "keř",
+        "jabloň",
+        "mladý-strom"
+      ],
+      "imageIdea": "Jeden vysoký listnatý strom s kmenem, kořeny a plnou zelenou korunou.",
+      "placeholderIcon": "🌳",
+      "placeholderColor": "#5F9153",
+      "note": "Rozšíření schváleno 1. 1. 2027."
+    },
+    {
+      "id": "ker",
+      "label": "keř",
+      "kind": "podstatné jméno",
+      "lemma": "keř",
+      "prompt": "Kde je keř?",
+      "descriptions": [
+        "Je to nízká dřevina s mnoha větvemi od země.",
+        "Bývá hustý a na jaře má drobné květy nebo bobule.",
+        "Je nižší než strom a může v něm hnízdit pták."
+      ],
+      "fact": "Keř je nízká dřevina s větvemi.",
+      "correct": "To je keř.",
+      "subject": "a single low dense shrub with many thin branches growing from the ground, small green leaves, tiny white blossoms and a few red berries, complete bush, three-quarter view, small grassy patch, no tall tree, no people, no text",
+      "composition": "the shrub is the hero, whole bush visible, fills about 70% of the frame",
+      "visualConflicts": [
+        "strom",
+        "les",
+        "květina"
+      ],
+      "imageIdea": "Nízký hustý keř s mnoha větvemi, drobnými květy a červenými plody.",
+      "placeholderIcon": "🌿",
+      "placeholderColor": "#6E9A58",
+      "note": "Rozšíření schváleno 1. 1. 2027."
+    },
+    {
+      "id": "motyl",
+      "label": "motýl",
+      "kind": "podstatné jméno",
+      "lemma": "motýl",
+      "prompt": "Kde je motýl?",
+      "descriptions": [
+        "Je to hmyz s velkými barevnými křídly.",
+        "Létá z květu na květ a hledá sladký nektar.",
+        "Housenka se zakuklí a pak se z kukly vylíhne."
+      ],
+      "fact": "Motýl má barevná křídla a saje nektar.",
+      "correct": "To je motýl.",
+      "subject": "one large colorful butterfly with wide open orange, blue and black patterned wings perched on a single pink flower, clearly visible antennae and legs, complete butterfly, close three-quarter view, soft green background, no other insects, no people, no text",
+      "composition": "the butterfly and flower are the hero, fills about 70% of the frame, clear wing pattern",
+      "visualConflicts": [
+        "včela",
+        "mravenec"
+      ],
+      "imageIdea": "Barevný motýl s velkými křídly usedlý na růžovém květu, detail.",
+      "placeholderIcon": "🦋",
+      "placeholderColor": "#C98A5B",
+      "note": "Rozšíření schváleno 1. 1. 2027."
+    },
+    {
+      "id": "vcela",
+      "label": "včela",
+      "kind": "podstatné jméno",
+      "lemma": "včela",
+      "prompt": "Kde je včela?",
+      "descriptions": [
+        "Je to malý létající hmyz s pruhovaným tělem.",
+        "Žije v úlu a sbírá nektar z květů.",
+        "Dělá med a umí píchnout žihadlem."
+      ],
+      "fact": "Včela sbírá nektar a dělá med.",
+      "correct": "To je včela.",
+      "subject": "one honeybee with a striped yellow-and-black body, translucent wings and pollen on its legs hovering over a bright yellow flower, small beehive on a meadow post far in the softened background, complete bee, close three-quarter view, no butterfly, no people, no text",
+      "composition": "the bee and flower are the hero, fills about 70% of the frame, hive small behind",
+      "visualConflicts": [
+        "motýl",
+        "mravenec",
+        "med"
+      ],
+      "imageIdea": "Včela s pruhovaným tělem a křídly nad žlutým květem, v dálce úl.",
+      "placeholderIcon": "🐝",
+      "placeholderColor": "#D9AE43",
+      "note": "Rozšíření schváleno 1. 1. 2027."
+    },
+    {
+      "id": "mravenec",
+      "label": "mravenec",
+      "kind": "podstatné jméno",
+      "lemma": "mravenec",
+      "prompt": "Kde je mravenec?",
+      "descriptions": [
+        "Je to malý hmyz, který žije v mraveništi.",
+        "Má šest nohou a silná kusadla.",
+        "Nosí zrníčka a pracuje se svými kamarády."
+      ],
+      "fact": "Mravenec žije v mraveništi.",
+      "correct": "To je mravenec.",
+      "subject": "one large black-brown ant with six legs, antennae and strong mandibles carrying a golden crumb along a forest path toward a small anthill mound in the background, complete ant, close three-quarter view, moss and fallen leaves around, no other insects, no people, no text",
+      "composition": "the ant is the hero, whole insect clearly visible, fills about 70% of the frame, anthill small behind",
+      "visualConflicts": [
+        "včela",
+        "motýl",
+        "mraveniště"
+      ],
+      "imageIdea": "Mravenec s šesti nohami a kusadly nese drobek k mraveništi.",
+      "placeholderIcon": "🐜",
+      "placeholderColor": "#7B5B43",
+      "note": "Rozšíření schváleno 1. 1. 2027."
+    },
+    {
+      "id": "mlha",
+      "label": "mlha",
+      "kind": "podstatné jméno",
+      "lemma": "mlha",
+      "prompt": "Kde je mlha?",
+      "descriptions": [
+        "Je to hustý opar, který visí nízko nad zemí.",
+        "Když je venku, není vidět na krok.",
+        "Vzniká, když se vzduch ochladí a voda se srazí na drobné kapičky."
+      ],
+      "fact": "Mlha je hustý opar nízko nad zemí.",
+      "correct": "To je mlha.",
+      "subject": "a low thick white mist hanging over a green meadow and a line of trees, tree silhouettes fading softly into pale fog, dewy grass in the foreground, complete foggy landscape, wide three-quarter view, no heavy rain, no people, no text",
+      "composition": "the layers of low mist are the hero, fog and fading trees fill about 70% of the frame",
+      "visualConflicts": [
+        "oblak",
+        "déšť",
+        "kouř",
+        "duha"
+      ],
+      "imageIdea": "Hustý nízký opar nad loukou, stromy se ztrácejí v bílé mlze.",
+      "placeholderIcon": "🌫️",
+      "placeholderColor": "#A7B0AC",
+      "note": "Rozšíření schváleno 1. 1. 2027."
     }
   ],
   "imageStyle": "Recraft nano_banana_3, realistic natural-history watercolor; mokrá tráva kept from the V4.1 color pass; kopec regenerated as a rocky hill via ElevenLabs Gemini Nano Banana 3"

@@ -430,6 +430,411 @@
       "placeholderIcon": "⛑️",
       "placeholderColor": "#D95C4A",
       "prompt": "Kde je helma?"
+    },
+    {
+      "id": "zeleznicni-trat",
+      "label": "železniční trať",
+      "kind": "podstatné jméno",
+      "lemma": "trať",
+      "prompt": "Kde je železniční trať?",
+      "descriptions": [
+        "Je to dlouhá cesta se dvěma kovovými pásy položenými na pražcích.",
+        "Vede krajinou od nádraží k nádraží a jezdí po ní vlaky.",
+        "Někdy se stáčí do oblouku a někdy mizí v tunelu."
+      ],
+      "fact": "Po železniční trati jezdí vlaky.",
+      "correct": "To je železniční trať.",
+      "subject": "a stretch of railway track with two shiny steel rails fixed to wooden sleepers on grey ballast, curving gently through green countryside toward low hills, complete track section, three-quarter view, no train, no station, no people, no text",
+      "composition": "the railway track is the hero, rails lead from foreground to bend, fills about 70% of the frame",
+      "visualConflicts": [
+        "lokomotiva",
+        "nádraží",
+        "tunel",
+        "viadukt"
+      ],
+      "imageIdea": "Koleje na dřevěných pražcích a štěrku, obloukem krajinou; žádný vlak.",
+      "placeholderIcon": "🛤️",
+      "placeholderColor": "#8C8377",
+      "note": "Rozšíření schváleno 1. 1. 2027."
+    },
+    {
+      "id": "kamion",
+      "label": "kamion",
+      "kind": "podstatné jméno",
+      "lemma": "kamion",
+      "prompt": "Kde je kamion?",
+      "descriptions": [
+        "Je to velké nákladní auto s dlouhým návěsem.",
+        "Veze těžký náklad po silnici z jednoho města do druhého.",
+        "Má velkou kabinu pro řidiče a mnoho kol."
+      ],
+      "fact": "Kamion veze těžký náklad po silnici.",
+      "correct": "To je kamion.",
+      "subject": "a modern large semi-truck with a white cab and a long box trailer, many wheels, driving on a highway, three-quarter front-left view, complete vehicle, no other vehicles, no bus, no text or company logos",
+      "composition": "the truck is the hero, whole vehicle visible, fills about 70% of the frame, road context",
+      "visualConflicts": [
+        "autobus",
+        "sanitka",
+        "tramvaj"
+      ],
+      "imageIdea": "Velký nákladní kamion s dlouhým návěsem na silnici, celý vůz.",
+      "placeholderIcon": "🚚",
+      "placeholderColor": "#5B7C9D",
+      "note": "Rozšíření schváleno 1. 1. 2027."
+    },
+    {
+      "id": "troleje",
+      "label": "troleje",
+      "kind": "podstatné jméno",
+      "lemma": "trolej",
+      "prompt": "Kde jsou troleje?",
+      "descriptions": [
+        "Jsou to elektrické dráty natažené vysoko nad tramvajovou ulicí.",
+        "Visí mezi sloupky a přivádějí do vozidla proud.",
+        "Tramvaj se jich dotýká sběračem na střeše."
+      ],
+      "fact": "Troleje přivádějí proud tramvaji.",
+      "correct": "To jsou troleje.",
+      "reveal": "Ne, hledali jsme jiný obrázek. Tady jsou troleje.",
+      "subject": "overhead electric tram wires stretched between tall metal poles above an empty city street, criss-crossing wires, insulators and support arms against a soft sky, no tram, no cars, no people, no readable signs, no text",
+      "composition": "the overhead wires and poles are the hero, central knot of wires visible, fills about 70% of the frame, street and sky context",
+      "visualConflicts": [
+        "tramvaj",
+        "železniční trať",
+        "lampy"
+      ],
+      "imageIdea": "Trolejové dráty nad ulicí mezi sloupky, bez tramvaje.",
+      "placeholderIcon": "⚡",
+      "placeholderColor": "#D2A84A",
+      "note": "Rozšíření schváleno 1. 1. 2027."
+    },
+    {
+      "id": "krajnice",
+      "label": "krajnice",
+      "kind": "podstatné jméno",
+      "lemma": "krajnice",
+      "prompt": "Kde je krajnice?",
+      "descriptions": [
+        "Je to okraj silnice vedle jízdního pruhu.",
+        "Bývá hliněná nebo travnatá a auta na ní zastavují při poruše.",
+        "Odděluje asfalt od příkopu nebo pole."
+      ],
+      "fact": "Krajnice je okraj silnice.",
+      "correct": "To je krajnice.",
+      "subject": "the unpaved grassy and gravel shoulder at the edge of an asphalt road beside a shallow ditch, a small white roadside marker post, complete road edge running into the distance, three-quarter view, no cars, no people, no text",
+      "composition": "the road shoulder is the hero, diagonal edge from foreground to distance, fills about 70% of the frame",
+      "visualConflicts": [
+        "dálnice",
+        "chodník",
+        "svodidlo"
+      ],
+      "imageIdea": "Hliněná a travnatá krajnice vedle asfaltu s příkopem; žádné auto.",
+      "placeholderIcon": "🛣️",
+      "placeholderColor": "#A79679",
+      "note": "Rozšíření schváleno 1. 1. 2027."
+    },
+    {
+      "id": "svodidlo",
+      "label": "svodidlo",
+      "kind": "podstatné jméno",
+      "lemma": "svodidlo",
+      "prompt": "Kde je svodidlo?",
+      "descriptions": [
+        "Je to dlouhá kovová zábrana podél silnice.",
+        "Má vlnitý tvar a stojí na sloupcích.",
+        "Chrání auta před sjetím do příkopu."
+      ],
+      "fact": "Svodidlo chrání auta u silnice.",
+      "correct": "To je svodidlo.",
+      "subject": "a long galvanized steel highway guardrail with a wavy profile mounted on upright posts along a gentle road bend, reflections on the metal, grassy embankment behind, complete guardrail section, three-quarter view, no cars, no people, no text",
+      "composition": "the guardrail is the hero, sweeping from foreground toward bend, fills about 70% of the frame",
+      "visualConflicts": [
+        "krajnice",
+        "dálnice",
+        "plot"
+      ],
+      "imageIdea": "Kovové svodidlo s vlnitým profilem na sloupcích podél silnice.",
+      "placeholderIcon": "🛡️",
+      "placeholderColor": "#9AA3A8",
+      "note": "Rozšíření schváleno 1. 1. 2027."
+    },
+    {
+      "id": "viadukt",
+      "label": "viadukt",
+      "kind": "podstatné jméno",
+      "lemma": "viadukt",
+      "prompt": "Kde je viadukt?",
+      "descriptions": [
+        "Je to vysoký most na dlouhých pilířích.",
+        "Vede přes údolí nebo řeku a jezdí po něm vlaky či auta.",
+        "Jeho oblouky jsou vidět z velké dálky."
+      ],
+      "fact": "Viadukt vede vysoko přes údolí.",
+      "correct": "To je viadukt.",
+      "subject": "a tall stone railway viaduct with a row of high arches on slender pillars spanning a green valley, a small river below, blue sky, complete viaduct structure, three-quarter view, no train, no people, no text",
+      "composition": "the viaduct is the hero, whole span and arches visible, fills about 70% of the frame, valley context",
+      "visualConflicts": [
+        "tunel",
+        "železniční trať",
+        "most"
+      ],
+      "imageIdea": "Vysoký kamenný viadukt s oblouky a pilíři nad údolím.",
+      "placeholderIcon": "🌉",
+      "placeholderColor": "#A39178",
+      "note": "Rozšíření schváleno 1. 1. 2027."
+    },
+    {
+      "id": "tunel",
+      "label": "tunel",
+      "kind": "podstatné jméno",
+      "lemma": "tunel",
+      "prompt": "Kde je tunel?",
+      "descriptions": [
+        "Je to podzemní chodba pro vlaky nebo auta.",
+        "Má na obou koncích velký vstup a uvnitř svítí lampy.",
+        "Prochází skálou nebo pod městem."
+      ],
+      "fact": "Tunelem projíždí vlak nebo auto.",
+      "correct": "To je tunel.",
+      "subject": "an arched tunnel portal set into a rocky hillside, dark opening with a few warm lights receding inside, a short stretch of road or track leading into the entrance, complete tunnel portal, three-quarter view, no vehicle, no people, no text",
+      "composition": "the tunnel entrance is the hero, arch and dark opening clearly visible, fills about 70% of the frame, hillside context",
+      "visualConflicts": [
+        "viadukt",
+        "železniční trať",
+        "jeskyně"
+      ],
+      "imageIdea": "Tmavý vstup do tunelu ve skále s několika světly uvnitř; žádné auto.",
+      "placeholderIcon": "🚇",
+      "placeholderColor": "#6E706A",
+      "note": "Rozšíření schváleno 1. 1. 2027."
+    },
+    {
+      "id": "zeleznicni-prejezd",
+      "label": "železniční přejezd",
+      "kind": "podstatné jméno",
+      "lemma": "přejezd",
+      "prompt": "Kde je železniční přejezd?",
+      "descriptions": [
+        "Je to místo, kde se silnice kříží s kolejemi.",
+        "Stojí tam závory a blikající červená světla.",
+        "Auta musí zastavit, když se blíží vlak."
+      ],
+      "fact": "Na železničním přejezdu se kříží silnice s kolejemi.",
+      "correct": "To je železniční přejezd.",
+      "subject": "a railway level crossing where a country road crosses two railway tracks, red-and-white striped boom gates lowered, two flashing red warning lights, wooden crossing panels and gravel, complete crossing scene, three-quarter view, no train, no cars, no people, no letters or numbers on signs",
+      "composition": "the crossing and lowered gates are the hero, tracks crossing road clearly visible, fills about 70% of the frame",
+      "visualConflicts": [
+        "železniční trať",
+        "tunel",
+        "semafor",
+        "přechod"
+      ],
+      "imageIdea": "Přejezd silnice přes koleje se závorami a blikajícími červenými světly; bez vlaku.",
+      "placeholderIcon": "🚧",
+      "placeholderColor": "#C85A4B",
+      "note": "Rozšíření schváleno 1. 1. 2027."
+    },
+    {
+      "id": "nastupiste",
+      "label": "nástupiště",
+      "kind": "podstatné jméno",
+      "lemma": "nástupiště",
+      "prompt": "Kde je nástupiště?",
+      "descriptions": [
+        "Je to vyvýšené místo u kolejí, kde lidé čekají na vlak.",
+        "Bývá zastřešené a jsou tam lavičky i tabule odjezdů.",
+        "Nastupuje se z něj do vagónů."
+      ],
+      "fact": "Na nástupišti lidé čekají na vlak.",
+      "correct": "To je nástupiště.",
+      "subject": "a covered railway platform with a long metal canopy on slender pillars, wooden benches, a blank departure board with no readable writing, a yellow safety line beside the tracks, railway tracks and soft sky, complete platform area, three-quarter view, no people, no train, no text or numbers",
+      "composition": "the covered platform is the hero, canopy, benches and tracks visible, fills about 70% of the frame",
+      "visualConflicts": [
+        "nádraží",
+        "zastávka",
+        "železniční trať"
+      ],
+      "imageIdea": "Zastřešené nástupiště s lavičkami a kolejemi, bez čitelných nápisů a lidí.",
+      "placeholderIcon": "🪑",
+      "placeholderColor": "#B68C5D",
+      "note": "Rozšíření schváleno 1. 1. 2027."
+    },
+    {
+      "id": "dalnice",
+      "label": "dálnice",
+      "kind": "podstatné jméno",
+      "lemma": "dálnice",
+      "prompt": "Kde je dálnice?",
+      "descriptions": [
+        "Je to široká silnice pro rychlou jízdu mezi městy.",
+        "Má více pruhů v každém směru a oddělené směry středovým pásem.",
+        "Vjíždí se na ni přes nájezd a nejsou na ní přechody pro chodce."
+      ],
+      "fact": "Po dálnici se jezdí rychle mezi městy.",
+      "correct": "To je dálnice.",
+      "subject": "a wide modern multi-lane motorway with several lanes in each direction separated by a metal median barrier, dashed white lane markings, a few tiny distant cars, overpass in the far distance, sweeping curve through open countryside, three-quarter aerial view, complete highway scene, no pedestrians, no crossing, no text",
+      "composition": "the motorway is the hero, lanes and median sweep into the distance, fills about 70% of the frame",
+      "visualConflicts": [
+        "krajnice",
+        "svodidlo",
+        "cyklostezka",
+        "chodník"
+      ],
+      "imageIdea": "Široká dálnice s více pruhy, středovým pásem a pár auty v dálce.",
+      "placeholderIcon": "🛣️",
+      "placeholderColor": "#6A8CA6",
+      "note": "Rozšíření schváleno 1. 1. 2027."
+    },
+    {
+      "id": "cyklostezka",
+      "label": "cyklostezka",
+      "kind": "podstatné jméno",
+      "lemma": "cyklostezka",
+      "prompt": "Kde je cyklostezka?",
+      "descriptions": [
+        "Je to pruh určený pro jízdní kola.",
+        "Bývá oddělená od silnice a označuje se modrou tabulí s bílým kolem.",
+        "Jezdí se po ní bez aut a často vede parkem."
+      ],
+      "fact": "Cyklostezka je určená pro kola.",
+      "correct": "To je cyklostezka.",
+      "subject": "a dedicated red asphalt bicycle path winding through a green park, separated from a normal road by a grass strip, a round blue traffic sign with a white bicycle pictogram beside the path, complete path scene, eye-level three-quarter view, no cars, no people, no text or numbers",
+      "composition": "the bicycle path is the hero, path curves from foreground into the park, fills about 70% of the frame",
+      "visualConflicts": [
+        "chodník",
+        "dálnice",
+        "jízdní kolo"
+      ],
+      "imageIdea": "Samostatná cyklostezka v parku s modrou značkou s bílým kolem; žádné auto.",
+      "placeholderIcon": "🚲",
+      "placeholderColor": "#B25C4C",
+      "note": "Rozšíření schváleno 1. 1. 2027."
+    },
+    {
+      "id": "chodnik",
+      "label": "chodník",
+      "kind": "podstatné jméno",
+      "lemma": "chodník",
+      "prompt": "Kde je chodník?",
+      "descriptions": [
+        "Je to pruh pro pěší vedle silnice.",
+        "Bývá vydlážděný kostkami nebo asfaltový a oddělený obrubníkem.",
+        "Lidé po něm chodí do školy i na nákup."
+      ],
+      "fact": "Po chodníku chodí lidé pěšky.",
+      "correct": "To je chodník.",
+      "subject": "a paved sidewalk made of light rectangular slabs with a raised curb, running beside an asphalt road and past a few small houses and trees, complete sidewalk section, eye-level three-quarter view, no cars close, no people, no text",
+      "composition": "the sidewalk is the hero, slabs and curb lead into the distance, fills about 70% of the frame",
+      "visualConflicts": [
+        "cyklostezka",
+        "přechod",
+        "dálnice"
+      ],
+      "imageIdea": "Dlážděný chodník s obrubníkem vedle silnice a domů; žádný přechod.",
+      "placeholderIcon": "🚶",
+      "placeholderColor": "#B5A38B",
+      "note": "Rozšíření schváleno 1. 1. 2027."
+    },
+    {
+      "id": "trajekt",
+      "label": "trajekt",
+      "kind": "podstatné jméno",
+      "lemma": "trajekt",
+      "prompt": "Kde je trajekt?",
+      "descriptions": [
+        "Je to velká loď, která převáží auta i lidi přes moře.",
+        "Má na palubě parkoviště a jezdí mezi přístavy.",
+        "Auta na něj najíždějí po rampě."
+      ],
+      "fact": "Trajekt převáží auta přes vodu.",
+      "correct": "To je trajekt.",
+      "subject": "a large modern car ferry ship with a white superstructure and open vehicle deck carrying a few cars, sailing on calm blue sea with gentle bow wake, complete ship, three-quarter front view, seagulls in soft sky, no other boats, no people, no text",
+      "composition": "the ferry is the hero, whole ship visible, fills about 70% of the frame, sea and sky context",
+      "visualConflicts": [
+        "loď",
+        "moře",
+        "přístav"
+      ],
+      "imageIdea": "Velký trajekt s palubou pro auta pluje po moři; žádná malá loď.",
+      "placeholderIcon": "⛴️",
+      "placeholderColor": "#5C89A8",
+      "note": "Rozšíření schváleno 1. 1. 2027."
+    },
+    {
+      "id": "lanovka",
+      "label": "lanovka",
+      "kind": "podstatné jméno",
+      "lemma": "lanovka",
+      "prompt": "Kde je lanovka?",
+      "descriptions": [
+        "Je to kabinka zavěšená na ocelovém laně.",
+        "Veze lidi nahoru na vrchol a zpátky dolů.",
+        "Jezdí mezi sloupy vysoko nad zemí."
+      ],
+      "fact": "Lanovka veze lidi nad horou.",
+      "correct": "To je lanovka.",
+      "subject": "a modern enclosed cable car gondola suspended from a thick steel cable high above a green mountain slope, tall metal support tower behind, second small gondola far away, complete gondola cabin, three-quarter view, no people, no text",
+      "composition": "the cable car cabin and cable are the hero, fills about 70% of the frame, mountain valley context",
+      "visualConflicts": [
+        "vrtulník",
+        "trajekt",
+        "železniční trať"
+      ],
+      "imageIdea": "Kabinková lanovka zavěšená na ocelovém laně vysoko nad horským svahem.",
+      "placeholderIcon": "🚡",
+      "placeholderColor": "#6D8F9E",
+      "note": "Rozšíření schváleno 1. 1. 2027."
+    },
+    {
+      "id": "motorka",
+      "label": "motorka",
+      "kind": "podstatné jméno",
+      "lemma": "motorka",
+      "prompt": "Kde je motorka?",
+      "descriptions": [
+        "Je to dvoukolové vozidlo s motorem.",
+        "Má řidítka, sedlo a výfuk; jezdí bez střechy.",
+        "Řidič nosí helmu a jezdí po silnici."
+      ],
+      "fact": "Motorka má motor a dvě kola.",
+      "correct": "To je motorka.",
+      "subject": "a modern motorcycle with two wheels, fuel tank, engine, handlebars, headlight and exhaust, parked on a quiet road, complete vehicle, three-quarter front-left view, no rider, no bicycle, no helmet lying around, no text or logos",
+      "composition": "the motorcycle is the hero, whole vehicle visible, fills about 70% of the frame, road context",
+      "visualConflicts": [
+        "jízdní kolo",
+        "autobus",
+        "kamion",
+        "helma"
+      ],
+      "imageIdea": "Moderní motorka se dvěma koly a motorem na silnici; bez jezdce a helmy.",
+      "placeholderIcon": "🏍️",
+      "placeholderColor": "#B05045",
+      "note": "Rozšíření schváleno 1. 1. 2027."
+    },
+    {
+      "id": "sanitka",
+      "label": "sanitka",
+      "kind": "podstatné jméno",
+      "lemma": "sanitka",
+      "prompt": "Kde je sanitka?",
+      "descriptions": [
+        "Je to bílé vozidlo s červenými pruhy a majáčkem.",
+        "Veze nemocné lidi do nemocnice.",
+        "Když spěchá, bliká a houká a ostatní jí uhýbají."
+      ],
+      "fact": "Sanitka veze lidi do nemocnice.",
+      "correct": "To je sanitka.",
+      "subject": "a modern white ambulance van with bright red side stripes and a blue flashing light bar on the roof, complete vehicle, three-quarter front-left view, calm city street, no people, no other emergency vehicles, no letters, numbers, crosses or logos on the body",
+      "composition": "the ambulance is the hero, whole vehicle visible, fills about 70% of the frame, street context",
+      "visualConflicts": [
+        "autobus",
+        "kamion",
+        "tramvaj"
+      ],
+      "imageIdea": "Bílá sanitka s červenými pruhy a modrým majáčkem na ulici; bez nápisů.",
+      "placeholderIcon": "🚑",
+      "placeholderColor": "#D45B4E",
+      "note": "Rozšíření schváleno 1. 1. 2027."
     }
   ],
   "ui": [
