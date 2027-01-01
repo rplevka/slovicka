@@ -372,7 +372,7 @@
       "prompt": "Kde je uklizený pokoj?",
       "descriptions": [
         "Je to dětský pokoj, kde všechny hračky leží v krabicích.",
-        "Postel je srovnaná, knížky stojí rovně v polici a na podlaze není nepořádek.",
+        "Knížky stojí rovně v polici, hračky jsou v krabicích a na podlaze není nepořádek.",
         "Všechno má své místo a v místnosti je příjemný klid."
       ],
       "fact": "V uklizeném pokoji má každá věc své místo.",
@@ -397,7 +397,7 @@
       "lemma": "rozbitý",
       "prompt": "Kde je rozbitý hrneček?",
       "descriptions": [
-        "Na stole leží keramický šálek s prasklinou a ulomeným ouškem.",
+        "Na stole leží keramický šálek s prasklinou a velkým vylomeným kusem.",
         "Vedle leží několik ostrých střepů.",
         "Už se z něj nedá pít, protože je poškozený."
       ],

@@ -1,7 +1,7 @@
 {
   "name": "Slovicka warm home watercolor clean paper",
-  "provider": "elevenlabs",
-  "model": "gemini-nano-banana-3",
+  "provider": "recraft",
+  "model": "nano_banana_3",
   "created_at": "2027-01-01",
   "status": "approved",
   "approved_sample": "pohovka",
