@@ -569,6 +569,7 @@ button:focus-visible {
 
 .card {
   position: relative;
+  container-type: inline-size;
   aspect-ratio: 1;
   padding: 0;
   overflow: hidden;
@@ -628,21 +629,24 @@ button:focus-visible {
   position: absolute;
   top: 50%;
   left: 50%;
-  max-width: calc(100% - 12px);
-  padding: 5px 7px;
+  max-width: calc(100% - 8px);
+  padding: clamp(2px, 3cqw, 5px) clamp(2px, 4cqw, 7px);
   transform: translate(-50%, -50%);
   border: 1px solid rgba(59, 52, 44, 0.08);
   border-radius: 10px;
   background: rgba(255, 253, 248, 0.92);
   box-shadow: 0 2px 8px rgba(59, 52, 44, 0.12);
   color: #000;
-  font-size: clamp(1rem, 2.6vw, 1.6rem);
+  font-size: clamp(0.4rem, 11cqw, 1.6rem);
   font-weight: 900;
   letter-spacing: 0.01em;
   line-height: 1.05;
   text-align: center;
   text-transform: uppercase;
-  overflow-wrap: anywhere;
+  overflow-wrap: normal;
+  word-break: normal;
+  hyphens: none;
+  text-wrap: balance;
   pointer-events: none;
 }
 
