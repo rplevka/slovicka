@@ -62,6 +62,8 @@ Proposed phased delivery:
 2. Generate the 113 Kristýna clips after the quota resets or after the product owner upgrades/decides another voice route; then wire the topic into the app, verify, and deploy.
 3. Do not ship a half-audio topic; do not silently switch to Azure.
 
+**Update 2027-01-01 (product-owner decision):** temp audio for Jídlo is generated now with the existing Azure **Vlasta** fallback TTS pipeline so the topic can be wired and verified. Keep a pending task to regenerate all 113 Jídlo clips with ElevenLabs **Kristýna** (`eleven_v4`) through the MCP after the free quota resets on 2027-01-30 (or earlier if credits become available), update the manifest/text metadata, and re-verify. Do not ship half-audio; this Azure fallback is temporary and explicit.
+
 ## 6. Artifacts and wiring (once audio is available)
 
 - `docs/word-candidates/jidlo.json` and `public/content/jidlo.json` (version 4, copied 24-line UI array).

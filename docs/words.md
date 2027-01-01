@@ -31,6 +31,8 @@ Tento dokument zachycuje aktuální návrh kategorií a slov. Slova zatím nejso
 
 ## 2. Jídlo a vaření
 
+**Stav:** slova odsouhlasena 1. 1. 2027; plné texty v `docs/word-candidates/jidlo.json`. Dočasně namluveno Azure Vlasta; po resetu ElevenLabs kvóty nahradit Kristýnou.
+
 1. mrkev
 2. paprika
 3. jahoda
@@ -41,12 +43,12 @@ Tento dokument zachycuje aktuální návrh kategorií a slov. Slova zatím nejso
 8. polévka
 9. pánev
 10. vařečka
-11. krájet
-12. míchat
-13. loupat
-14. péct
-15. sladký
-16. kyselý
+11. vařit
+12. smažit
+13. péct
+14. krájet
+15. sladký med
+16. kyselý citron
 
 ## 3. Oblečení a oblékání
 
