@@ -932,215 +932,144 @@
       "name": "Jídlo a vaření",
       "words": [
         {
-          "id": "jablko",
-          "label": "jablko",
+          "id": "skrabka-na-zeleninu",
+          "label": "škrabka na zeleninu",
           "kind": "podstatné jméno",
-          "lemma": "jablko",
-          "prompt": "Kde je jablko?",
+          "lemma": "škrabka",
+          "prompt": "Kde je škrabka na zeleninu?",
           "descriptions": [
-            "Je to kulaté ovoce, které roste na stromě.",
-            "Bývá červené, zelené nebo žluté a uvnitř má jadřinec a semínka.",
-            "Dá se sníst syrové, upéct do koláče nebo vylisovat na džus."
+            "Je to kuchyňský nástroj s ostrým žlábkem a rukojetí.",
+            "Táhne se s ní po slupce brambory nebo mrkve a slupka se oddělí.",
+            "Bývá kovová nebo plastová a šetří práci při loupání."
           ],
-          "fact": "Jablko roste na stromě a je to ovoce.",
-          "correct": "To je jablko."
+          "fact": "Škrabkou na zeleninu se loupe slupka.",
+          "correct": "To je škrabka na zeleninu."
         },
         {
-          "id": "banan",
-          "label": "banán",
+          "id": "solnicka",
+          "label": "solnička",
           "kind": "podstatné jméno",
-          "lemma": "banán",
-          "prompt": "Kde je banán?",
+          "lemma": "solnička",
+          "prompt": "Kde je solnička?",
           "descriptions": [
-            "Je to dlouhé žluté ovoce se slupkou.",
-            "Roste v teplých zemích ve velkých trsech.",
-            "Oloupe se a uvnitř je bílá sladká dužina."
+            "Je to malá nádobka s dírkami nahoře.",
+            "Uvnitř je bílý prášek, kterým se dochucuje jídlo.",
+            "Stojí na stole vedle pepře a sype se z ní sůl."
           ],
-          "fact": "Banán je žluté tropické ovoce.",
-          "correct": "To je banán."
+          "fact": "Ze solničky se sype sůl.",
+          "correct": "To je solnička."
         },
         {
-          "id": "hruska",
-          "label": "hruška",
+          "id": "koreni",
+          "label": "koření",
           "kind": "podstatné jméno",
-          "lemma": "hruška",
-          "prompt": "Kde je hruška?",
+          "lemma": "koření",
+          "prompt": "Kde je koření?",
           "descriptions": [
-            "Je to ovoce ve tvaru zvonku, které roste na stromě.",
-            "Bývá žlutá nebo zelená a má sladkou šťavnatou dužinu.",
-            "Často se z ní dělá kompot nebo čaj."
+            "Jsou to sušené části rostlin, které dodávají jídlu chuť a vůni.",
+            "Bývá v malých skleničkách nebo sáčcích a sype se do hrnce.",
+            "Patří mezi ně pepř, kmín nebo skořice."
           ],
-          "fact": "Hruška má tvar zvonku a sladkou dužinu.",
-          "correct": "To je hruška."
+          "fact": "Koření dodává jídlu chuť a vůni.",
+          "correct": "To je koření."
         },
         {
-          "id": "rajce",
-          "label": "rajče",
+          "id": "cednik",
+          "label": "cedník",
           "kind": "podstatné jméno",
-          "lemma": "rajče",
-          "prompt": "Kde je rajče?",
+          "lemma": "cedník",
+          "prompt": "Kde je cedník?",
           "descriptions": [
-            "Je to kulatý červený plod, který roste na keříku.",
-            "Má uvnitř šťavnatou dužinu se semínky.",
-            "Používá se do salátu, na chléb nebo do omáčky."
+            "Je to kuchyňský nástroj s děrovaným dnem a dvěma uchy.",
+            "Používá se k scezení vody z těstovin nebo rýže.",
+            "Bývá kovový nebo plastový a má tvar hluboké mísy."
           ],
-          "fact": "Rajče je červený plod, který se přidává do salátu.",
-          "correct": "To je rajče."
+          "fact": "Cedníkem se scezuje voda z těstovin.",
+          "correct": "To je cedník."
         },
         {
-          "id": "okurka",
-          "label": "okurka",
+          "id": "prkenko",
+          "label": "prkénko",
           "kind": "podstatné jméno",
-          "lemma": "okurka",
-          "prompt": "Kde je okurka?",
+          "lemma": "prkénko",
+          "prompt": "Kde je prkénko?",
           "descriptions": [
-            "Je to dlouhá zelená zelenina s vodnatou dužinou.",
-            "Má na povrchu hrubou slupku nebo drobné puchýřky.",
-            "Krájí se do salátu a nakládá se do sladkokyselého nálevu."
+            "Je to plochá deska na krájení.",
+            "Bývá dřevěná nebo plastová a má rukojeť nebo zářez.",
+            "Položí se na stůl a krájí se na něm zelenina i chléb."
           ],
-          "fact": "Okurka je dlouhá zelená zelenina.",
-          "correct": "To je okurka."
+          "fact": "Na prkénku se krájí jídlo.",
+          "correct": "To je prkénko."
         },
         {
-          "id": "brambora",
-          "label": "brambora",
+          "id": "odmerka",
+          "label": "odměrka",
           "kind": "podstatné jméno",
-          "lemma": "brambora",
-          "prompt": "Kde je brambora?",
+          "lemma": "odměrka",
+          "prompt": "Kde je odměrka?",
           "descriptions": [
-            "Je to hlíza, která roste v zemi a má hnědou slupku.",
-            "Uvnitř je bílá nebo žlutá a dá se vařit, péct i smažit.",
-            "Dělá se z ní kaše, hranolky nebo bramborový salát."
+            "Je to nádobka s ryskami a uchem.",
+            "Měří se v ní množství vody, mléka nebo mouky.",
+            "Bývá plastová nebo kovová a na boku má značky pro různé objemy."
           ],
-          "fact": "Brambora roste v zemi a dá se uvařit.",
-          "correct": "To je brambora."
+          "fact": "Odměrkou se odměřuje množství tekutiny.",
+          "correct": "To je odměrka."
         },
         {
-          "id": "vejce",
-          "label": "vejce",
+          "id": "struhadlo",
+          "label": "struhadlo",
           "kind": "podstatné jméno",
-          "lemma": "vejce",
-          "prompt": "Kde je vejce?",
+          "lemma": "struhadlo",
+          "prompt": "Kde je struhadlo?",
           "descriptions": [
-            "Je to oválný předmět se skořápkou, který snáší slepice.",
-            "Uvnitř má žloutek a bílek.",
-            "Vaří se nebo se z něj dělá omeleta a míchaná vajíčka."
+            "Je to kovový nástroj s ostrými dírkami.",
+            "Strouhá se na něm sýr, mrkev nebo jablko.",
+            "Má rukojeť a stojí na čtyřech nožičkách nebo se drží v ruce."
           ],
-          "fact": "Vejce snáší slepice a uvnitř je žloutek.",
-          "correct": "To je vejce."
+          "fact": "Na struhadle se strouhá sýr.",
+          "correct": "To je struhadlo."
         },
         {
-          "id": "chleb",
-          "label": "chléb",
+          "id": "mixer",
+          "label": "mixér",
           "kind": "podstatné jméno",
-          "lemma": "chléb",
-          "prompt": "Kde je chléb?",
+          "lemma": "mixér",
+          "prompt": "Kde je mixér?",
           "descriptions": [
-            "Je to pečivo z mouky, které se peče v peci.",
-            "Má křupavou kůrku a měkkou střídku.",
-            "Krájí se na plátky a maže se máslem."
+            "Je to kuchyňský spotřebič s nožem ve džbánu.",
+            "Rozmixuje ovoce na smoothie nebo rozmíchá těsto.",
+            "Stojí na lince a ovládá se knoflíkem."
           ],
-          "fact": "Chléb se peče z mouky a krájí na plátky.",
-          "correct": "To je chléb."
+          "fact": "Mixér rozmixuje ovoce i těsto.",
+          "correct": "To je mixér."
         },
         {
-          "id": "maslo",
-          "label": "máslo",
+          "id": "valecek",
+          "label": "váleček",
           "kind": "podstatné jméno",
-          "lemma": "máslo",
-          "prompt": "Kde je máslo?",
+          "lemma": "váleček",
+          "prompt": "Kde je váleček?",
           "descriptions": [
-            "Je to žlutý mléčný výrobek, který se maže na chléb.",
-            "Bývá v kostce nebo v kelímku a v chladu je tvrdý.",
-            "Při pokojové teplotě měkne a dá se mazat."
+            "Je to dřevěný nebo kovový válec s rukojetmi na obou stranách.",
+            "Používá se k rozválení těsta na tenký plát.",
+            "Koulí se s ním po stole a těsto se pod ním zploští."
           ],
-          "fact": "Máslo se vyrábí z mléka a maže se na chléb.",
-          "correct": "To je máslo."
+          "fact": "Válečkem se rozvaluje těsto.",
+          "correct": "To je váleček."
         },
         {
-          "id": "mleko",
-          "label": "mléko",
+          "id": "poklicka",
+          "label": "poklička",
           "kind": "podstatné jméno",
-          "lemma": "mléko",
-          "prompt": "Kde je mléko?",
+          "lemma": "poklička",
+          "prompt": "Kde je poklička?",
           "descriptions": [
-            "Je to bílý nápoj, který dává kráva.",
-            "Bývá v krabici nebo v láhvi a v lednici vydrží.",
-            "Pije se ke snídani a dělají se z něj mléčné výrobky."
+            "Je to kulaté víko na hrnec.",
+            "Má na sobě úchytku a nahoře malou dírku na páru.",
+            "Přiklopí se jím hrnec, aby jídlo rychleji uvařilo."
           ],
-          "fact": "Mléko je bílý nápoj od krávy.",
-          "correct": "To je mléko."
-        },
-        {
-          "id": "ryze",
-          "label": "rýže",
-          "kind": "podstatné jméno",
-          "lemma": "rýže",
-          "prompt": "Kde je rýže?",
-          "descriptions": [
-            "Jsou to drobná bílá zrnka, která se vaří ve vodě.",
-            "Roste na polích zaplavených vodou v teplých zemích.",
-            "Podává se jako příloha k masu nebo v rizotu."
-          ],
-          "fact": "Rýže jsou bílá zrnka, která se vaří.",
-          "correct": "To je rýže."
-        },
-        {
-          "id": "testoviny",
-          "label": "těstoviny",
-          "kind": "podstatné jméno",
-          "lemma": "těstoviny",
-          "prompt": "Kde jsou těstoviny?",
-          "descriptions": [
-            "Jsou to kousky těsta ve tvaru nudlí, šroubků nebo mašliček.",
-            "Vaří se v osolené vodě a podávají se s omáčkou.",
-            "Bývají žluté a v krabici vydrží dlouho."
-          ],
-          "fact": "Těstoviny se vaří v osolené vodě.",
-          "correct": "To jsou těstoviny.",
-          "reveal": "Ne, hledali jsme jiný obrázek. Tady jsou těstoviny."
-        },
-        {
-          "id": "misa",
-          "label": "mísa",
-          "kind": "podstatné jméno",
-          "lemma": "mísa",
-          "prompt": "Kde je mísa?",
-          "descriptions": [
-            "Je to hluboká nádoba na polévku, salát nebo ovoce.",
-            "Má kulatý tvar a bývá keramická nebo skleněná.",
-            "Na stole se z ní nabírá jídlo lžící."
-          ],
-          "fact": "V míse se podává polévka nebo salát.",
-          "correct": "To je mísa."
-        },
-        {
-          "id": "nuz",
-          "label": "nůž",
-          "kind": "podstatné jméno",
-          "lemma": "nůž",
-          "prompt": "Kde je nůž?",
-          "descriptions": [
-            "Je to kuchyňský nástroj s ostrým ostřím a rukojetí.",
-            "Krájí se jim chléb, zelenina i maso.",
-            "Musí se držet za rukojeť a nikdy se s ním nemává."
-          ],
-          "fact": "Nožem se krájí jídlo.",
-          "correct": "To je nůž."
-        },
-        {
-          "id": "lzice",
-          "label": "lžíce",
-          "kind": "podstatné jméno",
-          "lemma": "lžíce",
-          "prompt": "Kde je lžíce?",
-          "descriptions": [
-            "Je to příbor s úzkou rukojetí a mělkým kulatým koncem.",
-            "Používá se k jídlu polévky nebo jogurtu.",
-            "Bývá kovová a leží vedle vidličky."
-          ],
-          "fact": "Lžící se jí polévka.",
-          "correct": "To je lžíce."
+          "fact": "Pokličkou se přikrývá hrnec.",
+          "correct": "To je poklička."
         },
         {
           "id": "naberacka",
@@ -1155,6 +1084,78 @@
           ],
           "fact": "Naběračkou se nalévá polévka.",
           "correct": "To je naběračka."
+        },
+        {
+          "id": "testo",
+          "label": "těsto",
+          "kind": "podstatné jméno",
+          "lemma": "těsto",
+          "prompt": "Kde je těsto?",
+          "descriptions": [
+            "Je to měkká hmota z mouky, vody a vajec.",
+            "Na válci se z něj vyválí tenký plát a pak se z něj peče chléb nebo koláč.",
+            "Bývá pružné a lepkavé, dokud se nepeče v troubě."
+          ],
+          "fact": "Těsto se peče na chléb a koláče.",
+          "correct": "To je těsto."
+        },
+        {
+          "id": "drozdi",
+          "label": "droždí",
+          "kind": "podstatné jméno",
+          "lemma": "droždí",
+          "prompt": "Kde je droždí?",
+          "descriptions": [
+            "Je to malé hnědé kostky nebo prášek z kvasinek.",
+            "Přidává se do těsta, aby vykynulo a bylo nadýchané.",
+            "Bývá v malé kostce v lednici nebo v sáčku."
+          ],
+          "fact": "Droždí pomáhá těstu vykynout.",
+          "correct": "To je droždí."
+        },
+        {
+          "id": "omacka",
+          "label": "omáčka",
+          "kind": "podstatné jméno",
+          "lemma": "omáčka",
+          "prompt": "Kde je omáčka?",
+          "descriptions": [
+            "Je to tekuté nebo husté jídlo, které se nalévá k masu či těstovinám.",
+            "Bývá rajčatová, sýrová nebo houbová.",
+            "Podává se v malé misce nebo se jí poleje hlavní chod."
+          ],
+          "fact": "Omáčka se podává k masu i těstovinám.",
+          "correct": "To je omáčka."
+        },
+        {
+          "id": "hnist",
+          "label": "hníst",
+          "kind": "sloveso",
+          "lemma": "hníst",
+          "prompt": "Kde se hněte?",
+          "descriptions": [
+            "Někdo mačká a přehýbá těsto rukama na válci.",
+            "Dělá to tak dlouho, až je těsto hladké a pružné.",
+            "Používá se k tomu mouka, aby se těsto nelepilo."
+          ],
+          "fact": "Při hnětení se těsto mačká a přehýbá.",
+          "correct": "Ano, tady se hněte.",
+          "reveal": "Ne, hledali jsme jiný obrázek. Tady se hněte."
+        },
+        {
+          "id": "strouhat",
+          "label": "strouhat",
+          "kind": "sloveso",
+          "lemma": "strouhat",
+          "prompt": "Kde se strouhá?",
+          "descriptions": [
+            "Někdo tře kus sýra nebo mrkve o ostré dírky struhadla.",
+            "Z velkého kusu vznikají malé nudličky.",
+            "Dělá to opatrně, aby si neporanil prsty."
+          ],
+          "fact": "Při strouhání vznikají malé nudličky.",
+          "correct": "Ano, tady se strouhá.",
+          "reveal": "Ne, hledali jsme jiný obrázek. Tady se strouhá."
         }
       ]
     },
