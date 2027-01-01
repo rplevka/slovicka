@@ -33,7 +33,7 @@
     {
       "id": "obleceni",
       "name": "Oblečení a oblékání",
-      "status": "waiting",
+      "status": "words-approved",
       "intro": "Oblečení! Co si dnes vezmeme na sebe?",
       "hint": "Kusy oblečení a oblékání."
     },

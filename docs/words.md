@@ -7,7 +7,7 @@
 
 Tento dokument zachycuje aktuální návrh kategorií a slov. Slova zatím nejsou jednotlivě finálně potvrzena.
 
-**Aktuální stav (1. 1. 2027):** Témata **Doprava a cestování**, **Protiklady**, **Příroda a počasí** a **Doma a domácnost** mají odsouhlasená slova i obrázky a jsou integrovaná v aplikaci. Ostatní témata jsou zatím původní pracovní návrh.
+**Aktuální stav (1. 1. 2027):** Témata **Farma**, **Doprava a cestování**, **Protiklady**, **Příroda a počasí**, **Doma a domácnost**, **Jídlo a vaření** a **Oblečení a oblékání** mají odsouhlasená slova i obrázky a jsou integrovaná v aplikaci. Ostatní témata jsou zatím původní pracovní návrh.
 
 ## 1. Doma a domácnost
 
@@ -53,6 +53,8 @@ Tento dokument zachycuje aktuální návrh kategorií a slov. Slova zatím nejso
 
 ## 3. Oblečení a oblékání
 
+**Stav:** slova odsouhlasena 1. 1. 2027; plné texty v `docs/word-candidates/obleceni.json`. Dočasně namluveno Azure Vlasta; po dostupnosti ElevenLabs kreditů nahradit Kristýnou.
+
 1. mikina
 2. košile
 3. kalhoty
@@ -67,8 +69,8 @@ Tento dokument zachycuje aktuální návrh kategorií a slov. Slova zatím nejso
 12. zapínat
 13. zavazovat
 14. svlékat
-15. pruhovaný
-16. mokrý
+15. pruhované tričko
+16. mokrá bunda
 
 ## 4. Příroda a počasí
 

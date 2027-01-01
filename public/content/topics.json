@@ -47,6 +47,14 @@
       "icon": "🍳",
       "content": "content/jidlo.json",
       "sampleImage": "polevka"
+    },
+    {
+      "id": "obleceni",
+      "name": "Oblečení a oblékání",
+      "hint": "Kusy oblečení a oblékání.",
+      "icon": "👕",
+      "content": "content/obleceni.json",
+      "sampleImage": "mikina"
     }
   ]
 }

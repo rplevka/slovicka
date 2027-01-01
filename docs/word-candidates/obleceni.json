@@ -1,0 +1,413 @@
+{
+  "id": "obleceni",
+  "name": "Oblečení a oblékání",
+  "internalId": "obleceni",
+  "intro": "Oblečení! Co si dnes vezmeme na sebe?",
+  "hint": "Kusy oblečení a oblékání.",
+  "status": "words-approved",
+  "source": "docs/words.md — 16 slov z pracovního návrhu; pokryto 1. 1. 2027",
+  "imageStyle": "Clean bright paper contemporary clothing watercolor, no aged paper; Recraft V4.1 raster; style recipe in tools/assetgen/style/obleceni-style.json",
+  "words": [
+    {
+      "id": "mikina",
+      "label": "mikina",
+      "kind": "podstatné jméno",
+      "lemma": "mikina",
+      "prompt": "Kde je mikina?",
+      "descriptions": [
+        "Je to teplý svrchní kus oblečení s kapucí, který se navléká přes hlavu.",
+        "Vpředu má velkou kapsu na ruce a konce rukávů jsou stažené.",
+        "Bývá měkká a bez zipu, hodí se na chladné dny."
+      ],
+      "fact": "Mikina má kapuci a velkou kapsu na bříše.",
+      "correct": "To je mikina.",
+      "note": "Zůstává z návrhu.",
+      "imageIdea": "Moderní tyrkysová mikina s kapucí, klokaní kapsou a staženými rukávy, samotný kus oblečení bez člověka; žádné tričko ani bunda.",
+      "subject": "a modern teal hooded sweatshirt with a hood, kangaroo front pocket, and ribbed cuffs and hem, single garment on an invisible mannequin, front three-quarter view, complete and uncropped, no person, no shirt underneath, no trousers, no text or logo",
+      "composition": "the hoodie is the hero, fills about 70% of the frame, clean white background with a soft ground shadow",
+      "visualConflicts": [
+        "košile",
+        "pruhované tričko",
+        "mokrá bunda"
+      ],
+      "placeholderIcon": "🧥",
+      "placeholderColor": "#5B9A9B"
+    },
+    {
+      "id": "kosile",
+      "label": "košile",
+      "kind": "podstatné jméno",
+      "lemma": "košile",
+      "prompt": "Kde je košile?",
+      "descriptions": [
+        "Je to svrchní kus oblečení s límečkem a dlouhými rukávy.",
+        "Vpředu má řadu knoflíků, které se provlékají dírkami.",
+        "Bývá světlá a nosí se do školy i do práce."
+      ],
+      "fact": "Košile se zapíná na knoflíky.",
+      "correct": "To je košile.",
+      "note": "Zůstává z návrhu.",
+      "imageIdea": "Moderní světle modrá košile s límečkem, dlouhými rukávy a knoflíky, samotný kus oblečení na neviditelné figuríně; žádná bunda ani kravata.",
+      "subject": "a modern light-blue button-up shirt with a collar, long sleeves, button placket and chest pocket, single garment on an invisible mannequin, front three-quarter view, complete and uncropped, no person, no jacket, no tie, no text or logo",
+      "composition": "the shirt is the hero, fills about 70% of the frame, clean white background with a soft ground shadow",
+      "visualConflicts": [
+        "mikina",
+        "pruhované tričko"
+      ],
+      "placeholderIcon": "👔",
+      "placeholderColor": "#6E9CC4"
+    },
+    {
+      "id": "kalhoty",
+      "label": "kalhoty",
+      "kind": "podstatné jméno",
+      "lemma": "kalhoty",
+      "prompt": "Kde jsou kalhoty?",
+      "descriptions": [
+        "Je to spodní díl oblečení se dvěma nohavicemi.",
+        "V pase se spojují zipem nebo knoflíkem a mají kapsy.",
+        "Sahají až ke kotníkům a chrání nohy před chladem."
+      ],
+      "fact": "Kalhoty mají dvě nohavice a v pase zip.",
+      "correct": "To jsou kalhoty.",
+      "reveal": "Ne, hledali jsme jiný obrázek. Tady jsou kalhoty.",
+      "note": "Množné číslo; vlastní zpětná vazba.",
+      "imageIdea": "Moderní modré džíny v plné délce s pasem, zipem a kapsami, samotný kus oblečení na neviditelné figuríně; žádné boty ani pásek.",
+      "subject": "a pair of modern blue denim jeans, full length with two complete legs, waistband, front button, zip fly and pockets, single garment on an invisible mannequin, front three-quarter view, complete and uncropped, no person, no shoes, no belt, no text or logo",
+      "composition": "the jeans are the hero, fills about 70% of the frame, clean white background with a soft ground shadow",
+      "visualConflicts": [
+        "sukně",
+        "pásek"
+      ],
+      "placeholderIcon": "👖",
+      "placeholderColor": "#5A7DA8"
+    },
+    {
+      "id": "sukne",
+      "label": "sukně",
+      "kind": "podstatné jméno",
+      "lemma": "sukně",
+      "prompt": "Kde je sukně?",
+      "descriptions": [
+        "Je to spodní díl oblečení, který se nosí kolem pasu.",
+        "Nemá nohavice a dolů se rozšiřuje jako zvon.",
+        "Bývá v záhybech nebo zavinovací a sahá ke kolenům."
+      ],
+      "fact": "Sukně nemá nohavice a vlní se kolem nohou.",
+      "correct": "To je sukně.",
+      "note": "Zůstává z návrhu.",
+      "imageIdea": "Moderní korálově červená sukně ke kolenům se skládanými záhyby a pasem, samotný kus oblečení bez nohou; žádné kalhoty ani svršek.",
+      "subject": "a modern knee-length pleated skirt in warm coral fabric with a waistband, single garment on an invisible mannequin, front three-quarter view, complete and uncropped, no person, no legs, no trousers, no top, no text or logo",
+      "composition": "the skirt is the hero, fills about 70% of the frame, clean white background with a soft ground shadow",
+      "visualConflicts": [
+        "kalhoty",
+        "pásek"
+      ],
+      "placeholderIcon": "👗",
+      "placeholderColor": "#C77B8A"
+    },
+    {
+      "id": "ponozka",
+      "label": "ponožka",
+      "kind": "podstatné jméno",
+      "lemma": "ponožka",
+      "prompt": "Kde je ponožka?",
+      "descriptions": [
+        "Je to měkký kus oblečení na chodidlo.",
+        "Navléká se do boty a chrání prsty před otlaky.",
+        "Bývá bavlněná a sahá do půlky lýtka."
+      ],
+      "fact": "Ponožka se nosí v botě na noze.",
+      "correct": "To je ponožka.",
+      "note": "Zůstává z návrhu.",
+      "imageIdea": "Jedna moderní pletená ponožka v oranžové barvě s modrou patou a špičkou, ze strany, celá vidět; žádný pár ani bota.",
+      "subject": "a single modern knitted sock in bright orange with a contrasting blue heel and toe and ribbed cuff, side view, complete and uncropped, no pair, no shoe, no person, no text or logo",
+      "composition": "the single sock is the hero, fills about 70% of the frame, clean white background with a soft shadow",
+      "visualConflicts": [
+        "tkanička"
+      ],
+      "placeholderIcon": "🧦",
+      "placeholderColor": "#D98A4A"
+    },
+    {
+      "id": "rukavice",
+      "label": "rukavice",
+      "kind": "podstatné jméno",
+      "lemma": "rukavice",
+      "prompt": "Kde je rukavice?",
+      "descriptions": [
+        "Je to měkký kus oblečení na ruku s místem pro palec a prsty.",
+        "Navléká se na dlaň a kolem zápěstí má lem.",
+        "Chrání ruce před zimou a mrazem."
+      ],
+      "fact": "Rukavice hřeje ruku v zimě.",
+      "correct": "To je rukavice.",
+      "note": "Zůstává z návrhu.",
+      "imageIdea": "Jedna moderní pletená zimní rukavice v teplé červené barvě s odlišnou manžetou a zřetelným palcem, bez ruky; žádná čepice ani šála.",
+      "subject": "a single modern knitted winter glove in warm red with a contrasting cuff and clearly shaped thumb and fingers, complete and uncropped, three-quarter view, no hand, no person, no pair, no text or logo",
+      "composition": "the single glove is the hero, fills about 70% of the frame, clean white background with a soft shadow",
+      "visualConflicts": [
+        "čepice",
+        "šála",
+        "mikina"
+      ],
+      "placeholderIcon": "🧤",
+      "placeholderColor": "#C95D55"
+    },
+    {
+      "id": "cepice",
+      "label": "čepice",
+      "kind": "podstatné jméno",
+      "lemma": "čepice",
+      "prompt": "Kde je čepice?",
+      "descriptions": [
+        "Nosí se nahoře na hlavě, aby nefoukalo na uši.",
+        "Bývá pletená a nahoře má kulatou bambuli.",
+        "Stáhne se až přes uši a hodí se do zimy."
+      ],
+      "fact": "Čepice hřeje hlavu a uši.",
+      "correct": "To je čepice.",
+      "note": "Zůstává z návrhu.",
+      "imageIdea": "Moderní pletená zimní čepice v zelené barvě s ohnutým lemem a kulatou bambulí nahoře, bez hlavy; žádná šála ani rukavice.",
+      "subject": "a modern knitted winter beanie hat in bright green with a folded ribbed brim and a round pom-pom on top, complete and uncropped, three-quarter view, no person, no head, no scarf, no text or logo",
+      "composition": "the beanie is the hero, fills about 70% of the frame, clean white background with a soft shadow",
+      "visualConflicts": [
+        "rukavice",
+        "šála"
+      ],
+      "placeholderIcon": "🧢",
+      "placeholderColor": "#6FA36B"
+    },
+    {
+      "id": "sala",
+      "label": "šála",
+      "kind": "podstatné jméno",
+      "lemma": "šála",
+      "prompt": "Kde je šála?",
+      "descriptions": [
+        "Je to dlouhý úzký kus látky, který se omotá kolem krku.",
+        "Na koncích má třásně a ve větru vlaje.",
+        "Bývá pletená nebo vlněná a hřeje v mrazu."
+      ],
+      "fact": "Šála se omotá kolem krku.",
+      "correct": "To je šála.",
+      "note": "Zůstává z návrhu.",
+      "imageIdea": "Moderní dlouhá pletená šála v hořčicové žluté barvě s měkkými záhyby a třásněmi na koncích, volně přehozená přes neviditelnou figurínu; žádné pruhy ani čepice.",
+      "subject": "a modern long knitted winter scarf in mustard yellow with soft folds and fringed ends, draped in a loose loop as if on an invisible mannequin, complete and uncropped, no person, no stripes, no hat, no text or logo",
+      "composition": "the scarf is the hero, fills about 70% of the frame, clean white background with a soft shadow",
+      "visualConflicts": [
+        "čepice",
+        "rukavice",
+        "mikina"
+      ],
+      "placeholderIcon": "🧣",
+      "placeholderColor": "#D6A84B"
+    },
+    {
+      "id": "pasek",
+      "label": "pásek",
+      "kind": "podstatné jméno",
+      "lemma": "pásek",
+      "prompt": "Kde je pásek?",
+      "descriptions": [
+        "Je to úzký pruh kůže nebo látky, který drží oblečení v pase.",
+        "Vpředu má kovovou přezku, kterou se spojí.",
+        "Provléká se smyčkami a utáhne oblečení kolem pasu."
+      ],
+      "fact": "Pásek drží kalhoty v pase.",
+      "correct": "To je pásek.",
+      "note": "Zůstává z návrhu.",
+      "imageIdea": "Moderní hnědý kožený pásek smotaný do spirály s výraznou lesklou kovovou přezkou, bez kalhot; žádné sukně ani člověk.",
+      "subject": "a modern brown leather belt coiled in a loose spiral with a shiny metal buckle clearly visible, complete and uncropped, three-quarter top view, no trousers, no person, no text or logo",
+      "composition": "the coiled belt with buckle is the hero, fills about 70% of the frame, clean white background with a soft shadow",
+      "visualConflicts": [
+        "kalhoty",
+        "sukně"
+      ],
+      "placeholderIcon": "🪢",
+      "placeholderColor": "#8A6240"
+    },
+    {
+      "id": "tkanicka",
+      "label": "tkanička",
+      "kind": "podstatné jméno",
+      "lemma": "tkanička",
+      "prompt": "Kde je tkanička?",
+      "descriptions": [
+        "Je to tenká šňůrka, která se provléká očky boty.",
+        "Na koncích má tvrdé návlečky, aby se netřepila.",
+        "Zavazuje se na mašli, aby bota držela na noze."
+      ],
+      "fact": "Tkanička drží botu zavázanou.",
+      "correct": "To je tkanička.",
+      "note": "Zůstává z návrhu.",
+      "imageIdea": "Jedna moderní plochá tkanička v jasně modré barvě volně smotaná na bílém povrchu, na obou koncích vidět plastové návlečky; žádná bota ani člověk.",
+      "subject": "a single modern flat shoelace in bright blue, loosely coiled on a clean white surface with two plastic aglets clearly visible, complete and uncropped, top view, no shoe, no person, no text or logo",
+      "composition": "the shoelace is the hero, fills about 70% of the frame, clean white background with a soft shadow",
+      "visualConflicts": [
+        "zavazovat",
+        "ponožka"
+      ],
+      "placeholderIcon": "🧵",
+      "placeholderColor": "#5D8CC4"
+    },
+    {
+      "id": "oblekat",
+      "label": "oblékat",
+      "kind": "sloveso",
+      "lemma": "oblékat",
+      "prompt": "Kde se obléká?",
+      "descriptions": [
+        "Někdo si bere na sebe šaty nebo tričko.",
+        "Nejdřív prostrčí ruce rukávy a pak látku přetáhne přes hlavu.",
+        "Ráno si takto navléká čisté oblečení."
+      ],
+      "fact": "Při oblékání si navlékáš šaty na sebe.",
+      "correct": "Ano, tady se obléká.",
+      "reveal": "Ne, hledali jsme jiný obrázek. Tady se obléká.",
+      "note": "Sloveso; přirozená otázka a vlastní zpětná vazba.",
+      "imageIdea": "Dítě v neutrálním oblečení si přetahuje jednobarevné zelené tričko přes hlavu se zvednutýma rukama, jasná akce oblékání; žádné pruhy ani mikina.",
+      "subject": "a young child with short brown hair in plain neutral clothes pulling a solid green T-shirt over their head with both arms raised, clear dressing action, full upper body and arms visible, simple clean background, no stripes, no hoodie, no jacket, no hat, no text",
+      "composition": "the child putting on the T-shirt is the hero, fills about 70% of the frame",
+      "visualConflicts": [
+        "svlékat",
+        "mikina",
+        "košile",
+        "pruhované tričko",
+        "mokrá bunda"
+      ],
+      "placeholderIcon": "🧍",
+      "placeholderColor": "#7FAE7A"
+    },
+    {
+      "id": "zapinat",
+      "label": "zapínat",
+      "kind": "sloveso",
+      "lemma": "zapínat",
+      "prompt": "Kde se zapíná?",
+      "descriptions": [
+        "Někdo spojuje dvě strany oblečení knoflíkem nebo zipem.",
+        "Zip se vytahuje jezdcem nahoru, až se strany spojí.",
+        "Když je hotovo, oblečení drží u sebe a nefouká dovnitř."
+      ],
+      "fact": "Při zapínání se knoflíky nebo zip spojí.",
+      "correct": "Ano, tady se zapíná.",
+      "reveal": "Ne, hledali jsme jiný obrázek. Tady se zapíná.",
+      "note": "Sloveso; přirozená otázka a vlastní zpětná vazba.",
+      "imageIdea": "Detail dětských rukou zapínajících zip na jasně červené bundě, prsty drží jezdec a zip se spojuje; žádné tkaničky ani boty.",
+      "subject": "a close-up of a child's hands zipping up a bright red jacket, fingers holding the zipper pull and closing the zipper, clear fastening action, modern 2020s jacket, complete hands and zipper visible, simple clean background, no shirt, no shoes, no text",
+      "composition": "the hands zipping the jacket are the hero, fills about 70% of the frame",
+      "visualConflicts": [
+        "zavazovat",
+        "oblékat",
+        "košile",
+        "mokrá bunda"
+      ],
+      "placeholderIcon": "🧷",
+      "placeholderColor": "#C95D48"
+    },
+    {
+      "id": "zavazovat",
+      "label": "zavazovat",
+      "kind": "sloveso",
+      "lemma": "zavazovat",
+      "prompt": "Kde se zavazuje?",
+      "descriptions": [
+        "Někdo spojuje dva konce tkaničky do uzlíku a mašle.",
+        "Dělá dvě očka a pak je zatáhne, aby držela.",
+        "Bota díky tomu neklouže z nohy."
+      ],
+      "fact": "Při zavazování vznikne mašle, která drží botu.",
+      "correct": "Ano, tady se zavazuje.",
+      "reveal": "Ne, hledali jsme jiný obrázek. Tady se zavazuje.",
+      "note": "Sloveso; přirozená otázka a vlastní zpětná vazba.",
+      "imageIdea": "Dětské ruce zavazující tkaničky moderní tenisky do jasné mašle, detail akce s rukama a tkaničkami; žádné další předměty.",
+      "subject": "a young child's hands tying the shoelaces of a modern sneaker into a clear bow, close-up of the action with hands and laces visible, complete shoes and bow, simple clean background, no other objects, no text",
+      "composition": "the hands tying the shoelaces are the hero, fills about 70% of the frame",
+      "visualConflicts": [
+        "zapínat",
+        "oblékat"
+      ],
+      "placeholderIcon": "🎀",
+      "placeholderColor": "#C77B5A"
+    },
+    {
+      "id": "svlekat",
+      "label": "svlékat",
+      "kind": "sloveso",
+      "lemma": "svlékat",
+      "prompt": "Kde se svléká?",
+      "descriptions": [
+        "Někdo sundává oblečení, které měl na sobě.",
+        "Nejdřív vysune ruce z rukávů a pak svetr přetáhne přes hlavu.",
+        "Dělá to večer, než si vezme pyžamo."
+      ],
+      "fact": "Při svlékání si sundáváš oblečení z těla.",
+      "correct": "Ano, tady se svléká.",
+      "reveal": "Ne, hledali jsme jiný obrázek. Tady se svléká.",
+      "note": "Sloveso; přirozená otázka a vlastní zpětná vazba.",
+      "imageIdea": "Dítě přetahuje hořčicově žlutý svetr přes hlavu, jedna ruka už je z rukávu venku, jasná akce svlékání; žádná kapuce ani pruhy.",
+      "subject": "a young child with short brown hair pulling a mustard-yellow sweater off over their head, one arm out of a sleeve, clear undressing action, modern plain clothing underneath, complete upper body and arms visible, simple clean background, no hood, no stripes, no text",
+      "composition": "the child taking off the sweater is the hero, fills about 70% of the frame",
+      "visualConflicts": [
+        "oblékat",
+        "zapínat",
+        "mikina"
+      ],
+      "placeholderIcon": "🧍",
+      "placeholderColor": "#D4A34A"
+    },
+    {
+      "id": "pruhovane-tricko",
+      "label": "pruhované tričko",
+      "kind": "přídavné jméno",
+      "lemma": "pruhovaný",
+      "prompt": "Kde je pruhované tričko?",
+      "descriptions": [
+        "Je to krátký svrchní kus oblečení s kulatým výstřihem.",
+        "Přes celou látku jdou střídavě modré a bílé pruhy.",
+        "Rukávy má krátké a vzor připomíná zebru."
+      ],
+      "fact": "Pruhované tričko má střídavé barevné pruhy.",
+      "correct": "To je pruhované tričko.",
+      "note": "Fráze místo holého přídavného jména, aby byla vizuálně konkrétní.",
+      "imageIdea": "Moderní krátké tričko s kulatým výstřihem a výraznými vodorovnými modrobílými pruhy, samotný kus oblečení bez člověka; žádná mikina ani košile.",
+      "subject": "a modern short-sleeve crew-neck T-shirt with bold horizontal navy-blue and white stripes, single garment on an invisible mannequin, front three-quarter view, complete and uncropped, no person, no other clothes, no text or logo",
+      "composition": "the striped T-shirt is the hero, fills about 70% of the frame, clean white background with a soft ground shadow",
+      "visualConflicts": [
+        "mikina",
+        "košile",
+        "mokrá bunda"
+      ],
+      "placeholderIcon": "👕",
+      "placeholderColor": "#5D7EA8"
+    },
+    {
+      "id": "mokra-bunda",
+      "label": "mokrá bunda",
+      "kind": "přídavné jméno",
+      "lemma": "mokrý",
+      "prompt": "Kde je mokrá bunda?",
+      "descriptions": [
+        "Je to svrchní kus oblečení, který chrání před deštěm a větrem.",
+        "Visí na věšáku a kapky vody z něj stékají na zem.",
+        "Je celá promočená, látka je tmavá a těžká."
+      ],
+      "fact": "Mokrá bunda je celá od deště a kape z ní voda.",
+      "correct": "To je mokrá bunda.",
+      "note": "Fráze místo holého přídavného jména, aby byla vizuálně konkrétní.",
+      "imageIdea": "Moderní žlutá nepromokavá bunda s kapucí a zipem visící na háčku, celá od deště s kapkami a stékající vodou a malou louží pod ní; žádné dítě ani deštník.",
+      "subject": "a modern bright yellow rain jacket with a hood and front zipper hanging on a simple hook, soaked from rain with visible water droplets and streaks running down the fabric, a small puddle forming below, complete jacket visible, three-quarter view, no person, no child, no umbrella, no boots, no text or logo",
+      "composition": "the wet rain jacket is the hero, fills about 70% of the frame, clean white background with a small puddle below",
+      "visualConflicts": [
+        "mikina",
+        "košile",
+        "pruhované tričko",
+        "oblékat",
+        "svlékat"
+      ],
+      "placeholderIcon": "🧥",
+      "placeholderColor": "#D9B64E"
+    }
+  ]
+}
