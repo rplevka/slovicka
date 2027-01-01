@@ -98,6 +98,7 @@ vi.mock('./game/audio', () => ({
 afterEach(() => {
   cleanup();
   vi.clearAllMocks();
+  localStorage.clear();
 });
 
 async function openIntro() {
@@ -153,6 +154,58 @@ describe('App', () => {
     expect(screen.getByRole('button', { name: /Podle slova/ })).toBeTruthy();
     expect(screen.getByRole('button', { name: /Podle popisu/ })).toBeTruthy();
     expect(screen.queryByRole('button', { name: 'Hrát' })).toBeNull();
+  });
+
+  it('opens settings before the game, keeps solved cards visible by default, and persists changes', async () => {
+    await openIntro();
+
+    fireEvent.click(screen.getByRole('button', { name: /Nastavení/ }));
+    expect(screen.getByRole('dialog', { name: 'Nastavení' })).toBeTruthy();
+    expect(
+      screen.getByRole('button', { name: '10 kartiček' }).getAttribute('aria-pressed'),
+    ).toBe('true');
+    expect(
+      (screen.getByRole('checkbox', { name: /Skrýt vyluštěné kartičky/ }) as HTMLInputElement)
+        .checked,
+    ).toBe(false);
+
+    fireEvent.click(screen.getByRole('button', { name: '12 kartiček' }));
+    fireEvent.click(screen.getByRole('checkbox', { name: /Skrýt vyluštěné kartičky/ }));
+    fireEvent.click(screen.getByRole('button', { name: 'Hotovo' }));
+
+    expect(JSON.parse(localStorage.getItem('slovicka-settings') ?? '{}')).toEqual({
+      cardsPerRound: 12,
+      hideSolved: true,
+      keepSolvedColor: false,
+    });
+
+    fireEvent.click(screen.getByRole('button', { name: /Podle popisu/ }));
+    await screen.findByText(/^Popis \d/);
+    const index = targetIndex();
+    fireEvent.click(cardFor(`word-${index}`));
+
+    await screen.findByText(`Výborně! To je word ${index}.`);
+    expect(document.querySelector(`[data-word-id="word-${index}"]`)).toBeNull();
+  });
+
+  it('keeps solved cards in full color when the second toggle is enabled', async () => {
+    await openIntro();
+    fireEvent.click(screen.getByRole('button', { name: /Nastavení/ }));
+    fireEvent.click(
+      screen.getByRole('checkbox', { name: /Nechat vyluštěné kartičky barevné/ }),
+    );
+    fireEvent.click(screen.getByRole('button', { name: 'Hotovo' }));
+
+    fireEvent.click(screen.getByRole('button', { name: /Podle popisu/ }));
+    await screen.findByText(/^Popis \d/);
+    const index = targetIndex();
+    const card = cardFor(`word-${index}`);
+    fireEvent.click(card);
+
+    await screen.findByText(`Výborně! To je word ${index}.`);
+    expect(document.querySelector(`[data-word-id="word-${index}"]`)).toBe(card);
+    expect(card.classList.contains('is-keep-color')).toBe(true);
+    expect(card.querySelector('.card-label')?.textContent).toBe(`WORD ${index}`);
   });
 
   it('renders topic cards with sample images instead of emojis', async () => {

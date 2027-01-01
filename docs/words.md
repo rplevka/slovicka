@@ -2,6 +2,7 @@
 
 **Stav:** pracovní návrh  
 **Rozsah:** 10 kategorií, každá obsahuje 16 slov  
+**Cíl:** rozšířit každou sadu nad 16 slov; kolo losuje 10 náhodných kartiček (v nastavení 8/10/12/16)  
 **Cílová skupina:** děti ve věku 5–8 let
 
 Tento dokument zachycuje aktuální návrh kategorií a slov. Slova zatím nejsou jednotlivě finálně potvrzena.

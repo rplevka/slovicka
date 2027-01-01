@@ -4,6 +4,37 @@ import { createInitialState, gameReducer, MAX_ATTEMPTS } from './reducer';
 import type { GameMode } from './reducer';
 import type { Word } from './types';
 
+const manyWords: Word[] = Array.from({ length: 16 }, (_, index) => ({
+  id: `many-${index}`,
+  label: `many ${index}`,
+  descriptions: [`Popis ${index}.`, `Popis ${index}b.`, `Popis ${index}c.`],
+  fact: `Fact ${index}.`,
+}));
+
+const oppositeWords: Word[] = Array.from({ length: 8 }, (_, index) => [
+  {
+    id: `left-${index}`,
+    label: `left ${index}`,
+    descriptions: [`Popis L${index}.`, `Popis L${index}b.`],
+    fact: `Fact L${index}.`,
+    oppositeId: `right-${index}`,
+  },
+  {
+    id: `right-${index}`,
+    label: `right ${index}`,
+    descriptions: [`Popis R${index}.`, `Popis R${index}b.`],
+    fact: `Fact R${index}.`,
+    oppositeId: `left-${index}`,
+  },
+]).flat();
+
+function loadState(wordsToLoad: Word[], cardsPerRound = 10) {
+  let state = gameReducer(createInitialState(), { type: 'LOAD_WORDS', words: wordsToLoad });
+  state = gameReducer(state, { type: 'START' });
+  state = gameReducer(state, { type: 'OPEN_CATEGORY' });
+  return gameReducer(state, { type: 'BEGIN_ROUND', mode: 'description', cardsPerRound });
+}
+
 const words: Word[] = Array.from({ length: 4 }, (_, index) => ({
   id: `word-${index}`,
   label: `word ${index}`,
@@ -154,6 +185,49 @@ describe('gameReducer', () => {
     expect(current.phase).toBe('wrong');
     expect(current.attempts).toBe(2);
     expect(current.descriptionIndex).toBe(1);
+  });
+
+  it('picks 10 random cards per round by default and keeps the full pool for restart', () => {
+    const state = loadState(manyWords);
+    expect(state.words).toHaveLength(10);
+    expect(state.board).toHaveLength(10);
+    expect(state.order).toHaveLength(10);
+    expect(new Set(state.words.map((word) => word.id)).size).toBe(10);
+    expect(new Set(state.board)).toEqual(new Set(state.words.map((word) => word.id)));
+    expect(new Set(state.order)).toEqual(new Set(state.words.map((word) => word.id)));
+    expect(state.pool).toHaveLength(16);
+    expect(state.cardsPerRound).toBe(10);
+
+    const restarted = gameReducer(state, { type: 'RESTART' });
+    expect(restarted.words).toHaveLength(10);
+    expect(restarted.words.every((word) => manyWords.some((all) => all.id === word.id))).toBe(true);
+    expect(restarted.cardsPerRound).toBe(10);
+    expect(restarted.pool).toHaveLength(16);
+  });
+
+  it('honors the configured cards-per-round count', () => {
+    for (const count of [8, 10, 12, 16]) {
+      const state = loadState(manyWords, count);
+      expect(state.words).toHaveLength(count);
+      expect(state.board).toHaveLength(count);
+      expect(state.order).toHaveLength(count);
+      expect(state.cardsPerRound).toBe(count);
+    }
+
+    const clamped = loadState(words, 16);
+    expect(clamped.words).toHaveLength(4);
+    expect(clamped.board).toHaveLength(4);
+  });
+
+  it('keeps opposite pairs together in a selected round', () => {
+    const state = loadState(oppositeWords, 10);
+    expect(state.words).toHaveLength(10);
+    for (const word of state.words) {
+      const opposite = state.words.find((item) => item.id === word.oppositeId);
+      expect(opposite).toBeTruthy();
+    }
+    expect(state.board).toHaveLength(10);
+    expect(state.order).toHaveLength(10);
   });
 
   it('completes after every word is solved', () => {

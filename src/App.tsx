@@ -6,12 +6,15 @@ import { GameScreen } from './components/GameScreen';
 import { Mascot } from './components/Mascot';
 import { MenuScreen } from './components/MenuScreen';
 import { QuitDialog } from './components/QuitDialog';
+import { SettingsDialog } from './components/SettingsDialog';
 import { WelcomeScreen } from './components/WelcomeScreen';
 import { audio } from './game/audio';
 import { loadGameContent, loadTopics } from './game/content';
 import { activePromptUrls } from './game/prompt';
 import { createInitialState, gameReducer, MAX_ATTEMPTS } from './game/reducer';
 import type { GameMode } from './game/reducer';
+import { loadSettings, saveSettings } from './game/settings';
+import type { GameSettings } from './game/settings';
 import type { GameContent, TopicSummary } from './game/types';
 
 const MIN_FEEDBACK_MS = 700;
@@ -31,7 +34,9 @@ export function App() {
       return false;
     }
   });
+  const [settings, setSettings] = useState<GameSettings>(() => loadSettings());
   const [quitOpen, setQuitOpen] = useState(false);
+  const [settingsOpen, setSettingsOpen] = useState(false);
 
   useEffect(() => {
     let cancelled = false;
@@ -170,7 +175,12 @@ export function App() {
 
   const play = (mode: GameMode) => {
     audio.stop();
-    dispatch({ type: 'BEGIN_ROUND', mode });
+    dispatch({ type: 'BEGIN_ROUND', mode, cardsPerRound: settings.cardsPerRound });
+  };
+
+  const updateSettings = (next: GameSettings) => {
+    setSettings(next);
+    saveSettings(next);
   };
 
   const replay = () => {
@@ -263,6 +273,7 @@ export function App() {
           category={content.category}
           imageUrl={content.images[content.words[0]?.id ?? '']}
           onPlay={play}
+          onOpenSettings={() => setSettingsOpen(true)}
           onBack={() => dispatch({ type: 'GO_MENU' })}
           muted={muted}
           onToggleMute={toggleMute}
@@ -272,6 +283,7 @@ export function App() {
         <GameScreen
           content={content}
           state={state}
+          settings={settings}
           onSelect={(id) => dispatch({ type: 'SELECT_WORD', id })}
           onReplay={replay}
           onQuit={openQuit}
@@ -281,7 +293,7 @@ export function App() {
       )}
       {state.phase === 'complete' && (
         <CompletionScreen
-          total={content.words.length}
+          total={state.words.length}
           onRestart={() => dispatch({ type: 'RESTART' })}
           onHome={() => dispatch({ type: 'GO_MENU' })}
           muted={muted}
@@ -290,6 +302,13 @@ export function App() {
       )}
       {quitOpen && (
         <QuitDialog ui={content.ui} onConfirm={confirmQuit} onCancel={cancelQuit} />
+      )}
+      {settingsOpen && (
+        <SettingsDialog
+          settings={settings}
+          onChange={updateSettings}
+          onClose={() => setSettingsOpen(false)}
+        />
       )}
     </div>
   );

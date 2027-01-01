@@ -1,5 +1,6 @@
 {
   "version": 1,
+  "goal": "Extend each topic set beyond 16 words; each round draws 10 random cards by default (8/10/12/16 configurable).",
   "topics": [
     {
       "id": "doprava",

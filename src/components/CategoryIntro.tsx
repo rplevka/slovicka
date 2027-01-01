@@ -7,6 +7,7 @@ interface CategoryIntroProps {
   category: Category;
   imageUrl?: string;
   onPlay: (mode: GameMode) => void;
+  onOpenSettings: () => void;
   onBack: () => void;
   muted: boolean;
   onToggleMute: () => void;
@@ -16,6 +17,7 @@ export function CategoryIntro({
   category,
   imageUrl,
   onPlay,
+  onOpenSettings,
   onBack,
   muted,
   onToggleMute,
@@ -55,6 +57,9 @@ export function CategoryIntro({
             <span className="mode-hint">Uslyšíš nápovědu.</span>
           </button>
         </div>
+        <button type="button" className="settings-button" onClick={onOpenSettings}>
+          <span aria-hidden="true">⚙️</span> Nastavení
+        </button>
       </div>
     </div>
   );
