@@ -1,28 +1,29 @@
 {
-  "name": "Slovicka clean paper clothing watercolor",
+  "name": "Slovicka old encyclopedia clothing",
   "provider": "recraft",
   "model": "recraftv4_1_raster",
   "created_at": "2027-01-01",
-  "status": "active",
+  "updated_at": "2027-01-01",
+  "status": "approved",
+  "style_prompt_file": "style/style-prompt.txt",
   "approved_settings": {
     "image_size": "1:1",
     "n": 1,
-    "background": "clean bright white paper, no cream, yellow cast, sepia, stains, torn edges, border, frame, or vignette",
-    "color": "clear lively natural watercolor colors, warm daylight",
-    "technique": "contemporary clothing watercolor illustration, soft transparent washes with delicate ink outlines and visible fabric texture",
-    "composition": "centered complete subject, about 70% of the frame, generous clean margin, small soft ground shadow allowed"
+    "background": "clean bright white, no cream, yellow cast, sepia, stains, borders, frames, or vignette",
+    "ink_density": "medium: clear black contours, balanced fine crosshatching in shadows and midtones, visible watercolor washes",
+    "color": "natural restrained watercolor saturation, clear but not neon and not washed out",
+    "subject_age": "contemporary 2020s clothing and people; the historical technique applies only to the drawing",
+    "composition": "one centered complete subject, about 70% of the frame, complete garments on noun cards, no unrelated props"
   },
-  "style_prompt": "Clean bright paper contemporary clothing watercolor illustration, warm natural daylight, clear lively colors, soft transparent watercolor washes with delicate ink outlines and visible fabric texture. Modern 2020s garments and people. Square 1:1 composition, one centered complete subject filling about 70% of the frame, generous clean white margin, small soft ground shadow allowed. No aged paper, no cream or yellow cast, no sepia, no stains, no torn edges, no border, no frame, no vignette, no text, no letters, no numbers, no logos, no watermarks, no icons, no unrelated clothing items or props.",
+  "style_prompt": "Modern hand-inked and watercolored encyclopedia illustration with fine black ink engraving, medium-density crosshatching, soft transparent watercolor washes, clean bright white background, restrained natural color, and contemporary 2020s clothing. No sepia, yellow cast, cream or aged paper, stains, borders, labels, or logos. One centered complete subject filling about 70% of the square frame.",
   "negative_rules": [
-    "no aged paper",
-    "no cream or yellow cast",
-    "no sepia",
-    "no stains",
-    "no torn edges",
-    "no border, frame, or vignette",
-    "no text, letters, numbers, logos, watermarks, or icons",
-    "no unrelated clothing items or props",
-    "one garment per noun card, not a full outfit"
+    "no aged or cream paper",
+    "no yellow cast or sepia",
+    "no stains, borders, frames, or vignette",
+    "no loose artistic watercolor-only rendering",
+    "no text, letters, numbers, logos, or watermarks",
+    "no vintage or antique clothing",
+    "no unrelated clothing items or props"
   ],
-  "usage": "Prepend style_prompt to each word's English subject and composition from docs/word-candidates/obleceni.json. Generate with Recraft generate_image using model recraftv4_1_raster, image_size 1:1, n 1, no custom style. Review the contact sheet for clean paper, one unmistakable target per card, and clear clothing silhouettes."
+  "usage": "Prepend tools/assetgen/style/style-prompt.txt to each word's English subject and composition from docs/word-candidates/obleceni.json. Generate with Recraft generate_image using model recraftv4_1_raster, image_size 1:1, n 1, no custom style. This keeps the approved old encyclopedia ink-and-watercolor technique instead of loose watercolor."
 }
