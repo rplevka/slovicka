@@ -6,7 +6,7 @@
   "hint": "Nábytek, domácí spotřebiče a domácí práce.",
   "status": "words-approved",
   "source": "docs/words.md — 10 témat, pracovní návrh; schváleno 1. 1. 2027",
-  "imageStyle": "Warm realistic home watercolor on clean bright paper, no aged paper; ElevenLabs Gemini Nano Banana 3; style recipe in tools/assetgen/style/doma-style.json",
+  "imageStyle": "Warm realistic home watercolor on clean bright paper, no aged paper; Recraft nano_banana_3; style recipe in tools/assetgen/style/doma-style.json",
   "words": [
     {
       "id": "pohovka",

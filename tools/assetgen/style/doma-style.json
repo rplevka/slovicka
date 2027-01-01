@@ -6,10 +6,8 @@
   "status": "approved",
   "approved_sample": "pohovka",
   "approved_settings": {
-    "aspect_ratio": "1:1",
-    "resolution": "1K",
-    "thinking_level": "high",
-    "generations_count": 1,
+    "image_size": "1:1",
+    "n": 1,
     "background": "clean bright white paper, no cream, yellow cast, stains, sepia, torn edges, or border frame",
     "color": "clear lively watercolor colors with warm natural interior light",
     "technique": "realistic contemporary home watercolor illustration, soft painterly washes with delicate detail",
@@ -27,5 +25,5 @@
     "no text, letters, numbers, logos, watermarks, or icons",
     "no unrelated household vocabulary props"
   ],
-  "usage": "Prepend style_prompt to each word's English subject and composition from docs/word-candidates/doma.json. Generate with ElevenLabs creative_generate_image using the settings above. Review the contact sheet for clean paper and one unmistakable target per card."
+  "usage": "Prepend style_prompt to each word's English subject and composition from docs/word-candidates/doma.json. Generate with Recraft generate_image using model nano_banana_3, image_size 1:1, n 1. Recraft handles graphics; voice is generated separately. Review the contact sheet for clean paper and one unmistakable target per card."
 }
