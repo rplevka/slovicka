@@ -31,7 +31,7 @@ See [`DEPLOY.md`](DEPLOY.md). The prepared paths are:
 - GitHub Actions → GHCR → Portainer stack behind the existing `traefik` network (`slovicka.lan`);
 - local Docker: `docker compose up` for the published image, or `docker compose -f compose.build.yaml up --build` from source.
 
-The Docker image is a multi-stage build: Node 24 builds the Vite app, nginx serves `dist`.
+The Docker image is a multi-stage build: Node 26 builds the Vite app, nginx serves `dist`.
 
 ## Current scope
 
@@ -174,7 +174,7 @@ docker compose -f compose.build.yaml up --build
 
 Open <http://127.0.0.1:8080>. Override the port with `SLOVICKA_PORT`.
 
-The image is multi-stage: Node 24 builds the app, nginx serves the result. `public/assets` and `public/content` are baked into the image, so rebuild and re-pull after regenerating speech or art.
+The image is multi-stage: Node 26 builds the app, nginx serves the result. `public/assets` and `public/content` are baked into the image, so rebuild and re-pull after regenerating speech or art.
 
 ### Publish the image
 

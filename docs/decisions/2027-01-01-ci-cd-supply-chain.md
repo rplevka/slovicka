@@ -11,8 +11,8 @@
 
 - Node dependencies are locked by `package-lock.json` and installed with `npm ci`; CI fails if `package.json` or `package-lock.json` changes during install.
 - Python dependencies are locked by `tools/assetgen/uv.lock` and installed with `uv sync --locked --extra dev`; CI fails if `pyproject.toml` or `uv.lock` changes during install.
-- Tool versions are pinned: Node `24.24.0` (`.nvmrc`), Python `3.14.11` (`.python-version`), uv `0.14.0`, and third-party GitHub Actions by full commit SHA.
-- Docker base images are pinned by immutable digest (`node:24-alpine`, Chainguard `nginx`, `python:3.13-alpine` for the local art preview).
+- Tool versions are pinned: Node `26.15.1` (`.nvmrc`, Node 26 Lithium LTS), Python `3.14.11` (`.python-version`), uv `0.14.0`, and third-party GitHub Actions by full commit SHA.
+- Docker base images are pinned by immutable digest (`node:26-alpine`, Chainguard `nginx`, `python:3.13-alpine` for the local art preview).
 
 ### Update quarantine (7 days)
 
@@ -43,7 +43,7 @@
 
 ### Automated updates and auto-merge
 
-- Dependabot is configured for npm, uv, github-actions, docker, and docker-compose with weekly schedules, 7-day cooldown, grouped minor/patch updates, separate major updates, and automatic rebasing (Dependabot default). The runtime build stage stays on Node 24 LTS while `.nvmrc` is 24.24.0; major Docker updates require manual review.
+- Dependabot is configured for npm, uv, github-actions, docker, and docker-compose with weekly schedules, 7-day cooldown, grouped minor/patch updates, separate major updates, and automatic rebasing (Dependabot default). The build stage and `.nvmrc` are aligned on Node 26 Lithium LTS; major Docker updates require manual review.
 - `dependabot-auto-merge.yml` runs on `workflow_run` completion of CI, never checks out PR code, verifies the PR author is `dependabot[bot]`, the PR is open against the default branch in this repository, the immutable head SHA matches, and all commits are authored solely by Dependabot. It skips workflow-file changes and major-version group PRs, then arms rebase auto-merge for routine updates; branch protection required checks gate the actual merge.
 - Repository setting `allow_auto_merge` and `delete_branch_on_merge` enabled; `main` branch protection requires a PR and the CI status checks (`web`, `assetgen`, `dependency-age`, `container`, `security`).
 - Open PR check before opening this change: no open PRs on 2027-01-01.
@@ -56,6 +56,7 @@
 | 2 | Dependabot auto-merge skips PRs that touch `.github/workflows/`; those need a manual merge. | rplevka | 2027-07-01 | GitHub does not let `GITHUB_TOKEN` merge workflow-file changes, and no PAT/GitHub App automerge token is configured. The workflow logs a notice and leaves the PR open; all workflow changes are reviewed manually. |
 | 3 | Pillow `13.0.0` has moderate advisory `CVE-2026-137940` (`GHSA-rr9w-vmjp-9cg9`) with no fixed release. | rplevka | 2027-03-31 | Pillow is a build-time asset-toolkit dependency only, not in the runtime app; the vulnerable `ImageMath` path is not used. Tracked in `scripts/security-exceptions.json`; remove when a fixed release is available. |
 | 4 | `compose.art-preview.yaml`'s own `ghcr.io/rplevka/slovicka` is ignored by Dependabot docker-compose updates. | rplevka | 2027-07-01 | The app image is published by this repository's own workflow; only third-party base images in the compose files should be updated by Dependabot. |
+| 5 | TypeScript major updates are ignored by Dependabot (`typescript` > 6.x deferred). | rplevka | 2027-07-01 | `typescript-eslint@8.77.0` has peer range `typescript >=4.8.4 <6.1.0`; TypeScript 7.x cannot install without breaking lint tooling. Revisit when `typescript-eslint` supports TypeScript 7. |
 
 ## Verification
 

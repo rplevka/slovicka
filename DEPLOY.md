@@ -80,7 +80,7 @@ Build from source:
 docker compose -f compose.build.yaml up --build
 ```
 
-The image is a multi-stage build: Node 24 builds the Vite app, nginx serves `dist`.
+The image is a multi-stage build: Node 26 builds the Vite app, nginx serves `dist`.
 
 ## Updating assets
 
