@@ -1,9 +1,22 @@
+import { useEffect, useRef, useState } from 'react';
+
 import type { GameSettings } from '../game/settings';
 import type { GameContent, Word } from '../game/types';
 
 import type { GameState } from '../game/reducer';
 import { selectOppositeInstruction, selectWordPrompt } from '../game/prompt';
 import { MuteButton } from './MuteButton';
+
+const CARD_FADE_MS = 320;
+
+type FeedbackSnapshot = {
+  phase: GameState['phase'];
+  wordId: string | null;
+};
+
+function isFeedbackPhase(phase: GameState['phase']): boolean {
+  return phase === 'correct' || phase === 'revealing';
+}
 
 interface GameScreenProps {
   content: GameContent;
@@ -28,10 +41,52 @@ export function GameScreen({
 }: GameScreenProps) {
   const wordById = new Map<string, Word>(state.words.map((word) => [word.id, word]));
   const activeWord = state.activeId ? wordById.get(state.activeId) : undefined;
+  const [leavingWordId, setLeavingWordId] = useState<string | null>(null);
+  const previousFeedback = useRef<FeedbackSnapshot>({
+    phase: state.phase,
+    wordId: state.feedbackWordId,
+  });
+  const fadeTimer = useRef<number | null>(null);
+
+  const previous = previousFeedback.current;
+  const justFinishedFeedback =
+    isFeedbackPhase(previous.phase) &&
+    previous.wordId !== null &&
+    (state.phase === 'playing' || state.phase === 'complete');
+  const fadingWordId = justFinishedFeedback ? previous.wordId : leavingWordId;
+
+  useEffect(() => {
+    const prev = previousFeedback.current;
+    previousFeedback.current = { phase: state.phase, wordId: state.feedbackWordId };
+    const endedFeedback =
+      isFeedbackPhase(prev.phase) &&
+      prev.wordId !== null &&
+      (state.phase === 'playing' || state.phase === 'complete');
+    if (!endedFeedback || !settings.hideSolved) return;
+
+    const leavingId = prev.wordId;
+    setLeavingWordId(leavingId);
+    if (fadeTimer.current !== null) window.clearTimeout(fadeTimer.current);
+    fadeTimer.current = window.setTimeout(() => {
+      fadeTimer.current = null;
+      setLeavingWordId((current) => (current === leavingId ? null : current));
+    }, CARD_FADE_MS);
+  }, [state.phase, state.feedbackWordId, settings.hideSolved]);
+
+  useEffect(
+    () => () => {
+      if (fadeTimer.current !== null) window.clearTimeout(fadeTimer.current);
+    },
+    [],
+  );
+
   const boardWords = state.board
     .map((id) => wordById.get(id))
     .filter((word): word is Word => Boolean(word))
-    .filter((word) => !(settings.hideSolved && state.solved.includes(word.id)));
+    .filter((word) => {
+      if (!settings.hideSolved || !state.solved.includes(word.id)) return true;
+      return word.id === state.feedbackWordId || word.id === fadingWordId;
+    });
 
   const isOppositeMode = Boolean(activeWord?.oppositeId);
   const clueWord = activeWord?.oppositeId
@@ -121,6 +176,11 @@ export function GameScreen({
           const isReveal = state.phase === 'revealing' && state.feedbackWordId === word.id;
           const isRevealed = isSolved || isCorrect || isReveal;
           const isKeepColor = settings.keepSolvedColor && isRevealed;
+          const isLeaving =
+            settings.hideSolved &&
+            isSolved &&
+            state.feedbackWordId !== word.id &&
+            word.id === fadingWordId;
           const classes = [
             'card',
             isSolved ? 'is-solved' : '',
@@ -128,6 +188,7 @@ export function GameScreen({
             isWrong ? 'is-wrong' : '',
             isReveal ? 'is-reveal' : '',
             isKeepColor ? 'is-keep-color' : '',
+            isLeaving ? 'is-leaving' : '',
           ]
             .filter(Boolean)
             .join(' ');

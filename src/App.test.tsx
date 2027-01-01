@@ -185,7 +185,59 @@ describe('App', () => {
     fireEvent.click(cardFor(`word-${index}`));
 
     await screen.findByText(`Výborně! To je word ${index}.`);
-    expect(document.querySelector(`[data-word-id="word-${index}"]`)).toBeNull();
+    const solvedCard = cardFor(`word-${index}`);
+    expect(solvedCard.querySelector('.card-label')?.textContent).toBe(`WORD ${index}`);
+    expect(solvedCard.classList.contains('is-solved')).toBe(true);
+    expect(solvedCard.classList.contains('is-leaving')).toBe(false);
+    await waitFor(
+      () => expect(cardFor(`word-${index}`).classList.contains('is-leaving')).toBe(true),
+      { timeout: 3000 },
+    );
+    expect(cardFor(`word-${index}`).querySelector('.card-label')?.textContent).toBe(
+      `WORD ${index}`,
+    );
+    await waitFor(
+      () => expect(document.querySelector(`[data-word-id="word-${index}"]`)).toBeNull(),
+      { timeout: 1500 },
+    );
+  });
+
+  it('keeps a revealed solved card visible through feedback and fades it on the next term', async () => {
+    await openIntro();
+    fireEvent.click(screen.getByRole('button', { name: /Nastavení/ }));
+    fireEvent.click(screen.getByRole('checkbox', { name: /Skrýt vyluštěné kartičky/ }));
+    fireEvent.click(screen.getByRole('button', { name: 'Hotovo' }));
+
+    fireEvent.click(screen.getByRole('button', { name: /Podle popisu/ }));
+    await screen.findByText(/^Popis \d/);
+    const index = targetIndex();
+    const wrongIds = ['word-0', 'word-1', 'word-2', 'word-3'].filter(
+      (id) => id !== `word-${index}`,
+    );
+
+    for (const id of wrongIds.slice(0, 2)) {
+      fireEvent.click(cardFor(id));
+      await waitFor(() =>
+        expect(
+          (screen.getByRole('button', { name: 'Přehrát popis' }) as HTMLButtonElement).disabled,
+        ).toBe(false),
+      );
+    }
+
+    fireEvent.click(cardFor(wrongIds[2]));
+    await screen.findByText(`Ne, hledali jsme jiný obrázek. Tady je word ${index}.`);
+    const revealedCard = cardFor(`word-${index}`);
+    expect(revealedCard.classList.contains('is-reveal')).toBe(true);
+    expect(revealedCard.querySelector('.card-label')?.textContent).toBe(`WORD ${index}`);
+
+    await waitFor(
+      () => expect(cardFor(`word-${index}`).classList.contains('is-leaving')).toBe(true),
+      { timeout: 3000 },
+    );
+    await waitFor(
+      () => expect(document.querySelector(`[data-word-id="word-${index}"]`)).toBeNull(),
+      { timeout: 1500 },
+    );
   });
 
   it('keeps solved cards in full color when the second toggle is enabled', async () => {
