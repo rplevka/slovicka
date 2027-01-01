@@ -9,12 +9,14 @@ The app is a static PWA. There is no backend, database, or secret in the runtime
 
 ### What the workflows do
 
-- `.github/workflows/ci.yml` — app tests/build and Python assetgen tests.
-- `.github/workflows/publish-image.yml` — builds the Docker image and pushes:
+- `.github/workflows/ci.yml` — lint, typecheck, unused-dependency checks, tests, build, frozen lockfile verification, 7-day dependency release-age gate, secret scanning, vulnerability scanning, and container build/image scan. Runs on PRs, pushes to `main`, weekly schedule, and manual dispatch.
+- `.github/workflows/publish-image.yml` — waits for CI, then builds and pushes the Docker image:
   ```
   ghcr.io/rplevka/slovicka:latest
   ghcr.io/rplevka/slovicka:sha-<commit>
   ```
+- `.github/workflows/dependabot-auto-merge.yml` — arms auto-merge for verified Dependabot PRs after CI succeeds; workflow-file updates still require manual merge.
+- Supply-chain controls and time-boxed exceptions are documented in [`docs/decisions/2027-01-01-ci-cd-supply-chain.md`](docs/decisions/2027-01-01-ci-cd-supply-chain.md).
 
 ### GHCR package visibility
 

@@ -7,43 +7,108 @@ on:
       - master
   pull_request:
   workflow_call:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 4 * * 1"
 
-permissions:
-  contents: read
+permissions: {}
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
   web:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          node-version: 24
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: .nvmrc
           cache: npm
-      - run: npm ci
-      - run: npm test
-      - run: npm run build
+      - name: Install frozen dependencies
+        run: npm ci --no-audit --no-fund
+      - name: Verify lockfile unchanged
+        run: git diff --exit-code -- package.json package-lock.json
+      - name: Lint
+        run: npm run lint
+      - name: Typecheck
+        run: npm run typecheck
+      - name: Unused dependency check
+        run: npm run check:unused
+      - name: Audit npm dependencies (high/critical)
+        run: npm audit --audit-level=high
+      - name: Test
+        run: npm test
+      - name: Build
+        run: npm run build
 
   assetgen:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
     defaults:
       run:
         working-directory: tools/assetgen
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          python-version: "3.14"
-      - run: python -m pip install --upgrade pip
-      - run: python -m pip install -e '.[dev]'
-      - run: ruff check assetgen tests
-      - run: ruff format --check assetgen tests
-      - run: python -m pytest -q
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version-file: .python-version
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+        with:
+          version: "0.14.0"
+      - name: Install frozen dependencies
+        run: uv sync --locked --extra dev
+      - name: Verify lockfile unchanged
+        run: git -C "$GITHUB_WORKSPACE" diff --exit-code -- tools/assetgen/uv.lock tools/assetgen/pyproject.toml
+      - name: Lint
+        run: uv run --no-sync ruff check assetgen tests
+      - name: Format check
+        run: uv run --no-sync ruff format --check assetgen tests
+      - name: Unused dependency check
+        run: uv run --no-sync deptry .
+      - name: Test
+        run: uv run --no-sync pytest -q
+      - name: Audit Python dependencies
+        run: |
+          set -euo pipefail
+          uv export --locked --extra dev --no-emit-project --format requirements-txt -o /tmp/requirements.txt
+          IGNORES="$(python3 ../../scripts/check-governance.py --pip-audit-ignores)"
+          uv run --no-sync pip-audit -r /tmp/requirements.txt $IGNORES
+
+  dependency-age:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version-file: .python-version
+      - name: Validate dependency release-age quarantine
+        run: python3 scripts/check-governance.py
 
   container:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: read
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
       - name: Validate image compose
         run: docker compose config -q
       - name: Validate local build compose
@@ -52,5 +117,65 @@ jobs:
         run: docker compose -f portainer-stack.yml config -q
       - name: Validate Portainer build stack
         run: docker compose -f portainer-stack.build.yml config -q
+      - name: Validate local art preview compose
+        run: docker compose -f compose.art-preview.yaml config -q
       - name: Build image
         run: docker build -t slovicka:ci .
+      - name: Smoke test runtime container
+        run: |
+          set -euo pipefail
+          docker run -d --name slovicka-ci -p 18080:8080 slovicka:ci
+          trap 'docker rm -f slovicka-ci >/dev/null 2>&1 || true' EXIT
+          for attempt in $(seq 1 20); do
+            if curl -fsS http://127.0.0.1:18080/healthz >/dev/null; then
+              break
+            fi
+            sleep 1
+          done
+          curl -fsS http://127.0.0.1:18080/healthz | grep -qx 'ok'
+          curl -fsS http://127.0.0.1:18080/ | grep -q 'Slovíčka'
+          curl -fsS http://127.0.0.1:18080/content/topics.json | grep -q '"topics"'
+          docker inspect --format='{{.State.Health.Status}}' slovicka-ci | grep -qx 'healthy'
+      - name: Scan runtime image for high/critical vulnerabilities
+        uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25 # v0.36.0
+        with:
+          version: v0.77.0
+          image-ref: slovicka:ci
+          scan-type: image
+          scanners: vuln
+          vuln-type: os,library
+          severity: CRITICAL,HIGH
+          ignore-unfixed: false
+          exit-code: "1"
+          format: table
+          hide-progress: true
+
+  security:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      pull-requests: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Secret scan
+        uses: gitleaks/gitleaks-action@e0c47f4f8be36e29cdc102c57e68cb5cbf0e8d1e # v3.0.0
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITLEAKS_LICENSE: ${{ secrets.GITLEAKS_LICENSE }}
+          GITLEAKS_ENABLE_COMMENTS: "false"
+          GITLEAKS_ENABLE_UPLOAD_ARTIFACT: "false"
+      - name: Scan infrastructure config for high/critical misconfigurations
+        uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25 # v0.36.0
+        with:
+          version: v0.77.0
+          scan-type: config
+          scan-ref: .
+          severity: CRITICAL,HIGH
+          exit-code: "1"
+          format: table
+          hide-progress: true
+          cache: false
