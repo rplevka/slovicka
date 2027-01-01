@@ -540,18 +540,18 @@
           "correct": "To je jeskyně."
         },
         {
-          "id": "hora",
-          "label": "hora",
+          "id": "sopka",
+          "label": "sopka",
           "kind": "podstatné jméno",
-          "lemma": "hora",
-          "prompt": "Kde je hora?",
+          "lemma": "sopka",
+          "prompt": "Kde je sopka?",
           "descriptions": [
-            "Je to vysoký vrchol, který se tyčí nad krajinou.",
-            "Na jejím vrcholu bývá zima a sníh i v létě.",
-            "Je vyšší a strmější než kopec."
+            "Je to kuželovitá vyvýšenina, z jejíhož vrcholu stoupá dým a někdy teče žhavá láva.",
+            "Uvnitř má komín, kterým se z podzemí dere horká pára a popel.",
+            "Když se probudí, z kráteru stoupá pára a po svahu teče láva."
           ],
-          "fact": "Hora je vysoký vrchol se sněhem.",
-          "correct": "To je hora."
+          "fact": "Sopka je hora s kráterem, ze kterého může téct láva.",
+          "correct": "To je sopka."
         },
         {
           "id": "ostrov",
