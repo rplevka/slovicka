@@ -65,102 +65,102 @@
           "correct": "To je ovčín."
         },
         {
-          "id": "krava",
-          "label": "kráva",
+          "id": "tele",
+          "label": "tele",
           "kind": "podstatné jméno",
-          "lemma": "kráva",
-          "prompt": "Kde je kráva?",
+          "lemma": "tele",
+          "prompt": "Kde je tele?",
           "descriptions": [
-            "Je to velké hospodářské zvíře s rohy a vemenem.",
-            "Pase se na louce a žvýká trávu.",
-            "Dává nám mléko a její mládě se jmenuje tele."
+            "Je to mládě s hnědobílou srstí, které pije od matky mléko.",
+            "Má dlouhé nohy, velké oči a ještě se učí běhat po pastvě.",
+            "Když vyroste, má už velké rohy a je z něj dospělé zvíře."
           ],
-          "fact": "Kráva dává mléko.",
-          "correct": "To je kráva."
+          "fact": "Tele je mládě krávy.",
+          "correct": "To je tele."
         },
         {
-          "id": "prase",
-          "label": "prase",
+          "id": "sele",
+          "label": "sele",
           "kind": "podstatné jméno",
-          "lemma": "prase",
-          "prompt": "Kde je prase?",
+          "lemma": "sele",
+          "prompt": "Kde je sele?",
           "descriptions": [
-            "Je to růžové hospodářské zvíře s rypáčkem.",
-            "Má krátké nohy a zakroucený ocásek.",
-            "Miluje bláto a jeho mládě se jmenuje sele."
+            "Je to růžové mládě s rypáčkem a zakrouceným ocáskem.",
+            "Ještě pije mléko od své mámy a rád se válí v blátě.",
+            "Je mnohem menší než dospělé zvíře a rychle běhá za sourozenci."
           ],
-          "fact": "Prase má rypáček a rádo se válí v blátě.",
-          "correct": "To je prase."
+          "fact": "Sele je mládě prasete.",
+          "correct": "To je sele."
         },
         {
-          "id": "ovce",
-          "label": "ovce",
+          "id": "jehne",
+          "label": "jehně",
           "kind": "podstatné jméno",
-          "lemma": "ovce",
-          "prompt": "Kde je ovce?",
+          "lemma": "jehně",
+          "prompt": "Kde je jehně?",
           "descriptions": [
-            "Je to zvíře s hustou vlnou a kopýtky.",
-            "Pase se na louce a bečí.",
-            "Její vlna se stříhá na pletené svetry."
+            "Je to bílé vlnaté mládě, které se drží blízko ovce.",
+            "Má měkkou vlnu a rádo poskakuje po louce.",
+            "Když vyroste, stane se z něj ovce s hustou vlnou."
           ],
-          "fact": "Ovce má vlnu, ze které se plete svetr.",
-          "correct": "To je ovce."
+          "fact": "Jehně je mládě ovce.",
+          "correct": "To je jehně."
         },
         {
-          "id": "kun",
-          "label": "kůň",
+          "id": "hribe",
+          "label": "hříbě",
           "kind": "podstatné jméno",
-          "lemma": "kůň",
-          "prompt": "Kde je kůň?",
+          "lemma": "hříbě",
+          "prompt": "Kde je hříbě?",
           "descriptions": [
-            "Je to velké zvíře se čtyřmi nohami a dlouhým ocasem.",
-            "Má hřívu a lidé se na něm učí jezdit.",
-            "Jí seno i oves a v sedle vozí jezdce."
+            "Je to mládě koně s dlouhými nohami a krátkou hřívou.",
+            "Ještě pije mléko od své mámy a učí se stát na nohou.",
+            "Je to hravé mládě, které se rodí skoro velké jako malý poník."
           ],
-          "fact": "Kůň jezdí pod sedlem a jí seno.",
-          "correct": "To je kůň."
+          "fact": "Hříbě je mládě koně.",
+          "correct": "To je hříbě."
         },
         {
-          "id": "koza",
-          "label": "koza",
+          "id": "kuzle",
+          "label": "kůzle",
           "kind": "podstatné jméno",
-          "lemma": "koza",
-          "prompt": "Kde je koza?",
+          "lemma": "kůzle",
+          "prompt": "Kde je kůzle?",
           "descriptions": [
-            "Je to zvíře s bradkou a rohy, které rádo skáče po kamenech.",
-            "Má krátkou srst a dává mléko.",
-            "Její mládě se jmenuje kůzle."
+            "Je to malé mládě s krátkou srstí, které rádo skáče po kamenech.",
+            "Má malé růžky a ještě pije mléko od kozy.",
+            "Je to hravé zvíře a brzy bude umět vylézt i na vysokou skálu."
           ],
-          "fact": "Koza dává mléko a ráda skáče.",
-          "correct": "To je koza."
+          "fact": "Kůzle je mládě kozy.",
+          "correct": "To je kůzle."
         },
         {
-          "id": "slepice",
-          "label": "slepice",
+          "id": "kure",
+          "label": "kuře",
           "kind": "podstatné jméno",
-          "lemma": "slepice",
-          "prompt": "Kde je slepice?",
+          "lemma": "kuře",
+          "prompt": "Kde je kuře?",
           "descriptions": [
-            "Je to domácí pták, který snáší vejce.",
-            "Má červený hřebínek a zobáček.",
-            "Kvoká a její mládě je kuře."
+            "Je to malé žluté mládě s jemným prachovým peřím.",
+            "Vylíhne se z vejce a hned hledá zrníčka.",
+            "Drží se blízko slepice a pípá."
           ],
-          "fact": "Slepice snáší vejce.",
-          "correct": "To je slepice."
+          "fact": "Kuře se vylíhne z vejce.",
+          "correct": "To je kuře."
         },
         {
-          "id": "kachna",
-          "label": "kachna",
+          "id": "kacatko",
+          "label": "káčátko",
           "kind": "podstatné jméno",
-          "lemma": "kachna",
-          "prompt": "Kde je kachna?",
+          "lemma": "káčátko",
+          "prompt": "Kde je káčátko?",
           "descriptions": [
-            "Je to vodní pták se širokým zobákem a plovacími blánami.",
-            "Plave po hladině a kejháká.",
-            "Její mládě se jmenuje káčátko."
+            "Je to malé žluté mládě se širokým zobáčkem.",
+            "Hned po vylíhnutí plave za svou mámou po rybníce.",
+            "Má krátké nohy s plovacími blánami a pípá."
           ],
-          "fact": "Kachna plave a má široký zobák.",
-          "correct": "To je kachna."
+          "fact": "Káčátko je mládě kachny.",
+          "correct": "To je káčátko."
         },
         {
           "id": "jablon",
@@ -253,19 +253,18 @@
           "correct": "To je železniční trať."
         },
         {
-          "id": "kolejnice",
-          "label": "kolejnice",
+          "id": "kamion",
+          "label": "kamion",
           "kind": "podstatné jméno",
-          "lemma": "kolejnice",
-          "prompt": "Kde jsou kolejnice?",
+          "lemma": "kamion",
+          "prompt": "Kde je kamion?",
           "descriptions": [
-            "Jsou to dva lesklé kovové pásy, po kterých jedou vlaky.",
-            "Leží na dřevěných pražcích a drží kola ve stopě.",
-            "V zatáčce se stáčejí spolu s cestou."
+            "Je to velké nákladní auto s dlouhým návěsem.",
+            "Veze těžký náklad po silnici z jednoho města do druhého.",
+            "Má velkou kabinu pro řidiče a mnoho kol."
           ],
-          "fact": "Po kolejnicích jezdí vlak.",
-          "correct": "To jsou kolejnice.",
-          "reveal": "Ne, hledali jsme jiný obrázek. Tady jsou kolejnice."
+          "fact": "Kamion veze těžký náklad po silnici.",
+          "correct": "To je kamion."
         },
         {
           "id": "troleje",
@@ -541,18 +540,18 @@
           "correct": "To je jeskyně."
         },
         {
-          "id": "hora",
-          "label": "hora",
+          "id": "sopka",
+          "label": "sopka",
           "kind": "podstatné jméno",
-          "lemma": "hora",
-          "prompt": "Kde je hora?",
+          "lemma": "sopka",
+          "prompt": "Kde je sopka?",
           "descriptions": [
-            "Je to vysoký vrchol, který se tyčí nad krajinou.",
-            "Na jejím vrcholu bývá zima a sníh i v létě.",
-            "Je vyšší a strmější než kopec."
+            "Je to kuželovitá vyvýšenina, z jejíhož vrcholu stoupá dým a někdy teče žhavá láva.",
+            "Uvnitř má komín, kterým se z podzemí dere horká pára a popel.",
+            "Když se probudí, z kráteru stoupá pára a po svahu teče láva."
           ],
-          "fact": "Hora je vysoký vrchol se sněhem.",
-          "correct": "To je hora."
+          "fact": "Sopka je hora s kráterem, ze kterého může téct láva.",
+          "correct": "To je sopka."
         },
         {
           "id": "ostrov",
@@ -701,18 +700,18 @@
       "name": "Doma a domácnost",
       "words": [
         {
-          "id": "postel",
-          "label": "postel",
+          "id": "radiator",
+          "label": "radiátor",
           "kind": "podstatné jméno",
-          "lemma": "postel",
-          "prompt": "Kde je postel?",
+          "lemma": "radiátor",
+          "prompt": "Kde je radiátor?",
           "descriptions": [
-            "Je to kus nábytku, na kterém se spí.",
-            "Má matraci a večer si na ni lehneš.",
-            "Stojí v ložnici a každou noc v ní spíš."
+            "Je to kovové topné těleso, které visí nízko na zdi.",
+            "Uvnitř proudí teplá voda a jeho žebra hřejí místnost.",
+            "V zimě je teplý na dotyk a suší se na něm mokré prádlo."
           ],
-          "fact": "V posteli se spí.",
-          "correct": "To je postel."
+          "fact": "Radiátor hřeje místnost v zimě.",
+          "correct": "To je radiátor."
         },
         {
           "id": "stul",
