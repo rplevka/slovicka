@@ -1,0 +1,15 @@
+{
+  "exceptions": [
+    {
+      "kind": "vulnerability",
+      "ecosystem": "PyPI",
+      "package": "pillow",
+      "version": "13.0.0",
+      "id": "CVE-2026-137940",
+      "severity": "MODERATE",
+      "owner": "rplevka",
+      "reason": "No fixed Pillow release is available yet. Pillow is used only by the build-time asset toolkit, not the runtime app, and the vulnerable ImageMath path is not used by the toolkit.",
+      "expires": "2027-03-31"
+    }
+  ]
+}

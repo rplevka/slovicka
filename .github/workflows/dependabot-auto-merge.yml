@@ -1,0 +1,72 @@
+name: Dependabot auto-merge
+
+on:
+  workflow_run:
+    workflows: ["CI"]
+    types: [completed]
+
+permissions: {}
+
+concurrency:
+  group: dependabot-automerge-${{ github.event.workflow_run.head_sha }}
+  cancel-in-progress: false
+
+jobs:
+  auto-merge:
+    if: >-
+      github.event.workflow_run.event == 'pull_request' &&
+      github.event.workflow_run.conclusion == 'success' &&
+      github.event.workflow_run.head_repository.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - name: Verify Dependabot pull request
+        id: verify
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          BASE_REF: ${{ github.event.repository.default_branch }}
+          HEAD_SHA: ${{ github.event.workflow_run.head_sha }}
+          PULL_REQUESTS: ${{ toJSON(github.event.workflow_run.pull_requests) }}
+        run: |
+          set -euo pipefail
+          PR_NUMBER=$(jq -r '.[0].number // empty' <<< "$PULL_REQUESTS")
+          if [ -z "$PR_NUMBER" ]; then
+            echo "No pull request associated with this workflow run."
+            exit 0
+          fi
+          PR=$(gh api "repos/$GITHUB_REPOSITORY/pulls/$PR_NUMBER")
+          STATE=$(jq -r '.state' <<< "$PR")
+          AUTHOR=$(jq -r '.user.login' <<< "$PR")
+          BASE=$(jq -r '.base.ref' <<< "$PR")
+          HEAD_REPO=$(jq -r '.head.repo.full_name' <<< "$PR")
+          HEAD=$(jq -r '.head.sha' <<< "$PR")
+          if [ "$STATE" != "open" ] || [ "$AUTHOR" != "dependabot[bot]" ] || [ "$BASE" != "$BASE_REF" ] || [ "$HEAD_REPO" != "$GITHUB_REPOSITORY" ] || [ "$HEAD" != "$HEAD_SHA" ]; then
+            echo "Pull request identity or immutable head no longer matches Dependabot on this repository."
+            exit 0
+          fi
+          COMMITS=$(gh api --paginate "repos/$GITHUB_REPOSITORY/pulls/$PR_NUMBER/commits?per_page=100")
+          if ! jq -e 'type == "array" and length == 1 and .[0].author.login == "dependabot[bot]"' <<< "$COMMITS" >/dev/null; then
+            echo "Pull request contains commits not authored solely by Dependabot."
+            exit 0
+          fi
+          FILES=$(gh api --paginate "repos/$GITHUB_REPOSITORY/pulls/$PR_NUMBER/files?per_page=100" --jq '.[].filename')
+          if grep -q '^\.github/workflows/' <<< "$FILES"; then
+            echo "Skipping auto-merge: pull request modifies workflow files and needs a manual merge." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          {
+            echo "merge=true"
+            echo "pr_number=$PR_NUMBER"
+          } >> "$GITHUB_OUTPUT"
+      - name: Enable auto-merge after required checks
+        if: steps.verify.outputs.merge == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PR_NUMBER: ${{ steps.verify.outputs.pr_number }}
+          HEAD_SHA: ${{ github.event.workflow_run.head_sha }}
+        run: |
+          set -euo pipefail
+          gh pr merge "$PR_NUMBER" --repo "$GITHUB_REPOSITORY" --auto --rebase --match-head-commit "$HEAD_SHA"

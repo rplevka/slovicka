@@ -20,10 +20,15 @@ dependencies = [
 
 [project.optional-dependencies]
 dev = [
+  "deptry>=0.25.1",
+  "pip-audit>=2.10.1",
   "pytest>=8.2",
   "respx>=0.21",
   "ruff>=0.5",
 ]
+
+[tool.uv]
+exclude-newer = "7 days"
 
 [project.scripts]
 assetgen = "assetgen.cli:cli"
@@ -34,6 +39,12 @@ packages = ["assetgen"]
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 pythonpath = ["."]
+
+[tool.deptry]
+extend_exclude = ["tests"]
+
+[tool.deptry.per_rule_ignores]
+DEP002 = ["deptry", "pip-audit", "pytest", "respx", "ruff"]
 
 [tool.ruff]
 line-length = 100
