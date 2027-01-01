@@ -27,6 +27,13 @@
       "hint": "Přírodní místa, počasí a rostliny.",
       "icon": "🌿",
       "content": "content/priroda.json"
+    },
+    {
+      "id": "doma",
+      "name": "Doma a domácnost",
+      "hint": "Nábytek, domácí spotřebiče a domácí práce.",
+      "icon": "🏠",
+      "content": "content/doma.json"
     }
   ]
 }

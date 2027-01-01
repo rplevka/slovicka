@@ -6,9 +6,11 @@
 
 Tento dokument zachycuje aktuální návrh kategorií a slov. Slova zatím nejsou jednotlivě finálně potvrzena.
 
-**Aktuální stav (1. 12. 2026):** Téma **Doprava a cestování** má odsouhlasená slova i obrázky a je integrované v aplikaci. Ostatní témata jsou zatím původní pracovní návrh.
+**Aktuální stav (1. 1. 2027):** Témata **Doprava a cestování**, **Protiklady**, **Příroda a počasí** a **Doma a domácnost** mají odsouhlasená slova i obrázky a jsou integrovaná v aplikaci. Ostatní témata jsou zatím původní pracovní návrh.
 
-## 1. Doma
+## 1. Doma a domácnost
+
+**Stav:** slova odsouhlasena 1. 1. 2027; plné texty v `docs/word-candidates/doma.json`.
 
 1. pohovka
 2. koberec
@@ -23,9 +25,9 @@ Tento dokument zachycuje aktuální návrh kategorií a slov. Slova zatím nejso
 11. zametat
 12. uklízet
 13. odpočívat
-14. pohodlný
-15. uklizený
-16. rozbitý
+14. pohodlné křeslo
+15. uklizený pokoj
+16. rozbitý hrneček
 
 ## 2. Jídlo a vaření
 

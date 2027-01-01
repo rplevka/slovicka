@@ -1,8 +1,8 @@
 # Slovíčka
 
-Initial version of the Czech vocabulary game for a 5–6-year-old native speaker. The app has four topics: **Farma**, **Doprava a cestování**, **Protiklady**, and **Příroda a počasí**, each 16 words on a 4×4 board.
+Initial version of the Czech vocabulary game for a 5–6-year-old native speaker. The app has five topics: **Farma**, **Doprava a cestování**, **Protiklady**, **Příroda a počasí**, and **Doma a domácnost**, each 16 words on a 4×4 board.
 
-The app is a static React PWA. It ships generated Czech speech (MP3, ElevenLabs **Kristýna** on `eleven_v4` for Farma, Doprava and Příroda; **Protiklady** currently uses the Azure **Vlasta** fallback) and hand-inked watercolor illustrations for all 64 words. **Protiklady** uses the approved clean-white botanical-lithograph technique; **Farma** and **Doprava** still use the earlier aged-paper set; **Příroda** uses a realistic natural-history watercolor set. Protiklady uses paired scenes with shared reference objects.
+The app is a static React PWA. It ships generated Czech speech (MP3, ElevenLabs **Kristýna** on `eleven_v4` for Farma, Doprava, Příroda and Doma; **Protiklady** currently uses the Azure **Vlasta** fallback) and hand-inked watercolor illustrations for all 80 words. **Protiklady** uses the approved clean-white botanical-lithograph technique; **Farma** and **Doprava** still use the earlier aged-paper set; **Příroda** uses a realistic natural-history watercolor set; **Doma** uses a warm home watercolor set on clean bright paper with no aged-paper treatment. Protiklady uses paired scenes with shared reference objects.
 
 ## Run
 
@@ -35,13 +35,14 @@ The Docker image is a multi-stage build: Node 24 builds the Vite app, nginx serv
 
 ## Current scope
 
-- Four topics: **Farma**, **Doprava a cestování**, **Protiklady**, and **Příroda a počasí**, each 16 words, 4×4 board.
+- Five topics: **Farma**, **Doprava a cestování**, **Protiklady**, **Příroda a počasí**, and **Doma a domácnost**, each 16 words, 4×4 board.
 - Development/test mode: add `?words=8` to the URL for the 8-word 4×2 slice.
 - Before each round, choose **Podle slova** or **Podle popisu** on the category intro.
 - **Podle slova** shows and speaks the target word (`Kde je traktor?`); the child taps the matching picture. The fact is played as a hint after the second miss.
 - **Podle popisu** hides the target word and plays a description instead. Every word has three descriptions; the first is the assignment and each miss plays the next one.
 - **Protiklady** uses the same two modes with one twist: the prompt names or describes one card, and the child must find its opposite. Example: “Najdi protiklad ke smutnému chlapci.” → tap `veselý kluk`. Both cards stay on the board. Word mode rotates four ways to ask (`Najdi protiklad k…`, `Který obrázek je opakem…?`, `Ukaž mi opačný obrázek k…`, `Co je protikladem…?`); description mode rotates three instructions (`Najdi protiklad.`, `Najdi opak.`, `Ukaž opačný obrázek.`). In description mode, every clue names the cue card's property (size, length, temperature, etc.) so it cannot be mistaken for its opposite.
 - **Příroda a počasí** mixes nouns, verb phrases, and adjective phrases. Verb phrases use a natural prompt and custom feedback: `prší` → “Kde prší?”, `fouká vítr` → “Kde fouká vítr?”, `roste květina`, `padá list`; adjective phrases are concrete: `mokrá tráva`, `studený sníh`.
+- **Doma a domácnost** mixes household nouns, verbs, and descriptive phrases: `zametat` → “Kde se zametá?”, `uklízet` → “Kde se uklízí?”, `odpočívat` → “Kde se odpočívá?”; adjective phrases are concrete: `pohodlné křeslo`, `uklizený pokoj`, `rozbitý hrneček`.
 - Three attempts per word, then reveal; no score, no timer. Every miss counts, including tapping the same card twice.
 - Feedback is varied: five praise phrases and four retry phrases, chosen at random. A miss never names the card the child tapped.
 - On a correct answer or reveal, the app shows the target word, speaks it, and plays its fact.
@@ -60,21 +61,24 @@ public/content/zemedelske-stroje.json
 public/content/doprava.json
 public/content/protiklady.json
 public/content/priroda.json
+public/content/doma.json
 public/assets/images/images-manifest.json
 public/assets/audio/tts-manifest.json
 public/assets/images/zemedelske-stroje/*.webp
 public/assets/images/doprava/*.webp
 public/assets/images/protiklady/*.webp
 public/assets/images/priroda/*.webp
+public/assets/images/doma/*.webp
 public/assets/audio/zemedelske-stroje/*.mp3
 public/assets/audio/doprava/*.mp3
 public/assets/audio/protiklady/*.mp3
 public/assets/audio/priroda/*.mp3
+public/assets/audio/doma/*.mp3
 public/assets/audio/categories/*.mp3
 public/assets/audio/ui/*.mp3
 ```
 
-The combined set is **526 unique audio clips**: Farma contributes 136 (111 topic clips + intro + 24 shared UI lines), Doprava contributes 113 (112 topic clips + intro), Protiklady contributes 164 (160 topic clips + intro + 3 instruction lines), and Příroda contributes 113 (112 topic clips + intro). The 24 base UI lines are shared between topics; Protiklady adds three instruction variants. The 112 word-mode `-prompt*.mp3` clips are included. `fact` is optional in the content and asset manifests; when it is absent, the pipeline skips `-fact` and the app goes straight from the final description to the correct/reveal feedback. Topic content is version 4 and every word has a `prompt`; Protiklady also has three `promptVariants` per word, and Příroda stores `kind` and `lemma` for its mixed word types.
+The combined set is **639 unique audio clips**: Farma contributes 136 (111 topic clips + intro + 24 shared UI lines), Doprava contributes 113 (112 topic clips + intro), Protiklady contributes 164 (160 topic clips + intro + 3 instruction lines), Příroda contributes 113 (112 topic clips + intro), and Doma contributes 113 (112 topic clips + intro). The 24 base UI lines are shared between topics; Protiklady adds three instruction variants. The 112 word-mode `-prompt*.mp3` clips are included. `fact` is optional in the content and asset manifests; when it is absent, the pipeline skips `-fact` and the app goes straight from the final description to the correct/reveal feedback. Topic content is version 4 and every word has a `prompt`; Protiklady also has three `promptVariants` per word, and Příroda and Doma store `kind` and `lemma` for their mixed word types.
 
 For a throwaway mock set, point the toolkit at a temp directory:
 
@@ -87,7 +91,7 @@ cd tools/assetgen
 
 Do not run the mock provider against `public/assets`: it replaces the committed speech and Recraft artwork with placeholder WAV/SVG files.
 
-Mock TTS writes short beep WAV placeholders. The shipped Farma, Doprava and Příroda sets use **ElevenLabs Kristýna** on `eleven_v4`:
+Mock TTS writes short beep WAV placeholders. The shipped Farma, Doprava, Příroda and Doma sets use **ElevenLabs Kristýna** on `eleven_v4`:
 
 ```dotenv
 TTS_PROVIDER=elevenlabs
@@ -141,7 +145,7 @@ For the Azure fallback, use `--provider azure --voice cs-CZ-VlastaNeural` with t
 
 ## Docker and Portainer
 
-The card art uses hand-inked watercolor illustration. Protiklady uses the approved clean-white botanical-lithograph style; Farma and Doprava use the earlier aged-paper encyclopedia set; Příroda uses a realistic natural-history watercolor set generated with Recraft `nano_banana_3`. Images are square; a small ground or context patch is allowed, and a subtle modern manufacturer badge is allowed where appropriate. The style prompt, review checklist, and retired-style notes live in `tools/assetgen/style/`; the current recipe is recorded in `tools/assetgen/style/recraft-style.json`.
+The card art uses hand-inked watercolor illustration. Protiklady uses the approved clean-white botanical-lithograph style; Farma and Doprava use the earlier aged-paper encyclopedia set; Příroda uses a realistic natural-history watercolor set generated with Recraft `nano_banana_3`; Doma uses a warm home watercolor set on clean bright paper (no aged paper) generated with Recraft `nano_banana_3`. Images are square; a small ground or context patch is allowed, and a subtle modern manufacturer badge is allowed where appropriate. The style prompt, review checklist, and retired-style notes live in `tools/assetgen/style/`; the current recipes are recorded in `tools/assetgen/style/recraft-style.json` and `tools/assetgen/style/doma-style.json`.
 
 The app is a static PWA. The production container is nginx serving the Vite `dist`; there is no database and no volume.
 
