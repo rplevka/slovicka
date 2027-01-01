@@ -688,6 +688,15 @@ button:focus-visible {
   animation: glow 1s ease-in-out infinite alternate;
 }
 
+.card.is-leaving {
+  opacity: 0;
+  transform: scale(0.96);
+  transition:
+    opacity 0.3s ease,
+    transform 0.3s ease;
+  pointer-events: none;
+}
+
 .card-label {
   position: absolute;
   top: 50%;
