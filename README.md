@@ -1,8 +1,8 @@
 # Slovíčka
 
-Initial version of the Czech vocabulary game for a 5–6-year-old native speaker. The app has six topics: **Farma**, **Doprava a cestování**, **Protiklady**, **Příroda a počasí**, **Doma a domácnost**, and **Jídlo a vaření**, each 16 words on a 4×4 board.
+Initial version of the Czech vocabulary game for a 5–6-year-old native speaker. The app has seven topics: **Farma**, **Doprava a cestování**, **Protiklady**, **Příroda a počasí**, **Doma a domácnost**, **Jídlo a vaření**, and **Oblečení a oblékání**, each 16 words on a 4×4 board.
 
-The app is a static React PWA. It ships generated Czech speech (MP3, ElevenLabs **Kristýna** on `eleven_v4` for Farma, Doprava, Příroda and Doma; **Protiklady** and **Jídlo** currently use the Azure **Vlasta** fallback — Jídlo is pending regeneration with Kristýna after the ElevenLabs quota resets on 2027-01-30) and hand-inked watercolor illustrations for all 96 words. **Protiklady** uses the approved clean-white botanical-lithograph technique; **Farma** and **Doprava** still use the earlier aged-paper set; **Příroda** uses a realistic natural-history watercolor set; **Doma** uses a warm home watercolor set on clean bright paper with no aged-paper treatment; **Jídlo** uses a warm kitchen/food watercolor set on clean bright paper. Protiklady uses paired scenes with shared reference objects.
+The app is a static React PWA. It ships generated Czech speech (MP3, ElevenLabs **Kristýna** on `eleven_v4` for Farma, Doprava, Příroda and Doma; **Protiklady**, **Jídlo**, and **Oblečení a oblékání** currently use the Azure **Vlasta** fallback — Jídlo is pending regeneration with Kristýna after the ElevenLabs quota resets on 2027-01-30, and Oblečení waits for available MCP credits) and hand-inked watercolor illustrations for all 112 words. **Protiklady** uses the approved clean-white botanical-lithograph technique; **Farma** and **Doprava** still use the earlier aged-paper set; **Příroda** uses a realistic natural-history watercolor set; **Doma** uses a warm home watercolor set on clean bright paper with no aged-paper treatment; **Jídlo** uses a warm kitchen/food watercolor set on clean bright paper; **Oblečení a oblékání** uses a clean bright paper contemporary clothing watercolor set. Protiklady uses paired scenes with shared reference objects.
 
 ## Run
 
@@ -35,7 +35,7 @@ The Docker image is a multi-stage build: Node 24 builds the Vite app, nginx serv
 
 ## Current scope
 
-- Six topics: **Farma**, **Doprava a cestování**, **Protiklady**, **Příroda a počasí**, **Doma a domácnost**, and **Jídlo a vaření**, each currently 16 words.
+- Seven topics: **Farma**, **Doprava a cestování**, **Protiklady**, **Příroda a počasí**, **Doma a domácnost**, **Jídlo a vaření**, and **Oblečení a oblékání**, each currently 16 words.
 - **Each round draws 10 random cards** from the topic pool by default. The pre-game **Nastavení** panel on the topic intro lets you choose 8, 10, 12, or 16 cards per round, hide solved cards, or keep solved cards in full color. Progress dots show green for correct and red for revealed answers. Goal: extend each topic set beyond 16 words so random rounds have more variety.
 - Development/test mode: add `?words=8` to the URL for the 8-word 4×2 slice.
 - Before each round, choose **Podle slova** or **Podle popisu** on the category intro.
@@ -45,6 +45,7 @@ The Docker image is a multi-stage build: Node 24 builds the Vite app, nginx serv
 - **Příroda a počasí** mixes nouns, verb phrases, and adjective phrases. Verb phrases use a natural prompt and custom feedback: `prší` → “Kde prší?”, `fouká vítr` → “Kde fouká vítr?”, `roste květina`, `padá list`; adjective phrases are concrete: `mokrá tráva`, `studený sníh`.
 - **Doma a domácnost** mixes household nouns, verbs, and descriptive phrases: `zametání` → “Kde se zametá?”, `uklízet` → “Kde se uklízí?”, `odpočinek` → “Kde si dáš odpočinek?”; adjective phrases are concrete: `pohodlné křeslo`, `uklizený pokoj`, `rozbitý hrneček`.
 - **Jídlo a vaření** mixes food and kitchen nouns, cooking verbs, and descriptive phrases: `vařit` → “Kde se vaří?”, `smažit` → “Kde se smaží?”, `péct` → “Kde se peče?”, `krájet` → “Kde se krájí?”; adjective phrases are concrete: `sladký med`, `kyselý citron`.
+- **Oblečení a oblékání** mixes clothing nouns, verbs, and descriptive phrases: `oblékat` → “Kde se obléká?”, `zapínat` → “Kde se zapíná?”, `zavazovat` → “Kde se zavazuje?”, `svlékat` → “Kde se svléká?”; adjective phrases are concrete: `pruhované tričko`, `mokrá bunda`.
 - Three attempts per word, then reveal; no score, no timer. Every miss counts, including tapping the same card twice.
 - Feedback is varied: five praise phrases and four retry phrases, chosen at random. A miss never names the card the child tapped.
 - On a correct answer or reveal, the app shows the target word, speaks it, and plays its fact.
@@ -65,6 +66,7 @@ public/content/protiklady.json
 public/content/priroda.json
 public/content/doma.json
 public/content/jidlo.json
+public/content/obleceni.json
 public/assets/images/images-manifest.json
 public/assets/audio/tts-manifest.json
 public/assets/images/zemedelske-stroje/*.webp
@@ -73,17 +75,19 @@ public/assets/images/protiklady/*.webp
 public/assets/images/priroda/*.webp
 public/assets/images/doma/*.webp
 public/assets/images/jidlo/*.webp
+public/assets/images/obleceni/*.webp
 public/assets/audio/zemedelske-stroje/*.mp3
 public/assets/audio/doprava/*.mp3
 public/assets/audio/protiklady/*.mp3
 public/assets/audio/priroda/*.mp3
 public/assets/audio/doma/*.mp3
 public/assets/audio/jidlo/*.mp3
+public/assets/audio/obleceni/*.mp3
 public/assets/audio/categories/*.mp3
 public/assets/audio/ui/*.mp3
 ```
 
-The combined set is **752 unique audio clips**: Farma contributes 136 (111 topic clips + intro + 24 shared UI lines), Doprava contributes 113 (112 topic clips + intro), Protiklady contributes 164 (160 topic clips + intro + 3 instruction lines), Příroda contributes 113 (112 topic clips + intro), Doma contributes 113 (112 topic clips + intro), and Jídlo contributes 113 (112 topic clips + intro). The 24 base UI lines are shared between topics; Protiklady adds three instruction variants. The 112 word-mode `-prompt*.mp3` clips are included. `fact` is optional in the content and asset manifests; when it is absent, the pipeline skips `-fact` and the app goes straight from the final description to the correct/reveal feedback. Topic content is version 4 and every word has a `prompt`; Protiklady also has three `promptVariants` per word, and Příroda, Doma, and Jídlo store `kind` and `lemma` for their mixed word types.
+The combined set is **865 unique audio clips**: Farma contributes 136 (111 topic clips + intro + 24 shared UI lines), Doprava contributes 113 (112 topic clips + intro), Protiklady contributes 164 (160 topic clips + intro + 3 instruction lines), Příroda contributes 113 (112 topic clips + intro), Doma contributes 113 (112 topic clips + intro), Jídlo contributes 113 (112 topic clips + intro), and Oblečení contributes 113 (112 topic clips + intro). The 24 base UI lines are shared between topics; Protiklady adds three instruction variants. The 160 word-mode `-prompt*.mp3` clips are included. `fact` is optional in the content and asset manifests; when it is absent, the pipeline skips `-fact` and the app goes straight from the final description to the correct/reveal feedback. Topic content is version 4 and every word has a `prompt`; Protiklady also has three `promptVariants` per word, and Příroda, Doma, Jídlo, and Oblečení store `kind` and `lemma` for their mixed word types.
 
 For a throwaway mock set, point the toolkit at a temp directory:
 
@@ -110,7 +114,7 @@ ELEVENLABS_SIMILARITY_BOOST=0.75
 ELEVENLABS_USE_SPEAKER_BOOST=true
 ```
 
-`ELEVENLABS_STYLE` and `ELEVENLABS_SPEED` are optional; `eleven_v4` does not support speed. The provider sends plain text (no SSML) and does not trim silence. The direct ElevenLabs API on the **free plan** rejects library voices with HTTP 402, so the Farma/Doprava set was generated through the ElevenLabs MCP; regenerating it through the API needs a paid plan or the MCP route. The **Protiklady** clips currently use Azure Vlasta because the direct API returned 402 and the MCP free tier had too few characters left; the expanded Protiklady set now needs roughly 6,800 characters, so it waits for the MCP reset or a paid plan.
+`ELEVENLABS_STYLE` and `ELEVENLABS_SPEED` are optional; `eleven_v4` does not support speed. The provider sends plain text (no SSML) and does not trim silence. The direct ElevenLabs API on the **free plan** rejects library voices with HTTP 402, so the Farma/Doprava set was generated through the ElevenLabs MCP; regenerating it through the API needs a paid plan or the MCP route. The **Protiklady**, **Jídlo**, and **Oblečení** clips currently use Azure Vlasta because the direct API returned 402 and the MCP free tier had too few characters left; Protiklady needs roughly 6,800 characters and Oblečení roughly 4,150 characters, so they wait for available MCP credits or a paid plan.
 
 Azure Vlasta remains the fallback voice:
 
@@ -146,11 +150,11 @@ cd tools/assetgen
   --force --concurrency 1
 ```
 
-For the Azure fallback, use `--provider azure --voice cs-CZ-VlastaNeural` with the Azure settings above. The Azure F0 tier rate-limits around 20 requests per minute and the client honors `Retry-After`. The app reads the manifests, so file formats can change from WAV/SVG to MP3/WebP without app changes. Protiklady is the current Azure fallback topic; Jídlo was also generated temporarily with Azure Vlasta on 2027-01-01 while the ElevenLabs free quota is exhausted. Pending task: after the ElevenLabs MCP free quota resets on 2027-01-30, regenerate all 113 Jídlo clips with Kristýna through the MCP, update the manifest, and re-verify. Do not use the direct ElevenLabs API key on the free plan.
+For the Azure fallback, use `--provider azure --voice cs-CZ-VlastaNeural` with the Azure settings above. The Azure F0 tier rate-limits around 20 requests per minute and the client honors `Retry-After`. The app reads the manifests, so file formats can change from WAV/SVG to MP3/WebP without app changes. Protiklady, Jídlo, and Oblečení are the current Azure fallback topics. Pending task: after ElevenLabs MCP credits are available (Jídlo waits for the free quota reset on 2027-01-30), regenerate the Jídlo and Oblečení clips with Kristýna through the MCP, update the manifest, and re-verify. Do not use the direct ElevenLabs API key on the free plan.
 
 ## Docker and Portainer
 
-The card art uses hand-inked watercolor illustration. Protiklady uses the approved clean-white botanical-lithograph style; Farma and Doprava use the earlier aged-paper encyclopedia set; Příroda uses a realistic natural-history watercolor set generated with Recraft `nano_banana_3`; Doma uses a warm home watercolor set on clean bright paper (no aged paper) generated with Recraft `nano_banana_3`; Jídlo uses a warm kitchen/food watercolor set on clean bright paper generated with Recraft `nano_banana_3`. Images are square; a small ground or context patch is allowed, and a subtle modern manufacturer badge is allowed where appropriate. The style prompt, review checklist, and retired-style notes live in `tools/assetgen/style/`; the current recipes are recorded in `tools/assetgen/style/recraft-style.json`, `tools/assetgen/style/doma-style.json`, and `tools/assetgen/style/jidlo-style.json`.
+The card art uses hand-inked watercolor illustration. Protiklady uses the approved clean-white botanical-lithograph style; Farma and Doprava use the earlier aged-paper encyclopedia set; Příroda uses a realistic natural-history watercolor set generated with Recraft `nano_banana_3`; Doma uses a warm home watercolor set on clean bright paper (no aged paper) generated with Recraft `nano_banana_3`; Jídlo uses a warm kitchen/food watercolor set on clean bright paper generated with Recraft `nano_banana_3`; Oblečení uses a clean bright paper contemporary clothing watercolor set generated with Recraft V4.1 raster. Images are square; a small ground or context patch is allowed, and a subtle modern manufacturer badge is allowed where appropriate. The style prompt, review checklist, and retired-style notes live in `tools/assetgen/style/`; the current recipes are recorded in `tools/assetgen/style/recraft-style.json`, `tools/assetgen/style/doma-style.json`, `tools/assetgen/style/jidlo-style.json`, and `tools/assetgen/style/obleceni-style.json`.
 
 The app is a static PWA. The production container is nginx serving the Vite `dist`; there is no database and no volume.
 
@@ -256,5 +260,5 @@ A parent-enabled online "AI coach" can be a later experiment, not the default ex
 2. Review the generated illustrations with the child; replace any subject that is unclear at card size.
 3. Decide whether 16 words on 4×4 is comfortable for the child; the 8-word 4×2 slice remains a test mode.
 4. Add the remaining topics.
-5. Regenerate Protiklady through ElevenLabs MCP after the Dec 30 quota reset; keep the direct API out of it.
+5. Regenerate Protiklady, Jídlo, and Oblečení through ElevenLabs MCP when credits are available; keep the direct API out of it.
 5. Test the PWA install and offline mode on the target tablet.

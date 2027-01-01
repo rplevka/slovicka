@@ -1,0 +1,1 @@
+Zip se vytahuje jezdcem nahoru, až se strany spojí.
