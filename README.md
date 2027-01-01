@@ -35,7 +35,8 @@ The Docker image is a multi-stage build: Node 24 builds the Vite app, nginx serv
 
 ## Current scope
 
-- Six topics: **Farma**, **Doprava a cestování**, **Protiklady**, **Příroda a počasí**, **Doma a domácnost**, and **Jídlo a vaření**, each 16 words, 4×4 board.
+- Six topics: **Farma**, **Doprava a cestování**, **Protiklady**, **Příroda a počasí**, **Doma a domácnost**, and **Jídlo a vaření**, each currently 16 words.
+- **Each round draws 10 random cards** from the topic pool by default. The pre-game **Nastavení** panel on the topic intro lets you choose 8, 10, 12, or 16 cards per round, hide solved cards, or keep solved cards in full color. Progress dots show green for correct and red for revealed answers. Goal: extend each topic set beyond 16 words so random rounds have more variety.
 - Development/test mode: add `?words=8` to the URL for the 8-word 4×2 slice.
 - Before each round, choose **Podle slova** or **Podle popisu** on the category intro.
 - **Podle slova** shows and speaks the target word (`Kde je traktor?`); the child taps the matching picture. The fact is played as a hint after the second miss.

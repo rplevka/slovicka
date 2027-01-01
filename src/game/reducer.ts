@@ -1,3 +1,4 @@
+import { DEFAULT_SETTINGS } from './settings';
 import { shuffle } from './shuffle';
 import type { Word } from './types';
 
@@ -18,7 +19,9 @@ export type GameMode = 'word' | 'description';
 export interface GameState {
   phase: Phase;
   mode: GameMode | null;
+  pool: Word[];
   words: Word[];
+  cardsPerRound: number;
   board: string[];
   order: string[];
   orderIndex: number;
@@ -35,7 +38,7 @@ export type GameAction =
   | { type: 'LOAD_WORDS'; words: Word[] }
   | { type: 'START' }
   | { type: 'OPEN_CATEGORY' }
-  | { type: 'BEGIN_ROUND'; mode: GameMode }
+  | { type: 'BEGIN_ROUND'; mode: GameMode; cardsPerRound?: number }
   | { type: 'SELECT_WORD'; id: string }
   | { type: 'ADVANCE' }
   | { type: 'RETRY' }
@@ -48,7 +51,9 @@ export function createInitialState(words: Word[] = []): GameState {
   return {
     phase: 'welcome',
     mode: null,
+    pool: words,
     words,
+    cardsPerRound: DEFAULT_SETTINGS.cardsPerRound,
     board: [],
     order: [],
     orderIndex: 0,
@@ -71,7 +76,7 @@ export function gameReducer(state: GameState, action: GameAction): GameState {
     case 'OPEN_CATEGORY':
       return { ...state, phase: 'intro', mode: null };
     case 'BEGIN_ROUND':
-      return beginRound(state, action.mode);
+      return beginRound(state, action.mode, action.cardsPerRound);
     case 'SELECT_WORD':
       return selectWord(state, action.id);
     case 'ADVANCE':
@@ -84,12 +89,13 @@ export function gameReducer(state: GameState, action: GameAction): GameState {
         feedbackReason: null,
       };
     case 'RESTART':
-      return beginRound(state, state.mode ?? 'description');
+      return beginRound(state, state.mode ?? 'description', state.cardsPerRound);
     case 'GO_MENU':
       return {
         ...state,
         phase: 'menu',
         mode: null,
+        words: state.pool,
         board: [],
         order: [],
         orderIndex: 0,
@@ -106,15 +112,49 @@ export function gameReducer(state: GameState, action: GameAction): GameState {
   }
 }
 
-function beginRound(state: GameState, mode: GameMode): GameState {
-  if (state.words.length === 0) return state;
-  const ids = state.words.map((word) => word.id);
+function selectRoundWords(pool: Word[], cardsPerRound: number): Word[] {
+  if (pool.length === 0) return [];
+  const count = Math.max(1, Math.min(cardsPerRound, pool.length));
+  const hasOpposites = pool.some((word) => word.oppositeId);
+  if (!hasOpposites) return shuffle(pool).slice(0, count);
+
+  const byId = new Map(pool.map((word) => [word.id, word]));
+  const pairs: Array<[Word, Word]> = [];
+  const used = new Set<string>();
+  for (const word of pool) {
+    if (used.has(word.id)) continue;
+    const opposite = word.oppositeId ? byId.get(word.oppositeId) : undefined;
+    if (opposite && opposite.oppositeId === word.id) {
+      pairs.push([word, opposite]);
+      used.add(word.id);
+      used.add(opposite.id);
+    } else {
+      used.add(word.id);
+    }
+  }
+  const pairCount = Math.min(Math.floor(count / 2), pairs.length);
+  return shuffle(pairs)
+    .slice(0, pairCount)
+    .flat();
+}
+
+function beginRound(
+  state: GameState,
+  mode: GameMode,
+  cardsPerRound = state.cardsPerRound,
+): GameState {
+  const pool = state.pool.length > 0 ? state.pool : state.words;
+  const selected = selectRoundWords(pool, cardsPerRound);
+  if (selected.length === 0) return state;
+  const ids = selected.map((word) => word.id);
   const board = shuffle(ids);
   const order = shuffle(ids);
   return {
     ...state,
     phase: 'playing',
     mode,
+    words: selected,
+    cardsPerRound,
     board,
     order,
     orderIndex: 0,

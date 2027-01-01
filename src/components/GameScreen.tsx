@@ -1,3 +1,4 @@
+import type { GameSettings } from '../game/settings';
 import type { GameContent, Word } from '../game/types';
 
 import type { GameState } from '../game/reducer';
@@ -7,6 +8,7 @@ import { MuteButton } from './MuteButton';
 interface GameScreenProps {
   content: GameContent;
   state: GameState;
+  settings: GameSettings;
   onSelect: (id: string) => void;
   onReplay: () => void;
   onQuit: () => void;
@@ -17,6 +19,7 @@ interface GameScreenProps {
 export function GameScreen({
   content,
   state,
+  settings,
   onSelect,
   onReplay,
   onQuit,
@@ -27,7 +30,8 @@ export function GameScreen({
   const activeWord = state.activeId ? wordById.get(state.activeId) : undefined;
   const boardWords = state.board
     .map((id) => wordById.get(id))
-    .filter((word): word is Word => Boolean(word));
+    .filter((word): word is Word => Boolean(word))
+    .filter((word) => !(settings.hideSolved && state.solved.includes(word.id)));
 
   const isOppositeMode = Boolean(activeWord?.oppositeId);
   const clueWord = activeWord?.oppositeId
@@ -106,19 +110,24 @@ export function GameScreen({
         </div>
       </div>
 
-      <div className={`board ${state.phase !== 'playing' ? 'is-locked' : ''}`}>
+      <div
+        className={`board ${state.phase !== 'playing' ? 'is-locked' : ''}`}
+        data-count={state.words.length}
+      >
         {boardWords.map((word, index) => {
           const isSolved = state.solved.includes(word.id);
           const isCorrect = state.phase === 'correct' && state.feedbackWordId === word.id;
           const isWrong = state.phase === 'wrong' && state.feedbackWordId === word.id;
           const isReveal = state.phase === 'revealing' && state.feedbackWordId === word.id;
           const isRevealed = isSolved || isCorrect || isReveal;
+          const isKeepColor = settings.keepSolvedColor && isRevealed;
           const classes = [
             'card',
             isSolved ? 'is-solved' : '',
             isCorrect ? 'is-correct' : '',
             isWrong ? 'is-wrong' : '',
             isReveal ? 'is-reveal' : '',
+            isKeepColor ? 'is-keep-color' : '',
           ]
             .filter(Boolean)
             .join(' ');
