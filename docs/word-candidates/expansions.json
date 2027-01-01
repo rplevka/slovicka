@@ -700,18 +700,18 @@
       "name": "Doma a domácnost",
       "words": [
         {
-          "id": "postel",
-          "label": "postel",
+          "id": "radiator",
+          "label": "radiátor",
           "kind": "podstatné jméno",
-          "lemma": "postel",
-          "prompt": "Kde je postel?",
+          "lemma": "radiátor",
+          "prompt": "Kde je radiátor?",
           "descriptions": [
-            "Je to kus nábytku, na kterém se spí.",
-            "Má matraci a večer si na ni lehneš.",
-            "Stojí v ložnici a každou noc v ní spíš."
+            "Je to kovové topné těleso, které visí nízko na zdi.",
+            "Uvnitř proudí teplá voda a jeho žebra hřejí místnost.",
+            "V zimě je teplý na dotyk a suší se na něm mokré prádlo."
           ],
-          "fact": "V posteli se spí.",
-          "correct": "To je postel."
+          "fact": "Radiátor hřeje místnost v zimě.",
+          "correct": "To je radiátor."
         },
         {
           "id": "stul",
