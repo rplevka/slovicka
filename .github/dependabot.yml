@@ -80,10 +80,15 @@ updates:
       default-days: 7
     open-pull-requests-limit: 5
     groups:
-      docker-images:
+      docker-major:
         applies-to: version-updates
-        patterns:
-          - "*"
+        update-types:
+          - "major"
+      docker-routine:
+        applies-to: version-updates
+        update-types:
+          - "minor"
+          - "patch"
 
   - package-ecosystem: "docker-compose"
     directory: "/"
@@ -98,7 +103,12 @@ updates:
     ignore:
       - dependency-name: "ghcr.io/rplevka/slovicka"
     groups:
-      compose-images:
+      compose-major:
         applies-to: version-updates
-        patterns:
-          - "*"
+        update-types:
+          - "major"
+      compose-routine:
+        applies-to: version-updates
+        update-types:
+          - "minor"
+          - "patch"
