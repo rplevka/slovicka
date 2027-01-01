@@ -13,6 +13,10 @@ updates:
       semver-minor-days: 7
       semver-patch-days: 7
     open-pull-requests-limit: 5
+    ignore:
+      - dependency-name: "typescript"
+        update-types:
+          - "version-update:semver-major"
     groups:
       npm-minor-patch:
         applies-to: version-updates
