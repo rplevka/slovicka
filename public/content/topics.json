@@ -39,6 +39,14 @@
       "icon": "🏠",
       "content": "content/doma.json",
       "sampleImage": "pohovka"
+    },
+    {
+      "id": "jidlo",
+      "name": "Jídlo a vaření",
+      "hint": "Potraviny, kuchyňské náčiní a vaření.",
+      "icon": "🍳",
+      "content": "content/jidlo.json",
+      "sampleImage": "polevka"
     }
   ]
 }

@@ -1,0 +1,518 @@
+{
+  "version": 4,
+  "category": {
+    "id": "jidlo",
+    "name": "Jídlo a vaření",
+    "intro": "Jídlo! Co dobrého uvaříme?",
+    "icon": "food"
+  },
+  "revealTemplate": "Ne, hledali jsme jiný obrázek. Tady je {{label}}.",
+  "correctTemplate": "To je {{label}}.",
+  "words": [
+    {
+      "id": "mrkev",
+      "label": "mrkev",
+      "kind": "podstatné jméno",
+      "lemma": "mrkev",
+      "prompt": "Kde je mrkev?",
+      "descriptions": [
+        "Je to dlouhá oranžová zelenina, která roste pod zemí.",
+        "Má zelenou nať a křupavý kořen.",
+        "Králíci ji mají moc rádi a lidé ji jedí syrovou i vařenou."
+      ],
+      "fact": "Mrkev je oranžová zelenina, kterou mají rádi králíci.",
+      "correct": "To je mrkev.",
+      "note": "Zůstává z návrhu.",
+      "imageIdea": "Svazek čerstvých oranžových mrkví se zelenými natěmi na světlém dřevěném stole, bez jiné zeleniny.",
+      "subject": "a bunch of fresh orange carrots with green leafy tops lying on a light wooden table, three-quarter view, complete uncropped, no other vegetables, no people, no text",
+      "composition": "the bunch of carrots is the hero, fills about 70% of the frame, small table context",
+      "visualConflicts": [
+        "paprika",
+        "rohlík",
+        "polévka"
+      ],
+      "placeholderIcon": "🥕",
+      "placeholderColor": "#E58B3A"
+    },
+    {
+      "id": "paprika",
+      "label": "paprika",
+      "kind": "podstatné jméno",
+      "lemma": "paprika",
+      "prompt": "Kde je paprika?",
+      "descriptions": [
+        "Je to barevná zelenina ve tvaru zvonku.",
+        "Bývá červená, žlutá nebo zelená a uvnitř má semínka.",
+        "Přidává se do salátu nebo se plní nádivkou."
+      ],
+      "fact": "Paprika je barevná zelenina, která uvnitř ukrývá semínka.",
+      "correct": "To je paprika.",
+      "note": "Zůstává z návrhu; celá zelenina, ne mleté koření.",
+      "imageIdea": "Celé červené a žluté papriky na světlém stole, jedna rozpůlená ukazuje semínka; žádný mletý koření.",
+      "subject": "whole fresh red and yellow bell peppers on a light wooden table, glossy vegetable skins, one whole and one cut half showing seeds, three-quarter view, complete uncropped, no ground spice powder, no other vegetables, no people, no text",
+      "composition": "the bell peppers are the hero, fills about 70% of the frame",
+      "visualConflicts": [
+        "mrkev",
+        "sýr",
+        "polévka"
+      ],
+      "placeholderIcon": "🫑",
+      "placeholderColor": "#D9533F"
+    },
+    {
+      "id": "jahoda",
+      "label": "jahoda",
+      "kind": "podstatné jméno",
+      "lemma": "jahoda",
+      "prompt": "Kde je jahoda?",
+      "descriptions": [
+        "Je to malé červené ovoce se zelenými lístky nahoře.",
+        "Má šťavnatou dužinu a na povrchu drobná zrnka.",
+        "Roste nízko u země na záhoně a lidé z ní dělají džem nebo koláč."
+      ],
+      "fact": "Jahoda je červené ovoce se semínky na povrchu.",
+      "correct": "To je jahoda.",
+      "note": "Zůstává z návrhu.",
+      "imageIdea": "Čerstvé červené jahody se zelenými lístky na světlém stole, jedna rozpůlená ukazuje šťavnatou dužinu.",
+      "subject": "fresh ripe red strawberries with green leafy tops on a light table, one strawberry cut in half showing juicy flesh, three-quarter view, complete uncropped, no other fruit, no bowl, no people, no text",
+      "composition": "the strawberries are the hero, fills about 70% of the frame",
+      "visualConflicts": [
+        "borůvka",
+        "paprika",
+        "rohlík"
+      ],
+      "placeholderIcon": "🍓",
+      "placeholderColor": "#D94B52"
+    },
+    {
+      "id": "boruvka",
+      "label": "borůvka",
+      "kind": "podstatné jméno",
+      "lemma": "borůvka",
+      "prompt": "Kde je borůvka?",
+      "descriptions": [
+        "Je to malá tmavě modrá bobulka s jemným ojíněním.",
+        "Roste v lese na nízkém keříku a uvnitř má drobná semínka.",
+        "Má tmavě fialovou šťávu, která obarví prsty i jazyk."
+      ],
+      "fact": "Borůvka je malá tmavě modrá lesní bobulka.",
+      "correct": "To je borůvka.",
+      "note": "Zůstává z návrhu.",
+      "imageIdea": "Hrst tmavě modrých borůvek s několika zelenými lístky na světlém stole, detail; žádné jiné ovoce.",
+      "subject": "a close-up pile of dark blue blueberries with a few small green leaves on a light surface, natural bloom on the berries, one berry in focus, three-quarter view, no other fruit, no bowl, no people, no text",
+      "composition": "the blueberries are the hero, macro close-up, fills about 70% of the frame",
+      "visualConflicts": [
+        "jahoda",
+        "paprika",
+        "jogurt"
+      ],
+      "placeholderIcon": "🫐",
+      "placeholderColor": "#4B5B9A"
+    },
+    {
+      "id": "rohlik",
+      "label": "rohlík",
+      "kind": "podstatné jméno",
+      "lemma": "rohlík",
+      "prompt": "Kde je rohlík?",
+      "descriptions": [
+        "Je to pečivo z mouky, které má tvar protáhlého rožku.",
+        "Má zlatavou kůrku a měkkou bílou střídku.",
+        "K snídani se namaže máslem nebo se sní s šunkou a sýrem."
+      ],
+      "fact": "Rohlík je protáhlé pečivo se zlatavou kůrkou.",
+      "correct": "To je rohlík.",
+      "note": "Zůstává z návrhu.",
+      "imageIdea": "Jeden nebo dva české rohlíky se zlatavou kůrkou na světlém stole, bez jiného pečiva.",
+      "subject": "a fresh Czech bread roll (rohlík) with a golden crust and tapered ends on a light table surface, one whole roll and one torn open showing soft white crumb, three-quarter view, complete uncropped, no other bread, no butter, no people, no text",
+      "composition": "the bread roll is the hero, fills about 70% of the frame",
+      "visualConflicts": [
+        "sýr",
+        "jogurt",
+        "polévka"
+      ],
+      "placeholderIcon": "🥖",
+      "placeholderColor": "#D9A05B"
+    },
+    {
+      "id": "syr",
+      "label": "sýr",
+      "kind": "podstatné jméno",
+      "lemma": "sýr",
+      "prompt": "Kde je sýr?",
+      "descriptions": [
+        "Je to mléčný výrobek, který bývá žlutý nebo bílý.",
+        "Často má v sobě díry a dá se ukrojit na plátky.",
+        "Chutná ostře nebo jemně a přidává se na chleba i do sendviče."
+      ],
+      "fact": "Sýr se vyrábí z mléka.",
+      "correct": "To je sýr.",
+      "note": "Zůstává z návrhu.",
+      "imageIdea": "Klín žlutého sýra s dírami na dřevěném prkénku, bez jiných potravin.",
+      "subject": "a wedge of yellow cheese with round holes on a small wooden board, one wedge and a couple of slices, three-quarter view, complete uncropped, no other food, no bread, no people, no text",
+      "composition": "the cheese wedge is the hero, fills about 70% of the frame",
+      "visualConflicts": [
+        "rohlík",
+        "jogurt",
+        "pánev"
+      ],
+      "placeholderIcon": "🧀",
+      "placeholderColor": "#E3B64A"
+    },
+    {
+      "id": "jogurt",
+      "label": "jogurt",
+      "kind": "podstatné jméno",
+      "lemma": "jogurt",
+      "prompt": "Kde je jogurt?",
+      "descriptions": [
+        "Je to bílá krémová potravina, která se dělá z mléka.",
+        "Prodává se v kelímku a jí se lžičkou.",
+        "Bývá čerstvý, chladný a někdy se do něj přidá ovoce."
+      ],
+      "fact": "Jogurt je krémový mléčný výrobek.",
+      "correct": "To je jogurt.",
+      "note": "Zůstává z návrhu.",
+      "imageIdea": "Otevřený bílý kelímek jogurtu s lžičkou na světlém stole, hladký bílý povrch; žádné ovoce.",
+      "subject": "an open small cup of plain white yogurt with a spoon resting in it on a light table, creamy smooth surface, three-quarter view, complete uncropped, no fruit, no berries, no people, no text",
+      "composition": "the yogurt cup is the hero, fills about 70% of the frame",
+      "visualConflicts": [
+        "sýr",
+        "borůvka",
+        "jahoda"
+      ],
+      "placeholderIcon": "🥣",
+      "placeholderColor": "#8FB3D9"
+    },
+    {
+      "id": "polevka",
+      "label": "polévka",
+      "kind": "podstatné jméno",
+      "lemma": "polévka",
+      "prompt": "Kde je polévka?",
+      "descriptions": [
+        "Je to teplé jídlo, které se jí lžící z misky.",
+        "Bývá zeleninová, kuřecí nebo česneková a voní po bylinkách.",
+        "Podává se na začátku oběda a v zimě zahřeje."
+      ],
+      "fact": "Polévka je teplé jídlo, které se jí lžící.",
+      "correct": "To je polévka.",
+      "note": "Zůstává z návrhu.",
+      "imageIdea": "Jedna miska horké zeleninové polévky s kousky mrkve, pára a lžíce na světlém stole; žádný hrnec.",
+      "subject": "a bowl of warm vegetable soup with visible carrot pieces and herbs, gentle steam rising, a spoon resting in the bowl, on a light wooden table, three-quarter view, complete uncropped, no cooking pot, no people, no other dishes, no text",
+      "composition": "the bowl of soup is the hero, fills about 70% of the frame",
+      "visualConflicts": [
+        "mrkev",
+        "vařit",
+        "pánev"
+      ],
+      "placeholderIcon": "🍲",
+      "placeholderColor": "#D97B4A"
+    },
+    {
+      "id": "panev",
+      "label": "pánev",
+      "kind": "podstatné jméno",
+      "lemma": "pánev",
+      "prompt": "Kde je pánev?",
+      "descriptions": [
+        "Je to ploché kovové nádobí s dlouhou rukojetí.",
+        "Má široké dno a nízké okraje, aby se v ní jídlo dalo obracet.",
+        "Používá se k ohřívání jídla na sporáku."
+      ],
+      "fact": "Pánev je kovová nádoba s rukojetí na vaření.",
+      "correct": "To je pánev.",
+      "note": "Zůstává z návrhu; prázdná, aby se nepletla se smažením.",
+      "imageIdea": "Prázdná čistá kovová pánev s dlouhou rukojetí na světlé kuchyňské pracovní desce, bez jídla.",
+      "subject": "an empty clean metal frying pan with a long handle resting on a light kitchen counter, three-quarter view, complete uncropped, no food, no stove flames, no spatula, no people, no text",
+      "composition": "the empty frying pan is the hero, fills about 70% of the frame",
+      "visualConflicts": [
+        "smažit",
+        "vařit",
+        "vařečka"
+      ],
+      "placeholderIcon": "🍳",
+      "placeholderColor": "#7A858F"
+    },
+    {
+      "id": "varecka",
+      "label": "vařečka",
+      "kind": "podstatné jméno",
+      "lemma": "vařečka",
+      "prompt": "Kde je vařečka?",
+      "descriptions": [
+        "Je to dlouhá dřevěná lžíce na míchání jídla v hrnci.",
+        "Má kulatou nebo placatou hlavici a dlouhou rukojeť.",
+        "Používá se při vaření, aby se jídlo v hrnci nepřipálilo."
+      ],
+      "fact": "Vařečka je dřevěná lžíce na míchání.",
+      "correct": "To je vařečka.",
+      "note": "Zůstává z návrhu; bez hrnce a mísy.",
+      "imageIdea": "Dřevěná vařečka položená na světlém stole, bez hrnce a bez mísy.",
+      "subject": "a wooden cooking spoon lying diagonally on a clean light kitchen surface, visible wood grain and rounded head, three-quarter view, complete uncropped, no bowl, no pot, no food, no people, no text",
+      "composition": "the wooden spoon is the hero, fills about 70% of the frame",
+      "visualConflicts": [
+        "pánev",
+        "polévka",
+        "vařit"
+      ],
+      "placeholderIcon": "🥄",
+      "placeholderColor": "#A8764B"
+    },
+    {
+      "id": "varit",
+      "label": "vařit",
+      "kind": "sloveso",
+      "lemma": "vařit",
+      "prompt": "Kde se vaří?",
+      "descriptions": [
+        "V hrnci na sporáku to bublá a stoupá pára.",
+        "Voda se zahřívá, dokud nezačne vřít a dělat bubliny.",
+        "Hrnec se drží za rukojeť a obsah se míchá dřevěnou lžící."
+      ],
+      "fact": "Při vaření se voda v hrnci zahřeje a začne vřít.",
+      "correct": "Ano, tady se vaří.",
+      "reveal": "Ne, hledali jsme jiný obrázek. Tady se vaří.",
+      "note": "Nově přidáno jako sloveso; přirozená otázka a vlastní zpětná vazba.",
+      "imageIdea": "Hrnec s vroucí vodou na sporáku, bubliny a pára; žádná miska polévky, žádné jídlo, žádný člověk.",
+      "subject": "a metal cooking pot of boiling water on a stove burner, visible bubbles and rising steam, lid resting beside it, side three-quarter view, complete uncropped, no soup bowl, no food pieces, no people, no text",
+      "composition": "the boiling pot with steam is the hero, fills about 70% of the frame",
+      "visualConflicts": [
+        "polévka",
+        "smažit",
+        "péct",
+        "pánev"
+      ],
+      "placeholderIcon": "♨️",
+      "placeholderColor": "#6C8EAD"
+    },
+    {
+      "id": "smazit",
+      "label": "smažit",
+      "kind": "sloveso",
+      "lemma": "smažit",
+      "prompt": "Kde se smaží?",
+      "descriptions": [
+        "Na pánvi na sporáku se ohřívá olej a jídlo v něm syčí.",
+        "Jsou slyšet bublinky a prskání, jak se jídlo obrací lopatkou.",
+        "Na pánvi se dělají omeleta, řízky nebo palačinky."
+      ],
+      "fact": "Při smažení se jídlo obrací na pánvi s olejem.",
+      "correct": "Ano, tady se smaží.",
+      "reveal": "Ne, hledali jsme jiný obrázek. Tady se smaží.",
+      "note": "Nově přidáno jako sloveso; přirozená otázka a vlastní zpětná vazba.",
+      "imageIdea": "Pánev na sporáku s palačinkami, které se obrací lopatkou, drobné bublinky oleje a pára; žádná prázdná pánev, žádný hrnec.",
+      "subject": "thin pancakes sizzling in a frying pan on a stove with a spatula turning one, small oil bubbles and light steam, close side view, complete uncropped, no empty pan, no boiling pot, no oven, no people, no text",
+      "composition": "the frying pan with sizzling food is the hero, fills about 70% of the frame",
+      "visualConflicts": [
+        "pánev",
+        "vařit",
+        "péct",
+        "polévka"
+      ],
+      "placeholderIcon": "🥞",
+      "placeholderColor": "#D99A4A"
+    },
+    {
+      "id": "pect",
+      "label": "péct",
+      "kind": "sloveso",
+      "lemma": "péct",
+      "prompt": "Kde se peče?",
+      "descriptions": [
+        "V troubě je horký vzduch a na plechu se peče těsto.",
+        "Vůně se line z trouby a jídlo pomalu hnědne.",
+        "Upečené sušenky se vytahují z trouby pomocí chňapek."
+      ],
+      "fact": "Při pečení se jídlo upeče v troubě dozlatova.",
+      "correct": "Ano, tady se peče.",
+      "reveal": "Ne, hledali jsme jiný obrázek. Tady se peče.",
+      "note": "Zůstává z návrhu jako sloveso; přirozená otázka a vlastní zpětná vazba.",
+      "imageIdea": "Otevřená trouba s plechem kulatých zlatých sušenek a teplým světlem trouby; bez člověka a bez rohlíků.",
+      "subject": "an open oven with a baking tray of round golden cookies glowing with warm oven light, oven door open, a folded kitchen towel nearby, side three-quarter view, complete uncropped, no people, no bread rolls, no stove, no text",
+      "composition": "the open oven with baking tray is the hero, fills about 70% of the frame",
+      "visualConflicts": [
+        "vařit",
+        "smažit",
+        "rohlík",
+        "pánev"
+      ],
+      "placeholderIcon": "🍪",
+      "placeholderColor": "#C98B4A"
+    },
+    {
+      "id": "krajet",
+      "label": "krájet",
+      "kind": "sloveso",
+      "lemma": "krájet",
+      "prompt": "Kde se krájí?",
+      "descriptions": [
+        "Na prkénku leží zelenina a nůž ji dělí na tenké plátky.",
+        "Ruka drží nůž a pohybuje jím nahoru a dolů.",
+        "Z okurky nebo mrkve vznikají kousky na salát."
+      ],
+      "fact": "Při krájení se nůž pohybuje po prkénku.",
+      "correct": "Ano, tady se krájí.",
+      "reveal": "Ne, hledali jsme jiný obrázek. Tady se krájí.",
+      "note": "Zůstává z návrhu jako sloveso; přirozená otázka a vlastní zpětná vazba.",
+      "imageIdea": "Nůž krájí zelenou okurku na tenké plátky na dřevěném prkénku, ruka drží okurku; žádná miska polévky ani mrkev jako hlavní objekt.",
+      "subject": "a kitchen knife slicing a green cucumber into thin rounds on a wooden cutting board, a hand holding the cucumber safely, clear slicing action, close three-quarter view, complete uncropped, no other vegetables, no soup, no people faces, no text",
+      "composition": "the knife cutting cucumber on the board is the hero, fills about 70% of the frame",
+      "visualConflicts": [
+        "mrkev",
+        "polévka",
+        "pánev"
+      ],
+      "placeholderIcon": "🔪",
+      "placeholderColor": "#9BB57A"
+    },
+    {
+      "id": "sladky",
+      "label": "sladký med",
+      "kind": "přídavné jméno",
+      "lemma": "sladký",
+      "prompt": "Kde je sladký med?",
+      "descriptions": [
+        "Je to zlatavá lepkavá pochoutka, kterou dělají včely.",
+        "Dává se lžičkou do čaje nebo na palačinky.",
+        "Chutná velmi sladce a táhne se."
+      ],
+      "fact": "Med je sladký a dělají ho včely.",
+      "correct": "To je sladký med.",
+      "note": "Fráze místo holého přídavného jména, aby byla vizuálně konkrétní.",
+      "imageIdea": "Sklenice zlatavého medu s dřevěným naběráčkem a stékajícím medem na světlém stole, bez pečiva a ovoce.",
+      "subject": "a small glass jar of golden honey with a wooden honey dipper lifting a thick dripping ribbon of honey, warm sunlight, clean light table, three-quarter view, complete uncropped, no bread, no fruit, no bees, no people, no text",
+      "composition": "the honey jar and dripping dipper are the hero, fills about 70% of the frame",
+      "visualConflicts": [
+        "kyselý citron",
+        "jogurt",
+        "rohlík"
+      ],
+      "placeholderIcon": "🍯",
+      "placeholderColor": "#D9A441"
+    },
+    {
+      "id": "kysely",
+      "label": "kyselý citron",
+      "kind": "přídavné jméno",
+      "lemma": "kyselý",
+      "prompt": "Kde je kyselý citron?",
+      "descriptions": [
+        "Je to žluté jižní ovoce s tlustou kůrou a šťavnatými dílky.",
+        "Když ho ochutnáš, stáhne ti pusu a zamračíš se.",
+        "Přidává se do čaje nebo se z něj dělá limonáda."
+      ],
+      "fact": "Citron chutná kysele a má hodně šťávy.",
+      "correct": "To je kyselý citron.",
+      "note": "Fráze místo holého přídavného jména, aby byla vizuálně konkrétní.",
+      "imageIdea": "Celý žlutý citron a nakrájený plátek se šťavnatou dužinou na světlém stole, bez jiného ovoce.",
+      "subject": "a whole bright yellow lemon with a cut lemon slice showing juicy segments on a clean light table, fresh water droplets on the skin, three-quarter view, complete uncropped, no other fruit, no glass, no people, no text",
+      "composition": "the lemon and slice are the hero, fills about 70% of the frame",
+      "visualConflicts": [
+        "sladký med",
+        "jahoda",
+        "borůvka"
+      ],
+      "placeholderIcon": "🍋",
+      "placeholderColor": "#E4C84A"
+    }
+  ],
+  "ui": [
+    {
+      "id": "welcome",
+      "text": "Ahoj! Budeme hledat obrázky. Poslechni zadání a ťukni na obrázek."
+    },
+    {
+      "id": "praise-1",
+      "text": "Výborně!"
+    },
+    {
+      "id": "praise-2",
+      "text": "Přesně tak!"
+    },
+    {
+      "id": "praise-3",
+      "text": "Správně!"
+    },
+    {
+      "id": "praise-4",
+      "text": "Skvělé!"
+    },
+    {
+      "id": "praise-5",
+      "text": "Povedlo se!"
+    },
+    {
+      "id": "retry-1",
+      "text": "Zkus to znovu."
+    },
+    {
+      "id": "retry-2",
+      "text": "To není ono. Zkus to znovu."
+    },
+    {
+      "id": "retry-3",
+      "text": "Ještě jednou. Poslouchej."
+    },
+    {
+      "id": "retry-4",
+      "text": "Zkus jiný obrázek."
+    },
+    {
+      "id": "complete",
+      "text": "Hotovo! Našli jsme 16 slov."
+    },
+    {
+      "id": "quit",
+      "text": "Chceš skončit?"
+    },
+    {
+      "id": "quit-yes",
+      "text": "Ano"
+    },
+    {
+      "id": "quit-no",
+      "text": "Ne, hrát dál."
+    },
+    {
+      "id": "play",
+      "text": "Hrát"
+    },
+    {
+      "id": "again",
+      "text": "Znovu"
+    },
+    {
+      "id": "home",
+      "text": "Domů"
+    },
+    {
+      "id": "continue",
+      "text": "Pokračovat"
+    },
+    {
+      "id": "tap-for-sound",
+      "text": "Ťukni pro zvuk."
+    },
+    {
+      "id": "next-1",
+      "text": "Jdeme na další!"
+    },
+    {
+      "id": "next-2",
+      "text": "Zkusíme další."
+    },
+    {
+      "id": "next-3",
+      "text": "Tak co bude následovat?"
+    },
+    {
+      "id": "next-4",
+      "text": "Další hádanka!"
+    },
+    {
+      "id": "next-5",
+      "text": "A teď něco nového."
+    }
+  ]
+}

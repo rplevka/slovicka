@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T00:34:39.806Z",
+  "generatedAt": "2027-01-01T13:16:41.904Z",
   "category": "mixed",
   "provider": "recraft",
   "model": "mixed",
@@ -32,6 +32,19 @@
       "model": "mixed",
       "status": "generated",
       "bytes": 368086,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "boruvka",
+      "label": "borůvka",
+      "file": "images/jidlo/boruvka.webp",
+      "expectedFile": "images/jidlo/boruvka.webp",
+      "hash": "9bb5835a38d5129bc27bab713956522fdcd01763477f2ea7c6822f8b09f17000",
+      "provider": "recraft",
+      "model": "nano_banana_3",
+      "status": "generated",
+      "bytes": 111726,
       "width": 1024,
       "height": 1024
     },
@@ -127,6 +140,19 @@
       "height": 1024
     },
     {
+      "id": "jahoda",
+      "label": "jahoda",
+      "file": "images/jidlo/jahoda.webp",
+      "expectedFile": "images/jidlo/jahoda.webp",
+      "hash": "f9ef03e36e391ca870543744a56406638cfafa20632894e05a35ab0282ad8bcb",
+      "provider": "recraft",
+      "model": "nano_banana_3",
+      "status": "generated",
+      "bytes": 126608,
+      "width": 1024,
+      "height": 1024
+    },
+    {
       "id": "jizdni-kolo",
       "label": "jízdní kolo",
       "file": "images/doprava/jizdni-kolo.webp",
@@ -136,6 +162,19 @@
       "model": "recraftv4_1_raster",
       "status": "generated",
       "bytes": 352488,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "jogurt",
+      "label": "jogurt",
+      "file": "images/jidlo/jogurt.webp",
+      "expectedFile": "images/jidlo/jogurt.webp",
+      "hash": "251fb15ba56e8f15ce8646a44c5c6fb52790301d9095a6985d87282032dabc8e",
+      "provider": "recraft",
+      "model": "nano_banana_3",
+      "status": "generated",
+      "bytes": 44536,
       "width": 1024,
       "height": 1024
     },
@@ -231,6 +270,19 @@
       "height": 1024
     },
     {
+      "id": "krajet",
+      "label": "krájet",
+      "file": "images/jidlo/krajet.webp",
+      "expectedFile": "images/jidlo/krajet.webp",
+      "hash": "ad4f75d9914710b33268b041537faf121c8b2c95554fbaf46b62f9e468eb0947",
+      "provider": "recraft",
+      "model": "nano_banana_3",
+      "status": "generated",
+      "bytes": 93146,
+      "width": 1024,
+      "height": 1024
+    },
+    {
       "id": "kratky-had",
       "label": "krátký had",
       "file": "images/protiklady/kratky-had.webp",
@@ -279,6 +331,19 @@
       "model": "mixed",
       "status": "generated",
       "bytes": 480346,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "kysely",
+      "label": "kyselý citron",
+      "file": "images/jidlo/kysely.webp",
+      "expectedFile": "images/jidlo/kysely.webp",
+      "hash": "289d1ab5843af8a02695244ca053e5b6148008b61cf6ebbf8c71ad3b7deb3935",
+      "provider": "recraft",
+      "model": "nano_banana_3",
+      "status": "generated",
+      "bytes": 64214,
       "width": 1024,
       "height": 1024
     },
@@ -400,6 +465,19 @@
       "height": 1024
     },
     {
+      "id": "mrkev",
+      "label": "mrkev",
+      "file": "images/jidlo/mrkev.webp",
+      "expectedFile": "images/jidlo/mrkev.webp",
+      "hash": "cb28690a368fab8c50c7b7a2f7ba0adc0c6e811e8108c5ea6977ca1d67def71e",
+      "provider": "recraft",
+      "model": "nano_banana_3",
+      "status": "generated",
+      "bytes": 115334,
+      "width": 1024,
+      "height": 1024
+    },
+    {
       "id": "nadrazi",
       "label": "nádraží",
       "file": "images/doprava/nadrazi.webp",
@@ -491,6 +569,45 @@
       "height": 1024
     },
     {
+      "id": "panev",
+      "label": "pánev",
+      "file": "images/jidlo/panev.webp",
+      "expectedFile": "images/jidlo/panev.webp",
+      "hash": "c5086bc665fab67c7642252d2bf44e0cf83d7c414ca84706a2e40e3b8ea63b7b",
+      "provider": "recraft",
+      "model": "nano_banana_3",
+      "status": "generated",
+      "bytes": 75702,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "paprika",
+      "label": "paprika",
+      "file": "images/jidlo/paprika.webp",
+      "expectedFile": "images/jidlo/paprika.webp",
+      "hash": "2bf7e124579bfd928eac19888b54c3d3f5deb1bb53c9413619199224ade1d654",
+      "provider": "recraft",
+      "model": "nano_banana_3",
+      "status": "generated",
+      "bytes": 90116,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "pect",
+      "label": "péct",
+      "file": "images/jidlo/pect.webp",
+      "expectedFile": "images/jidlo/pect.webp",
+      "hash": "f9aa5c60dc9849db14477ae27fa7edf657c59503b919e44f4735dff2679c3572",
+      "provider": "recraft",
+      "model": "nano_banana_3",
+      "status": "generated",
+      "bytes": 107410,
+      "width": 1024,
+      "height": 1024
+    },
+    {
       "id": "pluh",
       "label": "pluh",
       "file": "images/zemedelske-stroje/pluh.webp",
@@ -526,6 +643,19 @@
       "model": "nano_banana_3",
       "status": "generated",
       "bytes": 121964,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "polevka",
+      "label": "polévka",
+      "file": "images/jidlo/polevka.webp",
+      "expectedFile": "images/jidlo/polevka.webp",
+      "hash": "77bea5ca0374fc36aa0bf13b913a22dc3e384376182e2cd88b1104e0c4deea7b",
+      "provider": "recraft",
+      "model": "nano_banana_3",
+      "status": "generated",
+      "bytes": 84416,
       "width": 1024,
       "height": 1024
     },
@@ -643,6 +773,19 @@
       "model": "mixed",
       "status": "generated",
       "bytes": 325886,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "rohlik",
+      "label": "rohlík",
+      "file": "images/jidlo/rohlik.webp",
+      "expectedFile": "images/jidlo/rohlik.webp",
+      "hash": "bd6adbd7ba952cb634435130c1ebdc8868e1e58fd0dc27269f1d0d0851a725f6",
+      "provider": "recraft",
+      "model": "nano_banana_3",
+      "status": "generated",
+      "bytes": 84328,
       "width": 1024,
       "height": 1024
     },
@@ -777,6 +920,32 @@
       "height": 1024
     },
     {
+      "id": "sladky",
+      "label": "sladký med",
+      "file": "images/jidlo/sladky.webp",
+      "expectedFile": "images/jidlo/sladky.webp",
+      "hash": "62d9b60c6441f4fe55c188ea24917f8dfcb35fe8c1283f79c32346c51eb5b199",
+      "provider": "recraft",
+      "model": "nano_banana_3",
+      "status": "generated",
+      "bytes": 86178,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "smazit",
+      "label": "smažit",
+      "file": "images/jidlo/smazit.webp",
+      "expectedFile": "images/jidlo/smazit.webp",
+      "hash": "ef8de2eb3175bfb34a0f6178ed2d6b7336282194948eb27a697efc13cbb427ab",
+      "provider": "recraft",
+      "model": "nano_banana_3",
+      "status": "generated",
+      "bytes": 104872,
+      "width": 1024,
+      "height": 1024
+    },
+    {
       "id": "smutny-kluk",
       "label": "smutný kluk",
       "file": "images/protiklady/smutny-kluk.webp",
@@ -855,6 +1024,19 @@
       "height": 1024
     },
     {
+      "id": "syr",
+      "label": "sýr",
+      "file": "images/jidlo/syr.webp",
+      "expectedFile": "images/jidlo/syr.webp",
+      "hash": "36135b741d9520b27365b6159d31c7bd74c8bcdd3bfb1fc92b46d503105d7749",
+      "provider": "recraft",
+      "model": "nano_banana_3",
+      "status": "generated",
+      "bytes": 65144,
+      "width": 1024,
+      "height": 1024
+    },
+    {
       "id": "traktor",
       "label": "traktor",
       "file": "images/zemedelske-stroje/traktor.webp",
@@ -903,6 +1085,32 @@
       "model": "nano_banana_3",
       "status": "generated",
       "bytes": 126886,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "varecka",
+      "label": "vařečka",
+      "file": "images/jidlo/varecka.webp",
+      "expectedFile": "images/jidlo/varecka.webp",
+      "hash": "688c3d7caea493569db681271bf7962f626520425aead92f12423f1cf04c7caf",
+      "provider": "recraft",
+      "model": "nano_banana_3",
+      "status": "generated",
+      "bytes": 49088,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "varit",
+      "label": "vařit",
+      "file": "images/jidlo/varit.webp",
+      "expectedFile": "images/jidlo/varit.webp",
+      "hash": "1a22dacfc43fc4eec47a551d1932139470cea331279167cd863eae53bda5eb96",
+      "provider": "recraft",
+      "model": "nano_banana_3",
+      "status": "generated",
+      "bytes": 100212,
       "width": 1024,
       "height": 1024
     },

@@ -25,7 +25,7 @@
     {
       "id": "jidlo",
       "name": "Jídlo a vaření",
-      "status": "waiting",
+      "status": "words-approved",
       "intro": "Jídlo! Co dobrého uvaříme?",
       "hint": "Potraviny, kuchyňské náčiní a vaření."
     },
