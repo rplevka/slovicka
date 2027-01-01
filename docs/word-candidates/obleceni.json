@@ -6,7 +6,7 @@
   "hint": "Kusy oblečení a oblékání.",
   "status": "words-approved",
   "source": "docs/words.md — 16 slov z pracovního návrhu; pokryto 1. 1. 2027",
-  "imageStyle": "Clean bright paper contemporary clothing watercolor, no aged paper; Recraft V4.1 raster; style recipe in tools/assetgen/style/obleceni-style.json",
+  "imageStyle": "Old encyclopedia illustration style on clean white ground: black ink crosshatching, medium ink density, restrained watercolor; Recraft V4.1 raster; style recipe in tools/assetgen/style/obleceni-style.json",
   "words": [
     {
       "id": "mikina",
