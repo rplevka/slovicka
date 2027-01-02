@@ -2,6 +2,8 @@
 
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking this plan natively in the current worktree.
 
+**Status:** implemented 2027-01-02 — 7 topics × 32 words, 224 images, 1,697 audio clips (1,222 Azure TBD), all checks green. Deployment task tracked below.
+
 **Goal:** Add the 112 approved expansion cards (16 per existing topic), with matching artwork, Czech audio, manifests, docs, and live deployment.
 
 **Architecture:** Content-only expansion on content version 4 and the existing dynamic topic loader. Keep each topic's original 16 words first, append the approved 16 words, add per-word art direction, generate WebP cards in each topic's existing visual style, synthesize temporary Azure Vlasta clips, update both manifests and docs, then merge and deploy.
@@ -49,11 +51,11 @@
 - Consumes: approved terms/descriptions from `docs/word-candidates/expansions.json`; existing content schema from `public/content/*.json`.
 - Produces: 32-word content files with each new word carrying `kind`, `lemma`, `prompt`, `descriptions` (3), `fact`, `correct`, optional `reveal`, `note`, `imageIdea`, `subject`, `composition`, `visualConflicts`, `placeholderIcon`, `placeholderColor`, and Protiklady `promptVariants`/`oppositeId`/`wordType`.
 
-- [ ] **Step 1:** Write art metadata mapping for all 112 IDs (English `subject`, `composition`, `visualConflicts`; Czech `imageIdea`/`note`; placeholder icon/color).
-- [ ] **Step 2:** Merge approved expansions into `expansions.json` (mark `status: "approved"`, `approvedAt: "2027-01-01"`), per-topic candidate files, and production content files. Append after existing 16 words; remove/replace any prior expansion IDs so reruns stay idempotent.
-- [ ] **Step 3:** Validate script: 7×32 words, global unique IDs, 3 descriptions each, no label/lemma spoilers, reciprocal Protiklady pairs, `promptVariants` unique, existing 16-word prefixes unchanged. Expected: all checks pass.
-- [ ] **Step 4:** Record the three legacy style recipes and update word docs/roadmap; run `npm test` (45 pass) and `npm run lint`/`npm run typecheck`.
-- [ ] **Step 5:** Commit: `feat: add expansion word content and art direction`.
+- [x] **Step 1:** Write art metadata mapping for all 112 IDs (English `subject`, `composition`, `visualConflicts`; Czech `imageIdea`/`note`; placeholder icon/color).
+- [x] **Step 2:** Merge approved expansions into `expansions.json` (mark `status: "approved"`, `approvedAt: "2027-01-01"`), per-topic candidate files, and production content files. Append after existing 16 words; remove/replace any prior expansion IDs so reruns stay idempotent.
+- [x] **Step 3:** Validate script: 7×32 words, global unique IDs, 3 descriptions each, no label/lemma spoilers, reciprocal Protiklady pairs, `promptVariants` unique, existing 16-word prefixes unchanged. Expected: all checks pass.
+- [x] **Step 4:** Record the three legacy style recipes and update word docs/roadmap; run `npm test` (45 pass) and `npm run lint`/`npm run typecheck`.
+- [x] **Step 5:** Commit: `feat: add expansion word content and art direction`.
 
 ### Task 2: Generate and review 112 card images (7 topic batches)
 
@@ -66,11 +68,11 @@
 - Consumes: each new word's style recipe + `subject`/`composition`/`visualConflicts`.
 - Produces: 112 square WebPs named by word ID and matching manifest entries with actual SHA-256.
 
-- [ ] **Step 1 (per topic, stated cost before spending):** Recraft `generate_image`, `image_size: "1:1"`, `n: 1`, model as in Global Constraints. Estimated costs: Farma 32, Doprava 32, Příroda 112, Doma 112, Jídlo 112, Oblečení 32, Protiklady 32 credits; total estimate ~464 credits. Balance was 1671 credits. Each topic batch stays below 300 credits.
-- [ ] **Step 2:** Download raw images, center-crop/resize to 1024×1024, save WebP q86 to production and preview paths.
-- [ ] **Step 3:** Build 4×4 contact sheet per topic with Czech labels; inspect all cards. Regenerate any ambiguous card singly and rebuild contact sheet.
-- [ ] **Step 4:** Update `images-manifest.json` with 112 new entries (sorted by id, existing 112 untouched) including file hash, provider `recraft`, model, bytes, width/height 1024. Verify all 224 files exist and hashes match.
-- [ ] **Step 5:** Commit: `feat: add expansion illustrations for all topics`.
+- [x] **Step 1 (per topic, stated cost before spending):** Recraft `generate_image`, `image_size: "1:1"`, `n: 1`, model as in Global Constraints. Estimated costs: Farma 32, Doprava 32, Příroda 112, Doma 112, Jídlo 112, Oblečení 32, Protiklady 32 credits; total estimate ~464 credits. Balance was 1671 credits. Each topic batch stays below 300 credits.
+- [x] **Step 2:** Download raw images, center-crop/resize to 1024×1024, save WebP q86 to production and preview paths.
+- [x] **Step 3:** Build 4×4 contact sheet per topic with Czech labels; inspect all cards. Regenerate any ambiguous card singly and rebuild contact sheet.
+- [x] **Step 4:** Update `images-manifest.json` with 112 new entries (sorted by id, existing 112 untouched) including file hash, provider `recraft`, model, bytes, width/height 1024. Verify all 224 files exist and hashes match.
+- [x] **Step 5:** Commit: `feat: add expansion illustrations for all topics`.
 
 ### Task 3: Generate 832 expansion audio clips and mark Kristýna TBD
 
@@ -83,12 +85,12 @@
 - Consumes: updated `public/content/*.json`, existing assetgen Azure pipeline.
 - Produces: 1697 total manifest items; every Azure item (`old` and `new`) has `tbd` marker; new clips use provider `azure`, voice `cs-CZ-VlastaNeural`, model `""`.
 
-- [ ] **Step 1:** For each topic, run assetgen TTS with `--provider azure --voice cs-CZ-VlastaNeural --only words --no-transcripts --concurrency 1`, restricted to the 16 expansion IDs, against a temp manifest or production with top-level metadata restored to `mixed`.
-- [ ] **Step 2:** Merge generated entries into `public/assets/audio/tts-manifest.json` preserving all 865 existing entries; update `generatedAt`.
-- [ ] **Step 3:** Add `tbd` to every manifest item with `provider == "azure"`:
+- [x] **Step 1:** For each topic, run assetgen TTS with `--provider azure --voice cs-CZ-VlastaNeural --only words --no-transcripts --concurrency 1`, restricted to the 16 expansion IDs, against a temp manifest or production with top-level metadata restored to `mixed`.
+- [x] **Step 2:** Merge generated entries into `public/assets/audio/tts-manifest.json` preserving all 865 existing entries; update `generatedAt`.
+- [x] **Step 3:** Add `tbd` to every manifest item with `provider == "azure"`:
   `"ElevenLabs Kristýna ddTFUOkzYhNsqPMyUMfA (eleven_v4) – regenerate when credits are available"`.
-- [ ] **Step 4:** Write `docs/audio-todo-kristyna.md` with counts by topic and filter command; verify `check:assets` audio counts and all durations > 0.4s.
-- [ ] **Step 5:** Commit: `feat: add expansion audio with Kristyna TBD tracking`.
+- [x] **Step 4:** Write `docs/audio-todo-kristyna.md` with counts by topic and filter command; verify `check:assets` audio counts and all durations > 0.4s.
+- [x] **Step 5:** Commit: `feat: add expansion audio with Kristyna TBD tracking`.
 
 ### Task 4: Wire docs, run full verification, update plan/README
 
@@ -96,10 +98,10 @@
 - Modify: `README.md`, `docs/words.md`, `docs/superpowers/plans/2027-01-01-expansions.md` (status/checklist)
 - Possibly modify: `docs/decisions` or `DEPLOY.md` only if needed.
 
-- [ ] **Step 1:** Update all counts (32 words/topic, 224 words/images, 1697 audio), per-topic audio contributions, Azure/TBD notes, and art-style notes.
-- [ ] **Step 2:** Run `npm run check:assets` → expected `content check: 7 topic(s), 224 words, 224 images, 1697 audio, 0 problem(s)`.
-- [ ] **Step 3:** Run `npm test`, `npm run lint`, `npm run typecheck`, `npm run build`, and assetgen `pytest -q`, `ruff check`, `ruff format --check`. All pass.
-- [ ] **Step 4:** Commit: `docs: update expansion counts and Kristyna TBD notes`.
+- [x] **Step 1:** Update all counts (32 words/topic, 224 words/images, 1697 audio), per-topic audio contributions, Azure/TBD notes, and art-style notes.
+- [x] **Step 2:** Run `npm run check:assets` → expected `content check: 7 topic(s), 224 words, 224 images, 1697 audio, 0 problem(s)`.
+- [x] **Step 3:** Run `npm test`, `npm run lint`, `npm run typecheck`, `npm run build`, and assetgen `pytest -q`, `ruff check`, `ruff format --check`. All pass.
+- [x] **Step 4:** Commit: `docs: update expansion counts and Kristyna TBD notes`.
 
 ### Task 5: PR, CI, merge, deploy Portainer stack 75, verify live
 

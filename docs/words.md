@@ -10,7 +10,7 @@
 
 Tento dokument zachycuje aktuální sadu kategorií a slov. U aktivních témat je prvních 16 slov původní sada a dalších 16 slov schválené rozšíření z 1. 1. 2027. Návrhová témata ještě nejsou jednotlivě finálně potvrzena.
 
-**Aktuální stav (1. 1. 2027):** Témata **Farma**, **Doprava a cestování**, **Protiklady**, **Příroda a počasí**, **Doma a domácnost**, **Jídlo a vaření** a **Oblečení a oblékání** mají odsouhlasená slova, obrázky a integraci v aplikaci; rozšíření na 32 slov je součástí aktuální změny. U rozšíření je dočasně použito audio Azure Vlasta s vyznačeným TBD pro pozdější regeneraci hlasem Kristýna.
+**Aktuální stav (1. 1. 2027):** Témata **Farma**, **Doprava a cestování**, **Protiklady**, **Příroda a počasí**, **Doma a domácnost**, **Jídlo a vaření** a **Oblečení a oblékání** mají odsouhlasená slova, obrázky a integraci v aplikaci; každé téma má 32 slov. U 1 222 klipů (rozšíření všech témat a témata Protiklady, Jídlo a Oblečení) je dočasně použito audio Azure Vlasta s polem `tbd` v `public/assets/audio/tts-manifest.json` pro pozdější regeneraci hlasem Kristýna; přehled je v `docs/audio-todo-kristyna.md`.
 
 ## 1. Farma
 
