@@ -357,6 +357,420 @@
       "placeholderIcon": "🐔",
       "placeholderColor": "#D95C4A",
       "prompt": "Kde je kurník?"
+    },
+    {
+      "id": "pole",
+      "label": "pole",
+      "kind": "podstatné jméno",
+      "lemma": "pole",
+      "prompt": "Kde je pole?",
+      "descriptions": [
+        "Je to velký kus země, který lidé obdělávají.",
+        "Roste na něm obilí, brambory nebo zelenina.",
+        "Bývá hnědé nebo zelené a táhne se až k obzoru."
+      ],
+      "fact": "Na poli rostou plodiny.",
+      "correct": "To je pole.",
+      "subject": "a wide freshly plowed farm field with neat rows of dark brown soil and young green crops, a few golden wheat stalks along the edge, low rolling horizon and soft blue sky, no tractor, no barn, no close-up trees, no people",
+      "composition": "the open field is the hero, rows lead gently to the horizon, fills about 70% of the frame, small sky above",
+      "visualConflicts": [
+        "traktor",
+        "kombajn",
+        "sad",
+        "kukuřice",
+        "slunečnice"
+      ],
+      "imageIdea": "Široké zorané pole s řádky mladých plodin a nízkým horizontem; žádný traktor ani stavení.",
+      "placeholderIcon": "🌾",
+      "placeholderColor": "#A9824F",
+      "note": "Rozšíření schváleno 1. 1. 2027."
+    },
+    {
+      "id": "sad",
+      "label": "sad",
+      "kind": "podstatné jméno",
+      "lemma": "sad",
+      "prompt": "Kde je sad?",
+      "descriptions": [
+        "Je to místo, kde v řadách rostou ovocné stromy.",
+        "Na jaře je plný bílých květů a na podzim voní jablky.",
+        "Lidé sem chodí trhat ovoce."
+      ],
+      "fact": "V sadu rostou ovocné stromy.",
+      "correct": "To je sad.",
+      "subject": "a small sunny orchard with rows of apple trees, some covered in white spring blossoms and some bearing red apples, green grass and a narrow path between the rows, no single fruit close-up, no people, no tractor",
+      "composition": "the orchard rows are the hero, path leads between the trees, fills about 70% of the frame, soft sky above",
+      "visualConflicts": [
+        "jabloň",
+        "pole",
+        "slunečnice",
+        "traktor"
+      ],
+      "imageIdea": "Sad s řadami jabloní v bílém květu i s červenými jablky, cestička mezi řadami.",
+      "placeholderIcon": "🍎",
+      "placeholderColor": "#C95A4A",
+      "note": "Rozšíření schváleno 1. 1. 2027."
+    },
+    {
+      "id": "staj",
+      "label": "stáj",
+      "kind": "podstatné jméno",
+      "lemma": "stáj",
+      "prompt": "Kde je stáj?",
+      "descriptions": [
+        "Je to budova, kde bydlí koně.",
+        "Uvnitř jsou dřevěné přepážky a seno.",
+        "Ve dne se z ní koně chodí pást na pastvu."
+      ],
+      "fact": "Ve stáji bydlí koně.",
+      "correct": "To je stáj.",
+      "subject": "a sturdy wooden horse stable with wide open double doors showing a box stall with hay and one chestnut horse standing inside, complete stable building, three-quarter view, farmyard patch, no cattle, no sheep, no pigs, no people, no text",
+      "composition": "the stable is the hero, whole building visible, fills about 70% of the frame",
+      "visualConflicts": [
+        "ovčín",
+        "stodola",
+        "kravín",
+        "kurník"
+      ],
+      "imageIdea": "Dřevěná stáj s otevřenými vraty, uvnitř box s koněm a senem; žádný ovčín.",
+      "placeholderIcon": "🏇",
+      "placeholderColor": "#9B6A47",
+      "note": "Rozšíření schváleno 1. 1. 2027."
+    },
+    {
+      "id": "ovcin",
+      "label": "ovčín",
+      "kind": "podstatné jméno",
+      "lemma": "ovčín",
+      "prompt": "Kde je ovčín?",
+      "descriptions": [
+        "Je to ohrazené místo, kde se schovávají ovce.",
+        "Má dřevěnou střechu a plot, za kterým je vidět stádo.",
+        "V noci v něm zvířata spí v bezpečí."
+      ],
+      "fact": "V ovčíně se schovávají ovce.",
+      "correct": "To je ovčín.",
+      "subject": "a low wooden sheepfold with a small fenced pen, a few woolly white sheep inside, simple sloping roof and timber fence, complete building, three-quarter view, grassy farmyard patch, no horses, no cows, no pigs, no people, no text",
+      "composition": "the sheepfold is the hero, whole building and pen visible, fills about 70% of the frame",
+      "visualConflicts": [
+        "stáj",
+        "plot",
+        "jehně",
+        "brána"
+      ],
+      "imageIdea": "Nízký dřevěný ovčín s ohradou a několika vlnatými ovcemi; žádná stáj.",
+      "placeholderIcon": "🐑",
+      "placeholderColor": "#8E9A86",
+      "note": "Rozšíření schváleno 1. 1. 2027."
+    },
+    {
+      "id": "tele",
+      "label": "tele",
+      "kind": "podstatné jméno",
+      "lemma": "tele",
+      "prompt": "Kde je tele?",
+      "descriptions": [
+        "Je to mládě s hnědobílou srstí, které pije od matky mléko.",
+        "Má dlouhé nohy, velké oči a ještě se učí běhat po pastvě.",
+        "Když vyroste, má už velké rohy a je z něj dospělé zvíře."
+      ],
+      "fact": "Tele je mládě krávy.",
+      "correct": "To je tele.",
+      "subject": "a young brown-and-white calf standing on a green pasture, complete body, big dark eyes, soft short fur, a few wildflowers in the grass, soft sky, no adult cow, no horses, no sheep, no people, no text",
+      "composition": "the calf is the hero, whole animal visible, fills about 70% of the frame",
+      "visualConflicts": [
+        "kráva",
+        "kůzle",
+        "jehně",
+        "sele"
+      ],
+      "imageIdea": "Hnědobílé mládě krávy stojící na pastvě, celé tělo, velké oči.",
+      "placeholderIcon": "🐄",
+      "placeholderColor": "#B98A63",
+      "note": "Rozšíření schváleno 1. 1. 2027."
+    },
+    {
+      "id": "sele",
+      "label": "sele",
+      "kind": "podstatné jméno",
+      "lemma": "sele",
+      "prompt": "Kde je sele?",
+      "descriptions": [
+        "Je to růžové mládě s rypáčkem a zakrouceným ocáskem.",
+        "Ještě pije mléko od své mámy a rád se válí v blátě.",
+        "Je mnohem menší než dospělé zvíře a rychle běhá za sourozenci."
+      ],
+      "fact": "Sele je mládě prasete.",
+      "correct": "To je sele.",
+      "subject": "a small pink piglet with a round snout and curly tail standing on straw beside a little patch of mud, complete body, happy gentle expression, farmyard patch, no adult pig, no cows, no sheep, no people, no text",
+      "composition": "the piglet is the hero, whole animal visible, fills about 70% of the frame",
+      "visualConflicts": [
+        "tele",
+        "jehně",
+        "kůzle",
+        "kuře"
+      ],
+      "imageIdea": "Růžové sele s rypáčkem a zakrouceným ocáskem na slámě vedle blátivého kolečka.",
+      "placeholderIcon": "🐖",
+      "placeholderColor": "#D99A9A",
+      "note": "Rozšíření schváleno 1. 1. 2027."
+    },
+    {
+      "id": "jehne",
+      "label": "jehně",
+      "kind": "podstatné jméno",
+      "lemma": "jehně",
+      "prompt": "Kde je jehně?",
+      "descriptions": [
+        "Je to bílé vlnaté mládě, které se drží blízko ovce.",
+        "Má měkkou vlnu a rádo poskakuje po louce.",
+        "Když vyroste, stane se z něj ovce s hustou vlnou."
+      ],
+      "fact": "Jehně je mládě ovce.",
+      "correct": "To je jehně.",
+      "subject": "a fluffy white lamb with soft wool standing on a green pasture, complete body, small ears and gentle face, spring grass, soft sky, no adult sheep, no goats, no cows, no people, no text",
+      "composition": "the lamb is the hero, whole animal visible, fills about 70% of the frame",
+      "visualConflicts": [
+        "ovčín",
+        "kůzle",
+        "hříbě",
+        "tele"
+      ],
+      "imageIdea": "Bílé vlnaté jehně na zelené pastvě, celé tělo, jemné rysy.",
+      "placeholderIcon": "🐑",
+      "placeholderColor": "#B7B7A7",
+      "note": "Rozšíření schváleno 1. 1. 2027."
+    },
+    {
+      "id": "hribe",
+      "label": "hříbě",
+      "kind": "podstatné jméno",
+      "lemma": "hříbě",
+      "prompt": "Kde je hříbě?",
+      "descriptions": [
+        "Je to mládě koně s dlouhými nohami a krátkou hřívou.",
+        "Ještě pije mléko od své mámy a učí se stát na nohou.",
+        "Je to hravé mládě, které se rodí skoro velké jako malý poník."
+      ],
+      "fact": "Hříbě je mládě koně.",
+      "correct": "To je hříbě.",
+      "subject": "a young chestnut foal with long slender legs, short dark mane and a full tail standing on a grassy paddock, complete body, three-quarter view, wooden fence post far behind, no adult horse, no stable building, no people, no text",
+      "composition": "the foal is the hero, whole animal visible, fills about 70% of the frame",
+      "visualConflicts": [
+        "stáj",
+        "tele",
+        "kůzle",
+        "jabloň"
+      ],
+      "imageIdea": "Hravé hříbě s dlouhými nohami a krátkou hřívou na pastvě.",
+      "placeholderIcon": "🐎",
+      "placeholderColor": "#9D6B44",
+      "note": "Rozšíření schváleno 1. 1. 2027."
+    },
+    {
+      "id": "kuzle",
+      "label": "kůzle",
+      "kind": "podstatné jméno",
+      "lemma": "kůzle",
+      "prompt": "Kde je kůzle?",
+      "descriptions": [
+        "Je to malé mládě s krátkou srstí, které rádo skáče po kamenech.",
+        "Má malé růžky a ještě pije mléko od kozy.",
+        "Je to hravé zvíře a brzy bude umět vylézt i na vysokou skálu."
+      ],
+      "fact": "Kůzle je mládě kozy.",
+      "correct": "To je kůzle.",
+      "subject": "a small goat kid with short fur, tiny horns and floppy ears standing on a grassy rocky patch, complete body, playful pose, no adult goat, no sheep, no cows, no people, no text",
+      "composition": "the kid is the hero, whole animal visible, fills about 70% of the frame",
+      "visualConflicts": [
+        "jehně",
+        "tele",
+        "hříbě",
+        "skála"
+      ],
+      "imageIdea": "Malé kůzle s růžky, jak poskakuje po kamenech a trávě.",
+      "placeholderIcon": "🐐",
+      "placeholderColor": "#A8967C",
+      "note": "Rozšíření schváleno 1. 1. 2027."
+    },
+    {
+      "id": "kure",
+      "label": "kuře",
+      "kind": "podstatné jméno",
+      "lemma": "kuře",
+      "prompt": "Kde je kuře?",
+      "descriptions": [
+        "Je to malé žluté mládě s jemným prachovým peřím.",
+        "Vylíhne se z vejce a hned hledá zrníčka.",
+        "Drží se blízko slepice a pípá."
+      ],
+      "fact": "Kuře se vylíhne z vejce.",
+      "correct": "To je kuře.",
+      "subject": "a tiny fluffy yellow chick with a small orange beak and thin legs standing on straw near a few scattered grains, complete body, soft down feathers, no adult hen, no egg, no other animals, no people, no text",
+      "composition": "the chick is the hero, whole animal visible, fills about 70% of the frame",
+      "visualConflicts": [
+        "kurník",
+        "káčátko",
+        "kachna",
+        "vejce"
+      ],
+      "imageIdea": "Žluté kuře s jemným prachovým peřím na slámě se zrníčky.",
+      "placeholderIcon": "🐤",
+      "placeholderColor": "#E4C65A",
+      "note": "Rozšíření schváleno 1. 1. 2027."
+    },
+    {
+      "id": "kacatko",
+      "label": "káčátko",
+      "kind": "podstatné jméno",
+      "lemma": "káčátko",
+      "prompt": "Kde je káčátko?",
+      "descriptions": [
+        "Je to malé žluté mládě se širokým zobáčkem.",
+        "Hned po vylíhnutí plave za svou mámou po rybníce.",
+        "Má krátké nohy s plovacími blánami a pípá."
+      ],
+      "fact": "Káčátko je mládě kachny.",
+      "correct": "To je káčátko.",
+      "subject": "a small fluffy yellow duckling with a wide orange bill standing at the grassy edge of a little pond, complete body, tiny webbed feet, gentle water ripples behind, no adult duck, no chicks, no other animals, no people, no text",
+      "composition": "the duckling is the hero, whole animal visible, fills about 70% of the frame",
+      "visualConflicts": [
+        "rybník",
+        "kachna",
+        "kuře",
+        "jezero"
+      ],
+      "imageIdea": "Žluté káčátko se širokým zobáčkem u rybníka, celé tělo.",
+      "placeholderIcon": "🐥",
+      "placeholderColor": "#E6C84F",
+      "note": "Rozšíření schváleno 1. 1. 2027."
+    },
+    {
+      "id": "jablon",
+      "label": "jabloň",
+      "kind": "podstatné jméno",
+      "lemma": "jabloň",
+      "prompt": "Kde je jabloň?",
+      "descriptions": [
+        "Je to ovocný strom s bílými květy na jaře.",
+        "Na podzim na něm visí červená jablka.",
+        "Roste na zahradě nebo v sadu a jeho dřevo je tvrdé."
+      ],
+      "fact": "Jabloň nese jablka.",
+      "correct": "To je jabloň.",
+      "subject": "a single apple tree with a rounded leafy crown, white blossoms and ripe red apples on its branches, strong trunk and roots in a grassy patch, complete tree, three-quarter view, no orchard rows, no basket, no ladder, no people, no text",
+      "composition": "the apple tree is the hero, whole tree visible, fills about 70% of the frame",
+      "visualConflicts": [
+        "sad",
+        "strom",
+        "kukuřice",
+        "slunečnice"
+      ],
+      "imageIdea": "Jedna jabloň s bílými květy i červenými jablky, celý strom, bez košíku a sadu.",
+      "placeholderIcon": "🍏",
+      "placeholderColor": "#6E9C57",
+      "note": "Rozšíření schváleno 1. 1. 2027."
+    },
+    {
+      "id": "slunecnice",
+      "label": "slunečnice",
+      "kind": "podstatné jméno",
+      "lemma": "slunečnice",
+      "prompt": "Kde je slunečnice?",
+      "descriptions": [
+        "Je to vysoká květina se žlutým kotoučem.",
+        "Otáčí se za sluncem a má velké zelené listy.",
+        "Na podzim z ní dozrávají semínka."
+      ],
+      "fact": "Slunečnice má žlutý květ a semínka.",
+      "correct": "To je slunečnice.",
+      "subject": "one tall sunflower with bright yellow petals around a dark brown centre, broad green leaves and a sturdy stem, complete plant, three-quarter view, small grassy patch below, no other flowers, no field rows, no people, no text",
+      "composition": "the sunflower is the hero, whole plant visible, fills about 70% of the frame",
+      "visualConflicts": [
+        "kukuřice",
+        "jabloň",
+        "louka"
+      ],
+      "imageIdea": "Jedna vysoká slunečnice se žlutým kotoučem a velkými zelenými listy.",
+      "placeholderIcon": "🌻",
+      "placeholderColor": "#E0B43A",
+      "note": "Rozšíření schváleno 1. 1. 2027."
+    },
+    {
+      "id": "kukurice",
+      "label": "kukuřice",
+      "kind": "podstatné jméno",
+      "lemma": "kukuřice",
+      "prompt": "Kde je kukuřice?",
+      "descriptions": [
+        "Je to vysoká obilnina s dlouhými zelenými listy.",
+        "Na stéble visí žlutý klas ukrytý v zelených slupkách.",
+        "Z jejích zrnek se dělá popcorn nebo mouka."
+      ],
+      "fact": "Kukuřice má žlutá zrna v klasu.",
+      "correct": "To je kukuřice.",
+      "subject": "one tall maize plant with long green leaves, a yellow ear of corn partly wrapped in green husks and a tassel on top, complete plant, three-quarter view, grassy patch below, no cornfield rows, no popcorn, no other plants, no people, no text",
+      "composition": "the maize plant is the hero, whole plant visible, fills about 70% of the frame",
+      "visualConflicts": [
+        "slunečnice",
+        "obilí",
+        "pole",
+        "tráva"
+      ],
+      "imageIdea": "Vysoká kukuřice se žlutým klasem v zelených slupkách, jedna rostlina.",
+      "placeholderIcon": "🌽",
+      "placeholderColor": "#D9B642",
+      "note": "Rozšíření schváleno 1. 1. 2027."
+    },
+    {
+      "id": "plot",
+      "label": "plot",
+      "kind": "podstatné jméno",
+      "lemma": "plot",
+      "prompt": "Kde je plot?",
+      "descriptions": [
+        "Je to ohrada z dřevěných latí nebo drátu kolem pozemku.",
+        "Drží zvířata uvnitř a návštěvníky venku.",
+        "Táhne se mezi sloupky a odděluje dvůr od cesty."
+      ],
+      "fact": "Plot odděluje pozemek od okolí.",
+      "correct": "To je plot.",
+      "subject": "a rustic wooden fence with sturdy posts and horizontal rails running across a green meadow, complete stretch of fence, three-quarter view, no gate, no animals, no buildings, no people, no text",
+      "composition": "the fence is the hero, whole fence line visible, fills about 70% of the frame",
+      "visualConflicts": [
+        "brána",
+        "stáj",
+        "ovčín"
+      ],
+      "imageIdea": "Dřevěný plot z latí a sloupků mezi pastvinami; žádná brána.",
+      "placeholderIcon": "🪵",
+      "placeholderColor": "#9B7A55",
+      "note": "Rozšíření schváleno 1. 1. 2027."
+    },
+    {
+      "id": "brana",
+      "label": "brána",
+      "kind": "podstatné jméno",
+      "lemma": "brána",
+      "prompt": "Kde je brána?",
+      "descriptions": [
+        "Je to velký vchod do dvora nebo na pastvinu.",
+        "Bývá ze dřeva nebo kovu a dá se otevřít.",
+        "Branou projede velký stroj i stádo zvířat."
+      ],
+      "fact": "Brána se otvírá do dvora.",
+      "correct": "To je brána.",
+      "subject": "an open wooden farm gate with two sturdy gateposts and hinges, a short stretch of fence on either side, inviting entrance to a grassy farmyard, complete gate, three-quarter view, no animals, no people, no text",
+      "composition": "the gate is the hero, whole gate and posts visible, fills about 70% of the frame",
+      "visualConflicts": [
+        "plot",
+        "stáj",
+        "ovčín"
+      ],
+      "imageIdea": "Otevřená dřevěná farmová brána mezi sloupky, za ní dvůr.",
+      "placeholderIcon": "🚪",
+      "placeholderColor": "#A57D52",
+      "note": "Rozšíření schváleno 1. 1. 2027."
     }
   ],
   "ui": [

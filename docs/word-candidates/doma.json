@@ -411,6 +411,412 @@
       ],
       "placeholderIcon": "☕",
       "placeholderColor": "#C96A5A"
+    },
+    {
+      "id": "radiator",
+      "label": "radiátor",
+      "kind": "podstatné jméno",
+      "lemma": "radiátor",
+      "prompt": "Kde je radiátor?",
+      "descriptions": [
+        "Je to kovové topné těleso, které visí nízko na zdi.",
+        "Uvnitř proudí teplá voda a jeho žebra hřejí místnost.",
+        "V zimě je teplý na dotyk a suší se na něm mokré prádlo."
+      ],
+      "fact": "Radiátor hřeje místnost v zimě.",
+      "correct": "To je radiátor.",
+      "subject": "a white ribbed cast-iron room radiator mounted low on a light wall under a window sill, round valve at the bottom, complete radiator, three-quarter view, small clean wall and floor context, no people, no laundry, no text",
+      "composition": "the radiator is the hero, fills about 70% of the frame, clean bright white background with small wall patch",
+      "visualConflicts": [
+        "sporák",
+        "konvice",
+        "okno",
+        "lampa"
+      ],
+      "imageIdea": "Bílý žebrový radiátor nízko na zdi pod parapetem, celý a bez prádla.",
+      "placeholderIcon": "♨️",
+      "placeholderColor": "#C9C4B8",
+      "note": "Rozšíření schváleno 1. 1. 2027."
+    },
+    {
+      "id": "stul",
+      "label": "stůl",
+      "kind": "podstatné jméno",
+      "lemma": "stůl",
+      "prompt": "Kde je stůl?",
+      "descriptions": [
+        "Je to kus nábytku s rovnou deskou a nohami.",
+        "Stojí v kuchyni nebo obývacím pokoji a dá se k němu posadit.",
+        "Klade se na něj jídlo, talíře nebo knížky."
+      ],
+      "fact": "Na stole se jí a pracuje.",
+      "correct": "To je stůl.",
+      "subject": "a sturdy contemporary light-wood dining table with a smooth rectangular top and four sturdy legs, empty tabletop, complete table, three-quarter view, small wooden floor patch, no chairs, no objects, no people, no text",
+      "composition": "the table is the hero, whole table visible, fills about 70% of the frame, clean bright white background with soft shadow",
+      "visualConflicts": [
+        "židle",
+        "skříň",
+        "police"
+      ],
+      "imageIdea": "Jednoduchý dřevěný stůl s rovnou deskou a čtyřmi nohami, bez židlí a věcí.",
+      "placeholderIcon": "🪑",
+      "placeholderColor": "#B0865C",
+      "note": "Rozšíření schváleno 1. 1. 2027."
+    },
+    {
+      "id": "zidle",
+      "label": "židle",
+      "kind": "podstatné jméno",
+      "lemma": "židle",
+      "prompt": "Kde je židle?",
+      "descriptions": [
+        "Je to sedadlo pro jednoho člověka s opěradlem.",
+        "Má čtyři nohy a dá se k ní přisednout.",
+        "Stojí kolem stolu a používá se při jídle."
+      ],
+      "fact": "Na židli se sedí.",
+      "correct": "To je židle.",
+      "subject": "a contemporary wooden dining chair with a curved backrest, four legs and a plain seat, complete chair, three-quarter front view, small floor patch and soft shadow, no table, no person, no text",
+      "composition": "the chair is the hero, whole chair visible, fills about 70% of the frame, clean bright white background",
+      "visualConflicts": [
+        "stůl",
+        "pohovka",
+        "skříň"
+      ],
+      "imageIdea": "Dřevěná židle s opěradlem a čtyřmi nohami, bez stolu a člověka.",
+      "placeholderIcon": "🪑",
+      "placeholderColor": "#B58A5F",
+      "note": "Rozšíření schváleno 1. 1. 2027."
+    },
+    {
+      "id": "lampa",
+      "label": "lampa",
+      "kind": "podstatné jméno",
+      "lemma": "lampa",
+      "prompt": "Kde je lampa?",
+      "descriptions": [
+        "Je to svítidlo, které dává světlo do místnosti.",
+        "Bývá na stole nebo na stropě a rozsvítí se vypínačem.",
+        "Má žárovku a stínidlo, které mírní jas."
+      ],
+      "fact": "Lampa svítí v místnosti.",
+      "correct": "To je lampa.",
+      "subject": "a modern table lamp with a fabric drum shade and glowing warm bulb on a slim metal base, standing on a small side table, complete lamp, three-quarter view, soft warm light patch, no person, no text",
+      "composition": "the lamp is the hero, fills about 70% of the frame, clean bright white background with subtle warm glow",
+      "visualConflicts": [
+        "radiátor",
+        "okno",
+        "zrcadlo"
+      ],
+      "imageIdea": "Stolní lampa se stínidlem a rozsvícenou žárovkou na malém stolku.",
+      "placeholderIcon": "💡",
+      "placeholderColor": "#D9A64A",
+      "note": "Rozšíření schváleno 1. 1. 2027."
+    },
+    {
+      "id": "zrcadlo",
+      "label": "zrcadlo",
+      "kind": "podstatné jméno",
+      "lemma": "zrcadlo",
+      "prompt": "Kde je zrcadlo?",
+      "descriptions": [
+        "Je to hladká skleněná plocha, která ukazuje odraz.",
+        "Visí na stěně nebo stojí na skříni.",
+        "Když se do něj podíváš, uvidíš v něm svůj obličej."
+      ],
+      "fact": "V zrcadle se vidíš.",
+      "correct": "To je zrcadlo.",
+      "subject": "a round wall mirror in a light wooden frame hanging on a pale wall, reflecting a bright window and a small green plant, complete mirror, straight-on three-quarter view, no person, no face, no text",
+      "composition": "the mirror is the hero, whole mirror visible, fills about 70% of the frame, small wall context",
+      "visualConflicts": [
+        "okno",
+        "skříň",
+        "police"
+      ],
+      "imageIdea": "Kulaté zrcadlo v dřevěném rámu na zdi, v odrazu okno a rostlina.",
+      "placeholderIcon": "🪞",
+      "placeholderColor": "#A7B8B5",
+      "note": "Rozšíření schváleno 1. 1. 2027."
+    },
+    {
+      "id": "police",
+      "label": "police",
+      "kind": "podstatné jméno",
+      "lemma": "police",
+      "prompt": "Kde je police?",
+      "descriptions": [
+        "Je to prkno připevněné ke zdi, na které se dávají věci.",
+        "Stojí na ní knížky, hračky nebo květináče.",
+        "Bývá jich několik nad sebou a udrží i těžké předměty."
+      ],
+      "fact": "Na polici se skladují věci.",
+      "correct": "To je police.",
+      "subject": "a modern wall-mounted wooden shelf with simple brackets, holding a few books, a small potted plant and a wooden toy block, complete shelf, three-quarter view, no cabinet, no drawers, no text on book spines, no people",
+      "composition": "the shelf and its objects are the hero, fills about 70% of the frame, clean bright white wall patch",
+      "visualConflicts": [
+        "skříň",
+        "zrcadlo",
+        "stůl",
+        "zásuvka"
+      ],
+      "imageIdea": "Prkenná police na zdi s knihami, malou rostlinou a hračkou; bez skříně.",
+      "placeholderIcon": "🗄️",
+      "placeholderColor": "#B98D62",
+      "note": "Rozšíření schváleno 1. 1. 2027."
+    },
+    {
+      "id": "dvere",
+      "label": "dveře",
+      "kind": "podstatné jméno",
+      "lemma": "dveře",
+      "prompt": "Kde jsou dveře?",
+      "descriptions": [
+        "Jsou to velké desky v rámu, které zavírají vchod.",
+        "Mají kliku a otevírají se do místnosti nebo ven.",
+        "Když jsou otevřené, můžeš projít dál."
+      ],
+      "fact": "Dveřmi se vchází do místnosti.",
+      "correct": "To jsou dveře.",
+      "reveal": "Ne, hledali jsme jiný obrázek. Tady jsou dveře.",
+      "subject": "a complete contemporary interior wooden door in a painted frame, closed but with clear handle and hinges, full door visible from top to bottom, three-quarter view, small wall and floor patch, no key close-up, no window, no people, no text",
+      "composition": "the door is the hero, whole door and frame visible, fills about 70% of the frame, clean bright white background",
+      "visualConflicts": [
+        "klika",
+        "okno",
+        "zásuvka"
+      ],
+      "imageIdea": "Celé dřevěné interiérové dveře v rámu s klikou; bez detailu kliky.",
+      "placeholderIcon": "🚪",
+      "placeholderColor": "#A97E55",
+      "note": "Rozšíření schváleno 1. 1. 2027."
+    },
+    {
+      "id": "okno",
+      "label": "okno",
+      "kind": "podstatné jméno",
+      "lemma": "okno",
+      "prompt": "Kde je okno?",
+      "descriptions": [
+        "Je to otvor ve zdi vyplněný sklem.",
+        "Denní světlo jím proudí dovnitř a je vidět ven.",
+        "Bývá v rámu a dá se otevřít na větrání."
+      ],
+      "fact": "Oknem se díváme ven a svítí jím světlo.",
+      "correct": "To je okno.",
+      "subject": "a complete white-framed window set in a pale wall, multiple glass panes showing a bright blue sky and green tree outside, small windowsill, full window visible, straight-on three-quarter view, no curtains, no people, no text",
+      "composition": "the window is the hero, whole frame and view visible, fills about 70% of the frame, clean bright white wall patch",
+      "visualConflicts": [
+        "dveře",
+        "zrcadlo",
+        "záclona"
+      ],
+      "imageIdea": "Bílé okno v rámu s výhledem na oblohu a strom, bez záclon.",
+      "placeholderIcon": "🪟",
+      "placeholderColor": "#8CB4C8",
+      "note": "Rozšíření schváleno 1. 1. 2027."
+    },
+    {
+      "id": "lednice",
+      "label": "lednice",
+      "kind": "podstatné jméno",
+      "lemma": "lednice",
+      "prompt": "Kde je lednice?",
+      "descriptions": [
+        "Je to vysoká bílá skříň, která udržuje potraviny v chladu.",
+        "Uvnitř jsou police a zásuvky na zeleninu.",
+        "Má dvířka s magnety a na horní polici bývá máslo."
+      ],
+      "fact": "V lednici je zima a potraviny vydrží čerstvé.",
+      "correct": "To je lednice.",
+      "subject": "a modern tall white refrigerator with a slightly open upper door showing shelves with a bottle of milk and a block of butter, a few colorful magnets on the closed lower door, complete appliance, three-quarter view, small kitchen floor patch, no people, no text or logos",
+      "composition": "the refrigerator is the hero, whole appliance visible, fills about 70% of the frame",
+      "visualConflicts": [
+        "sporák",
+        "dřez",
+        "skříň"
+      ],
+      "imageIdea": "Bílá lednice s pootevřenými dvířky a poličkami, magnety na dveřích.",
+      "placeholderIcon": "🧊",
+      "placeholderColor": "#B7C7CE",
+      "note": "Rozšíření schváleno 1. 1. 2027."
+    },
+    {
+      "id": "sporak",
+      "label": "sporák",
+      "kind": "podstatné jméno",
+      "lemma": "sporák",
+      "prompt": "Kde je sporák?",
+      "descriptions": [
+        "Je to kuchyňský spotřebič, na kterém se vaří.",
+        "Má hořáky nebo plotýnky a troubu pod nimi.",
+        "Bývá bílý nebo nerezový a ovládá se knoflíky."
+      ],
+      "fact": "Na sporáku se vaří a peče.",
+      "correct": "To je sporák.",
+      "subject": "a modern white freestanding kitchen stove with four gas burners and an oven below, control knobs on the front, clean cooktop, complete appliance, three-quarter view, small kitchen floor patch, no pot, no people, no text or logos",
+      "composition": "the stove is the hero, whole appliance visible, fills about 70% of the frame",
+      "visualConflicts": [
+        "dřez",
+        "lednice",
+        "konvice",
+        "poklička"
+      ],
+      "imageIdea": "Bílý kuchyňský sporák se čtyřmi hořáky a troubou pod nimi.",
+      "placeholderIcon": "🔥",
+      "placeholderColor": "#C7C3BC",
+      "note": "Rozšíření schváleno 1. 1. 2027."
+    },
+    {
+      "id": "drez",
+      "label": "dřez",
+      "kind": "podstatné jméno",
+      "lemma": "dřez",
+      "prompt": "Kde je dřez?",
+      "descriptions": [
+        "Je to velká nádoba s vodovodní baterií v kuchyni.",
+        "Myje se v něm nádobí a odtéká odtud voda do potrubí.",
+        "Bývá nerezový a stojí pod kuchyňskou deskou."
+      ],
+      "fact": "Ve dřezu se myje nádobí.",
+      "correct": "To je dřez.",
+      "subject": "a stainless steel kitchen sink set into a light countertop with a chrome faucet and two taps, clean empty basin with drain, a folded yellow cloth on the rim, complete sink, three-quarter view, no dishes piled up, no people, no text",
+      "composition": "the sink and faucet are the hero, fills about 70% of the frame, small countertop and cabinet patch",
+      "visualConflicts": [
+        "sporák",
+        "lednice",
+        "konvice"
+      ],
+      "imageIdea": "Nerezový kuchyňský dřez s vodovodní baterií a prázdnou vanou.",
+      "placeholderIcon": "🚰",
+      "placeholderColor": "#9CA8AA",
+      "note": "Rozšíření schváleno 1. 1. 2027."
+    },
+    {
+      "id": "konvice",
+      "label": "konvice",
+      "kind": "podstatné jméno",
+      "lemma": "konvice",
+      "prompt": "Kde je konvice?",
+      "descriptions": [
+        "Je to nádoba na vaření vody s uchem a hubičkou.",
+        "Bývá na sporáku nebo elektrická na lince.",
+        "Když se v ní voda vaří, píská a syčí."
+      ],
+      "fact": "V konvici se vaří voda.",
+      "correct": "To je konvice.",
+      "subject": "a classic stove-top kettle with a curved spout, arched handle and lid, warm red enamel body, a gentle puff of white steam rising from the spout, sitting on a small trivet, complete kettle, three-quarter view, no stove, no cup, no people, no text",
+      "composition": "the kettle is the hero, whole kettle visible, fills about 70% of the frame, clean bright white background",
+      "visualConflicts": [
+        "dřez",
+        "sporák",
+        "hrnek",
+        "poklička"
+      ],
+      "imageIdea": "Červená konvice s uchem a hubičkou, z níž stoupá pára; bez sporáku.",
+      "placeholderIcon": "🫖",
+      "placeholderColor": "#C55D4B",
+      "note": "Rozšíření schváleno 1. 1. 2027."
+    },
+    {
+      "id": "hodiny",
+      "label": "hodiny",
+      "kind": "podstatné jméno",
+      "lemma": "hodiny",
+      "prompt": "Kde jsou hodiny?",
+      "descriptions": [
+        "Jsou to zařízení, které ukazuje čas.",
+        "Mají ručičky nebo digitální čísla a visí na stěně.",
+        "Ráno zvoní budík a večer je vidíš na věži."
+      ],
+      "fact": "Hodiny ukazují čas.",
+      "correct": "To jsou hodiny.",
+      "reveal": "Ne, hledali jsme jiný obrázek. Tady jsou hodiny.",
+      "subject": "a round wall clock with a light wooden rim, white face with simple tick marks and no numerals, two clear dark hands showing a clear time, complete clock, straight-on three-quarter view, small wall patch, no person, no text or numbers",
+      "composition": "the clock is the hero, whole clock visible, fills about 70% of the frame, clean bright white background",
+      "visualConflicts": [
+        "budík",
+        "kalendář",
+        "lampa"
+      ],
+      "imageIdea": "Kulaté nástěnné hodiny s ručičkami a značkami místo číslic.",
+      "placeholderIcon": "🕐",
+      "placeholderColor": "#B9995D",
+      "note": "Rozšíření schváleno 1. 1. 2027."
+    },
+    {
+      "id": "zehlicka",
+      "label": "žehlička",
+      "kind": "podstatné jméno",
+      "lemma": "žehlička",
+      "prompt": "Kde je žehlička?",
+      "descriptions": [
+        "Je to malý spotřebič s horkou plochou, který vyhladí prádlo.",
+        "Má rukojeť a páru, která vyhladí i hluboké záhyby.",
+        "V kabelu do ní teče proud a po použití se nechá vychladnout."
+      ],
+      "fact": "Žehlička vyhladí pomačkané prádlo.",
+      "correct": "To je žehlička.",
+      "subject": "a modern electric clothes iron with a smooth metal soleplate, curved handle and control dial, a small puff of white steam, standing upright on a small folded cloth, complete iron, three-quarter view, no ironing board, no people, no text",
+      "composition": "the iron is the hero, whole iron visible, fills about 70% of the frame, clean bright white background with small cloth patch",
+      "visualConflicts": [
+        "žehlicí prkno",
+        "konvice",
+        "sporák"
+      ],
+      "imageIdea": "Moderní žehlička s párou a rukojetí na malé složené látce; bez prkna.",
+      "placeholderIcon": "♨️",
+      "placeholderColor": "#8FA7B3",
+      "note": "Rozšíření schváleno 1. 1. 2027."
+    },
+    {
+      "id": "vesak",
+      "label": "věšák",
+      "kind": "podstatné jméno",
+      "lemma": "věšák",
+      "prompt": "Kde je věšák?",
+      "descriptions": [
+        "Je to stojan s háčky, na který se zavěšuje oblečení.",
+        "Stojí u dveří a visí na něm kabáty a čepice.",
+        "Bývá dřevěný nebo kovový a má několik ramen."
+      ],
+      "fact": "Na věšák se věší kabáty.",
+      "correct": "To je věšák.",
+      "subject": "a tall freestanding wooden coat rack with several hooks and a stable round base, a cozy scarf and a knit cap hanging from two hooks, complete rack, three-quarter view, small wooden floor patch, no wardrobe, no person, no text",
+      "composition": "the coat rack is the hero, whole stand visible, fills about 70% of the frame",
+      "visualConflicts": [
+        "skříň",
+        "police",
+        "rama"
+      ],
+      "imageIdea": "Dřevěný stojanový věšák s háčky, na něm šála a čepice.",
+      "placeholderIcon": "🧥",
+      "placeholderColor": "#A87850",
+      "note": "Rozšíření schváleno 1. 1. 2027."
+    },
+    {
+      "id": "zehlici-prkno",
+      "label": "žehlicí prkno",
+      "kind": "podstatné jméno",
+      "lemma": "žehlicí prkno",
+      "prompt": "Kde je žehlicí prkno?",
+      "descriptions": [
+        "Je to úzká deska potažená látkou, na které se žehlí.",
+        "Dá se rozložit a má kovové nohy.",
+        "Stojí v koupelně nebo v komoře a po použití se dá složit."
+      ],
+      "fact": "Na žehlicím prkně se žehlí.",
+      "correct": "To je žehlicí prkno.",
+      "subject": "an unfolded ironing board with a padded cloth cover, metal folding legs and a small side rest, standing on a tiled floor, complete board, three-quarter view, small laundry room context, no iron on top, no person, no text",
+      "composition": "the ironing board is the hero, whole board visible, fills about 70% of the frame",
+      "visualConflicts": [
+        "žehlička",
+        "stůl",
+        "police"
+      ],
+      "imageIdea": "Rozložené žehlicí prkno s polstrováním a kovovými nohami; bez žehličky.",
+      "placeholderIcon": "🧺",
+      "placeholderColor": "#CCB89C",
+      "note": "Rozšíření schváleno 1. 1. 2027."
     }
   ]
 }

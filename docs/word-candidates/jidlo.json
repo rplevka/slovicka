@@ -414,6 +414,408 @@
       ],
       "placeholderIcon": "🍋",
       "placeholderColor": "#E4C84A"
+    },
+    {
+      "id": "skrabka-na-zeleninu",
+      "label": "škrabka na zeleninu",
+      "kind": "podstatné jméno",
+      "lemma": "škrabka",
+      "prompt": "Kde je škrabka na zeleninu?",
+      "descriptions": [
+        "Je to kuchyňský nástroj s ostrým žlábkem a rukojetí.",
+        "Táhne se s ní po slupce brambory nebo mrkve a slupka se oddělí.",
+        "Bývá kovová nebo plastová a šetří práci při loupání."
+      ],
+      "fact": "Škrabkou na zeleninu se loupe slupka.",
+      "correct": "To je škrabka na zeleninu.",
+      "subject": "a metal Y-shaped vegetable peeler with a sharp swivel blade and a green handle, resting beside a partly peeled potato with thin curling peels on a light wooden board, complete peeler and peels, three-quarter view, no knife, no grater, no people, no text",
+      "composition": "the peeler and curled peels are the hero, fill about 70% of the frame, small wooden board context",
+      "visualConflicts": [
+        "struhadlo",
+        "nůž",
+        "mrkev"
+      ],
+      "imageIdea": "Kovová škrabka na zeleninu s rukojetí a tenkými slupkami z brambory.",
+      "placeholderIcon": "🥔",
+      "placeholderColor": "#7E9B5E",
+      "note": "Rozšíření schváleno 1. 1. 2027."
+    },
+    {
+      "id": "solnicka",
+      "label": "solnička",
+      "kind": "podstatné jméno",
+      "lemma": "solnička",
+      "prompt": "Kde je solnička?",
+      "descriptions": [
+        "Je to malá nádobka s dírkami nahoře.",
+        "Uvnitř je bílý prášek, kterým se dochucuje jídlo.",
+        "Stojí na stole vedle pepře a sype se z ní sůl."
+      ],
+      "fact": "Ze solničky se sype sůl.",
+      "correct": "To je solnička.",
+      "subject": "a small clear glass salt shaker with a metal cap with tiny holes, filled with white salt, a few salt grains on a light tabletop, complete shaker, three-quarter view, no pepper mill, no bowl, no people, no text",
+      "composition": "the salt shaker is the hero, whole shaker visible, fills about 70% of the frame, clean bright white background",
+      "visualConflicts": [
+        "koření",
+        "mísa",
+        "hrneček"
+      ],
+      "imageIdea": "Malá skleněná solnička s dírkovaným víčkem, kolem několik zrnek soli.",
+      "placeholderIcon": "🧂",
+      "placeholderColor": "#D7D3C8",
+      "note": "Rozšíření schváleno 1. 1. 2027."
+    },
+    {
+      "id": "koreni",
+      "label": "koření",
+      "kind": "podstatné jméno",
+      "lemma": "koření",
+      "prompt": "Kde je koření?",
+      "descriptions": [
+        "Jsou to sušené části rostlin, které dodávají jídlu chuť a vůni.",
+        "Bývá v malých skleničkách nebo sáčcích a sype se do hrnce.",
+        "Patří mezi ně pepř, kmín nebo skořice."
+      ],
+      "fact": "Koření dodává jídlu chuť a vůni.",
+      "correct": "To je koření.",
+      "subject": "a group of small clear glass spice jars with no labels, filled with colorful ground spices, plus small piles of peppercorns, cinnamon sticks and bay leaves on a light wooden board, complete spice arrangement, three-quarter view, no text on jars, no salt shaker, no people",
+      "composition": "the spice jars and spice piles are the hero, fill about 70% of the frame, small wooden board context",
+      "visualConflicts": [
+        "solnička",
+        "omáčka",
+        "těsto"
+      ],
+      "imageIdea": "Skleničky s různým kořením bez etiket, pepř, skořice a bobkové listy.",
+      "placeholderIcon": "🫙",
+      "placeholderColor": "#B97C4A",
+      "note": "Rozšíření schváleno 1. 1. 2027."
+    },
+    {
+      "id": "cednik",
+      "label": "cedník",
+      "kind": "podstatné jméno",
+      "lemma": "cedník",
+      "prompt": "Kde je cedník?",
+      "descriptions": [
+        "Je to kuchyňský nástroj s děrovaným dnem a dvěma uchy.",
+        "Používá se k scezení vody z těstovin nebo rýže.",
+        "Bývá kovový nebo plastový a má tvar hluboké mísy."
+      ],
+      "fact": "Cedníkem se scezuje voda z těstovin.",
+      "correct": "To je cedník.",
+      "subject": "a shiny stainless steel colander with round perforated holes and two side handles, standing on a light kitchen counter, complete colander, three-quarter view, no bowl of soup, no sink, no people, no text",
+      "composition": "the colander is the hero, whole colander visible, fills about 70% of the frame, clean bright white background",
+      "visualConflicts": [
+        "mísa",
+        "dřez",
+        "struhadlo"
+      ],
+      "imageIdea": "Nerezový cedník s dírkovaným dnem a dvěma uchy.",
+      "placeholderIcon": "🥣",
+      "placeholderColor": "#9DA7AA",
+      "note": "Rozšíření schváleno 1. 1. 2027."
+    },
+    {
+      "id": "prkenko",
+      "label": "prkénko",
+      "kind": "podstatné jméno",
+      "lemma": "prkénko",
+      "prompt": "Kde je prkénko?",
+      "descriptions": [
+        "Je to plochá deska na krájení.",
+        "Bývá dřevěná nebo plastová a má rukojeť nebo zářez.",
+        "Položí se na stůl a krájí se na něm zelenina i chléb."
+      ],
+      "fact": "Na prkénku se krájí jídlo.",
+      "correct": "To je prkénko.",
+      "subject": "a rectangular wooden cutting board with rounded corners, a handle hole and a juice groove, a few thin carrot slices and parsley leaves on one corner, complete board, three-quarter slightly elevated view, no knife, no meat, no people, no text",
+      "composition": "the cutting board is the hero, whole board visible, fills about 70% of the frame, clean bright white background",
+      "visualConflicts": [
+        "stůl",
+        "nůž",
+        "těsto"
+      ],
+      "imageIdea": "Dřevěné prkénko s rukojetí a pár plátky mrkve; bez nože.",
+      "placeholderIcon": "🪵",
+      "placeholderColor": "#B58B59",
+      "note": "Rozšíření schváleno 1. 1. 2027."
+    },
+    {
+      "id": "odmerka",
+      "label": "odměrka",
+      "kind": "podstatné jméno",
+      "lemma": "odměrka",
+      "prompt": "Kde je odměrka?",
+      "descriptions": [
+        "Je to nádobka s ryskami a uchem.",
+        "Měří se v ní množství vody, mléka nebo mouky.",
+        "Bývá plastová nebo kovová a na boku má značky pro různé objemy."
+      ],
+      "fact": "Odměrkou se odměřuje množství tekutiny.",
+      "correct": "To je odměrka.",
+      "subject": "a clear plastic measuring jug with a handle, pouring spout and molded measurement tick marks without numbers, partly filled with water, complete jug, three-quarter view, no cup, no blender, no people, no text or numbers",
+      "composition": "the measuring jug is the hero, whole jug visible, fills about 70% of the frame, clean bright white background",
+      "visualConflicts": [
+        "hrneček",
+        "mixér",
+        "konvice"
+      ],
+      "imageIdea": "Průhledná odměrka s uchem a ryskami, uvnitř trochu vody.",
+      "placeholderIcon": "🥛",
+      "placeholderColor": "#9EBEC6",
+      "note": "Rozšíření schváleno 1. 1. 2027."
+    },
+    {
+      "id": "struhadlo",
+      "label": "struhadlo",
+      "kind": "podstatné jméno",
+      "lemma": "struhadlo",
+      "prompt": "Kde je struhadlo?",
+      "descriptions": [
+        "Je to kovový nástroj s ostrými dírkami.",
+        "Strouhá se na něm sýr, mrkev nebo jablko.",
+        "Má rukojeť a stojí na čtyřech nožičkách nebo se drží v ruce."
+      ],
+      "fact": "Na struhadle se strouhá sýr.",
+      "correct": "To je struhadlo.",
+      "subject": "a four-sided stainless steel box grater with different sized sharp holes and a sturdy handle, standing on a wooden board with a small piece of cheese and a little pile of grated cheese beside it, complete grater, three-quarter view, no people, no text",
+      "composition": "the grater and grated cheese are the hero, fill about 70% of the frame, clean bright white background",
+      "visualConflicts": [
+        "škrabka na zeleninu",
+        "cedník",
+        "mixér"
+      ],
+      "imageIdea": "Kovové čtyřboké struhadlo s rukojetí, kousek sýra a nastrouhané nudličky.",
+      "placeholderIcon": "🧀",
+      "placeholderColor": "#C7A65D",
+      "note": "Rozšíření schváleno 1. 1. 2027."
+    },
+    {
+      "id": "mixer",
+      "label": "mixér",
+      "kind": "podstatné jméno",
+      "lemma": "mixér",
+      "prompt": "Kde je mixér?",
+      "descriptions": [
+        "Je to kuchyňský spotřebič s nožem ve džbánu.",
+        "Rozmixuje ovoce na smoothie nebo rozmíchá těsto.",
+        "Stojí na lince a ovládá se knoflíkem."
+      ],
+      "fact": "Mixér rozmixuje ovoce i těsto.",
+      "correct": "To je mixér.",
+      "subject": "a modern countertop blender with a clear glass jug, black lid, stainless steel blades and a base with a simple control knob, a few pieces of fruit inside the jug, complete blender, three-quarter view, no text or numbers, no people",
+      "composition": "the blender is the hero, whole appliance visible, fills about 70% of the frame, clean bright white background",
+      "visualConflicts": [
+        "šlehač",
+        "odměrka",
+        "těsto"
+      ],
+      "imageIdea": "Stolní mixér s průhlednou nádobou, nožem a ovocem uvnitř.",
+      "placeholderIcon": "🥤",
+      "placeholderColor": "#8E9E8C",
+      "note": "Rozšíření schváleno 1. 1. 2027."
+    },
+    {
+      "id": "valecek",
+      "label": "váleček",
+      "kind": "podstatné jméno",
+      "lemma": "váleček",
+      "prompt": "Kde je váleček?",
+      "descriptions": [
+        "Je to dřevěný nebo kovový válec s rukojetmi na obou stranách.",
+        "Používá se k rozválení těsta na tenký plát.",
+        "Koulí se s ním po stole a těsto se pod ním zploští."
+      ],
+      "fact": "Válečkem se rozvaluje těsto.",
+      "correct": "To je váleček.",
+      "subject": "a wooden rolling pin with two smooth handles lying diagonally on a lightly floured wooden tabletop, a thin dusting of flour around it, complete rolling pin, three-quarter elevated view, no dough ball, no people, no text",
+      "composition": "the rolling pin is the hero, whole pin visible, fills about 70% of the frame, small floured table context",
+      "visualConflicts": [
+        "těsto",
+        "struhadlo",
+        "prkénko"
+      ],
+      "imageIdea": "Dřevěný váleček s dvěma rukojetmi na stole s trochou mouky; bez těsta.",
+      "placeholderIcon": "🥖",
+      "placeholderColor": "#C09A66",
+      "note": "Rozšíření schváleno 1. 1. 2027."
+    },
+    {
+      "id": "poklicka",
+      "label": "poklička",
+      "kind": "podstatné jméno",
+      "lemma": "poklička",
+      "prompt": "Kde je poklička?",
+      "descriptions": [
+        "Je to kulaté víko na hrnec.",
+        "Má na sobě úchytku a nahoře malou dírku na páru.",
+        "Přiklopí se jím hrnec, aby jídlo rychleji uvařilo."
+      ],
+      "fact": "Pokličkou se přikrývá hrnec.",
+      "correct": "To je poklička.",
+      "subject": "a round stainless steel pot lid with a black knob and a small steam vent hole, lifted slightly above a matching pot with a wisp of steam rising, complete lid and pot rim, three-quarter view, no stove, no people, no text",
+      "composition": "the pot lid is the hero, lid and steam fill about 70% of the frame, small pot context",
+      "visualConflicts": [
+        "hrnec",
+        "pánev",
+        "sporák"
+      ],
+      "imageIdea": "Kulatá poklička s úchytkou a dirkou na páru, nad hrncem stoupá pára.",
+      "placeholderIcon": "🍲",
+      "placeholderColor": "#9AA4A7",
+      "note": "Rozšíření schváleno 1. 1. 2027."
+    },
+    {
+      "id": "naberacka",
+      "label": "naběračka",
+      "kind": "podstatné jméno",
+      "lemma": "naběračka",
+      "prompt": "Kde je naběračka?",
+      "descriptions": [
+        "Je to velká hluboká lžíce s dlouhou rukojetí.",
+        "Používá se k nalévání polévky z hrnce do misek.",
+        "Bývá kovová nebo plastová a visí u sporáku."
+      ],
+      "fact": "Naběračkou se nalévá polévka.",
+      "correct": "To je naběračka.",
+      "subject": "a large stainless steel soup ladle with a deep round bowl and a long handle, resting on a small white plate on a clean countertop, a single golden drop in the bowl, complete ladle, three-quarter view, no pot, no bowl of soup, no people, no text",
+      "composition": "the ladle is the hero, whole ladle visible, fills about 70% of the frame, clean bright white background",
+      "visualConflicts": [
+        "lžíce",
+        "polévka",
+        "vařečka"
+      ],
+      "imageIdea": "Velká kovová naběračka s dlouhou rukojetí na talířku; bez hrnce.",
+      "placeholderIcon": "🥄",
+      "placeholderColor": "#A8ADAE",
+      "note": "Rozšíření schváleno 1. 1. 2027."
+    },
+    {
+      "id": "testo",
+      "label": "těsto",
+      "kind": "podstatné jméno",
+      "lemma": "těsto",
+      "prompt": "Kde je těsto?",
+      "descriptions": [
+        "Je to měkká hmota z mouky, vody a vajec.",
+        "Na válci se z něj vyválí tenký plát a pak se z něj peče chléb nebo koláč.",
+        "Bývá pružné a lepkavé, dokud se nepeče v troubě."
+      ],
+      "fact": "Těsto se peče na chléb a koláče.",
+      "correct": "To je těsto.",
+      "subject": "a smooth round ball of raw yeasted dough with a soft elastic surface resting on a floured wooden board, one small piece pinched off beside it, a light dusting of flour, complete dough ball, three-quarter view, no rolling pin, no bread, no people, no text",
+      "composition": "the dough ball is the hero, fills about 70% of the frame, small floured board context",
+      "visualConflicts": [
+        "droždí",
+        "váleček",
+        "chléb"
+      ],
+      "imageIdea": "Hladké pružné těsto jako koule na pomoučeném prkně, kousek vedle.",
+      "placeholderIcon": "🥟",
+      "placeholderColor": "#DCC79D",
+      "note": "Rozšíření schváleno 1. 1. 2027."
+    },
+    {
+      "id": "drozdi",
+      "label": "droždí",
+      "kind": "podstatné jméno",
+      "lemma": "droždí",
+      "prompt": "Kde je droždí?",
+      "descriptions": [
+        "Je to malé hnědé kostky nebo prášek z kvasinek.",
+        "Přidává se do těsta, aby vykynulo a bylo nadýchané.",
+        "Bývá v malé kostce v lednici nebo v sáčku."
+      ],
+      "fact": "Droždí pomáhá těstu vykynout.",
+      "correct": "To je droždí.",
+      "subject": "two small beige-brown blocks of fresh yeast cake resting on a small white plate with a few crumbled yeast crumbs, one corner broken, complete yeast blocks, three-quarter view, no packaging or text, no dough, no people",
+      "composition": "the yeast blocks are the hero, whole blocks visible, fills about 70% of the frame, clean bright white background",
+      "visualConflicts": [
+        "těsto",
+        "chléb",
+        "mouka"
+      ],
+      "imageIdea": "Dvě hnědé kostky droždí na talířku, jedna nalomená, bez obalu a nápisů.",
+      "placeholderIcon": "🧱",
+      "placeholderColor": "#C6A77D",
+      "note": "Rozšíření schváleno 1. 1. 2027."
+    },
+    {
+      "id": "omacka",
+      "label": "omáčka",
+      "kind": "podstatné jméno",
+      "lemma": "omáčka",
+      "prompt": "Kde je omáčka?",
+      "descriptions": [
+        "Je to tekuté nebo husté jídlo, které se nalévá k masu či těstovinám.",
+        "Bývá rajčatová, sýrová nebo houbová.",
+        "Podává se v malé misce nebo se jí poleje hlavní chod."
+      ],
+      "fact": "Omáčka se podává k masu i těstovinám.",
+      "correct": "To je omáčka.",
+      "subject": "a small white ceramic bowl filled with rich red tomato sauce, a few fresh basil leaves on top and a spoon resting on the rim, complete bowl of sauce, three-quarter slightly elevated view, no pasta, no meat, no people, no text",
+      "composition": "the bowl of sauce is the hero, fills about 70% of the frame, clean bright white background with soft shadow",
+      "visualConflicts": [
+        "polévka",
+        "těstoviny",
+        "mísa"
+      ],
+      "imageIdea": "Malá miska husté rajčatové omáčky s bazalkou a lžící.",
+      "placeholderIcon": "🍅",
+      "placeholderColor": "#C85E43",
+      "note": "Rozšíření schváleno 1. 1. 2027."
+    },
+    {
+      "id": "hnist",
+      "label": "hníst",
+      "kind": "sloveso",
+      "lemma": "hníst",
+      "prompt": "Kde se hněte?",
+      "descriptions": [
+        "Někdo mačká a přehýbá těsto rukama na válci.",
+        "Dělá to tak dlouho, až je těsto hladké a pružné.",
+        "Používá se k tomu mouka, aby se těsto nelepilo."
+      ],
+      "fact": "Při hnětení se těsto mačká a přehýbá.",
+      "correct": "Ano, tady se hněte.",
+      "reveal": "Ne, hledali jsme jiný obrázek. Tady se hněte.",
+      "subject": "a close-up of two hands kneading and folding a soft ball of dough on a floured wooden tabletop, flour dusted around, only hands and forearms visible, no face, no rolling pin, no other tools, no text",
+      "composition": "the hands and dough are the hero, the action of pressing and folding is clear, fills about 70% of the frame, clean bright white background",
+      "visualConflicts": [
+        "váleček",
+        "těsto",
+        "krájet"
+      ],
+      "imageIdea": "Dvě ruce hnětou a přehýbají těsto na pomoučeném válci; bez tváře a nástrojů.",
+      "placeholderIcon": "🤲",
+      "placeholderColor": "#D6BE94",
+      "note": "Rozšíření schváleno 1. 1. 2027."
+    },
+    {
+      "id": "strouhat",
+      "label": "strouhat",
+      "kind": "sloveso",
+      "lemma": "strouhat",
+      "prompt": "Kde se strouhá?",
+      "descriptions": [
+        "Někdo tře kus sýra nebo mrkve o ostré dírky struhadla.",
+        "Z velkého kusu vznikají malé nudličky.",
+        "Dělá to opatrně, aby si neporanil prsty."
+      ],
+      "fact": "Při strouhání vznikají malé nudličky.",
+      "correct": "Ano, tady se strouhá.",
+      "reveal": "Ne, hledali jsme jiný obrázek. Tady se strouhá.",
+      "subject": "a close-up of two hands grating a piece of orange carrot against a four-sided metal box grater over a wooden board, fine carrot shreds falling onto the board, only hands and forearms visible, no face, no knife, no text",
+      "composition": "the hands, grater and falling shreds are the hero, action clearly visible, fills about 70% of the frame, clean bright white background",
+      "visualConflicts": [
+        "struhadlo",
+        "škrabka na zeleninu",
+        "krájet"
+      ],
+      "imageIdea": "Dvě ruce strouhají mrkev o kovové struhadlo, nudličky padají na prkénko.",
+      "placeholderIcon": "🥕",
+      "placeholderColor": "#D98A45",
+      "note": "Rozšíření schváleno 1. 1. 2027."
     }
   ]
 }
